@@ -505,11 +505,11 @@ for (const status of ["Complete", "In progress", "Not started"]) {
   card.append(element("strong", count), element("span", `Sections ${status.toLowerCase()}`));
   document.querySelector("#status-metrics").append(card);
 }
-const topSections = progressRows.filter(row => row.completion > 0)
+const rankedProgressRows = [...progressRows]
   .sort((a, b) => b.completion - a.completion ||
     (b.completed + b.culvertsCompleted) - (a.completed + a.culvertsCompleted) ||
-    a.section.localeCompare(b.section) || a.division.localeCompare(b.division))
-  .slice(0, 5);
+    a.section.localeCompare(b.section) || a.division.localeCompare(b.division));
+const topSections = rankedProgressRows.filter(row => row.completion > 0).slice(0, 5);
 const topSectionsList = document.querySelector("#top-sections");
 for (const section of topSections) {
   const item = document.createElement("li");
@@ -539,14 +539,15 @@ for (const name of [...counts.keys()].sort()) {
   document.querySelector("#division-status").append(item);
 }
 function renderSectionStatus() {
-  const shown = sections.filter(row => !statusFilter.value || sectionStatus(row) === statusFilter.value);
+  const shown = rankedProgressRows.filter(row => !statusFilter.value || sectionStatus(row) === statusFilter.value);
   const list = document.querySelector("#section-status-list");
   list.replaceChildren();
   for (const section of shown) {
     const button = element("button", "", "status-item");
     button.type = "button";
-    button.append(element("strong", section.section), element("span", `${section.division} · ${sectionStatus(section)}`));
-    button.addEventListener("click", () => openSection(section));
+    button.append(element("strong", section.section),
+      element("span", `${section.division} · ${sectionStatus(section)} · ${percent.format(section.completion)} complete`));
+    button.addEventListener("click", () => openSection(section.row));
     list.append(button);
   }
   document.querySelector("#section-status-heading").textContent = `${shown.length} of ${sections.length} sections`;
