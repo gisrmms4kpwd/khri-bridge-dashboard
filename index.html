@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b32">
+  <title>KHRI Bridge Survey Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="dashboard.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="container">
+      <div class="agency">KERALA PWD / BRIDGES WING</div>
+      <h1>KHRI Bridge Survey Dashboard</h1>
+      <p>Bridge inventory and QFieldCloud access across Kerala.</p>
+      <p class="snapshot">Snapshot <time id="snapshot"></time></p>
+    </div>
+  </header>
+  <main class="container">
+    <section aria-label="Project totals" class="metrics" id="metrics"></section>
+    <div class="overview">
+      <section class="panel">
+        <h2>Bridge records by division</h2>
+        <p>Select a division to filter the section list.</p>
+        <div id="division-bars" class="bars"></div>
+      </section>
+      <section class="panel">
+        <h2>QFieldCloud access</h2>
+        <p>Verified access by office level.</p>
+        <dl id="access" class="access"></dl>
+      </section>
+    </div>
+    <section class="panel inventory">
+      <h2>Section inventory</h2>
+      <div class="filters">
+        <label>Division <select id="division"><option value="">All divisions</option></select></label>
+        <label>Search sections <input id="search" type="search" placeholder="Section or sub division"></label>
+      </div>
+      <p id="results" aria-live="polite"></p>
+      <div class="table-scroll" tabindex="0" aria-label="Section inventory table">
+        <table>
+          <thead><tr><th scope="col">Section</th><th scope="col">Sub Division</th><th scope="col">Division</th><th scope="col" class="number">Bridge records</th><th scope="col" class="number">Dropdown choices</th><th scope="col">QField role</th></tr></thead>
+          <tbody id="section-rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <footer>Sources include the Kerala PWD bridge master, the QField bridge catalog, and the QFieldCloud project roles. Dropdown counts exclude blank and repeated bridge names within a section.</footer>
+  </main>
+</body>
+</html>
