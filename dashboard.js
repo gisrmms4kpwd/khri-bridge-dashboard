@@ -31,13 +31,15 @@ for (const [value, label] of [
   [format.format(totals.target), "Bridges and Culverts Target"],
   [format.format(totals.completed), "Bridges recorded"],
   [format.format(totals.culvertsCompleted), "Culverts recorded"],
+  [format.format(totals.newBridges), "Bridges added outside the list"],
+  [format.format(totals.newCulverts), "Culverts added outside the list"],
 ]) {
   const card = element("div", "", "metric");
   card.append(element("strong", value), element("span", label));
   document.querySelector("#metrics").append(card);
 }
 document.querySelector("#progress-summary").textContent =
-  `${percent.format((totals.completed + totals.culvertsCompleted) / totals.target)} of target complete · ${format.format(totals.bridges - totals.completed)} bridges in progress · ${format.format(totals.newBridges)} new bridges · ${format.format(totals.newCulverts)} new culverts`;
+  `${percent.format((totals.completed + totals.culvertsCompleted) / totals.target)} of target complete · ${format.format(totals.bridges - totals.completed)} bridges in progress`;
 
 const counts = new Map();
 for (const row of sections) {
@@ -374,3 +376,18 @@ nextStarted.addEventListener("click", () => startedStrip.scrollBy({ left: starte
 startedStrip.addEventListener("scroll", updateScrollButtons);
 new ResizeObserver(updateScrollButtons).observe(startedStrip);
 updateScrollButtons();
+
+const newStructureList = document.querySelector("#new-structure-list");
+for (const section of sections) {
+  for (const row of section.structures.filter(structure => structure.new)) {
+    const button = element("button", "", "status-item");
+    button.type = "button";
+    button.append(element("strong", row.name),
+      element("span", `${row.type === "bridge" ? "Bridge" : "Culvert"} · ${section.section} · ${row.status}`));
+    button.addEventListener("click", () => openSection(section, row.name));
+    newStructureList.append(button);
+  }
+}
+if (!newStructureList.children.length) {
+  newStructureList.append(element("p", "No structures outside the list in this snapshot."));
+}
