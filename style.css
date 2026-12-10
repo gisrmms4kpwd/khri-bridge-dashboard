@@ -196,6 +196,7 @@ select, input { min-width: 0; width: 100%; min-height: 2.55rem; border-color: #a
 .started-card { flex-basis: 14rem; padding: .8rem; }
 .started-card .rank-card-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .65rem; margin-bottom: .25rem; }
 .started-card .rank-card-heading span { color: var(--accent); font-size: .78rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+.started-card .rank-card-heading .rank-medal { font-size: 1rem; line-height: 1; vertical-align: -.08em; }
 .structure-entry summary, .contact-list li, .started-card, .status-item { background: #f1f6fa; }
 .structure-entry summary:hover, .started-card:hover, button.status-item:hover { background: var(--tint); }
 .table-scroll { border: 1px solid var(--line); border-radius: .55rem; }
