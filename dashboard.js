@@ -357,30 +357,40 @@ document.querySelector("#print-incomplete").addEventListener("click", () => wind
 setIncompleteSections();
 
 const startedStrip = document.querySelector("#started-strip");
-const previousStarted = document.querySelector("#started-prev");
-const nextStarted = document.querySelector("#started-next");
+const startedTrack = document.querySelector("#started-track");
+const pauseStarted = document.querySelector("#started-pause");
 const startedSections = sections.filter(row => row.bridges + row.culverts > 0)
   .sort((a, b) => a.section.localeCompare(b.section));
-for (const row of startedSections) {
-  const button = element("button", "", "started-card");
-  button.type = "button";
-  const medal = element("span", "🏅", "field-medal");
-  medal.setAttribute("aria-hidden", "true");
-  button.append(medal, element("strong", row.section), element("span", row.division),
-    element("span", `${format.format(row.bridges + row.culverts)} structures started`));
-  button.addEventListener("click", () => openSection(row));
-  startedStrip.append(button);
+function startedGroup(repeated = false) {
+  const group = element("div", "", "started-group");
+  if (repeated) group.setAttribute("aria-hidden", "true");
+  for (const row of startedSections) {
+    const button = element("button", "", "started-card");
+    button.type = "button";
+    if (repeated) button.tabIndex = -1;
+    const medal = element("span", "🏅", "field-medal");
+    medal.setAttribute("aria-hidden", "true");
+    button.append(medal, element("strong", row.section), element("span", row.division),
+      element("span", `${format.format(row.bridges + row.culverts)} structures started`));
+    button.addEventListener("click", () => openSection(row));
+    group.append(button);
+  }
+  return group;
 }
-if (!startedSections.length) startedStrip.append(element("p", "No field surveys have synced yet."));
-function updateScrollButtons() {
-  previousStarted.disabled = startedStrip.scrollLeft < 2;
-  nextStarted.disabled = startedStrip.scrollWidth - startedStrip.clientWidth - startedStrip.scrollLeft < 2;
+if (startedSections.length) startedTrack.append(startedGroup());
+else startedTrack.append(element("p", "No field surveys have synced yet."));
+if (startedSections.length > 1) {
+  startedTrack.append(startedGroup(true));
+  startedStrip.style.setProperty("--started-duration", `${Math.max(25, startedSections.length * 5)}s`);
+  startedStrip.classList.add("is-moving");
+} else {
+  pauseStarted.hidden = true;
 }
-previousStarted.addEventListener("click", () => startedStrip.scrollBy({ left: -startedStrip.clientWidth, behavior: "smooth" }));
-nextStarted.addEventListener("click", () => startedStrip.scrollBy({ left: startedStrip.clientWidth, behavior: "smooth" }));
-startedStrip.addEventListener("scroll", updateScrollButtons);
-new ResizeObserver(updateScrollButtons).observe(startedStrip);
-updateScrollButtons();
+pauseStarted.addEventListener("click", () => {
+  const paused = startedStrip.classList.toggle("is-paused");
+  pauseStarted.setAttribute("aria-pressed", String(paused));
+  pauseStarted.textContent = paused ? "Resume" : "Pause";
+});
 
 const newStructureList = document.querySelector("#new-structure-list");
 for (const section of sections) {

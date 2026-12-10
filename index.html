@@ -41,12 +41,13 @@
     <section class="panel started-panel" aria-labelledby="started-title">
       <div class="list-toolbar">
         <h2 id="started-title">Sections that started field surveys</h2>
-        <div class="list-actions" aria-label="Scroll started sections">
-          <button id="started-prev" type="button" aria-controls="started-strip">Previous</button>
-          <button id="started-next" type="button" aria-controls="started-strip">Next</button>
+        <div class="list-actions" aria-label="Started sections motion">
+          <button id="started-pause" type="button" aria-controls="started-strip" aria-pressed="false">Pause</button>
         </div>
       </div>
-      <div id="started-strip" class="started-strip" tabindex="0" aria-labelledby="started-title"></div>
+      <div id="started-strip" class="started-strip" tabindex="0" aria-labelledby="started-title">
+        <div id="started-track" class="started-track"></div>
+      </div>
     </section>
     <section id="new-structures-panel" class="panel started-panel" aria-labelledby="new-structures-title" hidden>
       <h2 id="new-structures-title">Structures added outside the baseline list</h2>
