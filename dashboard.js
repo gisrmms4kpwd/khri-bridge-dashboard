@@ -274,6 +274,37 @@ const sectionStatus = section => {
   if (section.completed + section.culvertsCompleted >= section.records + section.newBridges + section.newCulverts) return "Complete";
   return section.bridges + section.culverts ? "In progress" : "Not started";
 };
+const notStarted = row => row.bridges + row.culverts === 0;
+const subdivisions = new Map();
+for (const row of sections) {
+  const key = JSON.stringify([row.division, row.subdivision]);
+  if (!subdivisions.has(key)) subdivisions.set(key, []);
+  subdivisions.get(key).push(row);
+}
+for (const [label, offices] of [
+  ["Divisions", [...counts.keys()].sort()
+    .filter(name => sections.filter(row => row.division === name).every(notStarted))
+    .map(name => [name, ""])],
+  ["Sub Divisions", [...subdivisions.values()].filter(group => group.every(notStarted))
+    .map(([row]) => [row.subdivision, row.division]).sort((a, b) => a[0].localeCompare(b[0]))],
+  ["Sections", sections.filter(notStarted).map(row => [row.section, `${row.subdivision} · ${row.division}`])
+    .sort((a, b) => a[0].localeCompare(b[0]))],
+]) {
+  const group = element("section", "");
+  group.append(element("h4", `${label} (${offices.length})`));
+  if (offices.length) {
+    const list = element("ul", "");
+    for (const [office, context] of offices) {
+      const item = element("li", office);
+      if (context) item.append(element("small", context));
+      list.append(item);
+    }
+    group.append(list);
+  } else {
+    group.append(element("p", "All have started."));
+  }
+  document.querySelector("#not-started-groups").append(group);
+}
 for (const status of ["Complete", "In progress", "Not started"]) {
   const count = sections.filter(row => sectionStatus(row) === status).length;
   const card = element("div", "", "metric");
