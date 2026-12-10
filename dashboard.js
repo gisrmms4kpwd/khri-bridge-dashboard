@@ -35,11 +35,11 @@ const snapshotTime = snapshotAt && new Intl.DateTimeFormat("en-IN", {
 snapshot.textContent = snapshotTime ? `${snapshotDay}, ${snapshotTime} IST` : snapshotDay;
 
 for (const [value, label] of [
-  [format.format(totals.target), "Bridges and Culverts Target"],
-  [format.format(totals.completed), "Bridges recorded"],
-  [format.format(totals.culvertsCompleted), "Culverts recorded"],
-  [format.format(totals.newBridges), "Bridges added outside the list"],
-  [format.format(totals.newCulverts), "Culverts added outside the list"],
+  [format.format(totals.target), "Structures in target"],
+  [format.format(totals.completed), "Bridges surveyed"],
+  [format.format(totals.culvertsCompleted), "Culverts surveyed"],
+  [format.format(totals.newBridges), "Bridges beyond baseline"],
+  [format.format(totals.newCulverts), "Culverts beyond baseline"],
 ]) {
   const card = element("div", "", "metric");
   card.append(element("strong", value), element("span", label));
@@ -47,6 +47,9 @@ for (const [value, label] of [
 }
 document.querySelector("#progress-summary").textContent =
   `${percent.format((totals.completed + totals.culvertsCompleted) / totals.target)} of target complete · ${format.format(totals.bridges - totals.completed)} bridges in progress`;
+const statewideProgress = document.querySelector("#statewide-progress");
+statewideProgress.max = totals.target;
+statewideProgress.value = totals.completed + totals.culvertsCompleted;
 
 const counts = new Map();
 for (const row of sections) {
@@ -70,6 +73,18 @@ const progressRows = sections.map(row => {
 const numericProgressColumns = [
   "target", "completed", "culvertsCompleted", "newBridges", "newBridgesCompleted", "newCulverts", "newCulvertsCompleted",
 ];
+const wideTable = document.querySelector("#toggle-wide-table");
+wideTable.addEventListener("click", () => {
+  const expanded = document.body.classList.toggle("wide-table");
+  wideTable.setAttribute("aria-pressed", String(expanded));
+  wideTable.textContent = expanded ? "Exit full-width view" : "Full-width view";
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && wideTable.getAttribute("aria-pressed") === "true") {
+    wideTable.click();
+    wideTable.focus();
+  }
+});
 let progressSort = "division";
 let progressDirection = 1;
 
@@ -182,6 +197,7 @@ for (const filter of [division, progressSubdivision]) {
 progressSection.addEventListener("change", render);
 search.addEventListener("input", render);
 for (const heading of document.querySelectorAll("#section-progress [data-sort]")) {
+  heading.closest("th").dataset.printLabel = heading.textContent;
   heading.addEventListener("click", () => {
     progressDirection = progressSort === heading.dataset.sort ? -progressDirection : 1;
     progressSort = heading.dataset.sort;
