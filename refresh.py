@@ -35,7 +35,7 @@ def load_baseline(path):
 def survey_totals(database, baseline):
     records = database.execute("""
         SELECT p.section, p.structure_type, p.bridge_id, p.structure_name,
-               p.point_type, l.structure_name
+               p.point_type, l.structure_name, p.point_id
         FROM bridge_survey_points AS p
         LEFT JOIN lookup_structure_name AS l ON p.structure_catalog_id = l.fid
     """)
@@ -45,7 +45,7 @@ def survey_totals(database, baseline):
     by_folded_name = defaultdict(set)
     for section, kind, name in baseline:
         by_folded_name[section, kind, clean(name)].add(name)
-    for section, kind, structure_id, name, point_type, catalog_name in records:
+    for section, kind, structure_id, name, point_type, catalog_name, point_id in records:
         section, kind = section_key(section), clean(kind)
         structure_id = clean(structure_id)
         name = " ".join(str(name or "").split())
@@ -60,11 +60,12 @@ def survey_totals(database, baseline):
             name = next(iter(candidates))
         if structure_id and (section, kind, name) in baseline_names:
             names_by_id[section, kind, structure_id].add(name)
-        points.append((section, kind, structure_id, name, clean(point_type)))
+        points.append((section, kind, structure_id, name, clean(point_type), str(point_id or "").strip()))
 
     structures = defaultdict(set)
+    point_details = defaultdict(lambda: defaultdict(list))
     labels = {}
-    for section, kind, structure_id, name, point_type in points:
+    for section, kind, structure_id, name, point_type, point_id in points:
         linked = names_by_id.get((section, kind, structure_id), set())
         if (section, kind, name) in baseline_names:
             identity = ("baseline", name)
@@ -73,6 +74,7 @@ def survey_totals(database, baseline):
         else:
             identity = ("new", structure_id or clean(name))
         structures[section, kind, identity].add(point_type)
+        point_details[section, kind, identity][point_type].append(point_id)
         labels.setdefault((section, kind, identity), name or structure_id)
 
     totals = defaultdict(Counter)
@@ -92,13 +94,13 @@ def survey_totals(database, baseline):
             "name": identity[1] if identity[0] == "baseline" else labels[section, kind, identity],
             "type": kind,
             "new": identity[0] == "new",
-            "points": sorted(point_types & required),
+            "points": {point: point_details[section, kind, identity][point] for point in sorted(point_types & required)},
             "status": "Complete" if complete else "In progress",
         })
     for section, kind, name in baseline:
         if (section, kind, ("baseline", name)) not in structures:
             details[section].append({
-                "name": name, "type": kind, "new": False, "points": [], "status": "Not started",
+                "name": name, "type": kind, "new": False, "points": {}, "status": "Not started",
             })
     return totals, details
 

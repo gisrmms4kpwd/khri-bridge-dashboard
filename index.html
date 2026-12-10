@@ -50,21 +50,23 @@
     </section>
     </div>
     <section id="structures-view" class="panel" aria-labelledby="structures-title" hidden>
-      <h2 id="structures-title">Bridge and Culvert List</h2>
+      <h2 id="structures-title" tabindex="-1">Bridge and Culvert List</h2>
       <p>Bridges require Start and End points. Culverts require a Central point.</p>
       <div class="filters">
         <label>Division <select id="structure-division"><option value="">All divisions</option></select></label>
         <label>Section <select id="structure-section"></select></label>
         <label>Structure type <select id="structure-type"><option value="">All types</option><option value="bridge">Bridge</option><option value="culvert">Culvert</option></select></label>
-        <label>Search structures <input id="structure-search" type="search" placeholder="Structure name"></label>
+        <label>Survey points <select id="structure-status"><option value="">All structures</option><option value="incomplete">Survey not completed</option><option>Complete</option><option>In progress</option><option>Not started</option></select></label>
+        <label>Find a structure or point ID <input id="structure-search" type="search" placeholder="Structure name or point ID"></label>
       </div>
-      <p id="structure-results" aria-live="polite"></p>
-      <div class="table-scroll" tabindex="0" aria-label="Structure point details">
-        <table>
-          <thead><tr><th scope="col">Structure</th><th scope="col">Type</th><th scope="col">Inventory</th><th scope="col">Start</th><th scope="col">End</th><th scope="col">Central</th><th scope="col">Status</th></tr></thead>
-          <tbody id="structure-rows"></tbody>
-        </table>
+      <div class="list-toolbar">
+        <p id="structure-results" role="status"></p>
+        <div class="list-actions" role="group" aria-label="Structure details">
+          <button type="button" id="expand-structures" aria-controls="structure-rows">Expand all</button>
+          <button type="button" id="collapse-structures" aria-controls="structure-rows">Collapse all</button>
+        </div>
       </div>
+      <div id="structure-rows" class="structure-list"></div>
     </section>
     <footer>The 2,870-structure baseline comes from the updated Kerala PWD inventory. Each refresh adds newly recorded structures outside that inventory to the target. Survey counts come from synced QFieldCloud records. A bridge is complete when both Start and End points have been recorded. Test entries are excluded.</footer>
   </main>

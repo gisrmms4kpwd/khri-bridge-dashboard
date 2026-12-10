@@ -37,10 +37,37 @@ table { border-collapse: collapse; width: 100%; min-width: 850px; text-align: le
 th, td { padding: .65rem .55rem; border-bottom: 1px solid #e0e9e2; }
 th { background: #edf4ed; }
 .number { text-align: right; font-variant-numeric: tabular-nums; }
+.section-link { color: #21694b; font: inherit; font-weight: 600; text-decoration: underline; text-align: left; background: none; border: 0; padding: 0; cursor: pointer; }
+.list-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin: .8rem 0; }
+.list-toolbar p { margin: 0; }
+.list-actions { display: flex; flex-wrap: wrap; gap: .4rem; }
+.list-actions button { border: 1px solid #9cb3a4; border-radius: .4rem; padding: .4rem .6rem; color: inherit; background: #fff; font: inherit; cursor: pointer; }
+.list-actions button:disabled { opacity: .5; cursor: default; }
+.structure-list { display: grid; gap: .5rem; }
+.structure-entry { border: 1px solid #d9e4dc; border-radius: .65rem; overflow: hidden; }
+.structure-entry summary { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: .3rem .75rem; align-items: center; padding: .75rem; background: #edf4ed; cursor: pointer; }
+.structure-entry summary:hover { background: #e0ede3; }
+.structure-entry summary:focus-visible { outline-offset: -3px; }
+.structure-entry summary strong { overflow-wrap: anywhere; }
+.structure-entry summary::after { content: ""; grid-column: 3; grid-row: 1; width: .45rem; height: .45rem; border-right: 2px solid #357459; border-bottom: 2px solid #357459; transform: rotate(45deg); }
+.structure-entry[open] summary::after { transform: rotate(225deg); }
+.point-counts { display: flex; flex-wrap: wrap; grid-column: 1; gap: .25rem .85rem; font-size: .8rem; color: #496158; }
+.point-state { grid-column: 2; grid-row: 1; font-size: .82rem; font-weight: 600; color: #21694b; }
+.point-state.pending { color: #7f401b; }
+.point-state small { display: block; font-weight: 400; }
+.structure-entry-body { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; padding: .75rem; }
+.point-group { padding-inline: .65rem; border-inline-start: 2px solid #d9e4dc; overflow-wrap: anywhere; }
+.point-group h3 { margin: 0 0 .3rem; font-size: .9rem; }
+.point-group p, .point-group ul { margin: 0; font-size: .85rem; }
+.point-group ul { padding-inline-start: 1rem; }
 footer { padding: 1.5rem 0 2rem; }
 @media (max-width: 640px) {
   .container { width: calc(100% - 1.25rem); }
   .masthead { padding-top: 2.6rem; }
   .metric { padding: .65rem; }
   .metric span { font-size: .76rem; }
+  .structure-entry summary { grid-template-columns: minmax(0, 1fr) auto; }
+  .structure-entry summary::after { grid-column: 2; }
+  .point-state { grid-column: 1; grid-row: auto; }
+  .structure-entry-body { grid-template-columns: 1fr; }
 }

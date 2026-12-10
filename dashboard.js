@@ -81,8 +81,23 @@ function render() {
   body.replaceChildren();
   for (const row of shown) {
     const tr = document.createElement("tr");
+    const sectionCell = element("td", "");
+    const sectionLink = element("button", row.section, "section-link");
+    sectionLink.type = "button";
+    sectionLink.addEventListener("click", () => {
+      structureDivision.value = row.division;
+      updateStructureSections();
+      structureSection.value = String(sections.indexOf(row));
+      structureType.value = "";
+      structureStatus.value = "";
+      structureSearch.value = "";
+      renderStructures();
+      document.querySelector('[data-view="structures"]').click();
+      document.querySelector("#structures-title").focus();
+    });
+    sectionCell.append(sectionLink);
     tr.append(
-      element("td", row.section),
+      sectionCell,
       element("td", row.subdivision),
       element("td", row.division),
       element("td", format.format(row.records + row.newBridges + row.newCulverts), "number"),
@@ -108,8 +123,11 @@ render();
 const structureDivision = document.querySelector("#structure-division");
 const structureSection = document.querySelector("#structure-section");
 const structureType = document.querySelector("#structure-type");
+const structureStatus = document.querySelector("#structure-status");
 const structureSearch = document.querySelector("#structure-search");
 const structureRows = document.querySelector("#structure-rows");
+const expandStructures = document.querySelector("#expand-structures");
+const collapseStructures = document.querySelector("#collapse-structures");
 for (const name of [...counts.keys()].sort()) {
   structureDivision.add(new Option(name, name));
 }
@@ -117,31 +135,50 @@ for (const name of [...counts.keys()].sort()) {
 function renderStructures() {
   const section = sections[Number(structureSection.value)];
   const query = structureSearch.value.trim().toLowerCase();
-  const shown = (section?.structures ?? []).filter(row =>
+  const structures = section?.structures ?? [];
+  const status = structureStatus.value;
+  const shown = structures.filter(row =>
     (!structureType.value || row.type === structureType.value)
-    && row.name.toLowerCase().includes(query)
+    && (!status || (status === "incomplete" ? row.status !== "Complete" : row.status === status))
+    && (row.name.toLowerCase().includes(query)
+      || Object.values(row.points).flat().some(id => id.toLowerCase().includes(query)))
   );
   structureRows.replaceChildren();
   for (const row of shown) {
-    const tr = document.createElement("tr");
-    const bridge = row.type === "bridge";
-    const point = (required, name) => {
-      if (!required) return "—";
-      return row.points.includes(name) ? "Recorded" : "Pending";
-    };
-    tr.append(
-      element("td", row.name),
-      element("td", bridge ? "Bridge" : "Culvert"),
-      element("td", row.new ? "New" : "Baseline"),
-      element("td", point(bridge, "start")),
-      element("td", point(bridge, "end")),
-      element("td", point(!bridge, "central")),
-      element("td", row.status),
-    );
-    structureRows.append(tr);
+    const entry = element("details", "", "structure-entry");
+    const summary = element("summary", "");
+    const required = row.type === "bridge" ? ["Start", "End"] : ["Central"];
+    const missing = required.filter(label => !row.points[label.toLowerCase()]?.length);
+    const statusLabel = missing.length ? "Survey not completed" : "Complete";
+    const counts = element("span", "", "point-counts");
+    counts.append(element("span", row.type === "bridge" ? "Bridge" : "Culvert"));
+    if (row.new) counts.append(element("span", "New structure"));
+    for (const label of required) {
+      counts.append(element("span", `${label} points ${row.points[label.toLowerCase()]?.length ?? 0}`));
+    }
+    const state = element("span", statusLabel, missing.length ? "point-state pending" : "point-state");
+    if (missing.length) state.append(element("small", `${missing.join(" and ")} ${missing.length === 1 ? "point" : "points"} pending`));
+    summary.append(element("strong", row.name), state, counts);
+    const body = element("div", "", "structure-entry-body");
+    for (const label of required) {
+      const group = element("section", "", "point-group");
+      group.append(element("h3", `${label} points`));
+      const ids = row.points[label.toLowerCase()] ?? [];
+      if (ids.length) {
+        const list = element("ul", "");
+        for (const id of ids) list.append(element("li", id ? `Point ID ${id}` : "Recorded · point ID unavailable"));
+        group.append(list);
+      } else {
+        group.append(element("p", "No points recorded"));
+      }
+      body.append(group);
+    }
+    entry.append(summary, body);
+    structureRows.append(entry);
   }
   document.querySelector("#structure-results").textContent =
-    `${section?.section ?? "Section"} · ${shown.length} structures shown · ${shown.filter(row => row.status === "Complete").length} complete`;
+    shown.length ? `${section.section} · Showing ${shown.length} of ${structures.length} structures` : "No structures match the current filters.";
+  expandStructures.disabled = collapseStructures.disabled = !shown.length;
 }
 
 function updateStructureSections() {
@@ -167,5 +204,12 @@ for (const button of document.querySelectorAll(".views button")) {
 structureDivision.addEventListener("change", updateStructureSections);
 structureSection.addEventListener("change", renderStructures);
 structureType.addEventListener("change", renderStructures);
+structureStatus.addEventListener("change", renderStructures);
 structureSearch.addEventListener("input", renderStructures);
+expandStructures.addEventListener("click", () => {
+  for (const entry of structureRows.children) entry.open = true;
+});
+collapseStructures.addEventListener("click", () => {
+  for (const entry of structureRows.children) entry.open = false;
+});
 updateStructureSections();
