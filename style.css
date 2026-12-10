@@ -77,6 +77,11 @@ th { background: #edf4ed; }
 button.status-item { cursor: pointer; }
 .status-item span { color: #496158; }
 .field { display: grid; gap: .3rem; max-width: 16rem; }
+.contact-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .75rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.contact-list li { padding: .9rem; border: 1px solid #d9e4dc; border-radius: .65rem; background: #edf4ed; }
+.contact-list h3 { margin: 0; font-size: 1.05rem; }
+.contact-list p { margin: .25rem 0 .45rem; }
+.contact-list a { color: #21694b; font-weight: 600; }
 .not-started-panel { margin-bottom: 1rem; }
 .not-started-panel .list-toolbar { margin-top: 0; }
 .not-started-panel h3 { margin: 0; }

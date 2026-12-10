@@ -25,6 +25,7 @@
         <button type="button" data-view="status" aria-controls="status-view" aria-pressed="false">Survey status</button>
         <button type="button" data-view="structures" aria-controls="structures-view" aria-pressed="false">Bridge and Culvert Details</button>
         <button type="button" data-view="incomplete" aria-controls="incomplete-view" aria-pressed="false">Incomplete Surveys</button>
+        <button type="button" data-view="contact" aria-controls="contact-view" aria-pressed="false">Technical Help Contact</button>
       </nav>
       <div class="list-actions sidebar-downloads" aria-label="Statewide downloads">
         <a href="survey-report.pdf" download>PDF</a>
@@ -159,6 +160,25 @@
           <tbody id="incomplete-rows"></tbody>
         </table>
       </div>
+    </section>
+    <section id="contact-view" class="panel" aria-labelledby="contact-title" hidden>
+      <h2 id="contact-title">Technical Help Contact</h2>
+      <ul class="contact-list">
+        <li>
+          <h3>Sreejith G. H.</h3>
+          <p>Joint Director, KHRI</p>
+        </li>
+        <li>
+          <h3>Arun R Nath</h3>
+          <p>GIS Expert, KHRI</p>
+          <a href="tel:+918606215380">8606215380</a>
+        </li>
+        <li>
+          <h3>Arun Mohan</h3>
+          <p>GIS Expert, RMMS Cell, KHRI</p>
+          <a href="tel:+919847630214">9847630214</a>
+        </li>
+      </ul>
     </section>
     <footer>The 2,870-structure baseline comes from the updated Kerala PWD inventory. Each refresh adds newly recorded structures outside that inventory to the target. Survey counts come from synced QFieldCloud records. A bridge is complete when both Start and End points have been recorded. Test entries are excluded.</footer>
     </div>
