@@ -608,9 +608,6 @@ document.querySelector("#download-incomplete").addEventListener("click", () => {
 document.querySelector("#print-incomplete").addEventListener("click", () => window.print());
 setIncompleteSections();
 
-const startedStrip = document.querySelector("#started-strip");
-const startedTrack = document.querySelector("#started-track");
-const pauseStarted = document.querySelector("#started-pause");
 const rankMedals = ["🥇", "🥈"];
 function rankedSectionGroup(repeated = false) {
   const group = element("div", "", "started-group");
@@ -637,28 +634,52 @@ function rankedSectionGroup(repeated = false) {
   }
   return group;
 }
-if (topSections.length) startedTrack.append(rankedSectionGroup());
-else startedTrack.append(element("p", "No sections have completed a survey yet."));
-if (topSections.length > 1) {
-  startedStrip.classList.add("is-moving");
+function setupSectionStrip(strip, pause, count, createGroup, emptyMessage) {
+  const track = strip.querySelector(".started-track");
+  track.append(count ? createGroup() : element("p", emptyMessage));
+  pause.hidden = count < 2;
+  if (count < 2) return;
+  strip.classList.add("is-moving");
+  strip.style.setProperty("--started-duration", `${Math.max(25, count * 5)}s`);
   const fitStrip = () => {
-    const cycle = startedTrack.firstElementChild.getBoundingClientRect().width;
+    const cycle = track.firstElementChild.getBoundingClientRect().width;
     if (!cycle) return;
-    const groupCount = Math.ceil(startedStrip.clientWidth / cycle) + 1;
-    startedStrip.style.setProperty("--started-cycle", `${cycle}px`);
-    while (startedTrack.children.length < groupCount) startedTrack.append(rankedSectionGroup(true));
-    while (startedTrack.children.length > groupCount) startedTrack.lastElementChild.remove();
+    const groupCount = Math.ceil(strip.clientWidth / cycle) + 1;
+    strip.style.setProperty("--started-cycle", `${cycle}px`);
+    while (track.children.length < groupCount) track.append(createGroup(true));
+    while (track.children.length > groupCount) track.lastElementChild.remove();
   };
-  new ResizeObserver(fitStrip).observe(startedStrip);
+  new ResizeObserver(fitStrip).observe(strip);
   fitStrip();
-} else {
-  pauseStarted.hidden = true;
+  pause.addEventListener("click", () => {
+    const paused = strip.classList.toggle("is-paused");
+    pause.setAttribute("aria-pressed", String(paused));
+    pause.textContent = paused ? "Resume" : "Pause";
+  });
 }
-pauseStarted.addEventListener("click", () => {
-  const paused = startedStrip.classList.toggle("is-paused");
-  pauseStarted.setAttribute("aria-pressed", String(paused));
-  pauseStarted.textContent = paused ? "Resume" : "Pause";
-});
+
+const surveyStartedSections = sections.filter(row => row.bridges + row.culverts > 0)
+  .sort((a, b) => a.section.localeCompare(b.section));
+function surveyStartedGroup(repeated = false) {
+  const group = element("div", "", "started-group");
+  if (repeated) group.setAttribute("aria-hidden", "true");
+  for (const section of surveyStartedSections) {
+    const card = element("button", "", "started-card");
+    card.type = "button";
+    if (repeated) card.tabIndex = -1;
+    card.append(element("strong", section.section),
+      element("span", `Sub Division · ${section.subdivision}`),
+      element("span", `Division · ${section.division}`));
+    card.addEventListener("click", () => openSection(section));
+    group.append(card);
+  }
+  return group;
+}
+
+setupSectionStrip(document.querySelector("#started-strip"), document.querySelector("#started-pause"),
+  topSections.length, rankedSectionGroup, "No sections have completed a survey yet.");
+setupSectionStrip(document.querySelector("#survey-started-strip"), document.querySelector("#survey-started-pause"),
+  surveyStartedSections.length, surveyStartedGroup, "No sections have started a QField survey yet.");
 
 const outsideStructures = sections.flatMap(section =>
   section.structures.filter(row => row.new).map(row => ({ section, row }))

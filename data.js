@@ -15181,8 +15181,8 @@ const dashboardData = {
       "subdivision": "Palakkad",
       "section": "Mannarkkad",
       "records": 72,
-      "bridges": 1,
-      "completed": 1,
+      "bridges": 2,
+      "completed": 2,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -15549,8 +15549,15 @@ const dashboardData = {
           "name": "Parali Bridge",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "5c4b8ac0-ecbd-44b9-982c-77ffda43faa7"
+            ],
+            "start": [
+              "e289e553-b494-41b4-86fd-2612699152c5"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Parali Bridge II(near thenur)",
@@ -21387,5 +21394,5 @@ const dashboardData = {
       ]
     }
   ],
-  "snapshotAt": "2026-12-10T18:05:43+05:30"
+  "snapshotAt": "2026-12-10T18:25:56+05:30"
 };

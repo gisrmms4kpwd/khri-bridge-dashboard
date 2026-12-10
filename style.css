@@ -104,6 +104,7 @@ button.status-item { cursor: pointer; }
 .not-started-groups small { display: block; color: #496158; }
 .started-panel { margin-bottom: 1rem; }
 .started-panel .list-toolbar { margin-top: 0; }
+.started-panel h3 { margin: 0; }
 .started-strip { overflow-x: auto; padding: .25rem .2rem .6rem; }
 .started-track { display: flex; width: max-content; min-width: 100%; }
 .started-group { display: flex; flex: 0 0 auto; gap: .65rem; padding-inline-end: .65rem; }
@@ -118,7 +119,7 @@ button.status-item { cursor: pointer; }
 .started-card:hover { background: #e0ede3; }
 .started-card span { color: #496158; font-size: .85rem; }
 @media (prefers-reduced-motion: reduce) {
-  #started-pause { display: none; }
+  .strip-pause { display: none; }
   .started-strip.is-moving { overflow-x: auto; }
   .started-strip.is-moving .started-track { animation: none; }
   .started-strip.is-moving .started-group[aria-hidden="true"] { display: none; }
