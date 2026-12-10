@@ -38,8 +38,8 @@ for (const [value, label] of [
   [format.format(totals.target), "Structures in target"],
   [format.format(totals.completed), "Bridges surveyed"],
   [format.format(totals.culvertsCompleted), "Culverts surveyed"],
-  [format.format(totals.newBridges), "Bridges beyond baseline"],
-  [format.format(totals.newCulverts), "Culverts beyond baseline"],
+  [format.format(totals.newBridges), "Bridges outside the list"],
+  [format.format(totals.newCulverts), "Culverts outside the list"],
 ]) {
   const card = element("div", "", "metric");
   card.append(element("strong", value), element("span", label));
@@ -553,7 +553,7 @@ function renderOutsideStructures() {
   outsideTable.hidden = !shown.length;
   outsideResults.textContent = shown.length
     ? `Showing ${format.format(shown.length)} of ${format.format(outsideStructures.length)} structures`
-    : outsideStructures.length ? "No structures match this type." : "No structures outside the baseline have synced yet.";
+    : outsideStructures.length ? "No structures match this type." : "No structures outside the provided list have synced yet.";
 }
 
 outsideType.addEventListener("change", renderOutsideStructures);

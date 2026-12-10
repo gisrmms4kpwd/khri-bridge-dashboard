@@ -27,7 +27,7 @@
         <button type="button" data-view="overview" aria-controls="overview-view" aria-pressed="true">Overview</button>
         <button type="button" data-view="status" aria-controls="status-view" aria-pressed="false">Survey status</button>
         <button type="button" data-view="structures" aria-controls="structures-view" aria-pressed="false">Bridge and Culvert Details</button>
-        <button type="button" data-view="outside" aria-controls="outside-view" aria-pressed="false">Outside the Baseline</button>
+        <button type="button" data-view="outside" aria-controls="outside-view" aria-pressed="false">Outside the Provided List</button>
         <button type="button" data-view="incomplete" aria-controls="incomplete-view" aria-pressed="false">Incomplete Surveys</button>
         <button type="button" data-view="contact" aria-controls="contact-view" aria-pressed="false">Technical Help Contact</button>
       </nav>
@@ -58,7 +58,7 @@
       </div>
     </section>
     <section id="new-structures-panel" class="panel started-panel" aria-labelledby="new-structures-title" hidden>
-      <h2 id="new-structures-title">Structures added outside the baseline list</h2>
+      <h2 id="new-structures-title">Structures outside the provided list</h2>
       <div class="list-toolbar">
         <p id="new-structure-summary"></p>
         <div class="list-actions"><button type="button" id="show-outside">View structures</button></div>
@@ -123,7 +123,7 @@
           <tr class="column-groups">
             <th scope="colgroup" colspan="3">Location</th>
             <th scope="colgroup" colspan="3">Survey totals</th>
-            <th scope="colgroup" colspan="4">Beyond the baseline</th>
+            <th scope="colgroup" colspan="4">Outside the provided list</th>
             <th scope="colgroup">Progress</th>
           </tr>
           <tr>
@@ -133,10 +133,10 @@
             <th scope="col" class="number"><button type="button" data-sort="target">Target</button></th>
             <th scope="col" class="number"><button type="button" data-sort="completed">Bridges surveyed</button></th>
             <th scope="col" class="number"><button type="button" data-sort="culvertsCompleted">Culverts surveyed</button></th>
-            <th scope="col" class="number"><button type="button" data-sort="newBridges" aria-label="Bridges started beyond the baseline">Bridges started</button></th>
-            <th scope="col" class="number"><button type="button" data-sort="newBridgesCompleted" aria-label="Bridges surveyed beyond the baseline">Bridges surveyed</button></th>
-            <th scope="col" class="number"><button type="button" data-sort="newCulverts" aria-label="Culverts started beyond the baseline">Culverts started</button></th>
-            <th scope="col" class="number"><button type="button" data-sort="newCulvertsCompleted" aria-label="Culverts surveyed beyond the baseline">Culverts surveyed</button></th>
+            <th scope="col" class="number"><button type="button" data-sort="newBridges" aria-label="Bridges started outside the provided list">Bridges started</button></th>
+            <th scope="col" class="number"><button type="button" data-sort="newBridgesCompleted" aria-label="Bridges surveyed outside the provided list">Bridges surveyed</button></th>
+            <th scope="col" class="number"><button type="button" data-sort="newCulverts" aria-label="Culverts started outside the provided list">Culverts started</button></th>
+            <th scope="col" class="number"><button type="button" data-sort="newCulvertsCompleted" aria-label="Culverts surveyed outside the provided list">Culverts surveyed</button></th>
             <th scope="col" class="number"><button type="button" data-sort="completion">Complete %</button></th>
           </tr></thead>
           <tbody id="section-rows"></tbody>
@@ -151,7 +151,7 @@
         <label>Division <select id="structure-division"><option value="">All divisions</option></select></label>
         <label>Section <select id="structure-section"></select></label>
         <label>Structure type <select id="structure-type"><option value="">All types</option><option value="bridge">Bridge</option><option value="culvert">Culvert</option></select></label>
-        <label>Inventory <select id="structure-inventory"><option value="">All structures</option><option value="new">New structures</option><option value="baseline">Baseline inventory</option></select></label>
+        <label>Inventory <select id="structure-inventory"><option value="">All structures</option><option value="new">New structures</option><option value="baseline">Provided list</option></select></label>
         <label>Survey points <select id="structure-status"><option value="">All structures</option><option value="incomplete">Survey not completed</option><option>Complete</option><option>In progress</option><option>Not started</option></select></label>
         <label>Find a structure or point ID <input id="structure-search" type="search" placeholder="Structure name or point ID"></label>
       </div>
@@ -168,12 +168,12 @@
     </section>
     </div>
     <section id="outside-view" class="panel" aria-labelledby="outside-title" hidden>
-      <h2 id="outside-title" tabindex="-1">Bridges and culverts outside the baseline</h2>
+      <h2 id="outside-title" tabindex="-1">Bridges and culverts outside the provided list</h2>
       <div class="filters">
         <label class="field">Structure type <select id="outside-type"><option value="">All types</option><option value="bridge">Bridges</option><option value="culvert">Culverts</option></select></label>
       </div>
       <p id="outside-results" role="status"></p>
-      <div id="outside-table" class="table-scroll" tabindex="0" aria-label="Structures outside the baseline">
+      <div id="outside-table" class="table-scroll" tabindex="0" aria-label="Structures outside the provided list">
         <table>
           <thead><tr><th scope="col">Structure</th><th scope="col">Type</th><th scope="col">Division</th><th scope="col">Sub Division</th><th scope="col">Section</th><th scope="col">Survey status</th></tr></thead>
           <tbody id="outside-rows"></tbody>
@@ -223,7 +223,7 @@
         </li>
       </ul>
     </section>
-    <footer>The 2,870-structure baseline comes from the updated Kerala PWD inventory. Each refresh adds newly recorded structures outside that inventory to the target. Survey counts come from synced QFieldCloud records. A bridge is complete when both Start and End points have been recorded. Test entries are excluded.</footer>
+    <footer>The provided list contains 2,870 structures from the updated Kerala PWD inventory. Each refresh adds newly recorded structures outside that inventory to the target. Survey counts come from synced QFieldCloud records. A bridge is complete when both Start and End points have been recorded. Test entries are excluded.</footer>
     </div>
   </main>
 </body>
