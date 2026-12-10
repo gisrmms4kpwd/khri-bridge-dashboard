@@ -8685,8 +8685,8 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "I Painavu",
       "records": 69,
-      "bridges": 7,
-      "completed": 7,
+      "bridges": 8,
+      "completed": 8,
       "culverts": 0,
       "newBridges": 1,
       "newCulverts": 0,
@@ -9091,8 +9091,15 @@ const dashboardData = {
           "name": "Panniyarkutty",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "c6cc91de-931f-4b88-afec-7eb956593e1d"
+            ],
+            "start": [
+              "c1f361bb-8a5b-485e-b088-65406725164a"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Parakkadavu",
@@ -15181,8 +15188,8 @@ const dashboardData = {
       "subdivision": "Palakkad",
       "section": "Mannarkkad",
       "records": 72,
-      "bridges": 2,
-      "completed": 2,
+      "bridges": 3,
+      "completed": 3,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -15570,8 +15577,15 @@ const dashboardData = {
           "name": "Parali Causeway",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "7d3e0dce-2dab-4bff-9588-51cb3610a9bf"
+            ],
+            "start": [
+              "0a466262-d327-4bcc-bcb3-46b775626793"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pilachola causeway",
@@ -21394,5 +21408,5 @@ const dashboardData = {
       ]
     }
   ],
-  "snapshotAt": "2026-12-10T18:25:56+05:30"
+  "snapshotAt": "2026-12-10T18:41:59+05:30"
 };
