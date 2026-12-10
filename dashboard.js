@@ -611,7 +611,7 @@ setIncompleteSections();
 const startedStrip = document.querySelector("#started-strip");
 const startedTrack = document.querySelector("#started-track");
 const pauseStarted = document.querySelector("#started-pause");
-const rankMedals = ["🥇", "🥈", "🥉"];
+const rankMedals = ["🥇", "🥈"];
 function rankedSectionGroup(repeated = false) {
   const group = element("div", "", "started-group");
   if (repeated) group.setAttribute("aria-hidden", "true");
@@ -621,7 +621,7 @@ function rankedSectionGroup(repeated = false) {
     if (repeated) button.tabIndex = -1;
     const heading = element("span", "", "rank-card-heading");
     const rank = element("span", `Rank ${index + 1}`);
-    if (rankMedals[index]) {
+    if (section.completion >= 1 && rankMedals[index]) {
       const medal = element("span", `${rankMedals[index]} `, "rank-medal");
       medal.setAttribute("aria-hidden", "true");
       rank.prepend(medal);
