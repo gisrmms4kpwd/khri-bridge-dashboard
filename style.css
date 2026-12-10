@@ -137,10 +137,10 @@ footer { padding: 1.5rem 0 2rem; }
 .skip-link:focus { transform: none; }
 .container { width: calc(100% - clamp(1.5rem, 4vw, 4rem)); }
 .masthead { background: #102b3d; padding: 1.25rem 0 1.4rem; border-bottom: 3px solid #23a590; }
-.masthead-layout { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
+.masthead-layout { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .7rem 2rem; }
 .agency { color: #a5ddd0; font-size: .69rem; letter-spacing: .13em; }
 h1 { margin: .3rem 0 0; font-size: clamp(1.45rem, 3vw, 2.35rem); letter-spacing: -.03em; }
-.masthead .app-credit { margin: .35rem 0 0; color: #b9d0dc; font-size: .85rem; font-weight: 600; }
+.masthead .app-credit { display: flex; grid-column: 1 / -1; justify-content: space-between; gap: 1rem; border-top: 1px solid #527181; margin: 0; padding-top: .55rem; color: #b9d0dc; font-size: .85rem; font-weight: 600; }
 .masthead .snapshot { display: grid; gap: .2rem; padding-inline-start: 1rem; border-inline-start: 1px solid #527181; margin: 0; color: #fff; }
 .snapshot span { font-size: .73rem; color: #b9d0dc; }
 .snapshot time { font-weight: 600; }
@@ -216,7 +216,8 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
   .sidebar-downloads a { flex: 0 0 auto; }
 }
 @media (max-width: 540px) {
-  .masthead-layout { flex-wrap: wrap; }
+  .masthead-layout { grid-template-columns: minmax(0, 1fr); }
+  .masthead .app-credit { grid-row: 2; }
   .masthead .snapshot { padding-inline-start: 0; border: 0; }
   .metric { padding: .65rem; }
   #metrics, #status-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
