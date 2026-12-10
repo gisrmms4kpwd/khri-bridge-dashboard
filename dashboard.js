@@ -401,8 +401,7 @@ function startedGroup(repeated = false) {
     if (repeated) button.tabIndex = -1;
     const medal = element("span", "🏅", "field-medal");
     medal.setAttribute("aria-hidden", "true");
-    button.append(medal, element("strong", row.section), element("span", row.division),
-      element("span", `${format.format(row.bridges + row.culverts)} structures started`));
+    button.append(medal, element("strong", row.section), element("span", row.division));
     button.addEventListener("click", () => openSection(row));
     group.append(button);
   }
@@ -411,9 +410,18 @@ function startedGroup(repeated = false) {
 if (startedSections.length) startedTrack.append(startedGroup());
 else startedTrack.append(element("p", "No field surveys have synced yet."));
 if (startedSections.length > 1) {
-  startedTrack.append(startedGroup(true));
   startedStrip.style.setProperty("--started-duration", `${Math.max(25, startedSections.length * 5)}s`);
   startedStrip.classList.add("is-moving");
+  const fitStrip = () => {
+    const cycle = startedTrack.firstElementChild.getBoundingClientRect().width;
+    if (!cycle) return;
+    const groupCount = Math.ceil(startedStrip.clientWidth / cycle) + 1;
+    startedStrip.style.setProperty("--started-cycle", `${cycle}px`);
+    while (startedTrack.children.length < groupCount) startedTrack.append(startedGroup(true));
+    while (startedTrack.children.length > groupCount) startedTrack.lastElementChild.remove();
+  };
+  new ResizeObserver(fitStrip).observe(startedStrip);
+  fitStrip();
 } else {
   pauseStarted.hidden = true;
 }

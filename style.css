@@ -81,16 +81,17 @@ button.status-item { cursor: pointer; }
 .not-started-groups small { display: block; color: #496158; }
 .started-panel { margin-bottom: 1rem; }
 .started-panel .list-toolbar { margin-top: 0; }
-.started-strip { container-type: inline-size; overflow-x: auto; padding: .25rem .2rem .6rem; }
+.started-strip { overflow-x: auto; padding: .25rem .2rem .6rem; }
 .started-track { display: flex; width: max-content; min-width: 100%; }
-.started-group { display: flex; min-width: 100cqi; gap: .65rem; padding-inline-end: .65rem; }
+.started-group { display: flex; flex: 0 0 auto; gap: .65rem; padding-inline-end: .65rem; }
 .started-group[aria-hidden="true"] { display: none; }
 .started-strip.is-moving { overflow-x: hidden; }
 .started-strip.is-moving .started-track { animation: started-scroll var(--started-duration, 28s) linear infinite; }
 .started-strip.is-moving .started-group[aria-hidden="true"] { display: flex; }
 .started-strip.is-moving:hover .started-track, .started-strip.is-moving:focus-within .started-track, .started-strip.is-paused .started-track { animation-play-state: paused; }
-@keyframes started-scroll { to { transform: translateX(-50%); } }
-.started-card { display: grid; flex: 1 0 13.5rem; align-content: start; text-align: left; gap: .32rem; padding: .75rem; border: 1px solid #d9e4dc; border-radius: .5rem; background: #edf4ed; color: inherit; font: inherit; cursor: pointer; }
+@keyframes started-scroll { to { transform: translateX(calc(-1 * var(--started-cycle, 0px))); } }
+.started-card { display: grid; flex: 0 0 10rem; align-content: start; text-align: left; gap: .32rem; padding: .6rem; border: 1px solid #d9e4dc; border-radius: .5rem; background: #edf4ed; color: inherit; font: inherit; cursor: pointer; }
+.started-card strong { overflow-wrap: anywhere; }
 .started-card:hover { background: #e0ede3; }
 .started-card span { color: #496158; font-size: .85rem; }
 .started-card .field-medal { font-size: 1.25rem; }
