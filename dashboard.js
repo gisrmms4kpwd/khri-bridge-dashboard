@@ -621,8 +621,9 @@ function rankedSectionGroup(repeated = false) {
     if (repeated) button.tabIndex = -1;
     const heading = element("span", "", "rank-card-heading");
     const rank = element("span", `Rank ${index + 1}`);
-    if (section.completion >= 1 && rankMedals[index]) {
-      const medal = element("span", `${rankMedals[index]} `, "rank-medal");
+    if (index < 3) {
+      const symbol = section.completion >= 1 ? (rankMedals[index] ?? "🏅") : "🏅";
+      const medal = element("span", `${symbol} `, "rank-medal");
       medal.setAttribute("aria-hidden", "true");
       rank.prepend(medal);
     }
