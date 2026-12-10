@@ -54,6 +54,9 @@ for (const [value, label, outside] of [
       element("dt", "Outside the provided list"), element("dd", format.format(outside)),
     );
     card.append(breakdown);
+  } else {
+    const completed = totals.completed + totals.culvertsCompleted;
+    card.append(element("p", `${format.format(completed)} completed`, "target-completed"));
   }
   document.querySelector("#metrics").append(card);
 }

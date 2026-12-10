@@ -164,6 +164,7 @@ p, .metric span, footer, .started-card span, .status-item span, .not-started-gro
 .metric span { font-size: .83rem; font-weight: 600; }
 #metrics .metric:first-child { background: var(--tint); border-color: #b5dbd2; }
 #metrics .metric:first-child strong { color: var(--accent); }
+.target-completed { margin: .65rem 0 0; color: var(--accent); font-size: .9rem; font-weight: 650; }
 .metric-breakdown { display: grid; grid-template-columns: 1fr auto; gap: .35rem .5rem; margin: .65rem 0 0; padding-top: .55rem; border-top: 1px solid var(--line); font-size: .8rem; }
 .metric-breakdown dt { color: var(--muted); }
 .metric-breakdown dd { margin: 0; text-align: right; font-weight: 650; font-variant-numeric: tabular-nums; }
