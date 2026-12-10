@@ -1,6 +1,6 @@
 "use strict";
 
-const { date, offices, sections } = dashboardData;
+const { date, sections } = dashboardData;
 const format = new Intl.NumberFormat("en-IN");
 const division = document.querySelector("#division");
 const search = document.querySelector("#search");
@@ -9,8 +9,7 @@ const totals = sections.reduce((sum, row) => ({
   bridges: sum.bridges + row.bridges,
   completed: sum.completed + row.completed,
   culverts: sum.culverts + row.culverts,
-  reporters: sum.reporters + Number(row.reporter),
-}), { records: 0, bridges: 0, completed: 0, culverts: 0, reporters: 0 });
+}), { records: 0, bridges: 0, completed: 0, culverts: 0 });
 const percent = new Intl.NumberFormat("en-IN", { style: "percent", maximumFractionDigits: 2 });
 
 function element(tag, text, className = "") {
@@ -27,7 +26,7 @@ snapshot.textContent = new Intl.DateTimeFormat("en-IN", {
 }).format(new Date(date));
 
 for (const [value, label] of [
-  [format.format(totals.records), "Bridge target"],
+  [format.format(totals.records), "Total bridge target"],
   [format.format(totals.bridges), "Bridges recorded"],
   [format.format(totals.culverts), "Culverts recorded"],
 ]) {
@@ -37,16 +36,6 @@ for (const [value, label] of [
 }
 document.querySelector("#progress-summary").textContent =
   `${format.format(totals.completed)} bridges complete · ${percent.format(totals.completed / totals.records)} of target · Culvert target unavailable`;
-
-for (const [label, value] of [
-  ["Division Readers", `${offices.divisions.readers} / ${offices.divisions.listed}`],
-  ["Sub Division Readers", `${offices.subdivisions.readers} / ${offices.subdivisions.listed}`],
-  ["Section Reporters", `${totals.reporters} / ${sections.length}`],
-]) {
-  const row = element("div", "");
-  row.append(element("dt", label), element("dd", value));
-  document.querySelector("#access").append(row);
-}
 
 const counts = new Map();
 for (const row of sections) {
