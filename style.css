@@ -217,6 +217,11 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
 #section-progress thead th[aria-sort] { color: #07554c; background: #dceeea; }
 #results, .table-note { font-size: .83rem; }
 .table-note { margin: .5rem 0 .85rem; }
+.progress-report-summary { padding: .8rem 1rem; border: 1px solid var(--line); border-radius: .55rem; background: #f1f6fa; }
+.progress-report-summary h3 { margin: 0; font-size: .95rem; }
+.progress-report-summary dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr)); gap: .65rem 1rem; margin: .55rem 0 0; }
+.progress-report-summary dt { color: var(--muted); font-size: .8rem; }
+.progress-report-summary dd { margin: .15rem 0 0; font-weight: 650; font-variant-numeric: tabular-nums; }
 :focus-visible { outline-color: #08776a; }
 @media (max-width: 850px) {
   .dashboard-layout { grid-template-columns: minmax(0, 1fr); }
@@ -257,6 +262,7 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
   .print-progress #structures-view > #section-progress { display: block; }
   .print-progress #structures-view > :not(#section-progress) { display: none; }
   .print-progress #section-progress table { min-width: 0; font-size: 9pt; }
+  .print-progress .progress-report-summary { break-inside: avoid; }
   .print-progress #section-progress th, .print-progress #section-progress td { padding: 2px 3px; }
   .print-progress #section-progress thead { display: table-header-group; }
   .print-progress #section-progress tfoot { display: table-row-group; }

@@ -3,6 +3,7 @@
 const { date, snapshotAt, sections } = dashboardData;
 const format = new Intl.NumberFormat("en-IN");
 const division = document.querySelector("#division");
+const progressLevel = document.querySelector("#progress-level");
 const progressSubdivision = document.querySelector("#progress-subdivision");
 const progressSection = document.querySelector("#progress-section");
 const search = document.querySelector("#search");
@@ -137,23 +138,68 @@ for (const [name, count] of [...counts].sort((a, b) =>
   button.append(element("span", name), track,
     element("span", `${format.format(count.completed)} / ${format.format(count.target)}`, "number"));
   button.addEventListener("click", () => {
-    division.value = division.value === name ? "" : name;
-    progressSubdivision.value = progressSection.value = "";
-    updateProgressFilters();
-    render();
     document.querySelector('[data-view="structures"]').click();
+    openProgressReport(name);
   });
   document.querySelector("#division-bars").append(button);
 }
 
+function openProgressReport(divisionName, subdivisionName = "") {
+  division.value = divisionName;
+  progressSubdivision.value = progressSection.value = search.value = "";
+  updateProgressFilters();
+  progressSubdivision.value = subdivisionName;
+  updateProgressFilters();
+  progressLevel.value = subdivisionName ? "section" : "subdivision";
+  progressSort = subdivisionName ? "section" : "subdivision";
+  progressDirection = 1;
+  render();
+  progressLevel.focus();
+}
+
+function progressTotals(rows) {
+  const sums = Object.fromEntries(numericProgressColumns.map(key =>
+    [key, rows.reduce((sum, row) => sum + row[key], 0)]));
+  return { ...sums, completion: sums.target ? (sums.completed + sums.culvertsCompleted) / sums.target : 0 };
+}
+
+function groupProgress(rows, level) {
+  if (level === "section") return rows;
+  const groups = new Map();
+  for (const row of rows) {
+    const key = JSON.stringify([row.division, level === "subdivision" ? row.subdivision : ""]);
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(row);
+  }
+  return [...groups.values()].map(group => ({
+    division: group[0].division,
+    subdivision: level === "subdivision" ? group[0].subdivision : "",
+    section: "",
+    ...progressTotals(group),
+  }));
+}
+
+function reportLocation(label, action) {
+  const cell = element("td", label || "—");
+  if (action) {
+    const button = element("button", label, "section-link");
+    button.type = "button";
+    button.addEventListener("click", action);
+    cell.replaceChildren(button);
+  }
+  return cell;
+}
+
 function render() {
   const query = search.value.trim().toLowerCase();
-  const shown = progressRows.filter(row =>
+  const level = progressLevel.value;
+  const filtered = progressRows.filter(row =>
     (!division.value || division.value === row.division)
     && (!progressSubdivision.value || progressSubdivision.value === row.subdivision)
     && (!progressSection.value || progressSection.value === row.section)
-    && `${row.section} ${row.subdivision}`.toLowerCase().includes(query)
-  ).sort((a, b) => {
+    && `${row.division} ${row.subdivision} ${row.section}`.toLowerCase().includes(query)
+  );
+  const shown = groupProgress(filtered, level).sort((a, b) => {
     const left = a[progressSort];
     const right = b[progressSort];
     const order = typeof left === "number" ? left - right : left.localeCompare(right);
@@ -164,30 +210,45 @@ function render() {
   body.replaceChildren();
   for (const row of shown) {
     const tr = document.createElement("tr");
-    const sectionCell = element("td", "");
-    const sectionLink = element("button", row.section, "section-link");
-    sectionLink.type = "button";
-    sectionLink.addEventListener("click", () => openSection(row.row));
-    sectionCell.append(sectionLink);
     tr.append(
-      element("td", row.division),
-      element("td", row.subdivision),
-      sectionCell,
+      reportLocation(row.division, () => openProgressReport(row.division)),
+      reportLocation(row.subdivision, row.subdivision && (() => openProgressReport(row.division, row.subdivision))),
+      reportLocation(row.section, row.row && (() => openSection(row.row))),
       ...numericProgressColumns.map(key => element("td", format.format(row[key]), "number")),
       element("td", percent.format(row.completion), "number"),
     );
     body.append(tr);
   }
-  const sums = Object.fromEntries(numericProgressColumns.map(key => [key, shown.reduce((sum, row) => sum + row[key], 0)]));
+  const sums = progressTotals(filtered);
   const total = element("tr", "");
   const label = element("th", "Total shown");
   label.colSpan = 3;
   label.scope = "row";
   total.append(label, ...numericProgressColumns.map(key => element("td", format.format(sums[key]), "number")),
-    element("td", sums.target ? percent.format((sums.completed + sums.culvertsCompleted) / sums.target) : "—", "number"));
+    element("td", sums.target ? percent.format(sums.completion) : "—", "number"));
   document.querySelector("#section-totals").replaceChildren(total);
-  document.querySelector("#results").textContent =
-    `Showing ${shown.length} of ${sections.length} sections`;
+  const reportLabels = { division: "division", subdivision: "sub division", section: "section" };
+  const scope = [
+    division.value && `${division.value} Division`,
+    progressSubdivision.value && `${progressSubdivision.value} Sub Division`,
+    progressSection.value && `${progressSection.value} Section`,
+  ].filter(Boolean);
+  document.querySelector("#progress-scope").textContent =
+    scope.length ? scope.join(" / ") : query ? "Filtered summary" : "Statewide summary";
+  const summaryValues = [
+    ["Target", format.format(sums.target)],
+    ["Bridges surveyed", format.format(sums.completed)],
+    ["Culverts surveyed", format.format(sums.culvertsCompleted)],
+    ["Complete", sums.target ? percent.format(sums.completion) : "—"],
+  ];
+  document.querySelector("#progress-summary-values").replaceChildren(...summaryValues.map(([label, value]) => {
+    const item = document.createElement("div");
+    item.append(element("dt", label), element("dd", value));
+    return item;
+  }));
+  document.querySelector("#results").textContent = shown.length
+    ? `Showing ${shown.length} ${reportLabels[level]}${shown.length === 1 ? "" : "s"}`
+    : "No locations match the current filters.";
   for (const heading of document.querySelectorAll("#section-progress [data-sort]")) {
     const cell = heading.closest("th");
     if (heading.dataset.sort === progressSort) {
@@ -206,10 +267,19 @@ for (const filter of [division, progressSubdivision]) {
     if (filter === division) progressSubdivision.value = "";
     progressSection.value = "";
     updateProgressFilters();
+    progressLevel.value = filter === division ? (division.value ? "subdivision" : "division") : "section";
     render();
   });
 }
-progressSection.addEventListener("change", render);
+progressLevel.addEventListener("change", () => {
+  progressSort = progressLevel.value;
+  progressDirection = 1;
+  render();
+});
+progressSection.addEventListener("change", () => {
+  progressLevel.value = "section";
+  render();
+});
 search.addEventListener("input", render);
 for (const heading of document.querySelectorAll("#section-progress [data-sort]")) {
   heading.closest("th").dataset.printLabel = heading.textContent;
@@ -445,8 +515,13 @@ document.querySelector("#top-sections-empty").hidden = !!topSections.length;
 for (const name of [...counts.keys()].sort()) {
   const assigned = sections.filter(row => row.division === name);
   const complete = assigned.filter(row => sectionStatus(row) === "Complete").length;
-  const item = element("div", "", "status-item");
+  const item = element("button", "", "status-item");
+  item.type = "button";
   item.append(element("strong", name), element("span", `${complete} of ${assigned.length} sections complete`));
+  item.addEventListener("click", () => {
+    document.querySelector('[data-view="structures"]').click();
+    openProgressReport(name);
+  });
   document.querySelector("#division-status").append(item);
 }
 function renderSectionStatus() {

@@ -106,11 +106,16 @@
         </div>
       </div>
       <div class="filters">
+        <label>Report by <select id="progress-level"><option value="division">Division</option><option value="subdivision">Sub Division</option><option value="section" selected>Section</option></select></label>
         <label>Division <select id="division"><option value="">All divisions</option></select></label>
         <label>Sub Division <select id="progress-subdivision"></select></label>
         <label>Section <select id="progress-section"></select></label>
-        <label>Search sections <input id="search" type="search" placeholder="Section or sub division"></label>
+        <label>Search locations <input id="search" type="search" placeholder="Division, sub division or section"></label>
       </div>
+      <section id="progress-summary-panel" class="progress-report-summary" aria-labelledby="progress-scope">
+        <h3 id="progress-scope"></h3>
+        <dl id="progress-summary-values"></dl>
+      </section>
       <div class="list-toolbar">
         <p id="results" aria-live="polite"></p>
         <div class="list-actions">
@@ -119,7 +124,7 @@
         </div>
       </div>
       <p class="table-note">Surveyed totals include completed structures beyond the list. A new structure increases the target when its first required point is recorded.</p>
-      <div class="table-scroll" tabindex="0" aria-label="Section survey progress table">
+      <div class="table-scroll" tabindex="0" aria-label="Survey progress report">
         <table>
           <colgroup span="3"></colgroup>
           <colgroup span="3"></colgroup>
