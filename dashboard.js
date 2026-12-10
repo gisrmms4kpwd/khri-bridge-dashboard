@@ -15,6 +15,10 @@ const totals = sections.reduce((sum, row) => ({
   culvertsCompleted: sum.culvertsCompleted + row.culvertsCompleted,
 }), { target: 0, newBridges: 0, newCulverts: 0, bridges: 0, completed: 0, culvertsCompleted: 0 });
 const percent = new Intl.NumberFormat("en-IN", { style: "percent", maximumFractionDigits: 2 });
+const typeTargets = { bridge: 0, culvert: 0 };
+for (const section of sections) {
+  for (const structure of section.structures) typeTargets[structure.type] += 1;
+}
 
 function element(tag, text, className = "") {
   const node = document.createElement(tag);
@@ -34,8 +38,9 @@ const snapshotTime = snapshotAt && new Intl.DateTimeFormat("en-IN", {
 }).format(snapshotDate);
 snapshot.textContent = snapshotTime ? `${snapshotDay}, ${snapshotTime} IST` : snapshotDay;
 
-for (const [value, label] of [
-  [format.format(totals.target), "Structures in target"],
+for (const [value, label, detail] of [
+  [format.format(totals.target), "Structures in target",
+    `${format.format(typeTargets.bridge)} bridges · ${format.format(typeTargets.culvert)} ${typeTargets.culvert === 1 ? "culvert" : "culverts"}`],
   [format.format(totals.completed), "Bridges surveyed"],
   [format.format(totals.culvertsCompleted), "Culverts surveyed"],
   [format.format(totals.newBridges), "Bridges outside the list"],
@@ -43,6 +48,7 @@ for (const [value, label] of [
 ]) {
   const card = element("div", "", "metric");
   card.append(element("strong", value), element("span", label));
+  if (detail) card.append(element("p", detail, "metric-detail"));
   document.querySelector("#metrics").append(card);
 }
 document.querySelector("#progress-summary").textContent =
