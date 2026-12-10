@@ -8,7 +8,453 @@ const dashboardData = {
       "records": 63,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Anjilippalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arookkutty Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arthunkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aspinwall Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chandiroor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chathanchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chenganda Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chennaveli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheriyapozhy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "chethi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chirackal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Illickal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Iron Bridge, Cherthala",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadakkarappally Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalavamkodam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalavoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kandakarnam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kandakkappally Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanichukulangara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjikuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karipozhy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattachira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavil North",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavil South Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Komalapuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Komgeri bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kommady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumbalangi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kurumbil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuthiyathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttanchal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "mannancherry/Adivaram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mattancherry Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muhamma Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Murikkumthara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muthalapozhy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttathiparambu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Omanappuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallithodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathirapally Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pattukulangara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhamkulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poochackal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pooniyil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poothotta bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthoor",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Srayi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "St. Mary's Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thanky Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thessery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottathodu East Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottathodu West Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thumpoly Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thykkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thykkattusserry Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vakkayil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vallethodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varanadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vayalar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhakoottam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhicherry Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "YMCA Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Zilla Court Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Alappuzha",
@@ -17,7 +463,173 @@ const dashboardData = {
       "records": 23,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Anjilimoodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheruthanakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Danpady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eruva bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karipuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karipuzha Old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kariyathu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karthikappally bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kochiyude jetty bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kootamvathukal kadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumarakody Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttitheruvu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mabrakunnel bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mankuzhi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Market bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttam bazar bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttel bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parayankerikadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Park junction bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathiyur bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulukki Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottukadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valiyazheekal bridge connecting Kollam and Alappuzha Districts",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Alappuzha",
@@ -26,7 +638,418 @@ const dashboardData = {
       "records": 58,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Aicadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ampattu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Athalakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Athiyam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheloorkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edamuri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edanadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eramallikkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Erappan Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ezhikkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Illimala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Illimala Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Iranikuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ittinayarkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadampoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadanthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaippalakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkada Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalkkulathal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallissery new Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallissery Old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kambisseri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Keecheryvalkkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kochikkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kodamchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kudassanad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kurathikadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttamperoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Madathilkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mankuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mithramadom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mithrappuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mukkadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mulakuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundolikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paduthal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parayankuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pilakuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pottamel Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Prayikkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulimoottil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pullamplavil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthencavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthenveettilpadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthiyakavu Market Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sarangakkavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tharayilkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thulakuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ulunthi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Uthukuzhy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valiya Perumpuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vallakali Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhakoottam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhappally Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhuvadikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vetticode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettiyar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Alappuzha",
@@ -35,7 +1058,1062 @@ const dashboardData = {
       "records": 150,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "24 il Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "30 il palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "88 il chira palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ammanapilli Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ammar thodu palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anjagadi palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arappapozhi",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayurvedha Hospital Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bridge near K S R TC Bus stand Edathua",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chakkachampakka Vazhathoppil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chalikadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Champakulam canal jetty bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Changala Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chekkidikkadu(Pacha)bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Choothanadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chungam North Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chungam South Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cullen Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edathua Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edathua Pallithodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eravankary east (Puthurpadi) Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eravankary West",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ettupara Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ezhupathil chira",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "G-Mangalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Garudakary-Madathil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Govendha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Govendha Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kainady bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaithathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalangara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kandamkary thuruthy palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kandankary bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kandankary temple bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaniyammukku(parathra) Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kankayithodu palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannanvarkey Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannittaparambu (GPM) palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kariyar thodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karukayil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karumady bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karuvelichira kalinku",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattakkuzhy palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavumpadipalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KC Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kelamangalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kidangaara bazar kalinku palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kidangara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kidangara Canal palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kidangara east bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kiliyanveli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kochukada Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koikattu palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Konthankary Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kopparakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kothuval Chavady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottaram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Krishnapuram bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KSEB substation thakazhy( Kalathil) bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumarankary Randam palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumbalamchira Cartable bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunnamkary MLA bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunnumma Market Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kurishummoodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Lisieux bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Madathil thodu palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Madhavassery bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mambuzhakkary bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mamoodu Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mampra palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mampuzhakary palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mancombu Civil Station Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manimalamuttu palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mankottachira bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Melpadam (Vallakkalil) Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Milma palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mithrakari Temple Thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moncombu palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moolayil palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moolesseri bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mulakkamthuruthy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundakkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muppalam East-West Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muppalam South bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muppalam West Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "muppathil palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muppathinalilpadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Murikkolimuttu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Murinjapuzha south bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttar Panchayath Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttarpalli Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttinkal palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nalpathilchira palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Narakathara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nedumudy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Neerettupuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "NSS Karayogam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Onnamkara palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ottarakkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pakkalli palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palakkaiathil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallathuruthy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallathuruthy west bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallikkuttumma palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palliyarakkavu west bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panakkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panamootil kadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pandankary (Pallipalam) bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pandarakulam palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parapalli palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parassery bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parethodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paruthykalam palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathil palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathilpalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Payattupakka Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Payipadu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhayakattu palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhoor palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ponga bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poomeenpozhi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pothukunnel palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Priyadarshini (Areethodu) Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulikkalkavu palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulimoottil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulinthazham palam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthanthodu palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthenthodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ramankary bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Stone Bridge(Kallupalam)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thaichery palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thakazhy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thanni palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thattel palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottuvathala bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thuruthel Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tittanic palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Uppootti Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadaparambil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadapozhy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vaisyambhagom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valady onnam kalunku",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valady Randam kalunk",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vavakkad Pozhi palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vayalattu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Veeyapuram depot bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Veeyapuram palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Velassery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Venattu palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettuthodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Alappuzha",
@@ -44,7 +2122,705 @@ const dashboardData = {
       "records": 99,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Adoor byepass bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Adoor town bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ambalakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Angamoozhy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Angamoozhy small bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Angelwaley bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Athikkayam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Banglowkadavu mukkam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bridge at penstock",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chakkappalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chandanappally bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chathakulam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chempakappalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheruvalli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chethomkara small bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittar Thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Church bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edayam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Enathu small bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eruthodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ezhamkulam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ganeshavilasm bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Gavi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadakkad bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalamala bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalanjoor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalleli bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanamala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannamkodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannampalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karakkakuzhy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimanthodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karuvatta bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kidanganmoozhy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kiliyanickal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Killirikkal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kochukoickal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koloorpadi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koodal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottamukal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottangal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottapuram bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kulathoormoozhy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kurumbakara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuzhimannil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mamomood bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mamukk bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mamukk new Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mamukk old bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mancod bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mandiram bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maniyar bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Meenmuttickal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundamoozhy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttar bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Naranamhodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nedumoncavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nellimoottilpadi bridge (bypass)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nellimukal bride",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nirathupara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Oottupara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ozhuvanpara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pandalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pandalam Kurunthottayam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pannivizha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pappanad bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paranthal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paruthippara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pattazhimukku bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhakulam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhakulam PASS bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peroorchal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perunad Arch Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Placherry small bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Plavilathara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poovanmala bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poovathummmodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulimukk bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthamon bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthuval bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Rajagiri estate - Hospital bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ranni bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ranni Bye pass bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ranni new bye pass bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sanchayathukadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Seethathodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tannithodumoozhi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thazhoormoozhipalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thekkeppuram bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thekkuthodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottuva kollayickal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thumpamon bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadasserikkara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadasserikkara Kannampalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhakkunnam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhappara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellakulangara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellanchi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Veluthodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Alappuzha",
@@ -53,7 +2829,712 @@ const dashboardData = {
       "records": 100,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Alumthuruthy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ancham Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anjilimoottilkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arangattu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arattupuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chakrashalakadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chathankery bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheeramuttadathi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheloorkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherukolpuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Convension Nagar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Elanthoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Erathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ezhikkadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Idinjillam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaduvampara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaippattoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaithathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaleekkalpady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallarakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannanchira bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannankara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannattakuzhy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kareelamukku Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karuthavadassery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattanattukuzhy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavanalkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavumbhagom bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kollanchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Komalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kotta Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kozhenchery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kozhipalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumbazha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuravanpady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttappuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mallappally Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manackachira bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manipuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mannamkarachira bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manthrathodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marthoma College Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maruthoorkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mathoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mazhuvangadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Meluparambil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mullelil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Murippara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mylapra Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mylapra Bridge II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nalamvelipady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nalkalilkkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ottafficekadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Padathu Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paduthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallippalam old bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panachimoottilkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pannai bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pannikuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parumala bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parumala steel foot bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peringara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peringara new bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perumpady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perumpalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "PIP Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Podiyadi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulikeezhu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulimoottilkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulimukku Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puliyathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthenkavu Kidangannur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ramanchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Swamipalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thanungattil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thazhe vettipuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thazhoorkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thevery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thikkappuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thirumanapuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thondara new Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thondara Old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottappuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thumpamon Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Uthumpalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Uzhutholil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadakkemury Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vaikathillathil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valakathil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valichail Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vallamkulam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vallamkulam new bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varattar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varattar new Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varattar Old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vattakkavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettipuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Thiruvananthapuram",
@@ -62,7 +3543,117 @@ const dashboardData = {
       "records": 15,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Aduthala",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chathannoor",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chenkulam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edachal",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ediyakadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karuthrakadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattayil",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kummalloor",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kuttoor",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maniyamkulam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mannayam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marakkulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Meenadu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallimon",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Plakkadu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Thiruvananthapuram",
@@ -71,7 +3662,89 @@ const dashboardData = {
       "records": 11,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Ayathil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Choorangal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eravipuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ezhavappalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kandachira Brdge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kochupilammoodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttakkavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pandakassala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ROB near SP office",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thanni Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valiyamadam - Oottukuzhy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Thiruvananthapuram",
@@ -80,7 +3753,138 @@ const dashboardData = {
       "records": 18,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "CHAMPAKADAVU BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "CHEEKKAL KADAVU BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "DALAVAPURAM PALLIKKODI BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KALLUKADAVU BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallumoottilkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimpinpuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KAROOR KADAVU BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KOORIKKUZHI BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KULASHEKARAPURAM BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "malumel kadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MUKUNDAPURAM BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "OLD DALAVAPURAM BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "PALATHIN KADAVU BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "PANIKKAR KADAVU BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "PAVUMBA BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "THODIYOOR BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "VEETINAL BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "VETTIYATHODU",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Thiruvananthapuram",
@@ -89,7 +3893,747 @@ const dashboardData = {
       "records": 105,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Annoor Cherukunnu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anthamon Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arattupuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arkkannoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aruvalakkuzhy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Avaneeswaram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Avaneeswaram Small Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayathila bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayiranalloor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chadayamangalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chakkuvaraykal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Channattumukku bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chemman Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chemmanthoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "cherukulam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherupoika Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edamon Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Elikattoor New Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Elikkattoor Old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Enathu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "enjempu Canal Bridge ( KIP Canal )",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ERAPPIL BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Injakadu Kodiyattukadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaavikadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadakkamon Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadakkod Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadavaram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaduvathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalayapuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalladathanni Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallumkadvu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kampancode Choola Bridge New",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kampancode Choola Bridge Old",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kaniyampadikkal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karinganoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattayil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KIP Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KIP Cnal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kollera Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kovoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kozhipalam ( SN puram )",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kulathupuzha Temple Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kumbhavuruty bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kundarapadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kundayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunnathur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kura Overbridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Madathil Ambalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Makkulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maloor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manalar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manaluvattam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mangadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maruthamonpally Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mathira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Medathal Chappath Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mellila Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mukkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muppathadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttathukadavu ( Muttathara ) Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mylom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nadutherry Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nedumbara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nedumonkavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Neduvanoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Neeleswaram - Chungathara Box Culvert",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nilamel Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Njankkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallickal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallikkal Puzhakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "pallimundan bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallivasal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panampatta Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paruthiyara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhanjikadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perappayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peringalloor (Kozhippalam) Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pirakkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Plapallu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poothottam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthaar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Randam Division Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sadanandapuram KIP Canal Bridge New",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sadanandapuram KIP Canal Bridge Old",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sadananthapuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thandankadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thenmala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tholikkodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottathara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thrangodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vallabhankara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "vayala bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vayala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Velinalloor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettipuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettipuzha large Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Veyakal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "VEYKKAL BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "VILAYIL BHAGAM BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Yakshikuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Thiruvananthapuram",
@@ -98,7 +4642,481 @@ const dashboardData = {
       "records": 67,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Adimalathura Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aduvally bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Alathoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anappad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anappadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arakkunathukadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aryamkodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aryancode bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Attinpuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Attipra bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayiroor-Aruvippuramram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bridge across chittar",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chappath bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chappath Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittattinkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Choottayil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ILAVANGAMOOLA",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadakulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallikkad - Neyyar Dam new Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallikkadu Mukkunnara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallupalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallupalam Bridge(NTA)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalluvarambu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalumugham Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannankuzhy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karibu Mannadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karyavattom bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Keezharoor Kadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kollamkonam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottampally bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kundamankadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kundamonkadavu Steel bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kundaramuzhi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maavilakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Machel Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Malayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mambazhakkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mandapathinkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mangattukadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marappalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marayamuttom bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mavilakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mechira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moonnattumukku bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mylottumoozhi Bridge-1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mylottumoozhi Canal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nediyamcode bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ottasekharamangalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palakadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panchikkattukadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhanjipara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pirayimodu old bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Plampazhinji bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pongamoodu Punnavoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pongummoodu Archana Nagure",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poovar old bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "pravachambalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Punnavoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthukulam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottinkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thrippalavoor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Venkodu Kodinjamoola Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Venkulam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vishnupuram Muttakkade Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vizhinjam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vizhinjam old bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Thiruvananthapuram",
@@ -107,7 +5125,515 @@ const dashboardData = {
       "records": 69,
       "bridges": 10,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "10th mile stone Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anad Bridge (Nagachery)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anad minor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anappara Minor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aniyilakadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aruvikkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aruvippuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aryanad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Attinpuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chalakuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chanichalkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chappath Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chellangi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chippanchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chippanchira Old Iron Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallampara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kambipalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kandukuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [
+            "start"
+          ],
+          "status": "In progress"
+        },
+        {
+          "name": "Kaniyapuram Bridge (Singappoormukku Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannanmoola Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karakulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [
+            "start"
+          ],
+          "status": "In progress"
+        },
+        {
+          "name": "Kariyodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koovakkudy New Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koovakkudy Old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kovilkkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kulashekaram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumbilmoodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manikandeswaram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mannamoola Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marapalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maruthankuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maruthoor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [
+            "start"
+          ],
+          "status": "In progress"
+        },
+        {
+          "name": "Meenmoodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moolayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mullassery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [
+            "start"
+          ],
+          "status": "In progress"
+        },
+        {
+          "name": "Murinjapalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muthiyankavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mylamoodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mylottumoozhi New Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mylottumoozhi Old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallipuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palode Bridge (New)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palode old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panayamuttom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parambil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paruthikuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhakutty Bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [
+            "start"
+          ],
+          "status": "In progress"
+        },
+        {
+          "name": "Perukoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [
+            "start"
+          ],
+          "status": "In progress"
+        },
+        {
+          "name": "Ponnamchundu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pullampara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthenpalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthukulangara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sooryakanthi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thekkada Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [
+            "start"
+          ],
+          "status": "In progress"
+        },
+        {
+          "name": "Thennoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottumukku Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thycad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [
+            "start"
+          ],
+          "status": "In progress"
+        },
+        {
+          "name": "Udiyanoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "UthirapettyNeduveli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valicode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vanchuvam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vayyattinkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhayila Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellanad Eliyavoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellumannady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vembayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [
+            "start"
+          ],
+          "status": "In progress"
+        },
+        {
+          "name": "Vettinad Bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettinad Bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [
+            "start"
+          ],
+          "status": "In progress"
+        }
+      ]
     },
     {
       "division": "Thiruvananthapuram",
@@ -116,7 +5642,505 @@ const dashboardData = {
       "records": 70,
       "bridges": 1,
       "completed": 1,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Anamugham new bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anamugham old bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arattuvazhi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Attukal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayilam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayiroor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Azhoorkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chanankara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherkaram bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheruvalli Mukku Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chevattikkadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edapazhanji bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Erappupalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Gandhipuram bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Iranimuttom bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irattakalangu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Jagathy new bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Jagathy old bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadakkavoor Thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallana bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kandu Krishi palam/ Sai Gramam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaniyapuram Bridge(Singappoormukku bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kappil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karichara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karunilacode bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattiyadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavalayoor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kazhakuttom railway overbridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kollampuzha",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kozhimada bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kulathoor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Madamanmoozhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "maruthoorkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Meerankadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MLA Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moonnattumukku bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moothala",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muthana bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nadayara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nagaroor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Onnam palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ottoor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallithura bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pamamkodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panayara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panayilkkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paruthoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhuvadi Bridge/ Vazham Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Petta -Anayara Railway Over Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pettah railway bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ponnara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ponnara perunelli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [
+            "end",
+            "start"
+          ],
+          "status": "Complete"
+        },
+        {
+          "name": "Poundukadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulimootilkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puravoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthanthoppe Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthukurichy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sarkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "SM Lock Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thumba bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Trikkannapuram bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Udiyanoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valancheri Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vallakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhavila bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "veli bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Velliyazhichakavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettikkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Villikadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kottayam",
@@ -125,7 +6149,964 @@ const dashboardData = {
       "records": 136,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "26 th mile bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "7th acre bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aarattupuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "AC canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "AC canal Bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Adamattom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Adivaram bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Adivaram bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anjilippa bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aricathodu bridge (moonilavu bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aruvikuzhi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aruvithura new bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aruvithura old bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "chalamattom bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Changala palam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chembithanam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chethipuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittar bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chuvannaplavu Bridge(Mattakkara Bridge )",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edavilanji Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edayirikkapuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Erattupetta Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ericadu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eruthupuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Injappara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadamapuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kadavanalkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaithayil new bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaithayil old bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalachandha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalappurakkunnel Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannamperoor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannukuzhi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimkallumoozhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimpinthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karinattuvala bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karithodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattarathu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kodavurathy cause way bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kongandoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Konippadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Konippadu Bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koottikkal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koratty Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kulathoormoozhi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kulathurkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumaramkary Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunnamkary Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kurisinkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kuruvamoozhi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttickl Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Laikadu bridge (new)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Laikadu bridge (old)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Madukkakunnu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Malikakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manakattu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manalel Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manimala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manjalaruvi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mannam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mannamplackal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mannarkayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mannoopurayidam Bidge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marottichuvadu palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mathangel Bridge (Thottumukku)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mattappally bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mookanpetty cause way",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mooleplavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moonnilavu Town Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mulayamveli bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundakayam Cause way",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundathanam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundolikadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundupalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mungani bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nadamadathu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Naduvakkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Naiplavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nallappara",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nalumnnakkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Narimattom bridge 1 (njedinjal bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Narimattom bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Narimattom bridge 3",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Narimattom bridge 4",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Narthanal bridge(poonjar bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nedumanny Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Neerikkad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nenmeni bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Njandukallu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Oorunkal kadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pakisthan Kavala",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "pakkanam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palamattom bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palumadakal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panackachira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panakkapalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pannikottu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paral palli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "pathampuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathiyapallykadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathiyapilly kadavu palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pattyalamattom (vattitharamattom) bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhayidom cause way bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peringalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perumpanachi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ponthenpuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poochakallu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulimthanam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puliyamittam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puliyanikara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthenpalam (mulakkanchira bridge )",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthupally Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "TB road bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "TB road raja bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Teekoi church bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thalanadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thalappalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tharappel kadavu bridge (merigiri bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tharayil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thattankadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thazhengal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thidanadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottunkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Urumbil Bridge (peroothodu Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadakkekara Kizhakkekara causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valiayathu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valliathukavala bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varikkamakkel bridge (Sasthamkavu bridge )",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vattolikadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Velankanni bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Veliam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellavoor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellikulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vevara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kottayam",
@@ -134,7 +7115,1286 @@ const dashboardData = {
       "records": 182,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "alapuram bridge (small bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Alummood Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anchumana Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Appanchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Appanchira Railway Over Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Appuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aranjal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aruthootty Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Attakanal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Attamangalam / Konathattu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Attara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Boat jetty Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bund road bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chakkini Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chandappalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chavuttuvary Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheenkallel Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheepunkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chempakassery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chempilavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheriyapalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherpunkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherukara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherumchuvadu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherumthadom Bridge (Vacaudu Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chettukulam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chirackal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chungam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edappadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Elanji Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eranjal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Erayilkadav Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ezhumanthuruthu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Gandharikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Graminchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Illickal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Illimood ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ithipuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kachira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadanadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaduthuruthy valiyapalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaipuzhamutt Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kalambukadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalathilkkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallali Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalloochira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallukuthankadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallumada Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kallungalkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallupura bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanakkanchery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjiram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannakkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karapuzha valiyapalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattachira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavalackal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavanar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kidangoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kochupalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kodikulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kodimatha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koduthuruth Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kollappalli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kolothu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koodalloor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koonampalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koovakkattil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Korickal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kozhikomb Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kudamaloor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kudayampady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kulappurakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumbrammattom bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumpani Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kurianadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kurumithara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kurupputhara Kadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuruvelithazham Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttoompuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuzhikkattil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Lalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Lalam Bridge (old)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Madakkakunu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Makkil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Makkuthara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manakkathazham Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manalel Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manappuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manipuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maniyaparambu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mannanam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maramveedu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marangad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marozhika bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mattappalli bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moolethundi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moothedathukari Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mudakkali Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mukkada Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MULAKAMTHURUTHY CANAL BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mulamkuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Munniyel Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Murijara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Murinjapuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mutholi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttuchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttunkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MVIP bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Naduvile Palam (New)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Naduvilpalam bridge old",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nagampadam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nandunithara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Neelimangalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Njeezhoor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Oormattomkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pala bridge new",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pala bridge old",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "PALAMKADAVU BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panampady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panampalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panjipalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parachal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parackalkadavu Bridge (Valiyapalam)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parippu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pattarumadom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peruveli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pizhaku Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "PONPALLY (SHORT) BRIDGE 2ND",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "PONPALLY BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poothotta Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poovakkodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poovassery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poovathumalikadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poovathumood Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poovathunkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pottanchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulikuttiserry bridge new",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulikuttisery bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puliyannoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Punnathura Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthanpalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthanthodu Bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthenangadi Bridge (Thoombil Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthenthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthuvely Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pyarattu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Railway bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Railway over bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Railway Over bridge at Pothy",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Railway tunnel",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ROB lakshmipuram",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thalappally Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thalayolaparamb Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tharappelkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thattavel Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thimily Bridge (Changala Palam)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thondambral Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottappalli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottuvakkom bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thuruthel Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thuruthipally Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "VADAVATHOOR BRIDGE 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "VADAVATHOOR BRIDGE 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "VADAVATHOOR BRIDGE 3",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadayar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadayar Puthenpalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vakakkad Causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valampally bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valappil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valiyanapuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valiyathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vallakom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vallayil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vattamood Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vayanasala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellooparamb Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Velormangalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vempally Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettikkattumukk Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vilangupara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Yenadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kottayam",
@@ -143,7 +8403,495 @@ const dashboardData = {
       "records": 69,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Amayar twin bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ambazhachal",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ambazhachal New Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anakkulam Check Dam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anyartholu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arivilamchal",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Channakkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chemmannar",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Combayar",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Deviyar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eco point bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ellackal",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Gudampara",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Hemakkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irumpupalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kailasom",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallar new",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallar Old",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanakapuzha",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjiraveli",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannimalai 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannimali1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kappi Store Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimutti 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimutti Bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Keezhanthoor",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kootar New Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koottar",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Korandakadu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kovilkkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kovilkkadavu New bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kundala bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunjithanny",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuthumkal",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuthumkal gap bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Makulam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manathodu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manjappady",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mankadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mannakudy",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Meladi",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Melechinnar",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundiyeruma",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Munnar town bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nallathanni",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Njerippalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nymakadu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallikkunnu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panniyarkutty",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parakkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parathodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhayakochara",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "penstock crossing",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Periavurrai bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perinjakutty(old)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perumbankuth",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ponmudi",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Rajamalai",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Senapathy",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Societymettu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thalayar",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thannimoodu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thannimoodu New Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thokkupalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thookupalam old",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thovala bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellathoval power house bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettikkamatom",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettukadu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kottayam",
@@ -152,7 +8900,705 @@ const dashboardData = {
       "records": 99,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "20 acre bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "8th km Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aanakkayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aanappalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Azhutha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bridge at 4.050",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bridge at km 0/350",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Challavayal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chelakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chenkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheruthottinkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chinnar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ELAMDESAM BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Elamkadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Elappara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Erattayar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ettikkanam Kannickal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Forthmile Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Hilly Aqua Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irukkumpuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Jokercity Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaikkulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaliyar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallarkutty Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaniyamuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjar bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimannoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimannoor Pumphouse Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimban Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karintharuvi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karintharuvi Chappath",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karuppupalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kolani Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kolani Bypass Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kollanparambu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottappalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottappalam -2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottappalam -I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumbankallu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuninji Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Malankara Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manappady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manappady-Kanjar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marika Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marika Puthenpalli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mariyil Kalungu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MEENMUTTI",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moolampuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moongalar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mulappuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundiyadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundiyadi Kuninji Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muppilkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muthaliyarmadom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttom Court Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nadukandom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "NJAVALCHUVADU",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Old Karintharuvi",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Oorakkunnu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ottalloor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pachakkanam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paloorkavu Causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panchavadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parakkadavu New Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parakkadavu Old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pariyaram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pattayam kavala Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Payyavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perinjankutty Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Periyar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poonthotta Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pothupara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulickal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puravila Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Santhigram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "SEVEN TH NUMBER BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sumathikkada Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thekkinkoottam Kambippalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thommankuthu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thommankuthu Chappathu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottumkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Udumbanoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ullas Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Upputhara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Upputhodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Urumbil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valiyakandam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "VANDAMATTAMCHERUTHODU",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vandamattom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vattapparambil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellakkayam - Thalakkod Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellakkayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellallu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellathooval bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Velliyamattom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vengalloor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Venkittappalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "West Kodikkulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Ernakulam",
@@ -161,7 +9607,432 @@ const dashboardData = {
       "records": 60,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "-Muttar bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Alungakkadav Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anachal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anachal Bridge in Vazhikkulangara road",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Angadikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayroor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayyampuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bharanipparambu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chalakka Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chembola Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chembookadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chengal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chirayam Methanam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Choondan thuruth Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edamula bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Elavanthy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Elookkara -Uliyannor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Foot over bridge to Aluva Sivarathri Manappuram",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkunnippilly Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjirakkattu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannakka Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karingamthuruthu (Neericodu Old)Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karippuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KorankadavuBridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottamam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunjunnikkara-Uliyannoor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Madurapuram -Mallussery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Malayattoor- Kodanadu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Malothu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mariappady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marygiri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Methanam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mullassery bridge (New)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mullassery bridge (Old)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muppathadom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Naduthodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Neericodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Onjithodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paithuruth Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallippetta bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panaikulam Bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panaithodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathalam Kadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Plakkattampilly Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ponthuruthil- Methanam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puliyanam ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthiya road Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "PVIP Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ROB at HMT Junction",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "S. Kalamassery Flyover",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Small bridge (culvert 1) in Aikya Kerala Mattupuram Road",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Small bridge (Culvert 2) in Aikya Kerala Mattupuram Road",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sree Sankaracharia bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sreemoolanagaram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thadikkakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thaliyakkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thumbathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Uzhamkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhikulangara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vengoor Double bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Ernakulam",
@@ -170,7 +10041,278 @@ const dashboardData = {
       "records": 38,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Arakkakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Athani Mundampalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayyanad Bridge (New)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayyanad Bridge (old)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bridge in Goshree road",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chalakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittoor Kothad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittoor South Bridge (near Aster Medicity)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Companippady -Azhippalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edachira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edakochi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edayakunnam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Elamakkara - Changampuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Harbour Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaloor - PVS Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kandakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjirakkattunada culvert (Athani Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannangattu Willington Island Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kulayathottil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumbalangi Perumpadappu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manakkakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Menaka Bridge (East side)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Menaka Bridge (west side)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mullassery Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nettoor Kundannoor Parallel Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "New Venduruthy Vikranth Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palachuvadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paruthely Bridge ( Near Marottichodu Jn.)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pashnithodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulimoottil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulimoottil Bridge (Old)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthenthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Rameshwaram Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sharadi Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "South Chellanam Society Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thoppumpady BOT Bridge(Gate way of Cochin Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vaduthala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vathuruthy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Ernakulam",
@@ -179,7 +10321,852 @@ const dashboardData = {
       "records": 120,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Aayikkadu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Adivattu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Akanadu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Andichira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arakkuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ariekkal bridge I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ariekkal bridge II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arikkuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aroor Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chalikkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chelad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherukunnam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chundakuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Double canal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edayar(Ramanchira) bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Enanalloor/madathilthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Erappungal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Erumalappady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Inchoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irapuram canal Bridge I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irapuram College junction Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irumpanam Canal Bridge II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadavumgal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkadassery bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalamboor Bridge II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalamboor I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjiramukku Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kappippilli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimpana thodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karingalchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karthavumpady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattachira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavana bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Keezhmurikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koothattukulam Town bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koottumadom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Korankadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottappalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kozhippilly Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kudamunda bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kummankuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunnuvazhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuroor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuruppampady- Koottichal road Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuthukuzhi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuthungal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttampuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttampuzha Bridge II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttikkuzhi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuzhikandam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuzhoor-Kunnikkurudi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "M.P Varghese Road bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Malamuri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manchanadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mangalathunada Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mangattor (Chullakuzhi) Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maracherikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marampilly Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mekkappala bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Methala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moorikkavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moozhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moozhi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mudakkil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mudakkuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Murikkallu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muvattupuzha New bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muvattupuzha old bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Naganchery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nechoorkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nedungapra Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nellimolam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Onakkur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Padavetti Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palakkattuthazham Bridge New",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palakkattuthazham old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallikkavala bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paneli bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panichayam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panikkarambalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parakkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parambippeedika bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paranakkuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parathuvayal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathalapparambu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathippalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pattippara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Payyal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peruvamuzhy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pindimana bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Piravom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Plamkudy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ponekkavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulinthanam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulluvazhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Punchakuzhy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ramamangalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Rayonpuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thaikkarachira new bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thaikkarachira old",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thaikkavu canal Bridge (near Irapuram)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thamarachal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thannikkottu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thattekad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thattupalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thenkodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thodupuzha road bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thodupuzha Road Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thondu Kadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottilppalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thrikkariyoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thura Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ullappilli bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valamboor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valappil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valayanchirangara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vallom bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vattakkattupadi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellaramattom Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Venduvazhy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Ernakulam",
@@ -188,7 +11175,418 @@ const dashboardData = {
       "records": 58,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Aniyilthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Appangad bridge(Perumpilly Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Appangad Bridge-2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arattukkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arattuvazhi 2 nd bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arattuvazhi 3 rd Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arattuvazhi Bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayyampilly Bridge (near Govt Hospital)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayyampillythodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Belbow Bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Belbow Bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chendamangalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherai beach Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherai Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ettiyodam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ezhikkara- Kaitharam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Gothuruth Bridge(NH)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kadakkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karippaaikadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karuthalathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kesavathuruth Bridge (Sluice cum Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kundekavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuriyappilly bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttichira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuzhippillythodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maliankara-munambam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Malipuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manjali Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mattumel thuruthu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nedugad-Nayarambalam(pallilpalam)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Njarakkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paliyathuruthu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallithazham Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pannakadthuruthu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parayad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pashnithodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhangaduthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peruvaram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poothayil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pooyappilly Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Punchayil thodu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthenthodu Bridge (Perumpadanna bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthuval Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Saithu Muhammed bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thannipadam -Munduruthy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thathappilly Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thattukkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thondal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thudathumkadavu-edampadam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thuruthippuram Kottappuram bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thuruthoor -Poyya bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadakkumpuram-Gothuruth Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadayilthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valluvally-Thathapilly Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varapuzha Market road Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vastheri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Veliyathamparambu box culvert",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Veliyathamparambu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Ernakulam",
@@ -197,7 +11595,201 @@ const dashboardData = {
       "records": 27,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Andhakarathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anthakarathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anthakarthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Brahmapuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chithrappuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eroor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eruveli Irrigation Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Iron Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kandanad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaniyampuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaniyavalli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karingachira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kolencherykkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manjerikuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mattathankadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mulanthuruthi ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nettoor Market Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Padivattom Sluice cum Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panar bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peppathippara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthenkavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Refinary road bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thattappillikkattupuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thirumarayoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thuppumpady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tripunithura ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vattukkunnu ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Ernakulam",
@@ -206,7 +11798,684 @@ const dashboardData = {
       "records": 96,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Ala - Gothuruth Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aloor Railway Over Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Amethikuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anakayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anchapalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Areeppalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Azhikode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chalakudy Railway Over Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chandapalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Charpa Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chelakattukara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chenthuruthy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheriyapalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheruvaloor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Divine Nagar Railway Over Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edakkulam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edathirinji Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ELICHIRA BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eravathur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eriyad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kacherikadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaippalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkathuruthy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kallemttumkara Railway Over Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanalikkunnu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannamkuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannamkuzhy Bridge Old",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kappathode bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kappathode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karingachira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karupadanna bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karuvannur Large Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kelithodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KLDC Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kodakarathode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Konthipulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Konthupulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koratty Railway over Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kothara KLDC Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kotta Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Krishnankotta bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Krishnankotta small bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttichira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuzhikkani Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mambra Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marancode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marancode Bridge I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marancode Bridge II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mathilakam approch bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mathilakam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mattathur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mechira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mechira bridge II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mupliyam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttikkal Naithakudy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nanamillathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nandhi Canal Bridge (KLDC Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Njaralakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Olippookazha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palathuzhy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panoli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parayanthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathadipalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Penstock Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pillathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poothuruthy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poovalithodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poovathumkadavu approch bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poovathumkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Porakkulam Bridge I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Porakkulam Bridge II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pukalappara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulikkakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pullathara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pullut Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthanchira Ferona Palli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthanpally Munakkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthanthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thachappilly bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thanissery Bridge ( KLDC )",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thoombumury Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottumugham Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Undekkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Uzhinjalpadam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vachumaram bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadachira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valiyakulam Bridge-1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valiyakulam Bridge-2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vasupuram Bridge I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vasupuram Bridge II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhachal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellur - Narayanamangalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettilappara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettukadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vynthode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Ernakulam",
@@ -215,7 +12484,229 @@ const dashboardData = {
       "records": 31,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Anjilakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arappathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chowallurpadi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadanthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadavallur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalanji Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kandanissery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kandassankadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karukamadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koompully Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunduvakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MANCHIRA BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mannalamkunnu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moonamkallu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MOSCO Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MURIYANTHODE BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muthuvattor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttichoorkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parappuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perumpuzha Bridge - II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perumpuzha Bridge-I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peruvallur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pokkulangara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pottakadavu bridge Edathiruthy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulikkakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pullu Manakkody Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Shasthamkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thriprayar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Uppungal kadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valayanthode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vanchippura Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Ernakulam",
@@ -224,7 +12715,621 @@ const dashboardData = {
       "records": 87,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Akamala",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Akamala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aloor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Alppara Kannara New Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Alppara Kannara Old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Alukkalbridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Amala ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anjove Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aryampadam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Avanoou ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bridgeatchennammullakkararoad",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chamakad Bridge - III",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chamakdd Bridge - II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chamakkad Bridge -III",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheerakuzhy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chembissery ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chenammullakkararoadbridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheruthuruthy ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheruvallikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chettupuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chirakkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Choondal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ChoondalparaBridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Choorakkattukara ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "HB Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadarpallam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallepadam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanimangalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanimangalam ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karanchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karanchira valiyapalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karuvannurcheriyapalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattachira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kechery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Killimangalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KLDC Bridge - II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KLDC Bridge II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kolangattukara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kondayur- Cheerakuzhy Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koompuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koopa Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottappuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumarappanal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuranchery ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Madakkathra bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manappadi Manaladi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manithara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mulakkunnathukkavu ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mulloor kayal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nelluvai Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "New Kochi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Painkulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panambilly Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panchikkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathramangalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "PattilumkuzhiMylattumparaBridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhampalakkodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhuvil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhuvil Bridge - New",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peringavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poonkunnam ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pootharakkalbridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthenthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthuppalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puzhakkal - I Foot Bridge( New)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puzhakkal - II Bridge ( New)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puzhakkal Bridge - I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puzhakkal Bridge - II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puzhakkal MLA Road Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puzhappalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Raja Center Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sasthamkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thanathara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thanokudam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tholoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thrikkur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valakkave Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhani Bridge - II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhani Bridge I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Velappaya ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Viyyur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Viyyur Bridge - II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Wadakkanchery ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Palakkad",
@@ -233,7 +13338,789 @@ const dashboardData = {
       "records": 111,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Amarambalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ambalakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anakkayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arakkuparamba Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Areekode bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arimanal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bidathi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Channayil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chellithodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chembra-Palliyalil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chendi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chengode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheralathode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherukulam Thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherupuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chethukadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chirappalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittathupara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edakkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edasserikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edavanna small Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edavannakkadavu (Seethi Haji) Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edavannapara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edavazhikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eranthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Hajiyarpalli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Iringattiri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadungallur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadungallur small Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaippinikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalikavu - Puttamanna Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalikavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallamoola Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallamoola Small Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kambipalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karakkodan Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimpuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kariyamthodu Bridge (Marutha Kettungal Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karkkidakam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karulai (Karimpuzha) Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karuvarakkundu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattadikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Keerankundu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kolathur thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koonulmad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koottappadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kosadippara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottappadi Byepass Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottappuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kulathur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunduthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunnappalli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kurudithodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuthirappuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttikkad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Madakkathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mampuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manathumangalam Byepass Bridge-1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manathumangalam Byepass Bridge-2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manimooly Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maniyaneerikadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mankada Thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mannathikadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mekkad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Melattur-Chemmaniyode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Melmuri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mooleppadam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mudikkode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Myladi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mythrakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Narokkavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nellikkuth Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nooradi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Olippuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Oravampuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palaparam Pathayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palemad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panakkad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panambattakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panamkayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panangangara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panayi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pandippuzha Bridge-1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pandippuzha Bridge-2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathikkuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perakamanna Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perumkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poonkudi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puliyamthodu Bridge -1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puliyamthodu Bridge -2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthur Bridge (New)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puttamanna Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puzhakkattiri Bridge( Kuthirappalam)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thalappukadavu-Asarippady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thaliyamkund Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thannikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thavulli Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thayyil Kadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thelakkad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thootha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottinkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ucharakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ummathur-Anakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Umminikadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadapuram Brigde",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valani-Vattathipara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vallippadam-Alungalkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varambankallu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vettilappara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Palakkad",
@@ -242,7 +14129,474 @@ const dashboardData = {
       "records": 66,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Aalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arikkanchira bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aynichira Bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aynichira Bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Balathiruthi Foot Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheerpungal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheriya Palam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chirakkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chuzhali Foot Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edakkulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ettirikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ezhur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irumbothingal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadalundikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalanthiruthi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karyattukadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavathukulam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavilmumbil Kadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kolkalam Bridge (Kottapuram bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kolupalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koomankallu kadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koomanthodi- bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kooryad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kundanathu kadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kundankadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kundayar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunduchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kundukadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunjulikadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunnathppalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuzhippuram bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mampuram foot bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mangattiri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manikapalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manjammad bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mathapuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Naranipuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nayarthodu Bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Neelakkathodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Neerolppalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Olipram Kadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palathingal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallapram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panampuzhakadavu Bidge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panthavoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paravanna Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poorappuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pullikadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ROB Devadhar bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ROB Moochikkal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Srayikadavu Twin Box Culvert",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Srayilkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tanur Angadipalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tanur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thalakkadathur bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thayyilakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thazhepalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Therkkayam Foot Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thiruvegappura Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Threkkakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tirunavaya ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tirur Town ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Unniyal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valiya Palam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Palakkad",
@@ -251,16 +14605,1292 @@ const dashboardData = {
       "records": 72,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Alamaram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anakkatty Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ANIMADAM KADAKUKAMKUNNAM ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ariyoor thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Azhiyannur Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Canal Bridge (Kadamkod)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Changaleeri Causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chathikkazhayi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chavadiyoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chavali Thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherupuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chullimada causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eduppukulam causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ezhakkad Velikkad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalikavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallampuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallingal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjikkode causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannamkundu causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kochu thodu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kodumbu Causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kombankallu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kooduthara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koombara causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kootilakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottathara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottekkad canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koyamarakkadu thodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KPIP canal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kulappadam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuniyankad Thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Madathilkundu causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Malampuzha LBC Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Malampuzha RBC Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mampuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manakkampadam thottupalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manikkassery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manthampotti causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mayiladipuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mucheeri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mukkannam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mukkayi Causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundakkanny Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muriyamkanni Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nethrampuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Olassery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Onnampuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palapotta thodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parali Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parali Bridge II(near thenur)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parali Causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pilachola causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulappatta thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Rayathiruthi Causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "RB canal bridge( near Fisheries)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sambarakkodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sathramkavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sathrapady causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thathengalam Thottupalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thavalam causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thavalam II Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thekkekunnam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thenari-Cochin frontier road",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thiruvizhamkunnu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottupalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thulakkallu causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tuppanad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vanditodu bridge (Kunnachi)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhakkal Pottithode bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhakkal potty palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Palakkad",
       "subdivision": "Palakkad",
       "section": "Palakkad",
       "records": 108,
-      "bridges": 1,
-      "completed": 1,
-      "culverts": 0
+      "bridges": 2,
+      "completed": 2,
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Anamari Causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anapady thodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Athipotta Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayilur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayyankulam Thottupalam (Small Bridge Kottay Road)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bandithodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Canal Bridge (Mangalam dam centre)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Canal Bridge (Near Pathikal Jn )",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Canal Bridge (Pathikkal)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Canal Bridge -(Parassey Canal Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chemmanampathy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chemmanthode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chennaly Thottu palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheramangalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chingamchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittadi Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittadi Canal Bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittadi Canal Bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittadi Canal Bridge 3",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittur Puzha Bridge(Thathamangalam Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [
+            "end",
+            "start"
+          ],
+          "status": "Complete"
+        },
+        {
+          "name": "Chulliyar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chulliyar Bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chuzhiyan thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ethannur Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ezhukanni Thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Gayathri Bridge (Kannanur kadavu)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Govindapuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Herbert Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "IrumpuPalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "K-M Road ( Mannam) Canal Palam 3",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "K-M Road Canal Bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "K-M Road Canal Bridge 4",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "K-M- Road Canal Bridge I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkayur Malampuzha Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkyoor Thottupalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalpathy Thodu Bridge (Old)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KalpathyThodu Bridge (New)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kambrathuchalla nilampathy palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannambra Thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannambra thottupalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannanur Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kappilakkadu Thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karapadam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karuvappara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kayaramkulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kazhchaparambu Thodu Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kinassery Canal Bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kinassery Canal Bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kodunthirapully Canal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kooliyatukadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koottakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottekkulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumbalakkode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kundarachola Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "L N Puram Thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Malampuzha Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mangalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mangalam Dam Chappath Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maniyanpara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manjpra Kolaikadu Thottupalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marappalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Menonpara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moolathara Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moolathara Causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Narany Cause Way",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Neethipuram Bridge (Anakuzhipalam)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nooradi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Oottara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Padamcode canal palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panayinchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathanapuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pattola Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Periyapalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pezhumkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Plazhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pokkalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pudunagaram Kinassery Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pudur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puliyanparambu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Punnapadam Mampad Causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthiyapalam Bridge (Kalpathy Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [
+            "end",
+            "start"
+          ],
+          "status": "Complete"
+        },
+        {
+          "name": "Shanmugham Causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thenghumpadam Small Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thennilapuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thirunellaya Causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thirunellaya Thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thiruvazhiyode Bridge(Poovathankadavu Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thodu bridge near Palana Hospital",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thodu Palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thodupalam (Ettady palam)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thonikadavu Bridge (Padur causeway)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thoonakadavu canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottupalam(PP Road)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thrippaloor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thunakadavu Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thunakadavu Mini Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vakkala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vakkini Challa Canal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vandazhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varattar causeway (Pazhaniyur palayam)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Velampuzha (Kanimangalam) Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Velanthavalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vemballur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Venganniyur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Yakkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Yakkara Thankam Thirunellai Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Palakkad",
@@ -269,7 +15899,348 @@ const dashboardData = {
       "records": 48,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Aloor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Amayoor",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Amethikara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chembra Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherumpadam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "chittapuram bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "East ottapalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "East Ottapalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irukuttur Thache Palam 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irukuttur Thache Palam 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irukuttur Thache Palam 3",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ittakkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "K.P.IP CANAL BRIDGE 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kakkathodu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalluvazhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjirakkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannamangalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannamangalam(mannur) bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanniyampuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimbuzha",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimpuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavukkode bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kizhoor bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kizhoor Bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koomanthodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kozhikkatiri bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KPIP CANAL BRIDGE 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KPIP canal bridge I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KPIP canal bridge IV",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kumbidi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Lakkidi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "LOCAL bridge Thirumittacode",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maruthur bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mavundirikadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mayannur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mini bridge(Nellaya )",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "mulanjoor",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "mulayankavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palolikkundu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathamkulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "pattambi causeway",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pookootukavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pottachira bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulamanthole bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthuppalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thirundi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadanamkurissy",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vengassery bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kozhikode",
@@ -278,7 +16249,586 @@ const dashboardData = {
       "records": 82,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "12th Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "41th Mile Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Achoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ambalakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anappara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anoth Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arimula Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Audathode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bavali Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Begur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bridge at Vellamunda Thondarnad boarder",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chandanathode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheekkallur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chekady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheriyamkolly Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherupuzha Bridge (Mananthavady)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherupuzha palam (Panamaram)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chettappalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cholady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chooralmala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edatharakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Icy Kadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Idiyamvayal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irumbupalam (1st mile bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallanchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanachery-Pokkanpadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaniyaram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karinthirikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavumannam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kazhukkalody Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koilery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koilery Bridge (Kammana road)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kolavayal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kolempetta Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koliyadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koodalkkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottathara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunnambetta Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuppamudy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuthirapandy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Makkiyad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Malakkad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Malavayal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mambillichikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manakathy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mananthavady HS Bridge (Changadakkadavu)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Meenakshi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moolithode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mullal Bridge.",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Naiketty Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Naikuppa Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nambikolly Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nellimunda Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Niravilppuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Noolpuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palapeedika Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panamaram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pananthara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pandikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pannimunda Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathikkalkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pollanpara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pothummoola Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pozhuthana Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puzhamudi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thalappuzha Chungham Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thalappuzha Kambippalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thalipparakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thaloor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thoduvatty Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thonichal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thurkky Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vaalavayal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vakeri-Thazhethangadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valad Junction Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varadoor Major Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varadoor Mini Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varambetta Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varummalkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kozhikode",
@@ -287,7 +16837,362 @@ const dashboardData = {
       "records": 50,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "A K G Flyover",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anelakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Annasseri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arayidathupalam flyover",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Areyadath palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Attakundu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Avi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "C.H Mohammed Koya Over Bridge (C.H Flyover)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chembeythode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chembra Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherol Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherukulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheruvattakadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eranjhikkal New Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eranjikkal old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Feroke Old Bridge (Steel Bridge)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KAKKODI BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkur",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallanparamba Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalluthankadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanayankode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannanchinnan palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannankadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karuvanthiruthy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kolathara Chungam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kothi Pallikkandy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunduparamaba Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuniyilkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunnathupalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manjakkalthode Bridge Near LuLu Mall Kozhikode",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mankavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mattummal thodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mavilikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mooriadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mukkani Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muthambi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nelladi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Odumbra Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palarukandithazham Mini Bridge (Double cell box culvert)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panniyankara ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parambilkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Patterpalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pavayil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poolakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Purakkattiri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ROB ( BC Road)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thurassery kadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ulloorkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vellayil ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kozhikode",
@@ -296,7 +17201,509 @@ const dashboardData = {
       "records": 71,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Aryamkulam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Augastyamuzhi 1 Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Augastyamuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chakkikkavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheeppankuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chembukadav Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chethukadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chettakkadav Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chettikadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Choyimadam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cylonkkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edathara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edavazhikadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Elanthukadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irumpakam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkeri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kaliyampuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalleri Chettikkadav Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalppally Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kandappanchal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Katharammalkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Keezhedaththazham Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koduvallykadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koodathai Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koottakkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottamuzhi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kovilakath kadav Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuliranthiri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuppayakkode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kurinjodath paalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kurungottakadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mandankadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manipuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manjappoyil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mankayam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Matholathkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moyottakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mukkam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mukkamkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mulamkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muzhapalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muzhappalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muzhappalam Thalappanakkunnu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nellamkandy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Padanilam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Paimbalussery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pandarapparamba",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peruvazhikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "poonoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poovaramthodu Pallippalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pothundi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulikkayam BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulloorampara - Pallipadi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthankkandathil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sulaiman Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thambalamanna Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Tharappayilthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thengilakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Theyyappara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Theyyathumkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thoovakadavu (Kattippara) Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottathinkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottumukkam Kuzhinakkippara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thusharagiri",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Urumi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhikadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhikkadav Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vazhikkadav Kuliramutty",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "veettippara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vencheri (Kaithappoyil ) Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kozhikode",
@@ -305,7 +17712,600 @@ const dashboardData = {
       "records": 84,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Aklothnada bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Aswasi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Balussery mukku Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bridge Connecting Kakkayam Dam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chalod bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chaniyamkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chappanthottam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheerathodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chembanoda bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chembra bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chettakandy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "choithodu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Devarkovil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Gulikapuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "illathapalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadiyangad new bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadiyangad old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kadiyangadu old Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kainatty ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaithakkolly Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkayam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kaliyamvally bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalleri bridge (old)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kanninada bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "karimunda bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kariyathanpara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karuvannur bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattotil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kizhakkotukadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koderichal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koorachundu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottanada Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottappally bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuningad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kunnumchira bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttiady-1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kuttooli bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kutttiady bridge II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuzhumbil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manikkoth bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manjappalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Marappalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Melekurudankadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moonnamkai bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mudikkal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mullankunnu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundakkutty bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Murinadakkal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nadakkal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nadapuram bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Naduthodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "nambithankundu bridge-II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nambithankundu I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Narangoli bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Neduvayal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Othiyot bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "palayad bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pannikkottur bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parakkadavath bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parakkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pattiyad",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peruvayal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ROB Vadakara",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thalayad bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thaleekkara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thannikandy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thechi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thekkedathkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Theruvathukadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thonithalakkal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottathankandy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottilpalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thrikkuttisseri bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thulattunada I",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thulattunada-II",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Urutty Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "valamthodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Valook Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vanimel bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vaniyoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vayalpeedika Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vilangad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vishnumangalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kannur",
@@ -314,7 +18314,285 @@ const dashboardData = {
       "records": 39,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Aravanchal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "chemballikundu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherupuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheruvicheri bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eriam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irinav Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karinkuzhi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kavvayi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kokkanisseri bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kozhibazar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kozhummal vayal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kundora bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuniyan Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuppipalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttiyol bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttoor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manikkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maniyara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mathuvayal bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mattool madakkara",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muttam palakkode bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Olavara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panapuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pazhayangadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perul bridge-2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perul-1 bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perumbadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ponpuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulingome Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Punnakadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthiyapuzhakkara bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Rajagiri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ramapuram bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thalichalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thanicheri bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thauvara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thavam ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottamkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vadavanthoor Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kannur",
@@ -323,7 +18601,362 @@ const dashboardData = {
       "records": 50,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Alakkode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Alex Nagar",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "chandhanakkampara",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Channokund new",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chappakkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "chapparappadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "chekkikadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "chembathotty bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "chemberi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "eruvatty bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eruvessy bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "irikoor bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kadathumkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kallepalam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "karthikapuram bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kokkaipalam bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kootumugham bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "koovodu bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kottakkeel-pattuvamkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kottoor bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kuttipuzha bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "kuttyerikkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "manakkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "manikkal",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "maniyankolly bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "mannamkundu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "moonamthodu bridge (VCB)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "munambukadavu bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nadayile peedika",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "nanicherikkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nillikutty bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "nuchiyad ( thermala) bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "odethupalam bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "padappengad bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "parakkadavu bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "pavanoorkadavu bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "poomangalam bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "rayarom bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "thadikkadavu bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thanthodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Therlai bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "udhayagiri bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "valakkai bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "varadool bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "vattyamthodu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "velladu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "vellikeel bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "vellilotu bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "vembuva bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "venkunnu bridge,",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kannur",
@@ -332,7 +18965,299 @@ const dashboardData = {
       "records": 41,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Ambalapuram",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayiramthengu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayyarath bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chala",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chekkikund bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eraanipalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkom",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjirode 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjirode 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannapuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koralayi",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koyyott palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuruva",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mambaram old bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mambarambridge New",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mammakkunnu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Melurkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moonampalam 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moonampalam1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Munderikkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mungam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Murudukki",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Naranath Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Neduvot",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Neerkkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nellikkapalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nirath palam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Odakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palliparambu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pampuruthy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panchavadi",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pappinissery ROB",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parakkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Payyambalam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Poochedukkal",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "pullooopikkadavu 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pulloopikkadavu 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puravoor1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puravoor2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thattari",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Varamkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kannur",
@@ -341,7 +19266,572 @@ const dashboardData = {
       "records": 80,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Aaralam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ambalappuzha",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anapanthy bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Andallur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anjarakkandy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Arengad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayithara",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayyppanthode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chadalappuzha Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chanthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheenkanni bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chekkikkuni",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cheruvanchery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chettakkandy",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chittarithodu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chungakkunnu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Elithodu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eranholi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Erattathodu(1)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Erattathodu(2)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Idumba Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Iritty bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Irrippukadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Jabbarkkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kacherikkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kakkuva",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalarode bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalikeyam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallikkandy Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanichar (2)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjirakkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjirappuzha (2)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjirapuzha Bridge (1)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannavam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "karetta bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kelakam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kollakkal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koolikkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Koolikkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "koottupuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunderi",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kunderipoyil Kottayil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuyyali Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Madapurachal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manakkayi kadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mandamchery bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mannurkkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maruthayi",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Meruvambayi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Monthal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mudapathur",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mulliyanthodu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundathode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Neendunokki Kottiyoor temple bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "New Eranholi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "New Iritty Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "New Kalarode Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "New karetta Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "New Koottupuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "New Meruvambai Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "New Uliyil Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Odappuzha",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Odenthodu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palappuzha",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallippalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pamparappan",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parappram",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathayakallu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathippalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peratta",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peringathur",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Peruva Kadalkandam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ponniam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Punnappalam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thondiyil",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ulliyil bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ummenchira Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vallithodu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vempuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kannur",
@@ -350,7 +19840,481 @@ const dashboardData = {
       "records": 67,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Aramanganam",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ARAYAKKADVE BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ARAYI BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "BEEMANADY BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bekal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chalakkadave Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "CHEMBERY BRIDGE (PANATHUR)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Cherlakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "CHERUPUZHA BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chirappuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "CHITTRI BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chullikkara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "EDACHAKAI BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Enichal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Erinhikeel bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eriya Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KAKKADAVE BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanichira bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kanjirathadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kannamkai Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kolichal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KOLLADA BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kolungal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "koovathi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottappuram Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KOTTODI BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottodi- Thonikkadavu",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KUDUMBUR BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "KUNNUMKAI BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MADAKKARA BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Malomchal Konnakkadu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MANGOD BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Manoorichal",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mayyanganam bridge.",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MEENGOTH BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MOONNAM KADAVU BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MUKKADA BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mullachery Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mundot Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MUNDOTTU BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "MUTHIYAKKAL BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nappachal",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "NEDUMKALLU BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "ODAYAMCHAL BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Orcha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Orikkadave Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Padamkotte Bridge.",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "painikkara",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Panathur Bridges",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parakkadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "PARAPPACHAL BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Parappachal Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "PAYYACHERY BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perlam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perumbatta Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "PONGANCHAL BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "POOCHAKKAD BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "POONUR BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "THANNIYADI",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "THATTARAKKADAVE BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thottukara Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "VALLIKKADAVE BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vanhangad Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "vannathikkadave bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "VELLAPPU BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "VELLARIKUNDU BRIDGE",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     },
     {
       "division": "Kannur",
@@ -359,7 +20323,362 @@ const dashboardData = {
       "records": 50,
       "bridges": 0,
       "completed": 0,
-      "culverts": 0
+      "culverts": 0,
+      "newBridges": 0,
+      "newCulverts": 0,
+      "culvertsCompleted": 0,
+      "structures": [
+        {
+          "name": "Adhur",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Adkastala bridge 1",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Adkastala bridge 2",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Alampady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Anakkallu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Angadimogar bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Athanadi bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Ayamkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bangara Manjeswar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Beejanthadka Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Bevinje bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chalakkara minor bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chaliyangod viaduct",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Chandragiri bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Edneer Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Elkana Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Erinhilamkod Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Erinhippuzha bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Eruthumkadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Honybagalu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kalanadu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kallige bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karicheri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Karimbila Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kattathemane",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Korathikkund Bridge(Kottekkanni)",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kottyadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Kuttelu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Madhur Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Maippady Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Mallam bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Moodambail bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Muliyar Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nekraje Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nellikkunnu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Nerampady bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Palathera bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallamkode bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallathadka Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pallathur bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Pathwadi Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Patla Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perdala Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Perumbalakadavu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Puthige Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Sanjakadavu Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Saralimoola Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Thadiyanvalappu bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vavadukkam Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        },
+        {
+          "name": "Vidyagiri Bridge",
+          "type": "bridge",
+          "new": false,
+          "points": [],
+          "status": "Not started"
+        }
+      ]
     }
   ]
 };

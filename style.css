@@ -13,6 +13,9 @@ h1 { margin: .55rem 0 .25rem; font-size: clamp(2rem, 5vw, 4rem); line-height: 1.
 p { margin: .55rem 0 1rem; color: #496158; }
 .masthead p { color: #dceadf; }
 .masthead .snapshot { margin-bottom: 0; font-size: .85rem; }
+.views { display: flex; gap: .5rem; flex-wrap: wrap; margin: 1.25rem 0; }
+.views button { color: inherit; background: #fff; border: 1px solid #9cb3a4; border-radius: .5rem; padding: .65rem .8rem; font: inherit; cursor: pointer; }
+.views button[aria-pressed="true"] { background: #173b32; color: #fff; border-color: #173b32; }
 .statewide { margin: 1.25rem 0; }
 .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: .75rem 0; }
 .metric, .panel { background: #fff; border: 1px solid #d9e4dc; border-radius: 1rem; padding: 1.25rem; }
@@ -30,7 +33,7 @@ h2 { margin: 0; font-size: 1.25rem; }
 select, input { font: inherit; color: inherit; border: 1px solid #9cb3a4; border-radius: .45rem; padding: .55rem; background: #fff; }
 :focus-visible { outline: 2px solid #21694b; outline-offset: 3px; }
 .table-scroll { overflow-x: auto; }
-table { border-collapse: collapse; width: 100%; min-width: 780px; text-align: left; }
+table { border-collapse: collapse; width: 100%; min-width: 850px; text-align: left; }
 th, td { padding: .65rem .55rem; border-bottom: 1px solid #e0e9e2; }
 th { background: #edf4ed; }
 .number { text-align: right; font-variant-numeric: tabular-nums; }

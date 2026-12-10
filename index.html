@@ -19,14 +19,19 @@
     </div>
   </header>
   <main class="container">
+    <nav class="views" aria-label="Dashboard views">
+      <button type="button" data-view="overview" aria-controls="overview-view" aria-pressed="true">Survey overview</button>
+      <button type="button" data-view="structures" aria-controls="structures-view" aria-pressed="false">Bridge and Culvert List</button>
+    </nav>
+    <div id="overview-view">
     <section aria-labelledby="statewide-title" class="statewide">
       <h2 id="statewide-title">Statewide overview</h2>
       <div class="metrics" id="metrics"></div>
       <p id="progress-summary"></p>
     </section>
     <section class="panel">
-        <h2>Bridge survey progress by division</h2>
-        <p>Completed bridges / target. Select a division for its section breakdown.</p>
+        <h2>Survey progress by division</h2>
+        <p>Recorded structures / target. Select a division for its section breakdown.</p>
         <div id="division-bars" class="bars"></div>
     </section>
     <section class="panel inventory">
@@ -38,12 +43,30 @@
       <p id="results" aria-live="polite"></p>
       <div class="table-scroll" tabindex="0" aria-label="Section survey progress table">
         <table>
-          <thead><tr><th scope="col">Section</th><th scope="col">Sub Division</th><th scope="col">Division</th><th scope="col" class="number">Bridge target</th><th scope="col" class="number">Bridges recorded</th><th scope="col" class="number">Bridges complete</th><th scope="col" class="number">Culverts recorded</th></tr></thead>
+          <thead><tr><th scope="col">Section</th><th scope="col">Sub Division</th><th scope="col">Division</th><th scope="col" class="number">Structure target</th><th scope="col" class="number">Bridges recorded</th><th scope="col" class="number">Bridges complete</th><th scope="col" class="number">Culverts recorded</th><th scope="col" class="number">New bridges</th><th scope="col" class="number">New culverts</th></tr></thead>
           <tbody id="section-rows"></tbody>
         </table>
       </div>
     </section>
-    <footer>Bridge targets come from the updated Kerala PWD inventory of unique named bridges. Survey counts come from synced QFieldCloud records. A bridge is complete when both Start and End points have been recorded. Test entries are excluded. The inventory has no culvert target.</footer>
+    </div>
+    <section id="structures-view" class="panel" aria-labelledby="structures-title" hidden>
+      <h2 id="structures-title">Bridge and Culvert List</h2>
+      <p>Bridges require Start and End points. Culverts require a Central point.</p>
+      <div class="filters">
+        <label>Division <select id="structure-division"><option value="">All divisions</option></select></label>
+        <label>Section <select id="structure-section"></select></label>
+        <label>Structure type <select id="structure-type"><option value="">All types</option><option value="bridge">Bridge</option><option value="culvert">Culvert</option></select></label>
+        <label>Search structures <input id="structure-search" type="search" placeholder="Structure name"></label>
+      </div>
+      <p id="structure-results" aria-live="polite"></p>
+      <div class="table-scroll" tabindex="0" aria-label="Structure point details">
+        <table>
+          <thead><tr><th scope="col">Structure</th><th scope="col">Type</th><th scope="col">Inventory</th><th scope="col">Start</th><th scope="col">End</th><th scope="col">Central</th><th scope="col">Status</th></tr></thead>
+          <tbody id="structure-rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <footer>The 2,870-structure baseline comes from the updated Kerala PWD inventory. Each refresh adds newly recorded structures outside that inventory to the target. Survey counts come from synced QFieldCloud records. A bridge is complete when both Start and End points have been recorded. Test entries are excluded.</footer>
   </main>
 </body>
 </html>
