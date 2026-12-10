@@ -81,17 +81,37 @@
       </section>
     </section>
     <div id="structures-view" hidden>
-    <section class="panel inventory">
+    <section class="panel inventory" id="section-progress">
       <h2>Division and section progress</h2>
       <div class="filters">
         <label>Division <select id="division"><option value="">All divisions</option></select></label>
+        <label>Sub Division <select id="progress-subdivision"></select></label>
+        <label>Section <select id="progress-section"></select></label>
         <label>Search sections <input id="search" type="search" placeholder="Section or sub division"></label>
       </div>
+      <div class="list-actions">
+        <button type="button" id="print-progress">Print / Save filtered PDF</button>
+        <a href="survey-report.pdf" download>Statewide progress PDF</a>
+      </div>
       <p id="results" aria-live="polite"></p>
+      <p class="table-note">Surveyed totals include completed structures beyond the list. A new structure increases the target when its first required point is recorded.</p>
       <div class="table-scroll" tabindex="0" aria-label="Section survey progress table">
         <table>
-          <thead><tr><th scope="col">Section</th><th scope="col">Sub Division</th><th scope="col">Division</th><th scope="col" class="number">Structure target</th><th scope="col" class="number">Bridges recorded</th><th scope="col" class="number">Bridges complete</th><th scope="col" class="number">Culverts recorded</th><th scope="col" class="number">New bridges</th><th scope="col" class="number">New culverts</th></tr></thead>
+          <thead><tr>
+            <th scope="col"><button type="button" data-sort="division">Division</button></th>
+            <th scope="col"><button type="button" data-sort="subdivision">Sub Division</button></th>
+            <th scope="col"><button type="button" data-sort="section">Section</button></th>
+            <th scope="col" class="number"><button type="button" data-sort="target">Target</button></th>
+            <th scope="col" class="number"><button type="button" data-sort="completed">Bridges surveyed</button></th>
+            <th scope="col" class="number"><button type="button" data-sort="culvertsCompleted">Culverts surveyed</button></th>
+            <th scope="col" class="number"><button type="button" data-sort="newBridges">Bridges started beyond the list</button></th>
+            <th scope="col" class="number"><button type="button" data-sort="newBridgesCompleted">Bridges surveyed beyond the list</button></th>
+            <th scope="col" class="number"><button type="button" data-sort="newCulverts">Culverts started beyond the list</button></th>
+            <th scope="col" class="number"><button type="button" data-sort="newCulvertsCompleted">Culverts surveyed beyond the list</button></th>
+            <th scope="col" class="number"><button type="button" data-sort="completion">Completion %</button></th>
+          </tr></thead>
           <tbody id="section-rows"></tbody>
+          <tfoot id="section-totals"></tfoot>
         </table>
       </div>
     </section>

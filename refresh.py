@@ -47,6 +47,7 @@ def survey_totals(database, baseline):
         by_folded_name[section, kind, clean(name)].add(name)
     for section, kind, structure_id, name, point_type, catalog_name, point_id in records:
         section, kind = section_key(section), clean(kind)
+        point_type = clean(point_type)
         structure_id = clean(structure_id)
         name = " ".join(str(name or "").split())
         catalog_name = " ".join(str(catalog_name or "").split())
@@ -54,13 +55,16 @@ def survey_totals(database, baseline):
             continue
         if not section or kind not in {"bridge", "culvert"} or not (structure_id or name or catalog_name):
             raise ValueError(f"Survey point has no usable structure identity: {section}, {kind}")
+        required_types = {"start", "end"} if kind == "bridge" else {"central"}
+        if point_type not in required_types:
+            continue
         name = catalog_name or name
         candidates = by_folded_name[section, kind, clean(name)]
         if (section, kind, name) not in baseline_names and len(candidates) == 1:
             name = next(iter(candidates))
         if structure_id and (section, kind, name) in baseline_names:
             names_by_id[section, kind, structure_id].add(name)
-        points.append((section, kind, structure_id, name, clean(point_type), str(point_id or "").strip()))
+        points.append((section, kind, structure_id, name, point_type, str(point_id or "").strip()))
 
     structures = defaultdict(set)
     point_details = defaultdict(lambda: defaultdict(list))

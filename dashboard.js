@@ -3,6 +3,8 @@
 const { date, snapshotAt, sections } = dashboardData;
 const format = new Intl.NumberFormat("en-IN");
 const division = document.querySelector("#division");
+const progressSubdivision = document.querySelector("#progress-subdivision");
+const progressSection = document.querySelector("#progress-section");
 const search = document.querySelector("#search");
 const totals = sections.reduce((sum, row) => ({
   target: sum.target + row.records + row.newBridges + row.newCulverts,
@@ -56,6 +58,40 @@ for (const row of sections) {
 for (const name of [...counts.keys()].sort()) {
   division.add(new Option(name, name));
 }
+const progressRows = sections.map(row => {
+  const target = row.records + row.newBridges + row.newCulverts;
+  const newCompleted = row.structures.filter(structure => structure.new && structure.status === "Complete");
+  return {
+    ...row, row, target, completion: (row.completed + row.culvertsCompleted) / target,
+    newBridgesCompleted: newCompleted.filter(structure => structure.type === "bridge").length,
+    newCulvertsCompleted: newCompleted.filter(structure => structure.type === "culvert").length,
+  };
+});
+const numericProgressColumns = [
+  "target", "completed", "culvertsCompleted", "newBridges", "newBridgesCompleted", "newCulverts", "newCulvertsCompleted",
+];
+let progressSort = "division";
+let progressDirection = 1;
+
+function updateProgressFilters() {
+  const available = progressRows.filter(row => !division.value || division.value === row.division);
+  const subdivision = progressSubdivision.value;
+  const section = progressSection.value;
+  progressSubdivision.replaceChildren(new Option("All sub divisions", ""));
+  for (const name of [...new Set(available.map(row => row.subdivision))].sort()) {
+    progressSubdivision.add(new Option(name, name));
+  }
+  if ([...progressSubdivision.options].some(option => option.value === subdivision)) {
+    progressSubdivision.value = subdivision;
+  }
+  progressSection.replaceChildren(new Option("All sections", ""));
+  for (const name of available.filter(row => !progressSubdivision.value || row.subdivision === progressSubdivision.value)
+    .map(row => row.section).sort()) {
+    progressSection.add(new Option(name, name));
+  }
+  if ([...progressSection.options].some(option => option.value === section)) progressSection.value = section;
+}
+
 const completionRate = count => count.completed / count.target;
 for (const [name, count] of [...counts].sort((a, b) =>
   completionRate(b[1]) - completionRate(a[1]) || a[0].localeCompare(b[0])
@@ -72,6 +108,8 @@ for (const [name, count] of [...counts].sort((a, b) =>
     element("span", `${format.format(count.completed)} / ${format.format(count.target)}`, "number"));
   button.addEventListener("click", () => {
     division.value = division.value === name ? "" : name;
+    progressSubdivision.value = progressSection.value = "";
+    updateProgressFilters();
     render();
     document.querySelector('[data-view="structures"]').click();
   });
@@ -80,10 +118,18 @@ for (const [name, count] of [...counts].sort((a, b) =>
 
 function render() {
   const query = search.value.trim().toLowerCase();
-  const shown = sections.filter(row =>
+  const shown = progressRows.filter(row =>
     (!division.value || division.value === row.division)
+    && (!progressSubdivision.value || progressSubdivision.value === row.subdivision)
+    && (!progressSection.value || progressSection.value === row.section)
     && `${row.section} ${row.subdivision}`.toLowerCase().includes(query)
-  );
+  ).sort((a, b) => {
+    const left = a[progressSort];
+    const right = b[progressSort];
+    const order = typeof left === "number" ? left - right : left.localeCompare(right);
+    return progressDirection * order || a.division.localeCompare(b.division)
+      || a.subdivision.localeCompare(b.subdivision) || a.section.localeCompare(b.section);
+  });
   const body = document.querySelector("#section-rows");
   body.replaceChildren();
   for (const row of shown) {
@@ -91,30 +137,63 @@ function render() {
     const sectionCell = element("td", "");
     const sectionLink = element("button", row.section, "section-link");
     sectionLink.type = "button";
-    sectionLink.addEventListener("click", () => openSection(row));
+    sectionLink.addEventListener("click", () => openSection(row.row));
     sectionCell.append(sectionLink);
     tr.append(
-      sectionCell,
-      element("td", row.subdivision),
       element("td", row.division),
-      element("td", format.format(row.records + row.newBridges + row.newCulverts), "number"),
-      element("td", format.format(row.bridges), "number"),
-      element("td", format.format(row.completed), "number"),
-      element("td", format.format(row.culverts), "number"),
-      element("td", format.format(row.newBridges), "number"),
-      element("td", format.format(row.newCulverts), "number"),
+      element("td", row.subdivision),
+      sectionCell,
+      ...numericProgressColumns.map(key => element("td", format.format(row[key]), "number")),
+      element("td", percent.format(row.completion), "number"),
     );
     body.append(tr);
   }
+  const sums = Object.fromEntries(numericProgressColumns.map(key => [key, shown.reduce((sum, row) => sum + row[key], 0)]));
+  const total = element("tr", "");
+  const label = element("th", "Total shown");
+  label.colSpan = 3;
+  label.scope = "row";
+  total.append(label, ...numericProgressColumns.map(key => element("td", format.format(sums[key]), "number")),
+    element("td", sums.target ? percent.format((sums.completed + sums.culvertsCompleted) / sums.target) : "—", "number"));
+  document.querySelector("#section-totals").replaceChildren(total);
   document.querySelector("#results").textContent =
-    `Showing ${shown.length} of ${sections.length} sections · ${format.format(shown.reduce((sum, row) => sum + row.bridges, 0))} bridges recorded · ${format.format(shown.reduce((sum, row) => sum + row.culverts, 0))} culverts recorded`;
+    `Showing ${shown.length} of ${sections.length} sections`;
+  for (const heading of document.querySelectorAll("#section-progress [data-sort]")) {
+    const cell = heading.closest("th");
+    if (heading.dataset.sort === progressSort) {
+      cell.setAttribute("aria-sort", progressDirection === 1 ? "ascending" : "descending");
+    } else {
+      cell.removeAttribute("aria-sort");
+    }
+  }
   for (const button of document.querySelectorAll(".bar")) {
     button.setAttribute("aria-pressed", String(button.dataset.division === division.value));
   }
 }
 
-division.addEventListener("change", render);
+for (const filter of [division, progressSubdivision]) {
+  filter.addEventListener("change", () => {
+    if (filter === division) progressSubdivision.value = "";
+    progressSection.value = "";
+    updateProgressFilters();
+    render();
+  });
+}
+progressSection.addEventListener("change", render);
 search.addEventListener("input", render);
+for (const heading of document.querySelectorAll("#section-progress [data-sort]")) {
+  heading.addEventListener("click", () => {
+    progressDirection = progressSort === heading.dataset.sort ? -progressDirection : 1;
+    progressSort = heading.dataset.sort;
+    render();
+  });
+}
+document.querySelector("#print-progress").addEventListener("click", () => {
+  document.body.classList.add("print-progress");
+  window.addEventListener("afterprint", () => document.body.classList.remove("print-progress"), { once: true });
+  window.print();
+});
+updateProgressFilters();
 render();
 
 const structureDivision = document.querySelector("#structure-division");
