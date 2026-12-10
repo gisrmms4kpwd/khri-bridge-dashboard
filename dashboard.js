@@ -67,6 +67,7 @@ for (const [name, count] of [...counts].sort((a, b) =>
   button.addEventListener("click", () => {
     division.value = division.value === name ? "" : name;
     render();
+    document.querySelector('[data-view="structures"]').click();
   });
   document.querySelector("#division-bars").append(button);
 }
@@ -84,17 +85,7 @@ function render() {
     const sectionCell = element("td", "");
     const sectionLink = element("button", row.section, "section-link");
     sectionLink.type = "button";
-    sectionLink.addEventListener("click", () => {
-      structureDivision.value = row.division;
-      updateStructureSections();
-      structureSection.value = String(sections.indexOf(row));
-      structureType.value = "";
-      structureStatus.value = "";
-      structureSearch.value = "";
-      renderStructures();
-      document.querySelector('[data-view="structures"]').click();
-      document.querySelector("#structures-title").focus();
-    });
+    sectionLink.addEventListener("click", () => openSection(row));
     sectionCell.append(sectionLink);
     tr.append(
       sectionCell,
@@ -124,12 +115,34 @@ const structureDivision = document.querySelector("#structure-division");
 const structureSection = document.querySelector("#structure-section");
 const structureType = document.querySelector("#structure-type");
 const structureStatus = document.querySelector("#structure-status");
+const structureInventory = document.querySelector("#structure-inventory");
 const structureSearch = document.querySelector("#structure-search");
 const structureRows = document.querySelector("#structure-rows");
 const expandStructures = document.querySelector("#expand-structures");
 const collapseStructures = document.querySelector("#collapse-structures");
+let visibleStructures = [];
 for (const name of [...counts.keys()].sort()) {
   structureDivision.add(new Option(name, name));
+}
+
+function pointsRequired(row) {
+  return row.type === "bridge" ? ["Start", "End"] : ["Central"];
+}
+
+function missingPoints(row) {
+  return pointsRequired(row).filter(label => !row.points[label.toLowerCase()]?.length);
+}
+
+function openSection(section, structureName = "") {
+  structureDivision.value = section.division;
+  updateStructureSections();
+  structureSection.value = String(sections.indexOf(section));
+  structureType.value = structureStatus.value = structureInventory.value = "";
+  structureSearch.value = structureName;
+  renderStructures();
+  if (structureName && structureRows.firstElementChild) structureRows.firstElementChild.open = true;
+  document.querySelector('[data-view="structures"]').click();
+  document.querySelector("#structures-title").focus();
 }
 
 function renderStructures() {
@@ -139,16 +152,18 @@ function renderStructures() {
   const status = structureStatus.value;
   const shown = structures.filter(row =>
     (!structureType.value || row.type === structureType.value)
+    && (!structureInventory.value || row.new === (structureInventory.value === "new"))
     && (!status || (status === "incomplete" ? row.status !== "Complete" : row.status === status))
     && (row.name.toLowerCase().includes(query)
       || Object.values(row.points).flat().some(id => id.toLowerCase().includes(query)))
   );
+  visibleStructures = shown;
   structureRows.replaceChildren();
   for (const row of shown) {
     const entry = element("details", "", "structure-entry");
     const summary = element("summary", "");
-    const required = row.type === "bridge" ? ["Start", "End"] : ["Central"];
-    const missing = required.filter(label => !row.points[label.toLowerCase()]?.length);
+    const required = pointsRequired(row);
+    const missing = missingPoints(row);
     const statusLabel = missing.length ? "Survey not completed" : "Complete";
     const counts = element("span", "", "point-counts");
     counts.append(element("span", row.type === "bridge" ? "Bridge" : "Culvert"));
@@ -199,12 +214,14 @@ for (const button of document.querySelectorAll(".views button")) {
       tab.setAttribute("aria-pressed", String(active));
       document.querySelector(`#${tab.dataset.view}-view`).hidden = !active;
     }
+    if (button.dataset.view === "incomplete") renderIncomplete();
   });
 }
 structureDivision.addEventListener("change", updateStructureSections);
 structureSection.addEventListener("change", renderStructures);
 structureType.addEventListener("change", renderStructures);
 structureStatus.addEventListener("change", renderStructures);
+structureInventory.addEventListener("change", renderStructures);
 structureSearch.addEventListener("input", renderStructures);
 expandStructures.addEventListener("click", () => {
   for (const entry of structureRows.children) entry.open = true;
@@ -213,3 +230,148 @@ collapseStructures.addEventListener("click", () => {
   for (const entry of structureRows.children) entry.open = false;
 });
 updateStructureSections();
+
+function downloadCsv(filename, headers, rows) {
+  const escape = value => `"${String(value).replace(/"/g, '""').replace(/^[=+@-]/, match => `'${match}`)}"`;
+  const text = [headers, ...rows].map(row => row.map(escape).join(",")).join("\r\n");
+  const url = URL.createObjectURL(new Blob(["\uFEFF", text], { type: "text/csv;charset=utf-8" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = filename;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+const headers = ["Division", "Section", "Structure", "Type", "Inventory", "Start point IDs", "End point IDs", "Central point IDs", "Missing points", "Status"];
+function exportRow(section, row) {
+  return [
+    section.division, section.section, row.name, row.type, row.new ? "New" : "Baseline",
+    ...["start", "end", "central"].map(key => (row.points[key] ?? []).join("; ")),
+    missingPoints(row).join(", "), row.status,
+  ];
+}
+
+document.querySelector("#download-structures").addEventListener("click", () => {
+  const section = sections[Number(structureSection.value)];
+  downloadCsv("section-structures.csv", headers, visibleStructures.map(row => exportRow(section, row)));
+});
+document.querySelector("#print-structures").addEventListener("click", () => {
+  const entries = [...structureRows.children];
+  const originalOpen = entries.map(entry => entry.open);
+  entries.forEach(entry => { entry.open = true; });
+  window.print();
+  entries.forEach((entry, index) => { entry.open = originalOpen[index]; });
+});
+
+const statusFilter = document.querySelector("#section-status-filter");
+const sectionStatus = section => {
+  if (section.completed + section.culvertsCompleted >= section.records + section.newBridges + section.newCulverts) return "Complete";
+  return section.bridges + section.culverts ? "In progress" : "Not started";
+};
+for (const status of ["Complete", "In progress", "Not started"]) {
+  const count = sections.filter(row => sectionStatus(row) === status).length;
+  const card = element("div", "", "metric");
+  card.append(element("strong", count), element("span", `Sections ${status.toLowerCase()}`));
+  document.querySelector("#status-metrics").append(card);
+}
+for (const name of [...counts.keys()].sort()) {
+  const assigned = sections.filter(row => row.division === name);
+  const complete = assigned.filter(row => sectionStatus(row) === "Complete").length;
+  const item = element("div", "", "status-item");
+  item.append(element("strong", name), element("span", `${complete} of ${assigned.length} sections complete`));
+  document.querySelector("#division-status").append(item);
+}
+function renderSectionStatus() {
+  const shown = sections.filter(row => !statusFilter.value || sectionStatus(row) === statusFilter.value);
+  const list = document.querySelector("#section-status-list");
+  list.replaceChildren();
+  for (const section of shown) {
+    const button = element("button", "", "status-item");
+    button.type = "button";
+    button.append(element("strong", section.section), element("span", `${section.division} · ${sectionStatus(section)}`));
+    button.addEventListener("click", () => openSection(section));
+    list.append(button);
+  }
+  document.querySelector("#section-status-heading").textContent = `${shown.length} of ${sections.length} sections`;
+}
+statusFilter.addEventListener("change", renderSectionStatus);
+renderSectionStatus();
+
+const incompleteDivision = document.querySelector("#incomplete-division");
+const incompleteSection = document.querySelector("#incomplete-section");
+const incompleteActivity = document.querySelector("#incomplete-activity");
+const incompleteSearch = document.querySelector("#incomplete-search");
+const incompleteBody = document.querySelector("#incomplete-rows");
+let visibleIncomplete = [];
+for (const name of [...counts.keys()].sort()) incompleteDivision.add(new Option(name, name));
+function setIncompleteSections() {
+  incompleteSection.replaceChildren(new Option("All sections", ""));
+  for (const row of sections) {
+    if (!incompleteDivision.value || incompleteDivision.value === row.division) {
+      incompleteSection.add(new Option(row.section, row.section));
+    }
+  }
+}
+function renderIncomplete() {
+  const query = incompleteSearch.value.trim().toLowerCase();
+  visibleIncomplete = sections
+    .filter(row => (!incompleteDivision.value || row.division === incompleteDivision.value)
+      && (!incompleteSection.value || row.section === incompleteSection.value))
+    .flatMap(section => section.structures
+      .filter(row => row.status !== "Complete" && (!incompleteActivity.value || row.status === incompleteActivity.value)
+        && row.name.toLowerCase().includes(query))
+      .map(row => ({ section, row })));
+  const fragment = document.createDocumentFragment();
+  for (const { section, row } of visibleIncomplete) {
+    const tr = document.createElement("tr");
+    const td = element("td", "");
+    const button = element("button", row.name, "section-link");
+    button.type = "button";
+    button.addEventListener("click", () => openSection(section, row.name));
+    td.append(button);
+    tr.append(td, element("td", section.division), element("td", section.section),
+      element("td", row.type === "bridge" ? "Bridge" : "Culvert"), element("td", missingPoints(row).join(", ")),
+      element("td", row.status));
+    fragment.append(tr);
+  }
+  incompleteBody.replaceChildren(fragment);
+  document.querySelector("#incomplete-results").textContent = `${format.format(visibleIncomplete.length)} incomplete structures`;
+}
+incompleteDivision.addEventListener("change", () => {
+  setIncompleteSections();
+  renderIncomplete();
+});
+incompleteSection.addEventListener("change", renderIncomplete);
+incompleteActivity.addEventListener("change", renderIncomplete);
+incompleteSearch.addEventListener("input", renderIncomplete);
+document.querySelector("#download-incomplete").addEventListener("click", () => {
+  downloadCsv("incomplete-structure-surveys.csv", headers, visibleIncomplete.map(({ section, row }) => exportRow(section, row)));
+});
+document.querySelector("#print-incomplete").addEventListener("click", () => window.print());
+setIncompleteSections();
+
+const startedStrip = document.querySelector("#started-strip");
+const previousStarted = document.querySelector("#started-prev");
+const nextStarted = document.querySelector("#started-next");
+const startedSections = sections.filter(row => row.bridges + row.culverts > 0)
+  .sort((a, b) => a.section.localeCompare(b.section));
+for (const row of startedSections) {
+  const button = element("button", "", "started-card");
+  button.type = "button";
+  const medal = element("span", "🏅", "field-medal");
+  medal.setAttribute("aria-hidden", "true");
+  button.append(medal, element("strong", row.section), element("span", row.division),
+    element("span", `${format.format(row.bridges + row.culverts)} structures recorded`));
+  button.addEventListener("click", () => openSection(row));
+  startedStrip.append(button);
+}
+if (!startedSections.length) startedStrip.append(element("p", "No field surveys have synced yet."));
+function updateScrollButtons() {
+  previousStarted.disabled = startedStrip.scrollLeft < 2;
+  nextStarted.disabled = startedStrip.scrollWidth - startedStrip.clientWidth - startedStrip.scrollLeft < 2;
+}
+previousStarted.addEventListener("click", () => startedStrip.scrollBy({ left: -startedStrip.clientWidth, behavior: "smooth" }));
+nextStarted.addEventListener("click", () => startedStrip.scrollBy({ left: startedStrip.clientWidth, behavior: "smooth" }));
+startedStrip.addEventListener("scroll", updateScrollButtons);
+new ResizeObserver(updateScrollButtons).observe(startedStrip);
+updateScrollButtons();

@@ -18,24 +18,60 @@
       <p class="snapshot">Snapshot <time id="snapshot"></time></p>
     </div>
   </header>
-  <main class="container">
-    <nav class="views" aria-label="Dashboard views">
-      <button type="button" data-view="overview" aria-controls="overview-view" aria-pressed="true">Survey overview</button>
-      <button type="button" data-view="structures" aria-controls="structures-view" aria-pressed="false">Bridge and Culvert List</button>
-    </nav>
+  <main class="container dashboard-layout">
+    <aside class="dashboard-sidebar">
+      <nav class="views" aria-label="Dashboard views">
+        <button type="button" data-view="overview" aria-controls="overview-view" aria-pressed="true">Overview</button>
+        <button type="button" data-view="status" aria-controls="status-view" aria-pressed="false">Survey status</button>
+        <button type="button" data-view="structures" aria-controls="structures-view" aria-pressed="false">Bridge and Culvert Details</button>
+        <button type="button" data-view="incomplete" aria-controls="incomplete-view" aria-pressed="false">Incomplete Surveys</button>
+        <button type="button" data-view="removals" aria-controls="removals-view" aria-pressed="false">Structure Removal Report</button>
+      </nav>
+      <div class="list-actions sidebar-downloads" aria-label="Statewide downloads">
+        <a href="survey-report.pdf" download>PDF</a>
+        <a href="survey-report.xlsx" download>Excel</a>
+      </div>
+    </aside>
+    <div class="dashboard-content">
     <div id="overview-view">
     <section aria-labelledby="statewide-title" class="statewide">
       <h2 id="statewide-title">Statewide overview</h2>
       <div class="metrics" id="metrics"></div>
       <p id="progress-summary"></p>
     </section>
+    <section class="panel started-panel" aria-labelledby="started-title">
+      <div class="list-toolbar">
+        <h2 id="started-title">Sections that started field surveys</h2>
+        <div class="list-actions" aria-label="Scroll started sections">
+          <button id="started-prev" type="button" aria-controls="started-strip">Previous</button>
+          <button id="started-next" type="button" aria-controls="started-strip">Next</button>
+        </div>
+      </div>
+      <div id="started-strip" class="started-strip" tabindex="0" aria-labelledby="started-title"></div>
+    </section>
     <section class="panel">
         <h2>Survey progress by division</h2>
         <p>Recorded structures / target. Select a division for its section breakdown.</p>
         <div id="division-bars" class="bars"></div>
     </section>
+    </div>
+    <section id="status-view" aria-labelledby="status-title" hidden>
+      <h2 id="status-title">Survey status</h2>
+      <div id="status-metrics" class="metrics"></div>
+      <section class="panel">
+        <h3>Section completion by division</h3>
+        <div id="division-status" class="status-list"></div>
+      </section>
+      <section class="panel inventory">
+        <h3>Section progress</h3>
+        <label class="field">Status <select id="section-status-filter"><option value="">All sections</option><option>Not started</option><option>In progress</option><option>Complete</option></select></label>
+        <p id="section-status-heading" role="status"></p>
+        <div id="section-status-list" class="status-list"></div>
+      </section>
+    </section>
+    <div id="structures-view" hidden>
     <section class="panel inventory">
-      <h2>Section survey progress</h2>
+      <h2>Division and section progress</h2>
       <div class="filters">
         <label>Division <select id="division"><option value="">All divisions</option></select></label>
         <label>Search sections <input id="search" type="search" placeholder="Section or sub division"></label>
@@ -48,14 +84,14 @@
         </table>
       </div>
     </section>
-    </div>
-    <section id="structures-view" class="panel" aria-labelledby="structures-title" hidden>
+    <section class="panel inventory" aria-labelledby="structures-title">
       <h2 id="structures-title" tabindex="-1">Bridge and Culvert List</h2>
       <p>Bridges require Start and End points. Culverts require a Central point.</p>
       <div class="filters">
         <label>Division <select id="structure-division"><option value="">All divisions</option></select></label>
         <label>Section <select id="structure-section"></select></label>
         <label>Structure type <select id="structure-type"><option value="">All types</option><option value="bridge">Bridge</option><option value="culvert">Culvert</option></select></label>
+        <label>Inventory <select id="structure-inventory"><option value="">All structures</option><option value="new">New structures</option><option value="baseline">Baseline inventory</option></select></label>
         <label>Survey points <select id="structure-status"><option value="">All structures</option><option value="incomplete">Survey not completed</option><option>Complete</option><option>In progress</option><option>Not started</option></select></label>
         <label>Find a structure or point ID <input id="structure-search" type="search" placeholder="Structure name or point ID"></label>
       </div>
@@ -64,11 +100,41 @@
         <div class="list-actions" role="group" aria-label="Structure details">
           <button type="button" id="expand-structures" aria-controls="structure-rows">Expand all</button>
           <button type="button" id="collapse-structures" aria-controls="structure-rows">Collapse all</button>
+          <button type="button" id="download-structures">Download CSV</button>
+          <button type="button" id="print-structures">Print / PDF</button>
         </div>
       </div>
       <div id="structure-rows" class="structure-list"></div>
     </section>
+    </div>
+    <section id="incomplete-view" class="panel" aria-labelledby="incomplete-title" hidden>
+      <h2 id="incomplete-title">Incomplete Surveys</h2>
+      <div class="filters">
+        <label>Division <select id="incomplete-division"><option value="">All divisions</option></select></label>
+        <label>Section <select id="incomplete-section"><option value="">All sections</option></select></label>
+        <label>Survey activity <select id="incomplete-activity"><option value="">All incomplete surveys</option><option>In progress</option><option>Not started</option></select></label>
+        <label>Search <input id="incomplete-search" type="search" placeholder="Structure name"></label>
+      </div>
+      <div class="list-toolbar">
+        <p id="incomplete-results" role="status"></p>
+        <div class="list-actions">
+          <button type="button" id="download-incomplete">Download CSV</button>
+          <button type="button" id="print-incomplete">Print / PDF</button>
+        </div>
+      </div>
+      <div class="table-scroll" tabindex="0" aria-label="Incomplete structure surveys">
+        <table>
+          <thead><tr><th scope="col">Structure</th><th scope="col">Division</th><th scope="col">Section</th><th scope="col">Type</th><th scope="col">Missing points</th><th scope="col">Status</th></tr></thead>
+          <tbody id="incomplete-rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <section id="removals-view" class="panel" aria-labelledby="removals-title" hidden>
+      <h2 id="removals-title">Structure Removal Report</h2>
+      <p>A verified structure-removal register is unavailable for this project. The survey snapshot cannot identify which structures were removed.</p>
+    </section>
     <footer>The 2,870-structure baseline comes from the updated Kerala PWD inventory. Each refresh adds newly recorded structures outside that inventory to the target. Survey counts come from synced QFieldCloud records. A bridge is complete when both Start and End points have been recorded. Test entries are excluded.</footer>
+    </div>
   </main>
 </body>
 </html>
