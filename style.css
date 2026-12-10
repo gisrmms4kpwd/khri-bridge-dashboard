@@ -47,8 +47,9 @@ th { background: #edf4ed; }
 .table-note { font-size: .88rem; }
 #section-progress table { min-width: 1140px; }
 #section-progress th button { border: 0; background: transparent; color: inherit; font: inherit; text-align: inherit; padding: 0; cursor: pointer; }
-#section-progress th[aria-sort="ascending"] button::after { content: " ↑"; }
-#section-progress th[aria-sort="descending"] button::after { content: " ↓"; }
+#section-progress th:not([aria-sort]) button::after { content: " ↕" / ""; color: var(--muted); }
+#section-progress th[aria-sort="ascending"] button::after { content: " ↑" / ""; }
+#section-progress th[aria-sort="descending"] button::after { content: " ↓" / ""; }
 #section-progress tfoot { background: #edf4ed; font-weight: 700; }
 .number { text-align: right; font-variant-numeric: tabular-nums; }
 .section-link { color: #21694b; font: inherit; font-weight: 600; text-decoration: underline; text-align: left; background: none; border: 0; padding: 0; cursor: pointer; }

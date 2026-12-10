@@ -4,6 +4,9 @@ const { date, snapshotAt, sections } = dashboardData;
 const format = new Intl.NumberFormat("en-IN");
 const division = document.querySelector("#division");
 const progressLevel = document.querySelector("#progress-level");
+const progressSortControl = document.querySelector("#progress-sort");
+const progressOrderControl = document.querySelector("#progress-order");
+const progressHeadings = document.querySelectorAll("#section-progress [data-sort]");
 const progressSubdivision = document.querySelector("#progress-subdivision");
 const progressSection = document.querySelector("#progress-section");
 const search = document.querySelector("#search");
@@ -249,7 +252,9 @@ function render() {
   document.querySelector("#results").textContent = shown.length
     ? `Showing ${shown.length} ${reportLabels[level]}${shown.length === 1 ? "" : "s"}`
     : "No locations match the current filters.";
-  for (const heading of document.querySelectorAll("#section-progress [data-sort]")) {
+  progressSortControl.value = progressSort;
+  progressOrderControl.value = progressDirection === 1 ? "ascending" : "descending";
+  for (const heading of progressHeadings) {
     const cell = heading.closest("th");
     if (heading.dataset.sort === progressSort) {
       cell.setAttribute("aria-sort", progressDirection === 1 ? "ascending" : "descending");
@@ -281,7 +286,16 @@ progressSection.addEventListener("change", () => {
   render();
 });
 search.addEventListener("input", render);
-for (const heading of document.querySelectorAll("#section-progress [data-sort]")) {
+progressSortControl.addEventListener("change", () => {
+  progressSort = progressSortControl.value;
+  render();
+});
+progressOrderControl.addEventListener("change", () => {
+  progressDirection = progressOrderControl.value === "ascending" ? 1 : -1;
+  render();
+});
+for (const heading of progressHeadings) {
+  progressSortControl.add(new Option(heading.getAttribute("aria-label") || heading.textContent, heading.dataset.sort));
   heading.closest("th").dataset.printLabel = heading.textContent;
   heading.addEventListener("click", () => {
     progressDirection = progressSort === heading.dataset.sort ? -progressDirection : 1;
