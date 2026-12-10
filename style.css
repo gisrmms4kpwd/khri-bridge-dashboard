@@ -140,6 +140,7 @@ footer { padding: 1.5rem 0 2rem; }
 .masthead-layout { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
 .agency { color: #a5ddd0; font-size: .69rem; letter-spacing: .13em; }
 h1 { margin: .3rem 0 0; font-size: clamp(1.45rem, 3vw, 2.35rem); letter-spacing: -.03em; }
+.masthead .app-credit { margin: .35rem 0 0; color: #b9d0dc; font-size: .85rem; font-weight: 600; }
 .masthead .snapshot { display: grid; gap: .2rem; padding-inline-start: 1rem; border-inline-start: 1px solid #527181; margin: 0; color: #fff; }
 .snapshot span { font-size: .73rem; color: #b9d0dc; }
 .snapshot time { font-weight: 600; }
@@ -230,6 +231,7 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
   .masthead { padding: 1rem 0; background: none; color: #18312a; }
   .masthead { border-bottom: 1px solid #aabcc9; }
   .masthead .snapshot, .snapshot span, .agency { color: var(--ink); }
+  .masthead .app-credit { color: var(--ink); }
   .panel { box-shadow: none; }
   .table-scroll { overflow: visible; border: 0; }
   table { min-width: 0; }
