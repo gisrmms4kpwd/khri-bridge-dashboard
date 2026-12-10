@@ -27,6 +27,7 @@
         <button type="button" data-view="overview" aria-controls="overview-view" aria-pressed="true">Overview</button>
         <button type="button" data-view="status" aria-controls="status-view" aria-pressed="false">Survey status</button>
         <button type="button" data-view="structures" aria-controls="structures-view" aria-pressed="false">Bridge and Culvert Details</button>
+        <button type="button" data-view="outside" aria-controls="outside-view" aria-pressed="false">Outside the Baseline</button>
         <button type="button" data-view="incomplete" aria-controls="incomplete-view" aria-pressed="false">Incomplete Surveys</button>
         <button type="button" data-view="contact" aria-controls="contact-view" aria-pressed="false">Technical Help Contact</button>
       </nav>
@@ -58,7 +59,10 @@
     </section>
     <section id="new-structures-panel" class="panel started-panel" aria-labelledby="new-structures-title" hidden>
       <h2 id="new-structures-title">Structures added outside the baseline list</h2>
-      <div id="new-structure-list" class="status-list"></div>
+      <div class="list-toolbar">
+        <p id="new-structure-summary"></p>
+        <div class="list-actions"><button type="button" id="show-outside">View structures</button></div>
+      </div>
     </section>
     <section class="panel">
         <h2>Survey progress by division</h2>
@@ -163,6 +167,19 @@
       <div id="structure-rows" class="structure-list"></div>
     </section>
     </div>
+    <section id="outside-view" class="panel" aria-labelledby="outside-title" hidden>
+      <h2 id="outside-title" tabindex="-1">Bridges and culverts outside the baseline</h2>
+      <div class="filters">
+        <label class="field">Structure type <select id="outside-type"><option value="">All types</option><option value="bridge">Bridges</option><option value="culvert">Culverts</option></select></label>
+      </div>
+      <p id="outside-results" role="status"></p>
+      <div id="outside-table" class="table-scroll" tabindex="0" aria-label="Structures outside the baseline">
+        <table>
+          <thead><tr><th scope="col">Structure</th><th scope="col">Type</th><th scope="col">Division</th><th scope="col">Sub Division</th><th scope="col">Section</th><th scope="col">Survey status</th></tr></thead>
+          <tbody id="outside-rows"></tbody>
+        </table>
+      </div>
+    </section>
     <section id="incomplete-view" class="panel" aria-labelledby="incomplete-title" hidden>
       <h2 id="incomplete-title">Incomplete Surveys</h2>
       <div class="filters">

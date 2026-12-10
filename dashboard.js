@@ -526,15 +526,44 @@ pauseStarted.addEventListener("click", () => {
   pauseStarted.textContent = paused ? "Resume" : "Pause";
 });
 
-const newStructureList = document.querySelector("#new-structure-list");
-for (const section of sections) {
-  for (const row of section.structures.filter(structure => structure.new)) {
-    const button = element("button", "", "status-item");
+const outsideStructures = sections.flatMap(section =>
+  section.structures.filter(row => row.new).map(row => ({ section, row }))
+).sort((a, b) => a.row.name.localeCompare(b.row.name));
+const outsideType = document.querySelector("#outside-type");
+const outsideRows = document.querySelector("#outside-rows");
+const outsideTable = document.querySelector("#outside-table");
+const outsideResults = document.querySelector("#outside-results");
+
+function renderOutsideStructures() {
+  const shown = outsideStructures.filter(({ row }) => !outsideType.value || row.type === outsideType.value);
+  outsideRows.replaceChildren();
+  for (const { section, row } of shown) {
+    const tr = document.createElement("tr");
+    const name = document.createElement("td");
+    const button = element("button", row.name, "section-link");
     button.type = "button";
-    button.append(element("strong", row.name),
-      element("span", `${row.type === "bridge" ? "Bridge" : "Culvert"} · ${section.section} · ${row.status}`));
     button.addEventListener("click", () => openSection(section, row.name));
-    newStructureList.append(button);
+    name.append(button);
+    tr.append(name,
+      element("td", row.type === "bridge" ? "Bridge" : "Culvert"),
+      element("td", section.division), element("td", section.subdivision),
+      element("td", section.section), element("td", row.status));
+    outsideRows.append(tr);
   }
+  outsideTable.hidden = !shown.length;
+  outsideResults.textContent = shown.length
+    ? `Showing ${format.format(shown.length)} of ${format.format(outsideStructures.length)} structures`
+    : outsideStructures.length ? "No structures match this type." : "No structures outside the baseline have synced yet.";
 }
-document.querySelector("#new-structures-panel").hidden = !newStructureList.children.length;
+
+outsideType.addEventListener("change", renderOutsideStructures);
+renderOutsideStructures();
+document.querySelector("#new-structures-panel").hidden = !outsideStructures.length;
+document.querySelector("#new-structure-summary").textContent =
+  `${format.format(totals.newBridges)} ${totals.newBridges === 1 ? "bridge" : "bridges"} · ${format.format(totals.newCulverts)} ${totals.newCulverts === 1 ? "culvert" : "culverts"}`;
+document.querySelector("#show-outside").addEventListener("click", () => {
+  outsideType.value = "";
+  renderOutsideStructures();
+  document.querySelector('[data-view="outside"]').click();
+  document.querySelector("#outside-title").focus();
+});
