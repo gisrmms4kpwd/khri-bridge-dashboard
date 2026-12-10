@@ -611,34 +611,34 @@ setIncompleteSections();
 const startedStrip = document.querySelector("#started-strip");
 const startedTrack = document.querySelector("#started-track");
 const pauseStarted = document.querySelector("#started-pause");
-const startedSections = sections.filter(row => row.bridges + row.culverts > 0)
-  .sort((a, b) => a.section.localeCompare(b.section));
-function startedGroup(repeated = false) {
+function rankedSectionGroup(repeated = false) {
   const group = element("div", "", "started-group");
   if (repeated) group.setAttribute("aria-hidden", "true");
-  for (const row of startedSections) {
+  for (const [index, section] of topSections.entries()) {
     const button = element("button", "", "started-card");
     button.type = "button";
     if (repeated) button.tabIndex = -1;
-    const medal = element("span", "🏅", "field-medal");
-    medal.setAttribute("aria-hidden", "true");
-    button.append(medal, element("strong", row.section), element("span", row.division));
-    button.addEventListener("click", () => openSection(row));
+    const heading = element("span", "", "rank-card-heading");
+    heading.append(element("span", `Rank ${index + 1}`),
+      element("span", `${percent.format(section.completion)} complete`));
+    button.append(heading, element("strong", section.section),
+      element("span", `Sub Division · ${section.subdivision}`),
+      element("span", `Division · ${section.division}`));
+    button.addEventListener("click", () => openSection(section.row));
     group.append(button);
   }
   return group;
 }
-if (startedSections.length) startedTrack.append(startedGroup());
-else startedTrack.append(element("p", "No field surveys have synced yet."));
-if (startedSections.length > 1) {
-  startedStrip.style.setProperty("--started-duration", `${Math.max(25, startedSections.length * 5)}s`);
+if (topSections.length) startedTrack.append(rankedSectionGroup());
+else startedTrack.append(element("p", "No sections have completed a survey yet."));
+if (topSections.length > 1) {
   startedStrip.classList.add("is-moving");
   const fitStrip = () => {
     const cycle = startedTrack.firstElementChild.getBoundingClientRect().width;
     if (!cycle) return;
     const groupCount = Math.ceil(startedStrip.clientWidth / cycle) + 1;
     startedStrip.style.setProperty("--started-cycle", `${cycle}px`);
-    while (startedTrack.children.length < groupCount) startedTrack.append(startedGroup(true));
+    while (startedTrack.children.length < groupCount) startedTrack.append(rankedSectionGroup(true));
     while (startedTrack.children.length > groupCount) startedTrack.lastElementChild.remove();
   };
   new ResizeObserver(fitStrip).observe(startedStrip);
