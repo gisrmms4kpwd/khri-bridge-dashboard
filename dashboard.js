@@ -365,17 +365,17 @@ for (const [label, offices] of [
     .filter(name => sections.filter(row => row.division === name).every(notStarted))
     .map(name => [name, ""])],
   ["Sub Divisions", [...subdivisions.values()].filter(group => group.every(notStarted))
-    .map(([row]) => [row.subdivision, row.division]).sort((a, b) => a[0].localeCompare(b[0]))],
-  ["Sections", sections.filter(notStarted).map(row => [row.section, `${row.subdivision} · ${row.division}`])
+    .map(([row]) => [row.subdivision, `${row.division} Division`]).sort((a, b) => a[0].localeCompare(b[0]))],
+  ["Sections", sections.filter(notStarted).map(row => [row.section, `${row.subdivision} Sub Division`, `${row.division} Division`])
     .sort((a, b) => a[0].localeCompare(b[0]))],
 ]) {
   const group = element("section", "");
   group.append(element("h4", `${label} (${offices.length})`));
   if (offices.length) {
     const list = element("ul", "");
-    for (const [office, context] of offices) {
+    for (const [office, ...context] of offices) {
       const item = element("li", office);
-      if (context) item.append(element("small", context));
+      for (const detail of context.filter(Boolean)) item.append(element("small", detail));
       list.append(item);
     }
     group.append(list);
