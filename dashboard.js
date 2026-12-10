@@ -15,9 +15,11 @@ const totals = sections.reduce((sum, row) => ({
   culvertsCompleted: sum.culvertsCompleted + row.culvertsCompleted,
 }), { target: 0, newBridges: 0, newCulverts: 0, bridges: 0, completed: 0, culvertsCompleted: 0 });
 const percent = new Intl.NumberFormat("en-IN", { style: "percent", maximumFractionDigits: 2 });
-const typeTargets = { bridge: 0, culvert: 0 };
+const completedOutside = { bridge: 0, culvert: 0 };
 for (const section of sections) {
-  for (const structure of section.structures) typeTargets[structure.type] += 1;
+  for (const structure of section.structures) {
+    if (structure.new && structure.status === "Complete") completedOutside[structure.type] += 1;
+  }
 }
 
 function element(tag, text, className = "") {
@@ -38,17 +40,21 @@ const snapshotTime = snapshotAt && new Intl.DateTimeFormat("en-IN", {
 }).format(snapshotDate);
 snapshot.textContent = snapshotTime ? `${snapshotDay}, ${snapshotTime} IST` : snapshotDay;
 
-for (const [value, label, detail] of [
-  [format.format(totals.target), "Structures in target",
-    `${format.format(typeTargets.bridge)} bridges · ${format.format(typeTargets.culvert)} ${typeTargets.culvert === 1 ? "culvert" : "culverts"}`],
-  [format.format(totals.completed), "Bridges surveyed"],
-  [format.format(totals.culvertsCompleted), "Culverts surveyed"],
-  [format.format(totals.newBridges), "Bridges outside the list"],
-  [format.format(totals.newCulverts), "Culverts outside the list"],
+for (const [value, label, outside] of [
+  [totals.target, "Structures in target"],
+  [totals.completed, "Bridges surveyed in total", completedOutside.bridge],
+  [totals.culvertsCompleted, "Culverts surveyed in total", completedOutside.culvert],
 ]) {
   const card = element("div", "", "metric");
-  card.append(element("strong", value), element("span", label));
-  if (detail) card.append(element("p", detail, "metric-detail"));
+  card.append(element("strong", format.format(value)), element("span", label));
+  if (outside !== undefined) {
+    const breakdown = element("dl", "", "metric-breakdown");
+    breakdown.append(
+      element("dt", "From the provided list"), element("dd", format.format(value - outside)),
+      element("dt", "Outside the provided list"), element("dd", format.format(outside)),
+    );
+    card.append(breakdown);
+  }
   document.querySelector("#metrics").append(card);
 }
 document.querySelector("#progress-summary").textContent =
