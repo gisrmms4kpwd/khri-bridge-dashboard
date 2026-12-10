@@ -421,6 +421,27 @@ for (const status of ["Complete", "In progress", "Not started"]) {
   card.append(element("strong", count), element("span", `Sections ${status.toLowerCase()}`));
   document.querySelector("#status-metrics").append(card);
 }
+const topSections = progressRows.filter(row => row.completion > 0)
+  .sort((a, b) => b.completion - a.completion ||
+    (b.completed + b.culvertsCompleted) - (a.completed + a.culvertsCompleted) ||
+    a.section.localeCompare(b.section) || a.division.localeCompare(b.division))
+  .slice(0, 5);
+const topSectionsList = document.querySelector("#top-sections");
+for (const section of topSections) {
+  const item = document.createElement("li");
+  const button = element("button", "", "status-item");
+  button.type = "button";
+  const done = section.completed + section.culvertsCompleted;
+  button.append(
+    element("strong", `${section.section} (${section.division})`),
+    element("span", `${format.format(done)} of ${format.format(section.target)} complete · ${percent.format(section.completion)}`),
+  );
+  button.addEventListener("click", () => openSection(section.row));
+  item.append(button);
+  topSectionsList.append(item);
+}
+topSectionsList.hidden = !topSections.length;
+document.querySelector("#top-sections-empty").hidden = !!topSections.length;
 for (const name of [...counts.keys()].sort()) {
   const assigned = sections.filter(row => row.division === name);
   const complete = assigned.filter(row => sectionStatus(row) === "Complete").length;
