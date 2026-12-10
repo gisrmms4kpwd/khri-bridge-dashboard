@@ -388,6 +388,4 @@ for (const section of sections) {
     newStructureList.append(button);
   }
 }
-if (!newStructureList.children.length) {
-  newStructureList.append(element("p", "No structures outside the list in this snapshot."));
-}
+document.querySelector("#new-structures-panel").hidden = !newStructureList.children.length;
