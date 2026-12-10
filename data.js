@@ -15182,8 +15182,8 @@ const dashboardData = {
       "subdivision": "Palakkad",
       "section": "Palakkad",
       "records": 108,
-      "bridges": 3,
-      "completed": 3,
+      "bridges": 9,
+      "completed": 8,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -15207,8 +15207,15 @@ const dashboardData = {
           "name": "Athipotta Bridge",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "a11e1619-71b3-47e0-84c8-f8a1cad57baf"
+            ],
+            "start": [
+              "5ca7147d-b658-4cdf-aeec-3b659bda92ec"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Ayilur Bridge",
@@ -15620,8 +15627,15 @@ const dashboardData = {
           "name": "Manjpra Kolaikadu Thottupalam",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "e1a1ce04-2aaa-47ed-8543-9325112ebdc5"
+            ],
+            "start": [
+              "bcd7cf35-3edd-4c2e-b43f-7c6510036db7"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Marappalam",
@@ -15697,15 +15711,26 @@ const dashboardData = {
           "name": "Pathanapuram Bridge",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "785e8345-746c-4fae-a8f6-98a502c55c3d"
+            ],
+            "start": [
+              "e7dd288d-9500-487b-9f12-c7688a24ad81"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pattola Bridge",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "8f73c303-658e-4783-9dcc-c0752a32498e"
+            ]
+          },
+          "status": "In progress"
         },
         {
           "name": "Periyapalam",
@@ -15802,8 +15827,15 @@ const dashboardData = {
           "name": "Thennilapuram Bridge",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "fc1d7c19-e996-45e7-b688-63fef92e8253"
+            ],
+            "start": [
+              "baa2dbe4-9895-4420-bd0a-ba6372b2ba01"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thirunellaya Causeway",
@@ -15851,8 +15883,15 @@ const dashboardData = {
           "name": "Thonikadavu Bridge (Padur causeway)",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "21654981-ad2b-4a36-9bfd-8aa04bf0adad"
+            ],
+            "start": [
+              "e1db5b4e-15a3-4880-9d69-c29977f62699"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thoonakadavu canal Bridge",
@@ -20757,5 +20796,5 @@ const dashboardData = {
       ]
     }
   ],
-  "snapshotAt": "2026-12-10T13:51:14+05:30"
+  "snapshotAt": "2026-12-10T14:15:26+05:30"
 };
