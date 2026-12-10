@@ -264,7 +264,8 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
   .print-progress #structures-view > :not(#section-progress) { display: none; }
   .print-progress #section-progress table { min-width: 0; font-size: 9pt; }
   .print-progress .progress-report-summary { break-inside: avoid; }
-  .print-progress #section-progress th, .print-progress #section-progress td { padding: 2px 3px; }
+  .print-progress footer { padding: .4rem 0 0; font-size: 8pt; }
+  .print-progress #section-progress th, .print-progress #section-progress td { padding: 1.5px 3px; }
   .print-progress #section-progress thead { display: table-header-group; }
   .print-progress #section-progress tfoot { display: table-row-group; }
   .print-progress #section-progress tr { break-inside: avoid; }

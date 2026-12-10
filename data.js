@@ -9241,8 +9241,8 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "II Painavu",
       "records": 99,
-      "bridges": 7,
-      "completed": 7,
+      "bridges": 10,
+      "completed": 10,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -9420,8 +9420,15 @@ const dashboardData = {
           "name": "Kaikkulam Bridge",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "239d7a73-f48d-4446-8e49-0e714080ef8d"
+            ],
+            "start": [
+              "a164c871-4ff3-4ae7-b45a-db91a3698c28"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kaliyar Bridge",
@@ -9434,8 +9441,15 @@ const dashboardData = {
           "name": "Kallarkutty Bridge",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "b9ea3a57-3358-4ced-adb6-0e77c9837c37"
+            ],
+            "start": [
+              "816dfec2-b073-4077-bbfd-6104d6e02150"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kaniyamuzhi Bridge",
@@ -9476,8 +9490,15 @@ const dashboardData = {
           "name": "Karimban Bridge",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "307dbdba-644a-4913-aa95-2ca8c0170be0"
+            ],
+            "start": [
+              "e0c87567-0b9c-4f17-8c35-6afdf5a1c643"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Karintharuvi Bridge",
@@ -15160,8 +15181,8 @@ const dashboardData = {
       "subdivision": "Palakkad",
       "section": "Mannarkkad",
       "records": 72,
-      "bridges": 0,
-      "completed": 0,
+      "bridges": 1,
+      "completed": 1,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -15269,8 +15290,15 @@ const dashboardData = {
           "name": "Kalikavu Bridge",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "d33ebe3d-54a5-47e8-8481-7ed4e348dda4"
+            ],
+            "start": [
+              "97a041f6-c625-4fe8-95cd-32050b92ecfb"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kallampuzha Bridge",
@@ -21359,5 +21387,5 @@ const dashboardData = {
       ]
     }
   ],
-  "snapshotAt": "2026-12-10T17:38:41+05:30"
+  "snapshotAt": "2026-12-10T18:05:43+05:30"
 };
