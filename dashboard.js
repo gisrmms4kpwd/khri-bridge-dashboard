@@ -10,9 +10,8 @@ const totals = sections.reduce((sum, row) => ({
   newCulverts: sum.newCulverts + row.newCulverts,
   bridges: sum.bridges + row.bridges,
   completed: sum.completed + row.completed,
-  culverts: sum.culverts + row.culverts,
   culvertsCompleted: sum.culvertsCompleted + row.culvertsCompleted,
-}), { target: 0, newBridges: 0, newCulverts: 0, bridges: 0, completed: 0, culverts: 0, culvertsCompleted: 0 });
+}), { target: 0, newBridges: 0, newCulverts: 0, bridges: 0, completed: 0, culvertsCompleted: 0 });
 const percent = new Intl.NumberFormat("en-IN", { style: "percent", maximumFractionDigits: 2 });
 
 function element(tag, text, className = "") {
@@ -30,40 +29,40 @@ snapshot.textContent = new Intl.DateTimeFormat("en-IN", {
 
 for (const [value, label] of [
   [format.format(totals.target), "Bridges and Culverts Target"],
-  [format.format(totals.bridges), "Bridges recorded"],
-  [format.format(totals.culverts), "Culverts recorded"],
+  [format.format(totals.completed), "Bridges recorded"],
+  [format.format(totals.culvertsCompleted), "Culverts recorded"],
 ]) {
   const card = element("div", "", "metric");
   card.append(element("strong", value), element("span", label));
   document.querySelector("#metrics").append(card);
 }
 document.querySelector("#progress-summary").textContent =
-  `${percent.format((totals.bridges + totals.culverts) / totals.target)} of target recorded · ${format.format(totals.completed)} bridges complete · ${format.format(totals.culvertsCompleted)} culverts complete · ${format.format(totals.newBridges)} new bridges · ${format.format(totals.newCulverts)} new culverts`;
+  `${percent.format((totals.completed + totals.culvertsCompleted) / totals.target)} of target complete · ${format.format(totals.bridges - totals.completed)} bridges in progress · ${format.format(totals.newBridges)} new bridges · ${format.format(totals.newCulverts)} new culverts`;
 
 const counts = new Map();
 for (const row of sections) {
-  const count = counts.get(row.division) ?? { target: 0, recorded: 0 };
+  const count = counts.get(row.division) ?? { target: 0, completed: 0 };
   count.target += row.records + row.newBridges + row.newCulverts;
-  count.recorded += row.bridges + row.culverts;
+  count.completed += row.completed + row.culvertsCompleted;
   counts.set(row.division, count);
 }
 for (const name of [...counts.keys()].sort()) {
   division.add(new Option(name, name));
 }
-const recordedRate = count => count.recorded / count.target;
+const completionRate = count => count.completed / count.target;
 for (const [name, count] of [...counts].sort((a, b) =>
-  recordedRate(b[1]) - recordedRate(a[1]) || a[0].localeCompare(b[0])
+  completionRate(b[1]) - completionRate(a[1]) || a[0].localeCompare(b[0])
 )) {
   const button = element("button", "", "bar");
   button.type = "button";
   button.dataset.division = name;
   const track = element("span", "", "track");
   const fill = element("span", "", "fill");
-  const progress = 100 * recordedRate(count);
+  const progress = 100 * completionRate(count);
   fill.style.width = progress ? `max(3px, ${Math.min(progress, 100)}%)` : "0";
   track.append(fill);
   button.append(element("span", name), track,
-    element("span", `${format.format(count.recorded)} / ${format.format(count.target)}`, "number"));
+    element("span", `${format.format(count.completed)} / ${format.format(count.target)}`, "number"));
   button.addEventListener("click", () => {
     division.value = division.value === name ? "" : name;
     render();
@@ -361,7 +360,7 @@ for (const row of startedSections) {
   const medal = element("span", "🏅", "field-medal");
   medal.setAttribute("aria-hidden", "true");
   button.append(medal, element("strong", row.section), element("span", row.division),
-    element("span", `${format.format(row.bridges + row.culverts)} structures recorded`));
+    element("span", `${format.format(row.bridges + row.culverts)} structures started`));
   button.addEventListener("click", () => openSection(row));
   startedStrip.append(button);
 }
