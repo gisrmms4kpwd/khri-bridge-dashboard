@@ -5124,7 +5124,7 @@ const dashboardData = {
       "section": "II Thiruvananthapuram",
       "records": 69,
       "bridges": 10,
-      "completed": 0,
+      "completed": 10,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -5261,11 +5261,14 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
+            "end": [
+              "1ed4b21a-0bd3-4b6b-b002-63e5e6245ded"
+            ],
             "start": [
               "2607dfb9-e423-45bf-b230-f783643361b9"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Kaniyapuram Bridge (Singappoormukku Bridge)",
@@ -5286,11 +5289,14 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
+            "end": [
+              "bea2ddfe-42a1-4fa0-8270-9e6a61f944cc"
+            ],
             "start": [
               "221f0859-5bdf-4aa8-ac73-7d820ac98209"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Kariyodu Bridge",
@@ -5367,11 +5373,14 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
+            "end": [
+              "1d47dbd3-55e7-4c0b-9c8c-d0fcba34d846"
+            ],
             "start": [
               "17915c29-37ce-4143-a50f-ab58f6c98661"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Meenmoodu Bridge",
@@ -5392,11 +5401,14 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
+            "end": [
+              "678bfbd7-d366-40b2-b3f0-1ca637df82eb"
+            ],
             "start": [
               "4e37f956-6d9c-4702-a035-519aec7480ea"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Murinjapalam Bridge",
@@ -5480,22 +5492,28 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
+            "end": [
+              "1a082cd1-803a-41cc-aeca-faaf7723edf7"
+            ],
             "start": [
               "13ce5f8e-615c-4bc7-962d-83840be0b73a"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Perukoor Bridge",
           "type": "bridge",
           "new": false,
           "points": {
+            "end": [
+              "8e22da5d-8f8a-465b-9a93-c3ab5b5114c6"
+            ],
             "start": [
               "b679afe7-c233-4f1e-bd39-3dae19ec7d80"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Ponnamchundu Bridge",
@@ -5537,11 +5555,14 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
+            "end": [
+              "78d8b037-5c23-4bba-8220-35122905deb1"
+            ],
             "start": [
               "eb92b34e-1630-4ae1-b54b-92ff7d994cf2"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Thennoor Bridge",
@@ -5562,11 +5583,14 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
+            "end": [
+              "62d66da9-bee8-481c-ab8b-b5aa7602c263"
+            ],
             "start": [
               "710ef069-e6ea-4b7e-b4e2-3c37f982e4f3"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Udiyanoor Bridge",
@@ -5629,11 +5653,14 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
+            "end": [
+              "2b914643-b95e-4614-9a1e-954b62bbe764"
+            ],
             "start": [
               "9468b9ce-bab0-4d22-abd3-275b5a454066"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Vettinad Bridge 1",
@@ -5647,11 +5674,14 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
+            "end": [
+              "99df422d-625a-4ef1-a561-6c60de8d0732"
+            ],
             "start": [
               "fcf98756-14c6-439f-9c4e-855a3316b232"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         }
       ]
     },
@@ -8425,8 +8455,8 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "I Painavu",
       "records": 69,
-      "bridges": 0,
-      "completed": 0,
+      "bridges": 1,
+      "completed": 1,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -8758,8 +8788,15 @@ const dashboardData = {
           "name": "Nymakadu",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "c467309d-7297-4076-9272-538d1f7db1ea"
+            ],
+            "start": [
+              "98922e76-ee9a-4450-8266-178325324a81"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pallikkunnu",
@@ -15145,8 +15182,8 @@ const dashboardData = {
       "subdivision": "Palakkad",
       "section": "Palakkad",
       "records": 108,
-      "bridges": 2,
-      "completed": 2,
+      "bridges": 3,
+      "completed": 3,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -15688,8 +15725,15 @@ const dashboardData = {
           "name": "Plazhi Bridge",
           "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "a95e3d03-a28c-45ff-bc07-9dfe03396eb0"
+            ],
+            "start": [
+              "10dfb959-db8f-4c41-a2e8-1f1b043fcb0d"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pokkalam Bridge",
@@ -20712,5 +20756,6 @@ const dashboardData = {
         }
       ]
     }
-  ]
+  ],
+  "snapshotAt": "2026-12-10T13:51:14+05:30"
 };

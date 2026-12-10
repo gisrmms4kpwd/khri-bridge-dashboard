@@ -1,6 +1,6 @@
 "use strict";
 
-const { date, sections } = dashboardData;
+const { date, snapshotAt, sections } = dashboardData;
 const format = new Intl.NumberFormat("en-IN");
 const division = document.querySelector("#division");
 const search = document.querySelector("#search");
@@ -22,10 +22,15 @@ function element(tag, text, className = "") {
 }
 
 const snapshot = document.querySelector("#snapshot");
-snapshot.dateTime = date;
-snapshot.textContent = new Intl.DateTimeFormat("en-IN", {
-  dateStyle: "long", timeZone: "UTC",
-}).format(new Date(date));
+snapshot.dateTime = snapshotAt ?? date;
+const snapshotDate = new Date(snapshot.dateTime);
+const snapshotDay = new Intl.DateTimeFormat("en-IN", {
+  dateStyle: "long", timeZone: "Asia/Kolkata",
+}).format(snapshotDate);
+const snapshotTime = snapshotAt && new Intl.DateTimeFormat("en-IN", {
+  hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata",
+}).format(snapshotDate);
+snapshot.textContent = snapshotTime ? `${snapshotDay}, ${snapshotTime} IST` : snapshotDay;
 
 for (const [value, label] of [
   [format.format(totals.target), "Bridges and Culverts Target"],

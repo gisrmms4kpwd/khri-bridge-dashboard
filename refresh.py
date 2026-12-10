@@ -121,7 +121,9 @@ def refresh(survey, inventory, output):
         for field in ("bridges", "completed", "culverts", "culvertsCompleted", "newBridges", "newCulverts"):
             row[field] = totals[key][field]
         row["structures"] = sorted(details[key], key=lambda item: (item["name"].casefold(), item["type"]))
-    data["date"] = datetime.now(ZoneInfo("Asia/Kolkata")).date().isoformat()
+    snapshot = datetime.now(ZoneInfo("Asia/Kolkata"))
+    data["date"] = snapshot.date().isoformat()
+    data["snapshotAt"] = snapshot.isoformat(timespec="seconds")
     output.write_text("const dashboardData = " + json.dumps(data, indent=2) + ";\n", encoding="utf-8")
     additions = sum(row["newBridges"] + row["newCulverts"] for row in sections.values())
     print(f"Baseline: {len(baseline)}. New structures: {additions}. Revised target: {len(baseline) + additions}.")
