@@ -14,16 +14,20 @@
     <div class="container">
       <div class="agency">KERALA PWD / BRIDGES WING</div>
       <h1>KHRI Bridge Survey Dashboard</h1>
-      <p>Bridge inventory and QFieldCloud access across Kerala.</p>
+      <p>Bridge and culvert survey progress across Kerala.</p>
       <p class="snapshot">Snapshot <time id="snapshot"></time></p>
     </div>
   </header>
   <main class="container">
-    <section aria-label="Project totals" class="metrics" id="metrics"></section>
+    <section aria-labelledby="statewide-title" class="statewide">
+      <h2 id="statewide-title">Statewide overview</h2>
+      <div class="metrics" id="metrics"></div>
+      <p id="progress-summary"></p>
+    </section>
     <div class="overview">
       <section class="panel">
-        <h2>Bridge records by division</h2>
-        <p>Select a division to filter the section list.</p>
+        <h2>Bridge survey progress by division</h2>
+        <p>Completed bridges / target. Select a division for its section breakdown.</p>
         <div id="division-bars" class="bars"></div>
       </section>
       <section class="panel">
@@ -33,20 +37,20 @@
       </section>
     </div>
     <section class="panel inventory">
-      <h2>Section inventory</h2>
+      <h2>Section survey progress</h2>
       <div class="filters">
         <label>Division <select id="division"><option value="">All divisions</option></select></label>
         <label>Search sections <input id="search" type="search" placeholder="Section or sub division"></label>
       </div>
       <p id="results" aria-live="polite"></p>
-      <div class="table-scroll" tabindex="0" aria-label="Section inventory table">
+      <div class="table-scroll" tabindex="0" aria-label="Section survey progress table">
         <table>
-          <thead><tr><th scope="col">Section</th><th scope="col">Sub Division</th><th scope="col">Division</th><th scope="col" class="number">Bridge records</th><th scope="col" class="number">Dropdown choices</th><th scope="col">QField role</th></tr></thead>
+          <thead><tr><th scope="col">Section</th><th scope="col">Sub Division</th><th scope="col">Division</th><th scope="col" class="number">Bridge target</th><th scope="col" class="number">Bridges recorded</th><th scope="col" class="number">Bridges complete</th><th scope="col" class="number">Culverts recorded</th></tr></thead>
           <tbody id="section-rows"></tbody>
         </table>
       </div>
     </section>
-    <footer>Sources include the Kerala PWD bridge master, the QField bridge catalog, and the QFieldCloud project roles. Dropdown counts exclude blank and repeated bridge names within a section.</footer>
+    <footer>Targets come from the Kerala PWD bridge master. Survey counts come from synced QFieldCloud records. A bridge is complete when both Start and End points have been recorded. Test entries are excluded. The culvert target is unavailable in the bridge master.</footer>
   </main>
 </body>
 </html>
