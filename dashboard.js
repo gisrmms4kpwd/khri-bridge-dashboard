@@ -533,6 +533,33 @@ for (const section of topSections) {
 }
 topSectionsList.hidden = !topSections.length;
 document.querySelector("#top-sections-empty").hidden = !!topSections.length;
+for (const [level, id] of [["division", "top-divisions"], ["subdivision", "top-subdivisions"]]) {
+  const leaders = groupProgress(progressRows, level).filter(row => row.completion > 0)
+    .sort((a, b) => b.completion - a.completion ||
+      (b.completed + b.culvertsCompleted) - (a.completed + a.culvertsCompleted) ||
+      a.division.localeCompare(b.division) || a.subdivision.localeCompare(b.subdivision))
+    .slice(0, 3);
+  const list = document.querySelector(`#${id}`);
+  for (const office of leaders) {
+    const item = document.createElement("li");
+    const button = element("button", "", "status-item");
+    button.type = "button";
+    const name = office.subdivision ? `${office.subdivision} (${office.division})` : office.division;
+    const completed = office.completed + office.culvertsCompleted;
+    button.append(
+      element("strong", name),
+      element("span", `${format.format(completed)} of ${format.format(office.target)} complete · ${percent.format(office.completion)}`),
+    );
+    button.addEventListener("click", () => {
+      document.querySelector('[data-view="structures"]').click();
+      openProgressReport(office.division, office.subdivision);
+    });
+    item.append(button);
+    list.append(item);
+  }
+  list.hidden = !leaders.length;
+  document.querySelector(`#${id}-empty`).hidden = !!leaders.length;
+}
 for (const name of [...counts.keys()].sort()) {
   const assigned = sections.filter(row => row.division === name);
   const complete = assigned.filter(row => sectionStatus(row) === "Complete").length;
