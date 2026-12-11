@@ -24,7 +24,7 @@ def load_baseline(path):
     workbook = openpyxl.load_workbook(path, read_only=True, data_only=True)
     try:
         return [
-            (section_key(row[5]), "bridge", " ".join(str(row[2]).split()))
+            (section_key(row[5]), " ".join(str(row[2]).split()))
             for row in workbook.worksheets[0].values
             if row[0] == "Bridge" and clean(row[2])
         ]
@@ -49,8 +49,8 @@ def survey_totals(database, baseline):
     names_by_id = defaultdict(set)
     baseline_names = set(baseline)
     by_folded_name = defaultdict(set)
-    for section, kind, name in baseline:
-        by_folded_name[section, kind, clean(name)].add(name)
+    for section, name in baseline:
+        by_folded_name[section, clean(name)].add(name)
     for section, kind, structure_id, name, point_type, catalog_name, point_id in records:
         section, kind = section_key(section), clean(kind)
         point_type = clean(point_type)
@@ -61,28 +61,33 @@ def survey_totals(database, baseline):
             continue
         if not section or kind not in {"bridge", "culvert"} or not (structure_id or name or catalog_name):
             raise ValueError(f"Survey point has no usable structure identity: {section}, {kind}")
-        required_types = {"start", "end"} if kind == "bridge" else {"central"}
-        if point_type not in required_types:
-            continue
         name = catalog_name or name
-        candidates = by_folded_name[section, kind, clean(name)]
-        if (section, kind, name) not in baseline_names and len(candidates) == 1:
+        candidates = by_folded_name[section, clean(name)]
+        if (section, name) not in baseline_names and len(candidates) == 1:
             name = next(iter(candidates))
-        if structure_id and (section, kind, name) in baseline_names:
+        if structure_id and (section, name) in baseline_names:
             names_by_id[section, kind, structure_id].add(name)
         points.append((section, kind, structure_id, name, point_type, str(point_id or "").strip()))
 
     structures = defaultdict(set)
     point_details = defaultdict(lambda: defaultdict(list))
     labels = {}
+    listed_types = {}
     for section, kind, structure_id, name, point_type, point_id in points:
         linked = names_by_id.get((section, kind, structure_id), set())
-        if (section, kind, name) in baseline_names:
+        if (section, name) in baseline_names:
             identity = ("baseline", name)
         elif len(linked) == 1:
             identity = ("baseline", next(iter(linked)))
         else:
             identity = ("new", structure_id or clean(name))
+        if identity[0] == "baseline":
+            key = section, identity[1]
+            if listed_types.setdefault(key, kind) != kind:
+                raise ValueError(f"Conflicting QField types for {identity[1]} in {section}")
+        required_types = {"start", "end"} if kind == "bridge" else {"central"}
+        if point_type not in required_types:
+            continue
         structures[section, kind, identity].add(point_type)
         point_details[section, kind, identity][point_type].append(point_id)
         labels.setdefault((section, kind, identity), name or structure_id)
@@ -107,7 +112,8 @@ def survey_totals(database, baseline):
             "points": {point: point_details[section, kind, identity][point] for point in sorted(point_types & required)},
             "status": "Complete" if complete else "In progress",
         })
-    for section, kind, name in baseline:
+    for section, name in baseline:
+        kind = listed_types.get((section, name), "unconfirmed")
         if (section, kind, ("baseline", name)) not in structures:
             details[section].append({
                 "name": name, "type": kind, "new": False, "points": {}, "status": "Not started",
@@ -115,9 +121,9 @@ def survey_totals(database, baseline):
     return totals, details
 
 
-def refresh(survey, inventory, output):
+def refresh(survey, inventory, output, snapshot_at=None):
     baseline = load_baseline(inventory)
-    targets = Counter(section for section, _, _ in baseline)
+    targets = Counter(section for section, _ in baseline)
     data = json.loads(output.read_text(encoding="utf-8").strip().removeprefix("const dashboardData = ").removesuffix(";"))
     sections = {section_key(row["section"]): row for row in data["sections"]}
     if sections.keys() != targets.keys():
@@ -131,7 +137,7 @@ def refresh(survey, inventory, output):
         for field in ("bridges", "completed", "culverts", "culvertsCompleted", "newBridges", "newCulverts"):
             row[field] = totals[key][field]
         row["structures"] = sorted(details[key], key=lambda item: (item["name"].casefold(), item["type"]))
-    snapshot = datetime.now(ZoneInfo("Asia/Kolkata"))
+    snapshot = snapshot_at or datetime.now(ZoneInfo("Asia/Kolkata"))
     data["date"] = snapshot.date().isoformat()
     data["snapshotAt"] = snapshot.isoformat(timespec="seconds")
     output.write_text("const dashboardData = " + json.dumps(data, indent=2) + ";\n", encoding="utf-8")
@@ -144,5 +150,6 @@ if __name__ == "__main__":
     parser.add_argument("survey", type=Path, help="Current QFieldCloud project GeoPackage")
     parser.add_argument("inventory", type=Path, help="Updated unique bridge inventory workbook")
     parser.add_argument("--output", type=Path, default=Path(__file__).with_name("data.js"))
+    parser.add_argument("--snapshot-at", type=datetime.fromisoformat, help="Timestamp when reprocessing an existing snapshot")
     args = parser.parse_args()
-    refresh(args.survey, args.inventory, args.output)
+    refresh(args.survey, args.inventory, args.output, args.snapshot_at)

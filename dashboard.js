@@ -328,8 +328,11 @@ for (const name of [...counts.keys()].sort()) {
   structureDivision.add(new Option(name, name));
 }
 
+const structureTypeLabels = { bridge: "Bridge", culvert: "Culvert", unconfirmed: "Type unconfirmed" };
+
 function pointsRequired(row) {
-  return row.type === "bridge" ? ["Start", "End"] : ["Central"];
+  if (row.type === "bridge") return ["Start", "End"];
+  return row.type === "culvert" ? ["Central"] : [];
 }
 
 function missingPoints(row) {
@@ -367,17 +370,18 @@ function renderStructures() {
     const summary = element("summary", "");
     const required = pointsRequired(row);
     const missing = missingPoints(row);
-    const statusLabel = missing.length ? "Survey not completed" : "Complete";
+    const statusLabel = row.status;
     const counts = element("span", "", "point-counts");
-    counts.append(element("span", row.type === "bridge" ? "Bridge" : "Culvert"));
+    counts.append(element("span", structureTypeLabels[row.type]));
     if (row.new) counts.append(element("span", "New structure"));
     for (const label of required) {
       counts.append(element("span", `${label} points ${row.points[label.toLowerCase()]?.length ?? 0}`));
     }
-    const state = element("span", statusLabel, missing.length ? "point-state pending" : "point-state");
+    const state = element("span", statusLabel, row.status === "Complete" ? "point-state" : "point-state pending");
     if (missing.length) state.append(element("small", `${missing.join(" and ")} ${missing.length === 1 ? "point" : "points"} pending`));
     summary.append(element("strong", row.name), state, counts);
     const body = element("div", "", "structure-entry-body");
+    if (!required.length) body.append(element("p", "Structure type is awaiting a QField entry."));
     for (const label of required) {
       const group = element("section", "", "point-group");
       group.append(element("h3", `${label} points`));
@@ -448,7 +452,7 @@ function downloadCsv(filename, headers, rows) {
 const headers = ["Division", "Section", "Structure", "Type", "Inventory", "Start point IDs", "End point IDs", "Central point IDs", "Missing points", "Status"];
 function exportRow(section, row) {
   return [
-    section.division, section.section, row.name, row.type, row.new ? "New" : "Baseline",
+    section.division, section.section, row.name, structureTypeLabels[row.type], row.new ? "New" : "Baseline",
     ...["start", "end", "central"].map(key => (row.points[key] ?? []).join("; ")),
     missingPoints(row).join(", "), row.status,
   ];
@@ -591,7 +595,7 @@ function renderIncomplete() {
     button.addEventListener("click", () => openSection(section, row.name));
     td.append(button);
     tr.append(td, element("td", section.division), element("td", section.section),
-      element("td", row.type === "bridge" ? "Bridge" : "Culvert"), element("td", missingPoints(row).join(", ")),
+      element("td", structureTypeLabels[row.type]), element("td", missingPoints(row).join(", ") || "—"),
       element("td", row.status));
     fragment.append(tr);
   }
@@ -703,7 +707,7 @@ function renderOutsideStructures() {
     button.addEventListener("click", () => openSection(section, row.name));
     name.append(button);
     tr.append(name,
-      element("td", row.type === "bridge" ? "Bridge" : "Culvert"),
+      element("td", structureTypeLabels[row.type]),
       element("td", section.division), element("td", section.subdivision),
       element("td", section.section), element("td", row.status));
     outsideRows.append(tr);
