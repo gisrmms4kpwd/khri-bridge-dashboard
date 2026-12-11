@@ -277,4 +277,12 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
   .print-progress #section-progress th[data-print-label]::before { content: attr(data-print-label); }
   .print-progress .column-groups th { background: #edf3f8; color: var(--ink); }
 }
-@page landscape-progress { size: A4 landscape; margin: 10mm; }
+@page {
+  margin: 10mm;
+  @bottom-center {
+    content: "Dashboard owned and operated by Kerala Highway Research Institute, Kerala PWD";
+    color: #4f6372;
+    font: 8pt "Segoe UI", sans-serif;
+  }
+}
+@page landscape-progress { size: A4 landscape; }
