@@ -5623,8 +5623,8 @@ const dashboardData = {
       "subdivision": "Thiruvananthapuram",
       "section": "I Thiruvananthapuram",
       "records": 67,
-      "bridges": 10,
-      "completed": 10,
+      "bridges": 12,
+      "completed": 12,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -5639,10 +5639,17 @@ const dashboardData = {
         },
         {
           "name": "Aduvally bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "b3b2f151-99f4-4502-82a2-755d7ab78dbd"
+            ],
+            "start": [
+              "6f45bdf1-70eb-434a-9df2-558d4779e577"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Alathoor Bridge",
@@ -5723,10 +5730,17 @@ const dashboardData = {
         },
         {
           "name": "Chappath bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "b5fc3f5e-fe45-4bd5-b38b-676269c2eb07"
+            ],
+            "start": [
+              "71ef6533-3464-4d41-8c99-2f59d7d3fe1d"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Chappath Bridge",
@@ -6743,8 +6757,8 @@ const dashboardData = {
       "subdivision": "Thiruvananthapuram",
       "section": "III Thiruvananthapuram",
       "records": 70,
-      "bridges": 38,
-      "completed": 38,
+      "bridges": 40,
+      "completed": 39,
       "culverts": 2,
       "newBridges": 0,
       "newCulverts": 0,
@@ -7031,10 +7045,17 @@ const dashboardData = {
         },
         {
           "name": "Kavalayoor bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "13b7751f-9763-47eb-a311-e31d1c5a9635"
+            ],
+            "start": [
+              "b9c7476f-ae03-4cfd-ba12-1eed789f6cd9"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kazhakuttom railway overbridge",
@@ -7178,7 +7199,8 @@ const dashboardData = {
               "d7bd46f9-9f26-44ae-95e8-d26840db3663"
             ],
             "start": [
-              "9039427c-7449-4e11-a7bf-d94a44613496"
+              "9039427c-7449-4e11-a7bf-d94a44613496",
+              "bfc920af-daaf-4684-8ac2-137d5e7e0922"
             ]
           },
           "status": "Complete"
@@ -7199,10 +7221,14 @@ const dashboardData = {
         },
         {
           "name": "Ottoor bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "6d626557-1c49-45db-a305-c60b533b2c13"
+            ]
+          },
+          "status": "In progress"
         },
         {
           "name": "Pallithura bridge",
@@ -25569,5 +25595,5 @@ const dashboardData = {
       ]
     }
   ],
-  "snapshotAt": "2026-12-11T17:31:00+05:30"
+  "snapshotAt": "2026-12-11T17:44:13+05:30"
 };
