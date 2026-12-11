@@ -788,7 +788,7 @@ const completedSections = progressRows.filter(row => row.target > 0 && row.compl
     || a.section.localeCompare(b.section));
 const mostSurveyedSections = rankedProgressRows.filter(row => row.completed + row.culvertsCompleted > 0)
   .sort((a, b) => (b.completed + b.culvertsCompleted) - (a.completed + a.culvertsCompleted))
-  .slice(0, 3);
+  .slice(0, 5);
 setupSectionStrip(document.querySelector("#started-strip"), document.querySelector("#started-pause"),
   completedSections.length, repeated => rankedGroup(completedSections, repeated, "reached"),
   "No sections have completed their QField survey target yet.");
