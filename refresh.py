@@ -166,6 +166,25 @@ def map_features(database, sections, details):
         }
 
 
+def section_completion_dates(database, details):
+    captured = {
+        point_id: datetime.fromisoformat(timestamp).astimezone(ZoneInfo("Asia/Kolkata"))
+        for point_id, timestamp in database.execute(
+            "SELECT trim(point_id), survey_timestamp FROM bridge_survey_points WHERE survey_timestamp IS NOT NULL"
+        )
+        if point_id and timestamp
+    }
+    for section, structures in details.items():
+        if not structures or any(item["status"] != "Complete" for item in structures):
+            continue
+        first_points = [
+            min((captured[point] for point in ids if point in captured), default=None)
+            for item in structures for ids in item["points"].values()
+        ]
+        if first_points and all(first_points):
+            yield section, max(first_points).isoformat()
+
+
 def refresh(survey, inventory, output, snapshot_at=None):
     baseline = load_baseline(inventory)
     targets = Counter(section for section, _ in baseline)
@@ -178,8 +197,10 @@ def refresh(survey, inventory, output, snapshot_at=None):
         if totals.keys() - sections.keys():
             raise ValueError(f"Survey records have unknown sections: {totals.keys() - sections.keys()}")
         features = list(map_features(database, sections, details))
+        completion_dates = dict(section_completion_dates(database, details))
     for key, row in sections.items():
         row["records"] = targets[key]
+        row["completedAt"] = completion_dates.get(key)
         for field in ("bridges", "completed", "culverts", "culvertsCompleted", "newBridges", "newCulverts"):
             row[field] = totals[key][field]
         row["structures"] = sorted(details[key], key=lambda item: (item["name"].casefold(), item["type"]))

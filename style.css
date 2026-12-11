@@ -209,6 +209,10 @@ select, input[type="search"] { min-width: 0; width: 100%; min-height: 2.55rem; b
 .structure-entry, .contact-list li, .started-card { border-color: var(--line); }
 .started-card { flex-basis: 14rem; padding: .8rem; }
 #overview-view .started-card { flex-basis: 11rem; padding: .66rem; }
+#overview-view .completed-section-card { background: #e7f6ed; border-color: #9ac9ae; }
+#overview-view .completed-section-card:hover { background: #d4efdf; }
+.completed-section-card .rank-card-heading { border-color: #add5bd; }
+.section-survey-leaders { margin-top: .65rem; padding-top: .75rem; border-top: 1px solid var(--line); }
 #overview-view .not-started-card { cursor: default; background: #fff0ef; border-color: #e9b6b8; color: #821a24; }
 #overview-view .not-started-card span { color: #78313a; }
 .started-card .rank-card-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .65rem; margin-bottom: .25rem; border-bottom: 1px solid var(--line); padding-bottom: .35rem; }

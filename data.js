@@ -503,7 +503,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Alappuzha",
@@ -678,7 +679,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Alappuzha",
@@ -1376,7 +1378,8 @@ const dashboardData = {
           },
           "status": "Complete"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Alappuzha",
@@ -2559,7 +2562,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Alappuzha",
@@ -3266,7 +3270,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Alappuzha",
@@ -3980,7 +3985,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Thiruvananthapuram",
@@ -4127,7 +4133,8 @@ const dashboardData = {
           },
           "status": "Complete"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Thiruvananthapuram",
@@ -4218,7 +4225,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Thiruvananthapuram",
@@ -4450,7 +4458,8 @@ const dashboardData = {
           },
           "status": "Complete"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Thiruvananthapuram",
@@ -5616,7 +5625,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Thiruvananthapuram",
@@ -6183,7 +6193,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Thiruvananthapuram",
@@ -6750,7 +6761,8 @@ const dashboardData = {
           },
           "status": "Complete"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Thiruvananthapuram",
@@ -7544,7 +7556,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kottayam",
@@ -8659,7 +8672,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kottayam",
@@ -10123,7 +10137,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kottayam",
@@ -10686,7 +10701,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kottayam",
@@ -11671,7 +11687,8 @@ const dashboardData = {
           },
           "status": "Complete"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Ernakulam",
@@ -12249,7 +12266,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Ernakulam",
@@ -12848,7 +12866,8 @@ const dashboardData = {
           },
           "status": "Complete"
         }
-      ]
+      ],
+      "completedAt": "2026-12-11T21:55:15.228000+05:30"
     },
     {
       "division": "Ernakulam",
@@ -14137,7 +14156,8 @@ const dashboardData = {
           },
           "status": "Complete"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Ernakulam",
@@ -14739,7 +14759,8 @@ const dashboardData = {
           },
           "status": "Complete"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Ernakulam",
@@ -15158,7 +15179,8 @@ const dashboardData = {
           },
           "status": "Complete"
         }
-      ]
+      ],
+      "completedAt": "2026-12-11T20:42:49.951000+05:30"
     },
     {
       "division": "Ernakulam",
@@ -15844,7 +15866,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Ernakulam",
@@ -16253,7 +16276,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Ernakulam",
@@ -17045,7 +17069,8 @@ const dashboardData = {
           },
           "status": "Complete"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Palakkad",
@@ -17850,7 +17875,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Palakkad",
@@ -18508,7 +18534,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Palakkad",
@@ -19349,7 +19376,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Palakkad",
@@ -20502,7 +20530,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Palakkad",
@@ -21041,7 +21070,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kozhikode",
@@ -21629,7 +21659,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kozhikode",
@@ -22084,7 +22115,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kozhikode",
@@ -22595,7 +22627,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kozhikode",
@@ -23219,7 +23252,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kannur",
@@ -23506,7 +23540,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kannur",
@@ -23870,7 +23905,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kannur",
@@ -24171,7 +24207,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kannur",
@@ -24745,7 +24782,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kannur",
@@ -25228,7 +25266,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     },
     {
       "division": "Kannur",
@@ -25592,7 +25631,8 @@ const dashboardData = {
           "points": {},
           "status": "Not started"
         }
-      ]
+      ],
+      "completedAt": null
     }
   ],
   "snapshotAt": "2026-12-11T17:44:13+05:30"

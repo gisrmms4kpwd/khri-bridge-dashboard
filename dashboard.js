@@ -677,7 +677,10 @@ document.querySelector("#print-incomplete").addEventListener("click", () => wind
 setIncompleteSections();
 
 const rankMedals = ["🥇", "🥈"];
-function rankedGroup(leaders, repeated = false) {
+const ordinal = new Intl.PluralRules("en", { type: "ordinal" });
+const rankSuffixes = { one: "st", two: "nd", few: "rd", other: "th" };
+
+function rankedGroup(leaders, repeated = false, mode = "rank") {
   const group = element("div", "", "started-group");
   if (repeated) group.setAttribute("aria-hidden", "true");
   for (const [index, office] of leaders.entries()) {
@@ -685,23 +688,32 @@ function rankedGroup(leaders, repeated = false) {
     button.type = "button";
     if (repeated) button.tabIndex = -1;
     const heading = element("span", "", "rank-card-heading");
-    const rank = element("span", `Rank ${index + 1}`);
-    if (index < 3) {
+    const position = index + 1;
+    const reached = mode === "reached";
+    const title = reached
+      ? office.completedAt ? `${position}${rankSuffixes[ordinal.select(position)]} reached` : "Complete"
+      : `Rank ${position}`;
+    const rank = element("span", title);
+    if (!reached && index < 3) {
       const symbol = office.completion >= 1 ? (rankMedals[index] ?? "🏅") : "🏅";
       const medal = element("span", `${symbol} `, "rank-medal");
       medal.setAttribute("aria-hidden", "true");
       rank.prepend(medal);
     }
-    heading.append(rank, completionBadge(office.completion));
+    const done = office.completed + office.culvertsCompleted;
+    heading.append(rank, mode === "volume"
+      ? element("span", `${format.format(done)} surveyed`)
+      : completionBadge(office.completion));
     button.append(heading, element("strong", office.section || office.division));
     if (office.row) {
       button.append(element("span", `Sub Division · ${office.subdivision}`),
         element("span", `Division · ${office.division}`));
     } else {
-      const done = office.completed + office.culvertsCompleted;
       button.append(element("span", `${format.format(done)} of ${format.format(office.target)} complete`));
     }
-    if (index === 0) {
+    if (reached) {
+      button.classList.add("completed-section-card");
+    } else if (index === 0) {
       button.classList.add("rank-leader");
       if (!repeated) {
         const celebration = element("span", "", "rank-celebration");
@@ -771,8 +783,18 @@ function surveyStartedGroup(repeated = false) {
   return group;
 }
 
+const completedSections = progressRows.filter(row => row.target > 0 && row.completion === 1)
+  .sort((a, b) => (a.completedAt || "9999").localeCompare(b.completedAt || "9999")
+    || a.section.localeCompare(b.section));
+const mostSurveyedSections = rankedProgressRows.filter(row => row.completed + row.culvertsCompleted > 0)
+  .sort((a, b) => (b.completed + b.culvertsCompleted) - (a.completed + a.culvertsCompleted))
+  .slice(0, 3);
 setupSectionStrip(document.querySelector("#started-strip"), document.querySelector("#started-pause"),
-  topSections.length, repeated => rankedGroup(topSections, repeated), "No sections have completed a survey yet.");
+  completedSections.length, repeated => rankedGroup(completedSections, repeated, "reached"),
+  "No sections have completed their QField survey target yet.");
+setupSectionStrip(document.querySelector("#survey-volume-strip"), document.querySelector("#survey-volume-pause"),
+  mostSurveyedSections.length, repeated => rankedGroup(mostSurveyedSections, repeated, "volume"),
+  "No structures have been surveyed yet.");
 setupSectionStrip(document.querySelector("#division-leaders-strip"), document.querySelector("#division-leaders-pause"),
   topDivisions.length, repeated => rankedGroup(topDivisions, repeated), "No divisions have completed a survey yet.");
 setupSectionStrip(document.querySelector("#survey-started-strip"), document.querySelector("#survey-started-pause"),
