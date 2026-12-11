@@ -3,6 +3,7 @@
 import argparse
 import json
 import sqlite3
+import struct
 from collections import Counter, defaultdict
 from contextlib import closing
 from datetime import datetime
@@ -121,6 +122,50 @@ def survey_totals(database, baseline):
     return totals, details
 
 
+def map_features(database, sections, details):
+    geometry = database.execute("""
+        SELECT geometry_type_name, srs_id, z, m FROM gpkg_geometry_columns
+        WHERE table_name = 'bridge_survey_points' AND column_name = 'geom'
+    """).fetchone()
+    if geometry != ("POINT", 4326, 0, 0):
+        raise ValueError("Survey map expects two-dimensional WGS 84 points")
+    by_id = {
+        point_id: (section, item, point_type)
+        for section, structures in details.items()
+        for item in structures
+        for point_type, ids in item["points"].items()
+        for point_id in ids if point_id
+    }
+    for point_id, blob in database.execute("SELECT trim(point_id), geom FROM bridge_survey_points WHERE geom IS NOT NULL"):
+        if point_id not in by_id:
+            continue
+        if len(blob) < 29 or blob[:3] != b"GP\0":
+            raise ValueError(f"Invalid GeoPackage geometry for {point_id}")
+        flags = blob[3]
+        if flags & 16:
+            continue
+        envelope = (flags >> 1) & 7
+        if envelope > 4:
+            raise ValueError(f"Invalid geometry envelope for {point_id}")
+        offset = 8 + (0, 32, 48, 48, 64)[envelope]
+        if len(blob) != offset + 21 or blob[offset] not in (0, 1):
+            raise ValueError(f"Invalid point geometry for {point_id}")
+        kind, lon, lat = struct.unpack_from(("<" if blob[offset] else ">") + "Idd", blob, offset + 1)
+        if kind != 1 or not (-180 <= lon <= 180 and -90 <= lat <= 90):
+            raise ValueError(f"Invalid coordinates for {point_id}")
+        key, item, point_type = by_id[point_id]
+        office = sections[key]
+        yield {
+            "type": "Feature",
+            "geometry": {"type": "Point", "coordinates": [round(lon, 7), round(lat, 7)]},
+            "properties": {
+                "pointId": point_id, "name": item["name"], "type": item["type"],
+                "pointType": point_type, "status": item["status"],
+                **{field: office[field] for field in ("division", "subdivision", "section")},
+            },
+        }
+
+
 def refresh(survey, inventory, output, snapshot_at=None):
     baseline = load_baseline(inventory)
     targets = Counter(section for section, _ in baseline)
@@ -130,8 +175,9 @@ def refresh(survey, inventory, output, snapshot_at=None):
         raise ValueError("The inventory and dashboard section lists differ")
     with closing(sqlite3.connect(survey.resolve().as_uri() + "?mode=ro", uri=True)) as database:
         totals, details = survey_totals(database, baseline)
-    if totals.keys() - sections.keys():
-        raise ValueError(f"Survey records have unknown sections: {totals.keys() - sections.keys()}")
+        if totals.keys() - sections.keys():
+            raise ValueError(f"Survey records have unknown sections: {totals.keys() - sections.keys()}")
+        features = list(map_features(database, sections, details))
     for key, row in sections.items():
         row["records"] = targets[key]
         for field in ("bridges", "completed", "culverts", "culvertsCompleted", "newBridges", "newCulverts"):
@@ -140,6 +186,10 @@ def refresh(survey, inventory, output, snapshot_at=None):
     snapshot = snapshot_at or datetime.now(ZoneInfo("Asia/Kolkata"))
     data["date"] = snapshot.date().isoformat()
     data["snapshotAt"] = snapshot.isoformat(timespec="seconds")
+    map_data = {"type": "FeatureCollection", "snapshotAt": data["snapshotAt"], "features": features}
+    output.with_name("survey-points.json").write_text(
+        json.dumps(map_data, separators=(",", ":"), allow_nan=False) + "\n", encoding="utf-8",
+    )
     output.write_text("const dashboardData = " + json.dumps(data, indent=2) + ";\n", encoding="utf-8")
     additions = sum(row["newBridges"] + row["newCulverts"] for row in sections.values())
     print(f"Baseline: {len(baseline)}. New structures: {additions}. Revised target: {len(baseline) + additions}.")

@@ -39,7 +39,7 @@ h2 { margin: 0; font-size: 1.25rem; }
 .inventory { margin-top: 1rem; }
 .filters { display: flex; flex-wrap: wrap; gap: .85rem; margin: 1rem 0; }
 .filters label { display: grid; gap: .3rem; font-weight: 600; }
-select, input { font: inherit; color: inherit; border: 1px solid #9cb3a4; border-radius: .45rem; padding: .55rem; background: #fff; }
+select, input[type="search"] { font: inherit; color: inherit; border: 1px solid #9cb3a4; border-radius: .45rem; padding: .55rem; background: #fff; }
 :focus-visible { outline: 2px solid #21694b; outline-offset: 3px; }
 .table-scroll { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; min-width: 850px; text-align: left; }
@@ -199,7 +199,7 @@ p, .metric span, footer, .started-card span, .status-item span, .not-started-gro
 .panel-heading { margin-top: 0; }
 .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: .65rem .85rem; }
 .filters label, .field { font-size: .83rem; font-weight: 600; }
-select, input { min-width: 0; width: 100%; min-height: 2.55rem; border-color: #aabcc9; font-weight: 400; }
+select, input[type="search"] { min-width: 0; width: 100%; min-height: 2.55rem; border-color: #aabcc9; font-weight: 400; }
 .list-actions button, .list-actions a { border-color: #aabcc9; color: var(--accent); font-size: .83rem; font-weight: 600; min-height: 2.25rem; }
 .list-actions button:not(:disabled):hover, .list-actions a:hover { background: var(--tint); }
 #toggle-wide-table { background: var(--tint); border-color: #a1cfc4; }
@@ -270,6 +270,18 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
 .completion-scale { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .55rem; margin: 0 0 .65rem; color: var(--muted); font-size: .78rem; }
 .completion-gradient { width: 6rem; height: .55rem; border-radius: 1rem; border: 1px solid #0002; background: linear-gradient(90deg, var(--completion-low), #ffeab0, #bdebd4); }
 .completion-detail { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .35rem .6rem; }
+#survey-map { height: clamp(24rem, 64vh, 44rem); border: 1px solid var(--line); border-radius: .65rem; background: #edf4f4; isolation: isolate; }
+#survey-map[data-tiles-unavailable]::after { content: "Some basemap tiles could not load"; position: absolute; bottom: 1.6rem; left: .5rem; z-index: 500; padding: .3rem .55rem; border-radius: .25rem; background: #fff; color: var(--muted); font-size: .75rem; }
+.map-legend { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin: 0 0 .7rem; color: var(--muted); font-size: .85rem; }
+.map-legend span { display: inline-flex; align-items: center; gap: .35rem; }
+.survey-dot { width: .65rem; height: .65rem; border-radius: 50%; }
+.map-start { background: #08785f; }
+.map-end { background: #245bc0; }
+.map-central { background: #9b4d0a; }
+.survey-popup h3 { margin: 0 0 .3rem; font-size: .95rem; }
+.survey-popup p { margin: .2rem 0 !important; overflow-wrap: anywhere; }
+.survey-popup section + section { margin-top: .65rem; padding-top: .55rem; border-top: 1px solid var(--line); }
+.survey-popup > a { display: inline-block; margin-top: .5rem; }
 .completion-badge, .status-item .completion-badge, .started-card .rank-card-heading .completion-badge {
   display: inline-block;
   min-width: 3.1rem;

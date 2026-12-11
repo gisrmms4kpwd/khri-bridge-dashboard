@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="style.css">
   <script src="data.js" defer></script>
   <script src="dashboard.js" defer></script>
+  <script src="survey-map.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#dashboard-content">Skip to dashboard</a>
@@ -32,6 +33,7 @@
       <nav class="views" aria-label="Dashboard views">
         <button type="button" data-view="overview" aria-controls="overview-view" aria-pressed="true">Overview</button>
         <button type="button" data-view="status" aria-controls="status-view" aria-pressed="false">Survey status</button>
+        <button type="button" data-view="map" aria-controls="map-view" aria-pressed="false">Survey Map</button>
         <button type="button" data-view="structures" aria-controls="structures-view" aria-pressed="false">Bridge and Culvert Details</button>
         <button type="button" data-view="outside" aria-controls="outside-view" aria-pressed="false">Outside the Provided List</button>
         <button type="button" data-view="incomplete" aria-controls="incomplete-view" aria-pressed="false">Incomplete Surveys</button>
@@ -232,6 +234,27 @@
       <div id="structure-rows" class="structure-list"></div>
     </section>
     </div>
+    <section id="map-view" class="panel" aria-labelledby="survey-map-title" hidden>
+      <h2 id="survey-map-title">Survey Map</h2>
+      <div class="filters">
+        <label>Division <select id="map-division"><option value="">All divisions</option></select></label>
+        <label>Sub Division <select id="map-subdivision"><option value="">All sub divisions</option></select></label>
+        <label>Section <select id="map-section"><option value="">All sections</option></select></label>
+        <label>Structure type <select id="map-structure-type"><option value="">Bridges and culverts</option><option value="bridge">Bridge</option><option value="culvert">Culvert</option></select></label>
+        <label>Point type <select id="map-point-type"><option value="">All point types</option><option value="start">Start</option><option value="end">End</option><option value="central">Central</option></select></label>
+        <label>Find a point <input id="map-search" type="search" placeholder="Structure name or point ID"></label>
+      </div>
+      <div class="list-toolbar">
+        <p id="map-results" role="status"></p>
+        <div class="list-actions"><button type="button" id="fit-survey-map" disabled>Fit points</button></div>
+      </div>
+      <div class="map-legend" aria-label="Point colours">
+        <span><i class="survey-dot map-start" aria-hidden="true"></i>Start</span>
+        <span><i class="survey-dot map-end" aria-hidden="true"></i>End</span>
+        <span><i class="survey-dot map-central" aria-hidden="true"></i>Central</span>
+      </div>
+      <div id="survey-map" aria-label="Map of QField survey points"></div>
+    </section>
     <section id="outside-view" class="panel" aria-labelledby="outside-title" hidden>
       <h2 id="outside-title" tabindex="-1">Bridges and culverts outside the provided list</h2>
       <div class="filters">
