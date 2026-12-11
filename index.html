@@ -18,7 +18,13 @@
         <h1>Bridge Survey Dashboard</h1>
       </div>
       <p class="snapshot"><span>QFieldCloud snapshot</span><time id="snapshot"></time></p>
-      <p class="app-credit"><span>KHRI</span><span>Q Field App</span></p>
+      <div class="app-credit">
+        <div class="khri-brand">
+          <strong>KHRI</strong>
+          <span>Kerala Highway Research Institute</span>
+        </div>
+        <span class="qfield-credit">Q Field App</span>
+      </div>
     </div>
   </header>
   <main class="container dashboard-layout">
@@ -31,9 +37,12 @@
         <button type="button" data-view="incomplete" aria-controls="incomplete-view" aria-pressed="false">Incomplete Surveys</button>
         <button type="button" data-view="contact" aria-controls="contact-view" aria-pressed="false">Technical Help Contact</button>
       </nav>
-      <div class="list-actions sidebar-downloads" aria-label="Statewide downloads">
-        <a href="survey-report.pdf" download aria-label="Download statewide report as PDF">PDF</a>
-        <a href="survey-report.xlsx" download aria-label="Download statewide report as Excel">Excel</a>
+      <div class="sidebar-downloads" aria-labelledby="download-title">
+        <h2 id="download-title">Statewide reports</h2>
+        <div class="list-actions">
+          <a href="survey-report.pdf" download aria-label="Download statewide report as PDF">PDF</a>
+          <a href="survey-report.xlsx" download aria-label="Download statewide report as Excel">Excel</a>
+        </div>
       </div>
     </aside>
     <div class="dashboard-content" id="dashboard-content" tabindex="-1">
