@@ -43,6 +43,9 @@ const snapshotTime = snapshotAt && new Intl.DateTimeFormat("en-IN", {
   hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata",
 }).format(snapshotDate);
 snapshot.textContent = snapshotTime ? `${snapshotDay}, ${snapshotTime} IST` : snapshotDay;
+document.querySelector("#inventory-count").textContent = format.format(
+  sections.reduce((sum, section) => sum + section.records, 0),
+);
 
 for (const [value, label, outside] of [
   [totals.target, "Structures in target"],
