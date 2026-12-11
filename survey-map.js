@@ -12,7 +12,7 @@
   const structureFilter = document.querySelector("#map-structure-type");
   const search = document.querySelector("#map-search");
   const colours = { start: "#08785f", end: "#245bc0", central: "#9b4d0a" };
-  const labels = { start: "Start", end: "End", central: "Central" };
+  const labels = { start: "Start of bridge", end: "End of bridge", central: "Culvert" };
   let loading;
   let map;
 
@@ -46,10 +46,9 @@
     const container = element("div", "", "survey-popup");
     for (const point of points) {
       const card = document.createElement("section");
-      const type = point.type === "bridge" ? "Bridge" : "Culvert";
       card.append(
         element("h3", point.name),
-        element("p", `${type} · ${labels[point.pointType]} point · ${point.status}`),
+        element("p", `${labels[point.pointType]} · ${point.status}`),
         element("p", `${point.section} / ${point.subdivision} / ${point.division}`),
         element("p", `Point ID ${point.pointId}`),
       );
@@ -120,7 +119,7 @@
       markers.clearLayers();
       for (const { location, items } of locations.values()) {
         const point = items[0];
-        const title = `${point.name} · ${labels[point.pointType]} point`;
+        const title = `${point.name} · ${labels[point.pointType]}`;
         const marker = L.circleMarker(location, {
           radius: 6, color: "#fff", weight: 1.5,
           fillColor: colours[point.pointType], fillOpacity: .95,
