@@ -554,12 +554,15 @@ for (const section of topSections) {
 }
 topSectionsList.hidden = !topSections.length;
 document.querySelector("#top-sections-empty").hidden = !!topSections.length;
-for (const [level, id] of [["division", "top-divisions"], ["subdivision", "top-subdivisions"]]) {
-  const leaders = groupProgress(progressRows, level).filter(row => row.completion > 0)
+function topOffices(level) {
+  return groupProgress(progressRows, level).filter(row => row.completion > 0)
     .sort((a, b) => b.completion - a.completion ||
       (b.completed + b.culvertsCompleted) - (a.completed + a.culvertsCompleted) ||
       a.division.localeCompare(b.division) || a.subdivision.localeCompare(b.subdivision))
     .slice(0, 3);
+}
+const topDivisions = topOffices("division");
+for (const [leaders, id] of [[topDivisions, "top-divisions"], [topOffices("subdivision"), "top-subdivisions"]]) {
   const list = document.querySelector(`#${id}`);
   for (const office of leaders) {
     const item = document.createElement("li");
@@ -670,25 +673,30 @@ document.querySelector("#print-incomplete").addEventListener("click", () => wind
 setIncompleteSections();
 
 const rankMedals = ["🥇", "🥈"];
-function rankedSectionGroup(repeated = false) {
+function rankedGroup(leaders, repeated = false) {
   const group = element("div", "", "started-group");
   if (repeated) group.setAttribute("aria-hidden", "true");
-  for (const [index, section] of topSections.entries()) {
+  for (const [index, office] of leaders.entries()) {
     const button = element("button", "", "started-card");
     button.type = "button";
     if (repeated) button.tabIndex = -1;
     const heading = element("span", "", "rank-card-heading");
     const rank = element("span", `Rank ${index + 1}`);
     if (index < 3) {
-      const symbol = section.completion >= 1 ? (rankMedals[index] ?? "🏅") : "🏅";
+      const symbol = office.completion >= 1 ? (rankMedals[index] ?? "🏅") : "🏅";
       const medal = element("span", `${symbol} `, "rank-medal");
       medal.setAttribute("aria-hidden", "true");
       rank.prepend(medal);
     }
-    heading.append(rank, completionBadge(section.completion));
-    button.append(heading, element("strong", section.section),
-      element("span", `Sub Division · ${section.subdivision}`),
-      element("span", `Division · ${section.division}`));
+    heading.append(rank, completionBadge(office.completion));
+    button.append(heading, element("strong", office.section || office.division));
+    if (office.row) {
+      button.append(element("span", `Sub Division · ${office.subdivision}`),
+        element("span", `Division · ${office.division}`));
+    } else {
+      const done = office.completed + office.culvertsCompleted;
+      button.append(element("span", `${format.format(done)} of ${format.format(office.target)} complete`));
+    }
     if (index === 0) {
       button.classList.add("rank-leader");
       if (!repeated) {
@@ -705,7 +713,14 @@ function rankedSectionGroup(repeated = false) {
         button.append(celebration);
       }
     }
-    button.addEventListener("click", () => openSection(section.row));
+    button.addEventListener("click", () => {
+      if (office.row) {
+        openSection(office.row);
+      } else {
+        document.querySelector('[data-view="structures"]').click();
+        openProgressReport(office.division);
+      }
+    });
     group.append(button);
   }
   return group;
@@ -753,7 +768,9 @@ function surveyStartedGroup(repeated = false) {
 }
 
 setupSectionStrip(document.querySelector("#started-strip"), document.querySelector("#started-pause"),
-  topSections.length, rankedSectionGroup, "No sections have completed a survey yet.");
+  topSections.length, repeated => rankedGroup(topSections, repeated), "No sections have completed a survey yet.");
+setupSectionStrip(document.querySelector("#division-leaders-strip"), document.querySelector("#division-leaders-pause"),
+  topDivisions.length, repeated => rankedGroup(topDivisions, repeated), "No divisions have completed a survey yet.");
 setupSectionStrip(document.querySelector("#survey-started-strip"), document.querySelector("#survey-started-pause"),
   surveyStartedSections.length, surveyStartedGroup, "No sections have started a QField survey yet.");
 
