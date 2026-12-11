@@ -207,6 +207,36 @@ select, input { min-width: 0; width: 100%; min-height: 2.55rem; border-color: #a
 .started-card .rank-card-heading .rank-medal { font-size: 1rem; line-height: 1; vertical-align: -.08em; }
 .structure-entry summary, .contact-list li, .started-card, .status-item { background: #f1f6fa; }
 .structure-entry summary:hover, .started-card:hover, button.status-item:hover { background: var(--tint); }
+.started-card.rank-leader {
+  position: relative;
+  border-color: #c9b97a;
+  background: linear-gradient(135deg, #fff9e5, #fbfdfb 72%);
+}
+.started-card.rank-leader:hover { background: #fff6d9; }
+.rank-leader .rank-card-heading { border-bottom-color: #e2d7b5; }
+.rank-leader .rank-card-heading span { color: #684e15; }
+.rank-celebration { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; pointer-events: none; }
+.rank-celebration i {
+  position: absolute;
+  top: 49%;
+  left: 65%;
+  width: .27rem;
+  height: .48rem;
+  border-radius: .04rem;
+  background: #bc8318;
+  opacity: 0;
+}
+.rank-celebration i:nth-child(3n + 1) { background: #078573; }
+.rank-celebration i:nth-child(3n + 2) { background: #557ea0; }
+@media (prefers-reduced-motion: no-preference) {
+  .rank-celebration i { animation: rank-confetti 1.15s var(--confetti-delay) ease-out both; }
+}
+@keyframes rank-confetti {
+  0% { transform: translate(0, 0) scale(.45); }
+  12% { opacity: .85; }
+  48% { opacity: .85; }
+  100% { transform: translate(var(--confetti-x), var(--confetti-y)) rotate(190deg); opacity: 0; }
+}
 .table-scroll { border: 1px solid var(--line); border-radius: .55rem; }
 table { font-size: .85rem; }
 #section-progress table { min-width: 960px; }

@@ -663,6 +663,22 @@ function rankedSectionGroup(repeated = false) {
     button.append(heading, element("strong", section.section),
       element("span", `Sub Division · ${section.subdivision}`),
       element("span", `Division · ${section.division}`));
+    if (index === 0) {
+      button.classList.add("rank-leader");
+      if (!repeated) {
+        const celebration = element("span", "", "rank-celebration");
+        celebration.setAttribute("aria-hidden", "true");
+        for (let i = 0; i < 12; i++) {
+          const angle = i * Math.PI / 6;
+          const piece = element("i", "");
+          piece.style.setProperty("--confetti-x", `${Math.cos(angle) * (55 + 6 * (i % 3))}px`);
+          piece.style.setProperty("--confetti-y", `${Math.sin(angle) * (30 + 4 * (i % 3))}px`);
+          piece.style.setProperty("--confetti-delay", `${220 + (i % 4) * 55}ms`);
+          celebration.append(piece);
+        }
+        button.append(celebration);
+      }
+    }
     button.addEventListener("click", () => openSection(section.row));
     group.append(button);
   }
