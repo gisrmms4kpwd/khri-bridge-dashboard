@@ -531,9 +531,6 @@ function notStartedGroup(label, offices, headingTag) {
 document.querySelector("#not-started-groups").append(
   ...notStartedGroups.map(([label, offices]) => notStartedGroup(label, offices, "h4")),
 );
-document.querySelector("#overview-not-started-groups").append(
-  ...notStartedGroups.slice(0, 2).map(([label, offices]) => notStartedGroup(label, offices, "h3")),
-);
 for (const status of ["Complete", "In progress", "Not started"]) {
   const count = sections.filter(row => sectionStatus(row) === status).length;
   const card = element("div", "", "metric");
@@ -780,6 +777,39 @@ setupSectionStrip(document.querySelector("#division-leaders-strip"), document.qu
   topDivisions.length, repeated => rankedGroup(topDivisions, repeated), "No divisions have completed a survey yet.");
 setupSectionStrip(document.querySelector("#survey-started-strip"), document.querySelector("#survey-started-pause"),
   surveyStartedSections.length, surveyStartedGroup, "No sections have started a QField survey yet.");
+
+const overviewNotStarted = document.querySelector("#overview-not-started-groups");
+for (const [key, [label, offices]] of [["divisions", notStartedGroups[0]], ["subdivisions", notStartedGroups[1]]]) {
+  const section = document.createElement("section");
+  const toolbar = element("div", "", "list-toolbar");
+  const title = element("h3", `${label} (${offices.length})`);
+  title.id = `overview-not-started-${key}-title`;
+  const strip = element("div", "", "started-strip");
+  strip.id = `overview-not-started-${key}`;
+  strip.tabIndex = 0;
+  strip.setAttribute("aria-labelledby", title.id);
+  strip.append(element("div", "", "started-track"));
+  const actions = element("div", "", "list-actions");
+  const pause = element("button", "Pause", "strip-pause");
+  pause.type = "button";
+  pause.setAttribute("aria-controls", strip.id);
+  pause.setAttribute("aria-pressed", "false");
+  actions.append(pause);
+  toolbar.append(title, actions);
+  section.append(toolbar, strip);
+  overviewNotStarted.append(section);
+  setupSectionStrip(strip, pause, offices.length, (repeated = false) => {
+    const group = element("div", "", "started-group");
+    if (repeated) group.setAttribute("aria-hidden", "true");
+    for (const [name, parent] of offices) {
+      const card = element("div", "", "started-card not-started-card");
+      card.append(element("strong", name));
+      if (parent) card.append(element("span", parent));
+      group.append(card);
+    }
+    return group;
+  }, "All have started.");
+}
 
 const outsideStructures = sections.flatMap(section =>
   section.structures.filter(row => row.new).map(row => ({ section, row }))

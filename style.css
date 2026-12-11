@@ -102,7 +102,9 @@ button.status-item { cursor: pointer; }
 .not-started-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1rem; }
 .not-started-groups h4 { margin: .3rem 0 .65rem; }
 #overview-not-started-groups { margin-top: .8rem; }
-#overview-not-started-groups h3 { margin: .3rem 0 .65rem; font-size: 1rem; }
+#overview-not-started-groups section + section { border-top: 1px solid var(--line); margin-top: .55rem; padding-top: .7rem; }
+#overview-not-started-groups h3 { font-size: 1rem; }
+#overview-not-started-groups .started-strip { padding-bottom: .25rem; }
 .not-started-groups ul { list-style: none; margin: 0; padding: 0; max-height: 18rem; overflow: auto; }
 .not-started-groups li { padding: .4rem 0; border-bottom: 1px solid #e0e9e2; }
 .not-started-groups small { display: block; color: #496158; }
@@ -205,6 +207,8 @@ select, input { min-width: 0; width: 100%; min-height: 2.55rem; border-color: #a
 .fill { background: #078573; }
 .structure-entry, .contact-list li, .started-card { border-color: var(--line); }
 .started-card { flex-basis: 14rem; padding: .8rem; }
+#overview-view .started-card { flex-basis: 11rem; padding: .66rem; }
+#overview-view .not-started-card { cursor: default; background: #f1f6fa; }
 .started-card .rank-card-heading { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .65rem; margin-bottom: .25rem; border-bottom: 1px solid var(--line); padding-bottom: .35rem; }
 .started-card .rank-card-heading span { color: var(--accent); font-size: .78rem; font-weight: 650; font-variant-numeric: tabular-nums; }
 .started-card .rank-card-heading .rank-medal { font-size: 1rem; line-height: 1; vertical-align: -.08em; }
