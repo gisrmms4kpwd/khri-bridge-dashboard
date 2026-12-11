@@ -503,7 +503,7 @@ for (const row of sections) {
   if (!subdivisions.has(key)) subdivisions.set(key, []);
   subdivisions.get(key).push(row);
 }
-for (const [label, offices] of [
+const notStartedGroups = [
   ["Divisions", [...counts.keys()].sort()
     .filter(name => sections.filter(row => row.division === name).every(notStarted))
     .map(name => [name, ""])],
@@ -511,9 +511,10 @@ for (const [label, offices] of [
     .map(([row]) => [row.subdivision, `${row.division} Division`]).sort((a, b) => a[0].localeCompare(b[0]))],
   ["Sections", sections.filter(notStarted).map(row => [row.section, `${row.subdivision} Sub Division`, `${row.division} Division`])
     .sort((a, b) => a[0].localeCompare(b[0]))],
-]) {
+];
+function notStartedGroup(label, offices, headingTag) {
   const group = element("section", "");
-  group.append(element("h4", `${label} (${offices.length})`));
+  group.append(element(headingTag, `${label} (${offices.length})`));
   if (offices.length) {
     const list = element("ul", "");
     for (const [office, ...context] of offices) {
@@ -525,8 +526,14 @@ for (const [label, offices] of [
   } else {
     group.append(element("p", "All have started."));
   }
-  document.querySelector("#not-started-groups").append(group);
+  return group;
 }
+document.querySelector("#not-started-groups").append(
+  ...notStartedGroups.map(([label, offices]) => notStartedGroup(label, offices, "h4")),
+);
+document.querySelector("#overview-not-started-groups").append(
+  ...notStartedGroups.slice(0, 2).map(([label, offices]) => notStartedGroup(label, offices, "h3")),
+);
 for (const status of ["Complete", "In progress", "Not started"]) {
   const count = sections.filter(row => sectionStatus(row) === status).length;
   const card = element("div", "", "metric");
