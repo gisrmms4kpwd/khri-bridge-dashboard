@@ -10159,8 +10159,8 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "I Painavu",
       "records": 69,
-      "bridges": 8,
-      "completed": 8,
+      "bridges": 9,
+      "completed": 9,
       "culverts": 0,
       "newBridges": 1,
       "newCulverts": 0,
@@ -10696,10 +10696,17 @@ const dashboardData = {
         },
         {
           "name": "Vellathoval power house bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "7b4665bf-9c14-4995-b710-c52b78bdc8a9"
+            ],
+            "start": [
+              "e64c1676-88c1-421c-b323-e2225ab481ec"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Vettikkamatom",
@@ -18675,10 +18682,10 @@ const dashboardData = {
       "subdivision": "Palakkad",
       "section": "Mannarkkad",
       "records": 72,
-      "bridges": 45,
-      "completed": 43,
+      "bridges": 50,
+      "completed": 50,
       "culverts": 0,
-      "newBridges": 2,
+      "newBridges": 1,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -18726,10 +18733,17 @@ const dashboardData = {
         },
         {
           "name": "Ariyoor thodu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "2376abf2-52c6-49ff-b574-e8aed38a5a67"
+            ],
+            "start": [
+              "acf7ad69-8b84-4a1d-b9bb-e25e10363a93"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Azhiyannur Canal Bridge",
@@ -18753,26 +18767,18 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Canal Pirivu Cause way",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "start": [
-              "88d3834b-15e4-4cba-8e57-5d7af37365ee"
-            ]
-          },
-          "status": "In progress"
-        },
-        {
-          "name": "Canal Pirivu Causeway",
+          "name": "Canalpirivu Causeway",
           "type": "bridge",
           "new": true,
           "points": {
             "end": [
-              "168bef4b-454f-4654-9050-140236672963"
+              "1d635bf4-833b-4dca-9ba1-0f7f770af387"
+            ],
+            "start": [
+              "b5df4473-4ae4-4012-8948-d3110a478860"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Changaleeri Causeway",
@@ -18972,10 +18978,17 @@ const dashboardData = {
         },
         {
           "name": "Kombankallu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "b0104a9b-6333-4911-82f2-baecdd1137f2"
+            ],
+            "start": [
+              "911e4c87-1f3c-4835-85d5-bc59af61b589"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kooduthara Bridge",
@@ -19000,10 +19013,17 @@ const dashboardData = {
         },
         {
           "name": "Kootilakkadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "baff8143-3cdc-45b9-a755-13d601fe02a9"
+            ],
+            "start": [
+              "5e0646db-56aa-4646-ba52-2659cf08869e"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kottathara Bridge",
@@ -19245,10 +19265,17 @@ const dashboardData = {
         },
         {
           "name": "Palakkadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "7f517457-f36e-4add-bd71-40189c2e0dcd"
+            ],
+            "start": [
+              "e99c1e8c-a5b1-43e2-ad4a-300865ff352f"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Palapotta thodu bridge",
@@ -19273,10 +19300,17 @@ const dashboardData = {
         },
         {
           "name": "Parali Bridge II(near thenur)",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "37d8f123-f1cb-45b5-8431-30a20980c091"
+            ],
+            "start": [
+              "be252b18-574e-4f03-b62a-4037c97b1176"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Parali Causeway",
@@ -19343,10 +19377,17 @@ const dashboardData = {
         },
         {
           "name": "Sambarakkodu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "ec857b9a-b9c5-4e87-8822-5a8f0454ee87"
+            ],
+            "start": [
+              "208071dc-bce0-49fc-af6f-16e2debe9f12"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Sathramkavu Bridge",
@@ -25859,5 +25900,5 @@ const dashboardData = {
       "completedAt": null
     }
   ],
-  "snapshotAt": "2026-12-11T18:59:56+05:30"
+  "snapshotAt": "2026-12-11T20:07:53+05:30"
 };
