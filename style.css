@@ -258,6 +258,20 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
 #section-progress thead th[aria-sort] { color: #07554c; background: #dceeea; }
 #results, .table-note { font-size: .83rem; }
 .table-note { margin: .5rem 0 .85rem; }
+.completion-scale { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .55rem; margin: 0 0 .65rem; color: var(--muted); font-size: .78rem; }
+.completion-gradient { width: 6rem; height: .55rem; border-radius: 1rem; border: 1px solid #0002; background: linear-gradient(90deg, #ffd8d5, #ffeab0, #bdebd4); }
+.completion-detail { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .35rem .6rem; }
+.completion-badge, .status-item .completion-badge, .started-card .rank-card-heading .completion-badge {
+  display: inline-block;
+  min-width: 3.1rem;
+  padding: .13rem .38rem;
+  border-radius: .32rem;
+  color: #183044;
+  text-align: right;
+  font-size: .8rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
 .progress-report-summary { padding: .8rem 1rem; border: 1px solid var(--line); border-radius: .55rem; background: #f1f6fa; }
 .progress-report-summary h3 { margin: 0; font-size: .95rem; }
 .progress-report-summary dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr)); gap: .65rem 1rem; margin: .55rem 0 0; }
@@ -308,9 +322,14 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
   .print-progress .masthead h1 { font-size: 1.8rem; }
   .print-progress .masthead p { margin: .2rem 0; }
   .print-progress #structures-view > #section-progress { display: block; }
+  .print-progress #section-progress { padding: .65rem; }
   .print-progress #structures-view > :not(#section-progress) { display: none; }
   .print-progress #section-progress table { min-width: 0; font-size: 9pt; }
+  .completion-scale, .completion-badge { print-color-adjust: exact; }
+  .print-progress .completion-badge { padding: 0 .16rem; min-width: auto; font-size: inherit; }
   .print-progress .progress-report-summary { break-inside: avoid; }
+  .print-progress .progress-report-summary { padding-block: .4rem; }
+  .print-progress .completion-scale { margin-bottom: .3rem; }
   .print-progress footer { padding: .4rem 0 0; font-size: 8pt; }
   .print-progress #section-progress th, .print-progress #section-progress td { padding: 1.5px 3px; }
   .print-progress #section-progress thead { display: table-header-group; }

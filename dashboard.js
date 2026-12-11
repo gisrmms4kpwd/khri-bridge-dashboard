@@ -33,6 +33,22 @@ function element(tag, text, className = "") {
   return node;
 }
 
+function completionBadge(rate) {
+  const value = Math.max(0, Math.min(1, rate));
+  const badge = element("span", percent.format(value), "completion-badge");
+  const from = value < .5 ? "#ffd8d5" : "#ffeab0";
+  const to = value < .5 ? "#ffeab0" : "#bdebd4";
+  const weight = value < .5 ? value * 200 : (value - .5) * 200;
+  badge.style.backgroundColor = `color-mix(in srgb, ${from}, ${to} ${weight}%)`;
+  return badge;
+}
+
+function completionCell(rate) {
+  const cell = element("td", rate === null ? "—" : "", "number");
+  if (rate !== null) cell.append(completionBadge(rate));
+  return cell;
+}
+
 const snapshot = document.querySelector("#snapshot");
 snapshot.dateTime = snapshotAt ?? date;
 const snapshotDate = new Date(snapshot.dateTime);
@@ -67,8 +83,10 @@ for (const [value, label, outside] of [
   }
   document.querySelector("#metrics").append(card);
 }
-document.querySelector("#progress-summary").textContent =
-  `${percent.format((totals.completed + totals.culvertsCompleted) / totals.target)} of target complete · ${format.format(totals.bridges - totals.completed)} bridges in progress`;
+document.querySelector("#progress-summary").append(
+  completionBadge((totals.completed + totals.culvertsCompleted) / totals.target),
+  ` of target complete · ${format.format(totals.bridges - totals.completed)} bridges in progress`,
+);
 const statewideProgress = document.querySelector("#statewide-progress");
 statewideProgress.max = totals.target;
 statewideProgress.value = totals.completed + totals.culvertsCompleted;
@@ -221,7 +239,7 @@ function render() {
       reportLocation(row.subdivision, row.subdivision && (() => openProgressReport(row.division, row.subdivision))),
       reportLocation(row.section, row.row && (() => openSection(row.row))),
       ...numericProgressColumns.map(key => element("td", format.format(row[key]), "number")),
-      element("td", percent.format(row.completion), "number"),
+      completionCell(row.completion),
     );
     body.append(tr);
   }
@@ -231,7 +249,7 @@ function render() {
   label.colSpan = 3;
   label.scope = "row";
   total.append(label, ...numericProgressColumns.map(key => element("td", format.format(sums[key]), "number")),
-    element("td", sums.target ? percent.format(sums.completion) : "—", "number"));
+    completionCell(sums.target ? sums.completion : null));
   document.querySelector("#section-totals").replaceChildren(total);
   const reportLabels = { division: "division", subdivision: "sub division", section: "section" };
   const scope = [
@@ -245,11 +263,13 @@ function render() {
     ["Target", format.format(sums.target)],
     ["Bridges surveyed", format.format(sums.completed)],
     ["Culverts surveyed", format.format(sums.culvertsCompleted)],
-    ["Complete", sums.target ? percent.format(sums.completion) : "—"],
+    ["Complete", sums.target ? completionBadge(sums.completion) : "—"],
   ];
   document.querySelector("#progress-summary-values").replaceChildren(...summaryValues.map(([label, value]) => {
     const item = document.createElement("div");
-    item.append(element("dt", label), element("dd", value));
+    const detail = document.createElement("dd");
+    detail.append(value);
+    item.append(element("dt", label), detail);
     return item;
   }));
   document.querySelector("#results").textContent = shown.length
@@ -525,7 +545,7 @@ for (const section of topSections) {
   const done = section.completed + section.culvertsCompleted;
   button.append(
     element("strong", `${section.section} (${section.division})`),
-    element("span", `${format.format(done)} of ${format.format(section.target)} complete · ${percent.format(section.completion)}`),
+    completionDetail(`${format.format(done)} of ${format.format(section.target)} complete`, section.completion),
   );
   button.addEventListener("click", () => openSection(section.row));
   item.append(button);
@@ -548,7 +568,7 @@ for (const [level, id] of [["division", "top-divisions"], ["subdivision", "top-s
     const completed = office.completed + office.culvertsCompleted;
     button.append(
       element("strong", name),
-      element("span", `${format.format(completed)} of ${format.format(office.target)} complete · ${percent.format(office.completion)}`),
+      completionDetail(`${format.format(completed)} of ${format.format(office.target)} complete`, office.completion),
     );
     button.addEventListener("click", () => {
       document.querySelector('[data-view="structures"]').click();
@@ -572,6 +592,12 @@ for (const name of [...counts.keys()].sort()) {
   });
   document.querySelector("#division-status").append(item);
 }
+function completionDetail(label, rate) {
+  const detail = element("span", label, "completion-detail");
+  detail.append(completionBadge(rate));
+  return detail;
+}
+
 function renderSectionStatus() {
   const shown = rankedProgressRows.filter(row => !statusFilter.value || sectionStatus(row) === statusFilter.value);
   const list = document.querySelector("#section-status-list");
@@ -580,7 +606,7 @@ function renderSectionStatus() {
     const button = element("button", "", "status-item");
     button.type = "button";
     button.append(element("strong", section.section),
-      element("span", `${section.division} · ${sectionStatus(section)} · ${percent.format(section.completion)} complete`));
+      completionDetail(`${section.division} · ${sectionStatus(section)}`, section.completion));
     button.addEventListener("click", () => openSection(section.row));
     list.append(button);
   }
@@ -658,8 +684,7 @@ function rankedSectionGroup(repeated = false) {
       medal.setAttribute("aria-hidden", "true");
       rank.prepend(medal);
     }
-    heading.append(rank,
-      element("span", `${percent.format(section.completion)} complete`));
+    heading.append(rank, completionBadge(section.completion));
     button.append(heading, element("strong", section.section),
       element("span", `Sub Division · ${section.subdivision}`),
       element("span", `Division · ${section.division}`));
