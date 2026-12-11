@@ -38,6 +38,12 @@ def survey_totals(database, baseline):
                p.point_type, l.structure_name, p.point_id
         FROM bridge_survey_points AS p
         LEFT JOIN lookup_structure_name AS l ON p.structure_catalog_id = l.fid
+        -- Synced empty forms may contain a generated point ID but no survey data.
+        WHERE NOT (
+            p.geom IS NULL AND p.section IS NULL AND p.structure_type IS NULL
+            AND p.bridge_id IS NULL AND p.structure_name IS NULL
+            AND p.structure_catalog_id IS NULL AND p.point_type IS NULL
+        )
     """)
     points = []
     names_by_id = defaultdict(set)
