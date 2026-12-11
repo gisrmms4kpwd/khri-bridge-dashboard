@@ -373,13 +373,13 @@ function renderStructures() {
     const statusLabel = row.status;
     const counts = element("span", "", "point-counts");
     counts.append(element("span", structureTypeLabels[row.type]));
-    if (row.new) counts.append(element("span", "New structure"));
     for (const label of required) {
       counts.append(element("span", `${label} points ${row.points[label.toLowerCase()]?.length ?? 0}`));
     }
     const state = element("span", statusLabel, row.status === "Complete" ? "point-state" : "point-state pending");
     if (missing.length) state.append(element("small", `${missing.join(" and ")} ${missing.length === 1 ? "point" : "points"} pending`));
-    summary.append(element("strong", row.name), state, counts);
+    const name = row.new ? `${row.name} (Outside the provided list)` : row.name;
+    summary.append(element("strong", name), state, counts);
     const body = element("div", "", "structure-entry-body");
     if (!required.length) body.append(element("p", "Structure type is awaiting a QField entry."));
     for (const label of required) {
