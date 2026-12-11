@@ -8,6 +8,7 @@
   --line: #dbe4ec;
   --accent: #076759;
   --tint: #e4f4f0;
+  --completion-low: #8f1d24;
 }
 * { box-sizing: border-box; }
 body { margin: 0; }
@@ -259,7 +260,7 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
 #results, .table-note { font-size: .83rem; }
 .table-note { margin: .5rem 0 .85rem; }
 .completion-scale { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .55rem; margin: 0 0 .65rem; color: var(--muted); font-size: .78rem; }
-.completion-gradient { width: 6rem; height: .55rem; border-radius: 1rem; border: 1px solid #0002; background: linear-gradient(90deg, #ffd8d5, #ffeab0, #bdebd4); }
+.completion-gradient { width: 6rem; height: .55rem; border-radius: 1rem; border: 1px solid #0002; background: linear-gradient(90deg, var(--completion-low), #ffeab0, #bdebd4); }
 .completion-detail { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .35rem .6rem; }
 .completion-badge, .status-item .completion-badge, .started-card .rank-card-heading .completion-badge {
   display: inline-block;

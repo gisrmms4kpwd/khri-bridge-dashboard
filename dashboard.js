@@ -36,10 +36,11 @@ function element(tag, text, className = "") {
 function completionBadge(rate) {
   const value = Math.max(0, Math.min(1, rate));
   const badge = element("span", percent.format(value), "completion-badge");
-  const from = value < .5 ? "#ffd8d5" : "#ffeab0";
+  const from = value < .5 ? "var(--completion-low)" : "#ffeab0";
   const to = value < .5 ? "#ffeab0" : "#bdebd4";
   const weight = value < .5 ? value * 200 : (value - .5) * 200;
   badge.style.backgroundColor = `color-mix(in srgb, ${from}, ${to} ${weight}%)`;
+  badge.style.color = value <= .16 ? "#fff" : "#000";
   return badge;
 }
 
