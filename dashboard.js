@@ -677,8 +677,6 @@ document.querySelector("#print-incomplete").addEventListener("click", () => wind
 setIncompleteSections();
 
 const rankMedals = ["🥇", "🥈"];
-const ordinal = new Intl.PluralRules("en", { type: "ordinal" });
-const rankSuffixes = { one: "st", two: "nd", few: "rd", other: "th" };
 
 function rankedGroup(leaders, repeated = false, mode = "rank") {
   const group = element("div", "", "started-group");
@@ -690,9 +688,7 @@ function rankedGroup(leaders, repeated = false, mode = "rank") {
     const heading = element("span", "", "rank-card-heading");
     const position = index + 1;
     const reached = mode === "reached";
-    const title = reached
-      ? office.completedAt ? `${position}${rankSuffixes[ordinal.select(position)]} reached` : "Complete"
-      : `Rank ${position}`;
+    const title = reached ? String(position) : `Rank ${position}`;
     const rank = element("span", title);
     if (!reached && index < 3) {
       const symbol = office.completion >= 1 ? (rankMedals[index] ?? "🏅") : "🏅";
