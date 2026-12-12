@@ -12,6 +12,10 @@ from zoneinfo import ZoneInfo
 
 import openpyxl
 
+EXCLUDED_STRUCTURES = {
+    "tirur": {"kundayar bridge", "rob devadhar bridge", "tirunavaya rob"},
+}
+
 
 def clean(value):
     return " ".join(str(value or "").casefold().split())
@@ -28,6 +32,7 @@ def load_baseline(path):
             (section_key(row[5]), " ".join(str(row[2]).split()))
             for row in workbook.worksheets[0].values
             if row[0] == "Bridge" and clean(row[2])
+            and clean(row[2]) not in EXCLUDED_STRUCTURES.get(section_key(row[5]), ())
         ]
     finally:
         workbook.close()
@@ -58,6 +63,9 @@ def survey_totals(database, baseline):
         structure_id = clean(structure_id)
         name = " ".join(str(name or "").split())
         catalog_name = " ".join(str(catalog_name or "").split())
+        excluded = EXCLUDED_STRUCTURES.get(section, ())
+        if clean(catalog_name or name) in excluded:
+            continue
         if clean(name) in {"test", "test bridge", "test culvert"}:
             continue
         if not section or kind not in {"bridge", "culvert"} or not (structure_id or name or catalog_name):
