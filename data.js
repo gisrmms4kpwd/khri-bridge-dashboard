@@ -4480,10 +4480,10 @@ const dashboardData = {
       "subdivision": "Kollam",
       "section": "Karunagappally",
       "records": 18,
-      "bridges": 12,
-      "completed": 10,
+      "bridges": 11,
+      "completed": 11,
       "culverts": 0,
-      "newBridges": 2,
+      "newBridges": 1,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -4492,22 +4492,14 @@ const dashboardData = {
           "type": "bridge",
           "new": true,
           "points": {
+            "end": [
+              "0ac07bfb-4289-4b06-b2c6-63f244e52f54"
+            ],
             "start": [
               "8e3cdc30-606c-428e-a7f5-ee35a0516542"
             ]
           },
-          "status": "In progress"
-        },
-        {
-          "name": "Ayiramythengu bridge",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "end": [
-              "0ac07bfb-4289-4b06-b2c6-63f244e52f54"
-            ]
-          },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "CHAMPAKADAVU BRIDGE",
@@ -16897,7 +16889,7 @@ const dashboardData = {
       "subdivision": "Thrissur",
       "section": "Thrissur",
       "records": 87,
-      "bridges": 29,
+      "bridges": 28,
       "completed": 26,
       "culverts": 1,
       "newBridges": 1,
@@ -16920,14 +16912,10 @@ const dashboardData = {
         },
         {
           "name": "Akamala Bridge",
-          "type": "bridge",
+          "type": "unconfirmed",
           "new": false,
-          "points": {
-            "end": [
-              "f1e5ee88-6f3e-473a-869f-0c9257287513"
-            ]
-          },
-          "status": "In progress"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Aloor Bridge",
@@ -27052,5 +27040,5 @@ const dashboardData = {
       "completedAt": null
     }
   ],
-  "snapshotAt": "2026-12-12T18:29:39+05:30"
+  "snapshotAt": "2026-12-12T19:07:26+05:30"
 };
