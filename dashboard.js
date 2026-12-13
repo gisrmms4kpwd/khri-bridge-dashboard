@@ -690,8 +690,8 @@ function rankedGroup(leaders, repeated = false, mode = "rank") {
     const reached = mode === "reached";
     const title = reached ? String(position) : `Rank ${position}`;
     const rank = element("span", title);
-    if (!reached && index < 3) {
-      const symbol = office.completion >= 1 ? (rankMedals[index] ?? "🏅") : "🏅";
+    if (reached || index < 3) {
+      const symbol = reached ? "🥇" : office.completion >= 1 ? (rankMedals[index] ?? "🏅") : "🏅";
       const medal = element("span", `${symbol} `, "rank-medal");
       medal.setAttribute("aria-hidden", "true");
       rank.prepend(medal);
