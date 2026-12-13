@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 import openpyxl
 
 EXCLUDED_STRUCTURES = {
+    "mannarkkad": {"vazhakkal potty palam"},
     "tirur": {"kundayar bridge", "rob devadhar bridge", "tirunavaya rob"},
 }
 
