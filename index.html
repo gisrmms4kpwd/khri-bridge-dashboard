@@ -37,6 +37,7 @@
         <button type="button" data-view="structures" aria-controls="structures-view" aria-pressed="false">Bridge and Culvert Details</button>
         <button type="button" data-view="outside" aria-controls="outside-view" aria-pressed="false">Outside the Provided List</button>
         <button type="button" data-view="incomplete" aria-controls="incomplete-view" aria-pressed="false">Incomplete Surveys</button>
+        <button type="button" data-view="deleted" aria-controls="deleted-view" aria-pressed="false">Deleted Structures</button>
         <button type="button" data-view="contact" aria-controls="contact-view" aria-pressed="false">Technical Help Contact</button>
       </nav>
       <div class="sidebar-downloads" aria-labelledby="download-title">
@@ -298,6 +299,24 @@
         <table>
           <thead><tr><th scope="col">Structure</th><th scope="col">Division</th><th scope="col">Section</th><th scope="col">Type</th><th scope="col">Missing points</th><th scope="col">Status</th></tr></thead>
           <tbody id="incomplete-rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <section id="deleted-view" class="panel" aria-labelledby="deleted-title" hidden>
+      <h2 id="deleted-title">Deleted Structures</h2>
+      <p>Structures excluded by the QField survey dropdown filters, listed by section and dropdown name.</p>
+      <div class="table-scroll" tabindex="0" aria-label="Structures excluded from the QField dropdown">
+        <table>
+          <thead><tr><th scope="col">Section</th><th scope="col">Dropdown name</th></tr></thead>
+          <tbody>
+            <tr><td>Ernakulam</td><td>Thoppumpady BOT Bridge (Gate way of Cochin Bridge)</td></tr>
+            <tr><td>Mannarkkad</td><td>Vazhakkal potty palam</td></tr>
+            <tr><td>Shornur</td><td>East Ottapalam (also spelled East Ottappalam in the filter)</td></tr>
+            <tr><td>Shornur</td><td>Karimpuzha</td></tr>
+            <tr><td>Tirur</td><td>Kundayar Bridge</td></tr>
+            <tr><td>Tirur</td><td>ROB Devadhar Bridge</td></tr>
+            <tr><td>Tirur</td><td>Tirunavaya ROB</td></tr>
+          </tbody>
         </table>
       </div>
     </section>
