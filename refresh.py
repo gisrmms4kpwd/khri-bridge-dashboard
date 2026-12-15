@@ -22,9 +22,20 @@ def section_key(value):
 
 DROPDOWN_EXCLUSIONS = json.loads(Path(__file__).with_name("dropdown-exclusions.json").read_text(encoding="utf-8"))
 EXCLUDED_STRUCTURES = {
-    section_key(section): {clean(name) for names in entries for name in names}
+    section_key(section): {clean(name) for names in entries if isinstance(names, list) for name in names}
     for section, entries in DROPDOWN_EXCLUSIONS.items()
 }
+EXACT_EXCLUDED_STRUCTURES = {
+    section_key(section): {entry["exactName"] for entry in entries if isinstance(entry, dict)}
+    for section, entries in DROPDOWN_EXCLUSIONS.items()
+}
+
+
+def excluded_structure(section, name):
+    return (
+        clean(name) in EXCLUDED_STRUCTURES.get(section, ())
+        or str(name or "").strip() in EXACT_EXCLUDED_STRUCTURES.get(section, ())
+    )
 
 
 def load_baseline(path):
@@ -34,7 +45,7 @@ def load_baseline(path):
             (section_key(row[5]), " ".join(str(row[2]).split()))
             for row in workbook.worksheets[0].values
             if row[0] == "Bridge" and clean(row[2])
-            and clean(row[2]) not in EXCLUDED_STRUCTURES.get(section_key(row[5]), ())
+            and not excluded_structure(section_key(row[5]), row[2])
         ]
     finally:
         workbook.close()
@@ -65,8 +76,7 @@ def survey_totals(database, baseline):
         structure_id = clean(structure_id)
         name = " ".join(str(name or "").split())
         catalog_name = " ".join(str(catalog_name or "").split())
-        excluded = EXCLUDED_STRUCTURES.get(section, ())
-        if clean(catalog_name) in excluded or clean(name) in excluded:
+        if excluded_structure(section, catalog_name or name) or clean(name) in EXCLUDED_STRUCTURES.get(section, ()):
             continue
         if clean(name) in {"test", "test bridge", "test culvert"}:
             continue
