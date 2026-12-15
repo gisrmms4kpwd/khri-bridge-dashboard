@@ -1139,8 +1139,8 @@ const dashboardData = {
       "subdivision": "Alappuzha",
       "section": "Mannar",
       "records": 58,
-      "bridges": 58,
-      "completed": 58,
+      "bridges": 60,
+      "completed": 60,
       "culverts": 1,
       "newBridges": 5,
       "newCulverts": 0,
@@ -1365,10 +1365,17 @@ const dashboardData = {
         },
         {
           "name": "Kadampoor Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "63e5f5ff-ac11-4486-8714-762403099345"
+            ],
+            "start": [
+              "dcb5c029-aaf5-485a-8e77-dd55b1f0b1b6"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kadanthodu Bridge",
@@ -1859,10 +1866,17 @@ const dashboardData = {
         },
         {
           "name": "Tharayilkadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "f94a03fa-25b1-4b40-b8e3-e9fae98cbe70"
+            ],
+            "start": [
+              "c4c13380-2b29-4066-8986-9d33d4638830"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thulakuzhi Bridge",
@@ -15047,8 +15061,8 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Aluva",
       "records": 60,
-      "bridges": 40,
-      "completed": 39,
+      "bridges": 44,
+      "completed": 43,
       "culverts": 1,
       "newBridges": 2,
       "newCulverts": 0,
@@ -15260,10 +15274,17 @@ const dashboardData = {
         },
         {
           "name": "Elavanthy bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "a2d3594f-8d85-496f-a1f9-4d0dccb8d891"
+            ],
+            "start": [
+              "67bb0297-a006-4819-be6a-acea282cd8db"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Elookkara -Uliyannor Bridge",
@@ -15372,10 +15393,17 @@ const dashboardData = {
         },
         {
           "name": "Kottamam bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "eb7b4cac-f0c3-4f21-9a42-9157d5b18011"
+            ],
+            "start": [
+              "62e4db6b-aafd-41cd-a711-05b08e313880"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kunjunnikkara-Uliyannoor bridge",
@@ -15421,10 +15449,17 @@ const dashboardData = {
         },
         {
           "name": "Malothu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "415af9d4-9793-4c0d-9e40-39a54e6fe61f"
+            ],
+            "start": [
+              "a1b5244a-a93d-4368-932b-e0fe42750370"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Mariappady Bridge",
@@ -15442,10 +15477,17 @@ const dashboardData = {
         },
         {
           "name": "Marygiri Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "c7ca2b47-c3f1-41bf-808a-57e7d268f5a9"
+            ],
+            "start": [
+              "f2e6a906-bc1b-439e-a9f1-0a721dbf1c98"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Methanam Bridge",
@@ -26139,7 +26181,7 @@ const dashboardData = {
       "division": "Palakkad",
       "subdivision": "Palakkad",
       "section": "Shornur",
-      "records": 48,
+      "records": 45,
       "bridges": 47,
       "completed": 47,
       "culverts": 0,
@@ -26230,13 +26272,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "East ottapalam",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "East Ottapalam Bridge",
@@ -26421,13 +26456,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Karimbuzha",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Karimpuzha Bridge",
           "type": "bridge",
           "new": false,
@@ -26510,13 +26538,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "KPIP CANAL BRIDGE 2",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "KPIP Canal bridge 3",
@@ -26827,15 +26848,15 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-14T19:31:57.534000+05:30"
     },
     {
       "division": "Kozhikode",
       "subdivision": "Wayanad",
       "section": "Padinjarethara",
       "records": 82,
-      "bridges": 15,
-      "completed": 15,
+      "bridges": 19,
+      "completed": 19,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -26927,24 +26948,45 @@ const dashboardData = {
         },
         {
           "name": "Cheekkallur Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "08d83ee0-378a-43e3-9f4e-bf527ebc898e"
+            ],
+            "start": [
+              "9d551e9f-152c-4d6c-9015-226d3dfa1724"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Chekady Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "ebeaca20-757d-4cf3-8289-1eb7acda65c4"
+            ],
+            "start": [
+              "c4cb30df-3d07-48a5-aea1-0c3e8cabd4a9"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Cheriyamkolly Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "d6618c09-3c4f-4af2-95bc-502fe0ab8a1d"
+            ],
+            "start": [
+              "68b1b83a-4276-49d6-83a8-8c1c0e34ccd6"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Cherupuzha Bridge (Mananthavady)",
@@ -27270,10 +27312,17 @@ const dashboardData = {
         },
         {
           "name": "Mananthavady HS Bridge (Changadakkadavu)",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "8e10d94e-e70f-44cd-84e4-fce30c96efcd"
+            ],
+            "start": [
+              "aa170da1-186f-479d-b3f3-e540f01d2f0a"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Meenakshi Bridge",
@@ -33270,5 +33319,41 @@ const dashboardData = {
       "completedAt": null
     }
   ],
-  "snapshotAt": "2026-12-15T13:33:32+05:30"
+  "snapshotAt": "2026-12-15T13:56:17+05:30",
+  "dropdownExclusions": {
+    "Ernakulam": [
+      [
+        "Thoppumpady BOT Bridge(Gate way of Cochin Bridge)"
+      ]
+    ],
+    "Mannarkkad": [
+      [
+        "Vazhakkal potty palam"
+      ]
+    ],
+    "Shornur": [
+      [
+        "East ottapalam",
+        "East ottappalam"
+      ],
+      [
+        "Karimbuzha",
+        "Karimpuzha"
+      ],
+      [
+        "KPIP CANAL BRIDGE 2"
+      ]
+    ],
+    "Tirur": [
+      [
+        "Kundayar Bridge"
+      ],
+      [
+        "ROB Devadhar bridge"
+      ],
+      [
+        "Tirunavaya ROB"
+      ]
+    ]
+  }
 };

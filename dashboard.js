@@ -33,6 +33,14 @@ function element(tag, text, className = "") {
   return node;
 }
 
+const deletedRows = document.querySelector("#deleted-rows");
+for (const [section, entries] of Object.entries(dashboardData.dropdownExclusions ?? {})) {
+  for (const names of entries) {
+    const row = deletedRows.insertRow();
+    row.append(element("td", section), element("td", names.join(" / ")));
+  }
+}
+
 function completionBadge(rate) {
   const value = Math.max(0, Math.min(1, rate));
   const badge = element("span", percent.format(value), "completion-badge");

@@ -12,18 +12,19 @@ from zoneinfo import ZoneInfo
 
 import openpyxl
 
-EXCLUDED_STRUCTURES = {
-    "mannarkkad": {"vazhakkal potty palam"},
-    "tirur": {"kundayar bridge", "rob devadhar bridge", "tirunavaya rob"},
-}
-
-
 def clean(value):
     return " ".join(str(value or "").casefold().split())
 
 
 def section_key(value):
     return clean(value).removeprefix("bridges section ").replace("kasaragod", "kasargod")
+
+
+DROPDOWN_EXCLUSIONS = json.loads(Path(__file__).with_name("dropdown-exclusions.json").read_text(encoding="utf-8"))
+EXCLUDED_STRUCTURES = {
+    section_key(section): {clean(name) for names in entries for name in names}
+    for section, entries in DROPDOWN_EXCLUSIONS.items()
+}
 
 
 def load_baseline(path):
@@ -65,7 +66,7 @@ def survey_totals(database, baseline):
         name = " ".join(str(name or "").split())
         catalog_name = " ".join(str(catalog_name or "").split())
         excluded = EXCLUDED_STRUCTURES.get(section, ())
-        if clean(catalog_name or name) in excluded:
+        if clean(catalog_name) in excluded or clean(name) in excluded:
             continue
         if clean(name) in {"test", "test bridge", "test culvert"}:
             continue
@@ -216,6 +217,7 @@ def refresh(survey, inventory, output, snapshot_at=None):
     snapshot = snapshot_at or datetime.now(ZoneInfo("Asia/Kolkata"))
     data["date"] = snapshot.date().isoformat()
     data["snapshotAt"] = snapshot.isoformat(timespec="seconds")
+    data["dropdownExclusions"] = DROPDOWN_EXCLUSIONS
     map_data = {"type": "FeatureCollection", "snapshotAt": data["snapshotAt"], "features": features}
     output.with_name("survey-points.json").write_text(
         json.dumps(map_data, separators=(",", ":"), allow_nan=False) + "\n", encoding="utf-8",
