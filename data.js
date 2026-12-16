@@ -12289,8 +12289,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 74,
-      "completed": 74,
+      "bridges": 75,
+      "completed": 75,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -13307,10 +13307,17 @@ const dashboardData = {
         },
         {
           "name": "Moolethundi Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "840a15d9-d915-4f0b-a0da-7b000982b355"
+            ],
+            "start": [
+              "e7035d16-1d99-4457-829e-8edf05c80d6f"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Moothedathukari Bridge",
@@ -34041,8 +34048,8 @@ const dashboardData = {
       "subdivision": "Kannur",
       "section": "Thalassery",
       "records": 77,
-      "bridges": 62,
-      "completed": 62,
+      "bridges": 63,
+      "completed": 63,
       "culverts": 0,
       "newBridges": 1,
       "newCulverts": 0,
@@ -34547,10 +34554,17 @@ const dashboardData = {
         },
         {
           "name": "koottupuzha bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "c93d2482-ad57-4842-ab84-f51c94ed71a4"
+            ],
+            "start": [
+              "c32cb064-8442-4ad8-9f0d-0ff3a2548daa"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kunderi",
@@ -36658,7 +36672,7 @@ const dashboardData = {
       "completedAt": null
     }
   ],
-  "snapshotAt": "2026-12-16T12:18:42+05:30",
+  "snapshotAt": "2026-12-16T12:19:58+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
