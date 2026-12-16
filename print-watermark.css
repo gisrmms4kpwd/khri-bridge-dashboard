@@ -1,0 +1,21 @@
+.khri-watermark {
+  display: none;
+}
+
+@media print {
+  .khri-watermark {
+    display: block;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    z-index: 1000;
+    transform: translate(-50%, -50%) rotate(-28deg);
+    color: #173451;
+    opacity: 0.075;
+    font: 700 88pt "Segoe UI", Arial, sans-serif;
+    letter-spacing: 0.14em;
+    line-height: 1;
+    pointer-events: none;
+    print-color-adjust: exact;
+  }
+}
