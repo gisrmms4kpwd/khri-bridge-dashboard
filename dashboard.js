@@ -845,39 +845,44 @@ for (const [key, [label, offices]] of [["divisions", notStartedGroups[0]], ["sub
   }, "All have started.");
 }
 
-const duplicateBridges = sections.flatMap(section => section.structures
-  .filter(row => row.type === "bridge")
+const duplicateStructures = sections.flatMap(section => section.structures
   .map(row => ({
     section, row,
     start: row.points.start?.length ?? 0,
     end: row.points.end?.length ?? 0,
+    central: row.points.central?.length ?? 0,
   }))
-  .filter(({ start, end }) => start > 1 || end > 1)
+  .filter(({ row, start, end, central }) =>
+    (row.type === "bridge" && (start > 1 || end > 1)) ||
+    (row.type === "culvert" && central > 1)
+  )
 ).sort((a, b) => a.section.division.localeCompare(b.section.division) ||
   a.section.section.localeCompare(b.section.section) || a.row.name.localeCompare(b.row.name));
 
 const duplicationRows = document.querySelector("#duplication-rows");
-for (const { section, row, start, end } of duplicateBridges) {
+for (const { section, row, start, end, central } of duplicateStructures) {
   const name = element("td", "");
   const button = element("button", row.name, "section-link");
   button.type = "button";
-  button.addEventListener("click", () => openSection(section, row.points.start?.find(Boolean) || row.points.end?.find(Boolean) || row.name));
+  button.addEventListener("click", () => openSection(section, Object.values(row.points).flat().find(Boolean) || row.name));
   name.append(button);
-  duplicationRows.insertRow().append(name,
+  const isBridge = row.type === "bridge";
+  duplicationRows.insertRow().append(name, element("td", structureTypeLabels[row.type]),
     element("td", section.division), element("td", section.subdivision), element("td", section.section),
-    element("td", start, "number"), element("td", end, "number"));
+    element("td", isBridge ? start : "—", "number"), element("td", isBridge ? end : "—", "number"),
+    element("td", isBridge ? "—" : central, "number"));
 }
-document.querySelector("#duplication-table").hidden = !duplicateBridges.length;
+document.querySelector("#duplication-table").hidden = !duplicateStructures.length;
 const duplicationPrint = document.querySelector("#print-duplication");
-duplicationPrint.disabled = !duplicateBridges.length;
+duplicationPrint.disabled = !duplicateStructures.length;
 duplicationPrint.addEventListener("click", () => {
   document.body.classList.add("print-duplication");
   window.addEventListener("afterprint", () => document.body.classList.remove("print-duplication"), { once: true });
   window.print();
 });
-document.querySelector("#duplication-results").textContent = duplicateBridges.length
-  ? `${format.format(duplicateBridges.length)} ${duplicateBridges.length === 1 ? "bridge has" : "bridges have"} more than one Start or End point.`
-  : "No bridges have more than one Start or End point.";
+document.querySelector("#duplication-results").textContent = duplicateStructures.length
+  ? `${format.format(duplicateStructures.length)} ${duplicateStructures.length === 1 ? "structure has" : "structures have"} duplicate survey points.`
+  : "No structures have duplicate survey points.";
 
 const outsideStructures = sections.flatMap(section =>
   section.structures.filter(row => row.new).map(row => ({ section, row }))
