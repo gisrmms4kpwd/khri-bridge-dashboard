@@ -29,6 +29,18 @@ EXACT_EXCLUDED_STRUCTURES = {
     section_key(section): {entry["exactName"] for entry in entries if isinstance(entry, dict)}
     for section, entries in DROPDOWN_EXCLUSIONS.items()
 }
+STRUCTURE_RENAMES = {
+    "thrissur": {
+        "akamala": "Akamala ROB",
+        "avanoou rob": "Athani ROB",
+        "avanoor rob": "Athani ROB",
+    },
+}
+
+
+def structure_name(section, value):
+    name = " ".join(str(value or "").split())
+    return STRUCTURE_RENAMES.get(section, {}).get(clean(name), name)
 
 
 def excluded_structure(section, name):
@@ -42,7 +54,7 @@ def load_baseline(path):
     workbook = openpyxl.load_workbook(path, read_only=True, data_only=True)
     try:
         return [
-            (section_key(row[5]), " ".join(str(row[2]).split()))
+            (section_key(row[5]), structure_name(section_key(row[5]), row[2]))
             for row in workbook.worksheets[0].values
             if row[0] == "Bridge" and clean(row[2])
             and not excluded_structure(section_key(row[5]), row[2])
@@ -74,8 +86,8 @@ def survey_totals(database, baseline):
         section, kind = section_key(section), clean(kind)
         point_type = clean(point_type)
         structure_id = clean(structure_id)
-        name = " ".join(str(name or "").split())
-        catalog_name = " ".join(str(catalog_name or "").split())
+        name = structure_name(section, name)
+        catalog_name = structure_name(section, catalog_name)
         if excluded_structure(section, catalog_name or name) or clean(name) in EXCLUDED_STRUCTURES.get(section, ()):
             continue
         if clean(name) in {"test", "test bridge", "test culvert"}:
