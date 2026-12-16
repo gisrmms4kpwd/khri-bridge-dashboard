@@ -8068,10 +8068,10 @@ const dashboardData = {
       "subdivision": "Thiruvananthapuram",
       "section": "I Thiruvananthapuram",
       "records": 67,
-      "bridges": 62,
-      "completed": 57,
+      "bridges": 63,
+      "completed": 58,
       "culverts": 1,
-      "newBridges": 7,
+      "newBridges": 8,
       "newCulverts": 1,
       "culvertsCompleted": 1,
       "structures": [
@@ -8491,6 +8491,20 @@ const dashboardData = {
           "new": false,
           "points": {},
           "status": "Not started"
+        },
+        {
+          "name": "Kulathoor Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "ff15c8bd-e59b-4e6b-82f8-52f2234a482d"
+            ],
+            "start": [
+              "716d60e6-b4e2-41a9-ab15-f15cda36f51b"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kundamankadavu Bridge",
@@ -12264,8 +12278,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 66,
-      "completed": 66,
+      "bridges": 67,
+      "completed": 67,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -13121,10 +13135,17 @@ const dashboardData = {
         },
         {
           "name": "Lalam Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "14ef7db1-40ba-49e3-a1df-064a53b8ff29"
+            ],
+            "start": [
+              "3ea0354b-e926-4f0f-877f-e99971f0d834"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Lalam Bridge (old)",
@@ -28231,8 +28252,8 @@ const dashboardData = {
       "subdivision": "Wayanad",
       "section": "Padinjarethara",
       "records": 82,
-      "bridges": 74,
-      "completed": 74,
+      "bridges": 75,
+      "completed": 75,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -28598,10 +28619,17 @@ const dashboardData = {
         },
         {
           "name": "Kaniyaram Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "e77ef50a-b9be-474e-a8e7-1e827d996de7"
+            ],
+            "start": [
+              "121fbaf0-a567-4e6d-bc20-a2d9cd7b3a99"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Karinthirikkadavu Bridge",
@@ -32030,7 +32058,7 @@ const dashboardData = {
       "division": "Kannur",
       "subdivision": "Kannur",
       "section": "I Payyannur",
-      "records": 39,
+      "records": 37,
       "bridges": 37,
       "completed": 37,
       "culverts": 0,
@@ -32275,13 +32303,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Maniyara Bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Mathuvayal bridge",
@@ -32536,13 +32557,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Thavam ROB",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Thottamkadavu bridge",
           "type": "bridge",
           "new": false,
@@ -32571,7 +32585,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-15T18:26:28.957000+05:30"
     },
     {
       "division": "Kannur",
@@ -36421,7 +36435,7 @@ const dashboardData = {
       "completedAt": null
     }
   ],
-  "snapshotAt": "2026-12-16T11:23:57+05:30",
+  "snapshotAt": "2026-12-16T11:25:48+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
@@ -36437,6 +36451,14 @@ const dashboardData = {
       ],
       [
         "Pappinissery ROB"
+      ]
+    ],
+    "I Payyannur": [
+      [
+        "Maniyara Bridge"
+      ],
+      [
+        "Thavam ROB"
       ]
     ],
     "Kottarakara": [
