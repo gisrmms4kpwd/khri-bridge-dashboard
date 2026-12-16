@@ -26183,8 +26183,8 @@ const dashboardData = {
       "subdivision": "Palakkad",
       "section": "Palakkad",
       "records": 108,
-      "bridges": 106,
-      "completed": 101,
+      "bridges": 104,
+      "completed": 99,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -26263,17 +26263,10 @@ const dashboardData = {
         },
         {
           "name": "Bandithodu Bridge",
-          "type": "bridge",
+          "type": "unconfirmed",
           "new": false,
-          "points": {
-            "end": [
-              "a965e127-a789-4b4c-a2f4-f2f3a67be77d"
-            ],
-            "start": [
-              "87209399-bf30-4fb2-b19b-8593f6f0a7e5"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Canal Bridge (Mangalam dam centre)",
@@ -27430,11 +27423,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "b9f95412-7131-4ffd-ad2d-0a7cc8746733",
               "fe1ae76d-8719-47fd-8144-b86227c0ace6"
             ],
             "start": [
-              "13bd5794-fbbd-4595-ac43-d1422b566deb",
               "3771b36f-4f4e-4875-9b29-876b27b3cd6d"
             ]
           },
@@ -27559,17 +27550,10 @@ const dashboardData = {
         },
         {
           "name": "Valara Bridge",
-          "type": "bridge",
+          "type": "unconfirmed",
           "new": false,
-          "points": {
-            "end": [
-              "6867ab3e-9e95-4db1-a594-7dd5be7fbfd5"
-            ],
-            "start": [
-              "147f3e8d-8288-4790-8f9e-47115dcfbc19"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Vandazhi Bridge",
@@ -36674,7 +36658,7 @@ const dashboardData = {
       "completedAt": null
     }
   ],
-  "snapshotAt": "2026-12-16T12:17:23+05:30",
+  "snapshotAt": "2026-12-16T12:18:42+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
