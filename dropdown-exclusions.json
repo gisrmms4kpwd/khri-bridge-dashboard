@@ -2,6 +2,11 @@
   "Ernakulam": [
     ["Thoppumpady BOT Bridge(Gate way of Cochin Bridge)"]
   ],
+  "Kannur": [
+    ["Ayyarath bridge"],
+    ["Eraanipalam"],
+    ["Pappinissery ROB"]
+  ],
   "Kottarakara": [
     {"exactName": "vayala bridge"},
     {"exactName": "VEYKKAL BRIDGE"}
