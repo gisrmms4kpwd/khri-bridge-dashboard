@@ -520,25 +520,6 @@ const notStartedGroups = [
   ["Sections", sections.filter(notStarted).map(row => [row.section, `${row.subdivision} Sub Division`, `${row.division} Division`])
     .sort((a, b) => a[0].localeCompare(b[0]))],
 ];
-function notStartedGroup(label, offices, headingTag) {
-  const group = element("section", "");
-  group.append(element(headingTag, `${label} (${offices.length})`));
-  if (offices.length) {
-    const list = element("ul", "");
-    for (const [office, ...context] of offices) {
-      const item = element("li", office);
-      for (const detail of context.filter(Boolean)) item.append(element("small", detail));
-      list.append(item);
-    }
-    group.append(list);
-  } else {
-    group.append(element("p", "All have started."));
-  }
-  return group;
-}
-document.querySelector("#not-started-groups").append(
-  ...notStartedGroups.map(([label, offices]) => notStartedGroup(label, offices, "h4")),
-);
 for (const status of ["Complete", "In progress", "Not started"]) {
   const count = sections.filter(row => sectionStatus(row) === status).length;
   const card = element("div", "", "metric");
@@ -549,63 +530,62 @@ const rankedProgressRows = [...progressRows]
   .sort((a, b) => b.completion - a.completion ||
     (b.completed + b.culvertsCompleted) - (a.completed + a.culvertsCompleted) ||
     a.section.localeCompare(b.section) || a.division.localeCompare(b.division));
-const topSections = rankedProgressRows.filter(row => row.completion > 0).slice(0, 5);
-const topSectionsList = document.querySelector("#top-sections");
-for (const section of topSections) {
+const topDivisions = groupProgress(progressRows, "division").filter(row => row.completion > 0)
+  .sort((a, b) => b.completion - a.completion ||
+    (b.completed + b.culvertsCompleted) - (a.completed + a.culvertsCompleted) ||
+    a.division.localeCompare(b.division))
+  .slice(0, 3);
+
+for (const [level, id] of [
+  ["section", "completed-sections"],
+  ["subdivision", "completed-subdivisions"],
+  ["division", "completed-divisions"],
+]) {
+  const offices = groupProgress(progressRows, level)
+    .filter(office => office.target > 0 && office.completion === 1)
+    .sort((a, b) => a.division.localeCompare(b.division) ||
+      a.subdivision.localeCompare(b.subdivision) || a.section.localeCompare(b.section));
+  const list = document.querySelector(`#${id}`);
+  list.hidden = !offices.length;
+  document.querySelector(`#${id}-empty`).hidden = !!offices.length;
+  for (const office of offices) {
+    const name = office.section || office.subdivision || office.division;
+    const location = office.section ? [office.subdivision, office.division] : office.subdivision ? [office.division] : [];
+    const button = element("button", "", "status-item");
+    button.type = "button";
+    const title = element("strong", name);
+    if (location.length) title.append(element("small", location.join(" · ")));
+    button.append(title, completionDetail(`${format.format(office.target)} of ${format.format(office.target)} complete`, 1));
+    button.addEventListener("click", () => {
+      if (office.row) {
+        openSection(office.row);
+      } else {
+        document.querySelector('[data-view="structures"]').click();
+        openProgressReport(office.division, office.subdivision);
+      }
+    });
+    list.append(button);
+  }
+}
+
+const divisionCompletion = new Map();
+for (const row of progressRows) {
+  if (!divisionCompletion.has(row.division)) divisionCompletion.set(row.division, { completed: 0, total: 0 });
+  const division = divisionCompletion.get(row.division);
+  division.total++;
+  if (row.target > 0 && row.completion === 1) division.completed++;
+}
+for (const [name, stats] of [...divisionCompletion].sort(([aName, a], [bName, b]) =>
+  b.completed - a.completed || aName.localeCompare(bName))) {
   const item = document.createElement("li");
   const button = element("button", "", "status-item");
   button.type = "button";
-  const done = section.completed + section.culvertsCompleted;
-  button.append(
-    element("strong", `${section.section} (${section.division})`),
-    completionDetail(`${format.format(done)} of ${format.format(section.target)} complete`, section.completion),
-  );
-  button.addEventListener("click", () => openSection(section.row));
-  item.append(button);
-  topSectionsList.append(item);
-}
-topSectionsList.hidden = !topSections.length;
-document.querySelector("#top-sections-empty").hidden = !!topSections.length;
-function topOffices(level) {
-  return groupProgress(progressRows, level).filter(row => row.completion > 0)
-    .sort((a, b) => b.completion - a.completion ||
-      (b.completed + b.culvertsCompleted) - (a.completed + a.culvertsCompleted) ||
-      a.division.localeCompare(b.division) || a.subdivision.localeCompare(b.subdivision))
-    .slice(0, 3);
-}
-const topDivisions = topOffices("division");
-for (const [leaders, id] of [[topDivisions, "top-divisions"], [topOffices("subdivision"), "top-subdivisions"]]) {
-  const list = document.querySelector(`#${id}`);
-  for (const office of leaders) {
-    const item = document.createElement("li");
-    const button = element("button", "", "status-item");
-    button.type = "button";
-    const name = office.subdivision ? `${office.subdivision} (${office.division})` : office.division;
-    const completed = office.completed + office.culvertsCompleted;
-    button.append(
-      element("strong", name),
-      completionDetail(`${format.format(completed)} of ${format.format(office.target)} complete`, office.completion),
-    );
-    button.addEventListener("click", () => {
-      document.querySelector('[data-view="structures"]').click();
-      openProgressReport(office.division, office.subdivision);
-    });
-    item.append(button);
-    list.append(item);
-  }
-  list.hidden = !leaders.length;
-  document.querySelector(`#${id}-empty`).hidden = !!leaders.length;
-}
-for (const name of [...counts.keys()].sort()) {
-  const assigned = sections.filter(row => row.division === name);
-  const complete = assigned.filter(row => sectionStatus(row) === "Complete").length;
-  const item = element("button", "", "status-item");
-  item.type = "button";
-  item.append(element("strong", name), element("span", `${complete} of ${assigned.length} sections complete`));
-  item.addEventListener("click", () => {
+  button.append(element("strong", name), element("span", `${stats.completed} of ${stats.total} sections complete`));
+  button.addEventListener("click", () => {
     document.querySelector('[data-view="structures"]').click();
     openProgressReport(name);
   });
+  item.append(button);
   document.querySelector("#division-status").append(item);
 }
 function completionDetail(label, rate) {
@@ -769,24 +749,6 @@ function setupSectionStrip(strip, pause, count, createGroup, emptyMessage) {
   });
 }
 
-const surveyStartedSections = sections.filter(row => row.bridges + row.culverts > 0)
-  .sort((a, b) => a.section.localeCompare(b.section));
-function surveyStartedGroup(repeated = false) {
-  const group = element("div", "", "started-group");
-  if (repeated) group.setAttribute("aria-hidden", "true");
-  for (const section of surveyStartedSections) {
-    const card = element("button", "", "started-card");
-    card.type = "button";
-    if (repeated) card.tabIndex = -1;
-    card.append(element("strong", section.section),
-      element("span", `Sub Division · ${section.subdivision}`),
-      element("span", `Division · ${section.division}`));
-    card.addEventListener("click", () => openSection(section));
-    group.append(card);
-  }
-  return group;
-}
-
 const completedSections = progressRows.filter(row => row.target > 0 && row.completion === 1)
   .sort((a, b) => (a.completedAt || "9999").localeCompare(b.completedAt || "9999")
     || a.section.localeCompare(b.section));
@@ -809,9 +771,6 @@ setupSectionStrip(document.querySelector("#division-leaders-strip"), document.qu
 setupSectionStrip(document.querySelector("#division-volume-strip"), document.querySelector("#division-volume-pause"),
   mostSurveyedDivisions.length, repeated => rankedGroup(mostSurveyedDivisions, repeated, "volume"),
   "No structures have been surveyed yet.");
-setupSectionStrip(document.querySelector("#survey-started-strip"), document.querySelector("#survey-started-pause"),
-  surveyStartedSections.length, surveyStartedGroup, "No sections have started a QField survey yet.");
-
 const overviewNotStarted = document.querySelector("#overview-not-started-groups");
 for (const [key, [label, offices]] of [["divisions", notStartedGroups[0]], ["subdivisions", notStartedGroups[1]]]) {
   const section = document.createElement("section");

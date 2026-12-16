@@ -89,26 +89,21 @@ button.status-item { cursor: pointer; }
 .contact-list h3 { margin: 0; font-size: 1.05rem; }
 .contact-list p { margin: .25rem 0 .45rem; }
 .contact-list a { color: #21694b; font-weight: 600; }
-.not-started-panel { margin-bottom: 1rem; }
 .top-sections-panel { margin-bottom: 1rem; }
 .top-sections-panel h3 { margin: 0; }
+.top-sections-panel .status-list[hidden] { display: none; }
+.top-sections-panel .status-item small { display: block; color: var(--muted); font-weight: 400; }
 .office-rankings { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr)); gap: 0 1rem; }
 .ranked-office-list { margin-bottom: 0; padding-inline-start: 1.7rem; }
 .ranked-office-list[hidden] { display: none; }
 .ranked-office-list li::marker { color: var(--accent); font-weight: 650; }
 .ranked-office-list button { width: 100%; }
-.not-started-panel .list-toolbar { margin-top: 0; }
-.not-started-panel h3 { margin: 0; }
-.not-started-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1rem; }
-.not-started-groups h4 { margin: .3rem 0 .65rem; }
+#overview-not-started-title { margin: 0; }
 #overview-not-started-groups { margin-top: .8rem; }
 #overview-not-started-title, #overview-not-started-groups h3 { color: var(--completion-low); }
 #overview-not-started-groups section + section { border-top: 1px solid var(--line); margin-top: .55rem; padding-top: .7rem; }
 #overview-not-started-groups h3 { font-size: 1rem; }
 #overview-not-started-groups .started-strip { padding-bottom: .25rem; }
-.not-started-groups ul { list-style: none; margin: 0; padding: 0; max-height: 18rem; overflow: auto; }
-.not-started-groups li { padding: .4rem 0; border-bottom: 1px solid #e0e9e2; }
-.not-started-groups small { display: block; color: #496158; }
 .started-panel { margin-bottom: 1rem; }
 .started-panel .list-toolbar { margin-top: 0; }
 .started-panel h3 { margin: 0; }
@@ -175,7 +170,7 @@ h1 { margin: .3rem 0 0; font-size: clamp(1.45rem, 3vw, 2.35rem); letter-spacing:
 .wide-table .dashboard-layout { grid-template-columns: minmax(0, 1fr); }
 .wide-table .dashboard-sidebar { display: none; }
 h2 { font-size: clamp(1.17rem, 2vw, 1.45rem); letter-spacing: -.025em; }
-p, .metric span, footer, .started-card span, .status-item span, .not-started-groups small { color: var(--muted); }
+p, .metric span, footer, .started-card span, .status-item span { color: var(--muted); }
 .metrics { gap: .75rem; margin: .8rem 0; }
 .metric, .panel { border-color: var(--line); border-radius: .85rem; box-shadow: 0 3px 10px #152b3a08; }
 .panel { padding: clamp(.85rem, 1.8vw, 1.4rem); }

@@ -106,7 +106,10 @@
       </div>
     </section>
     <section class="panel started-panel" aria-labelledby="overview-not-started-title">
-      <h2 id="overview-not-started-title">Field Surveys Not Started</h2>
+      <div class="list-toolbar">
+        <h2 id="overview-not-started-title">Field Surveys Not Started</h2>
+        <div class="list-actions"><a href="not-started-surveys.pdf" download>Download PDF</a></div>
+      </div>
       <div id="overview-not-started-groups"></div>
     </section>
     <section id="new-structures-panel" class="panel started-panel" aria-labelledby="new-structures-title" hidden>
@@ -125,45 +128,26 @@
     <section id="status-view" aria-labelledby="status-title" hidden>
       <h2 id="status-title">Survey status</h2>
       <div id="status-metrics" class="metrics"></div>
-      <section class="panel started-panel" aria-labelledby="survey-started-title">
-        <div class="list-toolbar">
-          <h3 id="survey-started-title">Sections That Started QField Surveys</h3>
-          <div class="list-actions" aria-label="Started sections scroll controls">
-            <button id="survey-started-pause" class="strip-pause" type="button" aria-controls="survey-started-strip" aria-pressed="false">Pause</button>
-          </div>
-        </div>
-        <div id="survey-started-strip" class="started-strip" tabindex="0" aria-labelledby="survey-started-title">
-          <div class="started-track"></div>
-        </div>
-      </section>
-      <section class="panel top-sections-panel" aria-labelledby="top-sections-title">
-        <h3 id="top-sections-title">Top Performing Sections</h3>
-        <p>Ranked by percentage of the survey target completed.</p>
-        <ol id="top-sections" class="status-list ranked-office-list"></ol>
-        <p id="top-sections-empty" hidden>No sections have completed a survey yet.</p>
+      <section class="panel top-sections-panel" aria-labelledby="completed-sections-title">
+        <h3 id="completed-sections-title">Completed Sections</h3>
+        <div id="completed-sections" class="status-list"></div>
+        <p id="completed-sections-empty" hidden>No sections have completed their survey target yet.</p>
       </section>
       <div class="office-rankings">
-        <section class="panel top-sections-panel" aria-labelledby="top-divisions-title">
-          <h3 id="top-divisions-title">Top 3 Divisions</h3>
-          <ol id="top-divisions" class="status-list ranked-office-list"></ol>
-          <p id="top-divisions-empty" hidden>No divisions have completed a survey yet.</p>
+        <section class="panel top-sections-panel" aria-labelledby="completed-subdivisions-title">
+          <h3 id="completed-subdivisions-title">Completed Sub Divisions</h3>
+          <div id="completed-subdivisions" class="status-list"></div>
+          <p id="completed-subdivisions-empty" hidden>No sub divisions have completed their survey target yet.</p>
         </section>
-        <section class="panel top-sections-panel" aria-labelledby="top-subdivisions-title">
-          <h3 id="top-subdivisions-title">Top 3 Sub Divisions</h3>
-          <ol id="top-subdivisions" class="status-list ranked-office-list"></ol>
-          <p id="top-subdivisions-empty" hidden>No sub divisions have completed a survey yet.</p>
+        <section class="panel top-sections-panel" aria-labelledby="completed-divisions-title">
+          <h3 id="completed-divisions-title">Completed Divisions</h3>
+          <div id="completed-divisions" class="status-list"></div>
+          <p id="completed-divisions-empty" hidden>No divisions have completed their survey target yet.</p>
         </section>
       </div>
-      <section class="panel not-started-panel" aria-labelledby="not-started-title">
-        <div class="list-toolbar">
-          <h3 id="not-started-title">Field surveys not started</h3>
-          <div class="list-actions"><a href="not-started-surveys.pdf" download>Download PDF</a></div>
-        </div>
-        <div class="not-started-groups" id="not-started-groups"></div>
-      </section>
-      <section class="panel">
-        <h3>Section completion by division</h3>
-        <div id="division-status" class="status-list"></div>
+      <section class="panel" aria-labelledby="division-status-title">
+        <h3 id="division-status-title">Divisions Ranked by Completed Sections</h3>
+        <ol id="division-status" class="status-list ranked-office-list"></ol>
       </section>
       <section class="panel inventory">
         <h3>Section progress</h3>
