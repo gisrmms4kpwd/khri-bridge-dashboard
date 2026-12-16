@@ -1,5 +1,5 @@
 const dashboardData = {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "sections": [
     {
       "division": "Alappuzha",
@@ -2048,12 +2048,12 @@ const dashboardData = {
       "subdivision": "Alappuzha",
       "section": "Thakazhi",
       "records": 150,
-      "bridges": 69,
-      "completed": 68,
-      "culverts": 16,
+      "bridges": 79,
+      "completed": 78,
+      "culverts": 17,
       "newBridges": 0,
       "newCulverts": 0,
-      "culvertsCompleted": 16,
+      "culvertsCompleted": 17,
       "structures": [
         {
           "name": "24 il Bridge",
@@ -2164,10 +2164,12 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "3a1f669c-3e3a-473f-a494-6b1b3914e5ef"
+              "3a1f669c-3e3a-473f-a494-6b1b3914e5ef",
+              "e3b995fe-4e72-4c02-a576-1047e9f98563"
             ],
             "start": [
-              "d48d5655-6753-4551-88ab-36185cfeef00"
+              "d48d5655-6753-4551-88ab-36185cfeef00",
+              "b117feb4-71d1-4d95-b16c-6c0ee3600753"
             ]
           },
           "status": "Complete"
@@ -2311,10 +2313,14 @@ const dashboardData = {
         },
         {
           "name": "Ezhupathil chira",
-          "type": "unconfirmed",
+          "type": "culvert",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "central": [
+              "c6f22cd5-5436-4941-8705-5fb73dc342ee"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "G-Mangalam Bridge",
@@ -2325,10 +2331,17 @@ const dashboardData = {
         },
         {
           "name": "Garudakary-Madathil bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "2561e13e-4ebf-4cf4-9215-cf3aed1fb65d"
+            ],
+            "start": [
+              "69267091-d23c-486f-bcab-a6240b734312"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Govendha Bridge",
@@ -2350,10 +2363,17 @@ const dashboardData = {
         },
         {
           "name": "Kainady bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "a98fb6c0-8b3d-4a6c-a8ad-22791c49688d"
+            ],
+            "start": [
+              "acee9c8a-8dc6-4882-b743-77e4915f5771"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kaithathodu Bridge",
@@ -2452,10 +2472,17 @@ const dashboardData = {
         },
         {
           "name": "Kannittaparambu (GPM) palam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "debfa3ba-8360-46c8-a6be-33d82b5f2e8e"
+            ],
+            "start": [
+              "09de37c7-f93e-4ac2-a823-4907a3ce1b78"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kariyar thodu bridge",
@@ -2515,10 +2542,17 @@ const dashboardData = {
         },
         {
           "name": "Kavumpadipalam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "cd41204d-843d-455d-973f-fed1a31b1898"
+            ],
+            "start": [
+              "316b41e3-3c45-4ef6-a4c8-bfb481927efa"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "KC Bridge",
@@ -2610,10 +2644,17 @@ const dashboardData = {
         },
         {
           "name": "Koikattu palam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "40bd6107-c402-4f18-894d-477573261515"
+            ],
+            "start": [
+              "4fd2daf4-44a6-4580-ab63-9497d0e0b936"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Konthankary Bridge",
@@ -2979,10 +3020,17 @@ const dashboardData = {
         },
         {
           "name": "Muttar Panchayath Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "c2929aad-943d-461e-913f-ff2e2fbff2f4"
+            ],
+            "start": [
+              "cb82dc47-c294-4983-b1cd-a0d3ea6931d3"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Muttarpalli Palam",
@@ -3011,10 +3059,17 @@ const dashboardData = {
         },
         {
           "name": "Nalpathilchira palam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "cdb2b254-c6ed-4e2e-94be-fd71763e3a12"
+            ],
+            "start": [
+              "177a0356-ce96-4c61-9046-c2dcf43dfc6d"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Narakathara bridge",
@@ -3265,10 +3320,17 @@ const dashboardData = {
         },
         {
           "name": "Pathilpalam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "10b34dee-85b9-4ad8-9a75-aff28173818f"
+            ],
+            "start": [
+              "e7cef067-4172-4a71-b550-233a60f5b2d6"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Payattupakka Palam",
@@ -3300,10 +3362,17 @@ const dashboardData = {
         },
         {
           "name": "Pazhoor palam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "da4162e4-2d11-4e48-838e-d89fccb0d834"
+            ],
+            "start": [
+              "e94415dc-786a-4559-b579-8283bda749ba"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Ponga bridge",
@@ -3472,10 +3541,17 @@ const dashboardData = {
         },
         {
           "name": "Thottuvathala bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "a61a6625-2527-4dfb-8b98-45d0df754600"
+            ],
+            "start": [
+              "278dd729-be2a-4dee-9ffa-b71a8ba9cb94"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thuruthel Bridge",
@@ -4567,8 +4643,8 @@ const dashboardData = {
       "subdivision": "Pathanamthitta",
       "section": "Thiruvalla",
       "records": 100,
-      "bridges": 75,
-      "completed": 72,
+      "bridges": 82,
+      "completed": 79,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -4660,17 +4736,31 @@ const dashboardData = {
         },
         {
           "name": "Chathankery bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "ef0adcc0-e622-4048-8c60-750fc4290f4b"
+            ],
+            "start": [
+              "68369b70-8274-43bd-82eb-2d5deae25b26"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Cheeramuttadathi bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "0bcc984d-1bab-42f8-afa4-801e3eb84c88"
+            ],
+            "start": [
+              "491e08d9-5724-4287-a07d-4879eebf89c2"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Cheloorkadavu Bridge",
@@ -4892,10 +4982,14 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "f5919fc8-9a70-4fa9-b852-5f7c0b26839e"
+              "f5919fc8-9a70-4fa9-b852-5f7c0b26839e",
+              "dc57484d-cfbb-4c60-8492-5caa7ec21ded"
+            ],
+            "start": [
+              "447ae4e4-4fed-42d4-9089-ecbf143a7795"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Kattodu bridge",
@@ -5088,10 +5182,17 @@ const dashboardData = {
         },
         {
           "name": "Manthrathodu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "ffa6c49d-568d-4ba2-881b-4c153ce6df8e"
+            ],
+            "start": [
+              "dd255933-30fe-4abb-9fba-6e952e3bc777"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Marthoma College Bridge",
@@ -5382,10 +5483,17 @@ const dashboardData = {
         },
         {
           "name": "Perumpady Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "aec167f0-960c-4ef3-a05a-42278c911543"
+            ],
+            "start": [
+              "29e0bbda-43f7-421b-857b-76b5ae3e7867"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Perumpalam bridge",
@@ -5541,10 +5649,17 @@ const dashboardData = {
         },
         {
           "name": "Thevery Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "8d59291c-5c09-4e60-9b85-f77cfd23e0b2"
+            ],
+            "start": [
+              "9f2eca86-9e87-468c-bd73-1206e77da350"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thikkappuzha bridge",
@@ -5629,7 +5744,8 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "d92b60e8-58e7-4e9d-8557-511bc3238e9c"
+              "d92b60e8-58e7-4e9d-8557-511bc3238e9c",
+              "25b7c9f3-62db-4b62-a0ee-f87e561bb4f5"
             ],
             "start": [
               "e3cc5851-d07b-4984-ad14-8b7b3103186a"
@@ -5639,10 +5755,14 @@ const dashboardData = {
         },
         {
           "name": "Uzhutholil bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "start": [
+              "6b8e3763-5bf4-407b-8e52-f6cfe6eb8727"
+            ]
+          },
+          "status": "In progress"
         },
         {
           "name": "Vadakkemury Bridge",
@@ -5660,10 +5780,17 @@ const dashboardData = {
         },
         {
           "name": "Vaikathillathil Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "26e330b7-4967-4170-adc5-b14fcb6b09a9"
+            ],
+            "start": [
+              "82990e8f-87a4-41ec-8d54-0c0af9ec6d0b"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Valakathil Bridge",
@@ -7941,12 +8068,12 @@ const dashboardData = {
       "subdivision": "Thiruvananthapuram",
       "section": "I Thiruvananthapuram",
       "records": 67,
-      "bridges": 53,
-      "completed": 52,
-      "culverts": 0,
-      "newBridges": 0,
-      "newCulverts": 0,
-      "culvertsCompleted": 0,
+      "bridges": 60,
+      "completed": 55,
+      "culverts": 1,
+      "newBridges": 5,
+      "newCulverts": 1,
+      "culvertsCompleted": 1,
       "structures": [
         {
           "name": "Adimalathura Bridge",
@@ -8033,6 +8160,20 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "Aruvikkara Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "dc32b7c8-437f-4f2c-a409-213f9956c216"
+            ],
+            "start": [
+              "5759ade8-128e-41dd-955c-6bf4bbd2a22a"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
           "name": "Aryamkodu bridge",
           "type": "unconfirmed",
           "new": false,
@@ -8078,6 +8219,17 @@ const dashboardData = {
             ],
             "start": [
               "1f328b9d-de12-4750-92fb-4871e1faddb2"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Attipra Culvert",
+          "type": "culvert",
+          "new": true,
+          "points": {
+            "central": [
+              "f80fea4e-a15c-4608-bcf7-d7f9dc3fea8d"
             ]
           },
           "status": "Complete"
@@ -8158,6 +8310,28 @@ const dashboardData = {
           "new": false,
           "points": {},
           "status": "Not started"
+        },
+        {
+          "name": "Chulliyoor Chadachi Marthandam Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "start": [
+              "25c98bad-e798-4dd5-9ee8-6bd478f3d6cc"
+            ]
+          },
+          "status": "In progress"
+        },
+        {
+          "name": "Chulliyoor Chadachimarthandam Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "ac902c3f-147d-4f6c-8e71-816a3396ef2b"
+            ]
+          },
+          "status": "In progress"
         },
         {
           "name": "ILAVANGAMOOLA",
@@ -8448,10 +8622,17 @@ const dashboardData = {
         },
         {
           "name": "Marappalam bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "c96523c3-5f5b-424a-907b-2570af1f1ee3"
+            ],
+            "start": [
+              "d5eacca8-15cf-4412-9a7a-3f134f0c9b3f"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Marayamuttom bridge",
@@ -8647,10 +8828,17 @@ const dashboardData = {
         },
         {
           "name": "Pongummoodu Archana Nagure",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "a10ab6ac-84fd-47ae-a518-cc69745c0b80"
+            ],
+            "start": [
+              "5fb45799-8405-48c0-99fb-94c8b1e59226"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Poovar old bridge",
@@ -8723,6 +8911,28 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
+        },
+        {
+          "name": "Thuruthimoola Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "start": [
+              "012e7b1f-04d1-4ca4-bbdf-8741e7e7474c"
+            ]
+          },
+          "status": "In progress"
+        },
+        {
+          "name": "Thuruthimoola Brigde",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "7eea0100-99e2-414a-a537-55edd91a5435"
+            ]
+          },
+          "status": "In progress"
         },
         {
           "name": "Venkodu Kodinjamoola Bridge",
@@ -10770,8 +10980,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Changanassery",
       "records": 136,
-      "bridges": 32,
-      "completed": 32,
+      "bridges": 41,
+      "completed": 41,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -10912,10 +11122,17 @@ const dashboardData = {
         },
         {
           "name": "Chembithanam bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "9825f19c-67a3-4995-b6fc-75993c9407f4"
+            ],
+            "start": [
+              "20b1267f-b38c-4dc9-9f55-6e4d6c9e731a"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Chethipuzha Bridge",
@@ -11024,17 +11241,31 @@ const dashboardData = {
         },
         {
           "name": "Kaithayil new bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "7b4837fd-ee15-498c-8375-9aa1db76f89a"
+            ],
+            "start": [
+              "6acb715e-7335-4c0b-80ab-b9de6b4a9240"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kaithayil old bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "3ca52862-853f-4205-b930-f995c83d1b49"
+            ],
+            "start": [
+              "463b95a1-4e4c-4b5e-b2d4-29bad21c2c5f"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kakkathodu Bridge",
@@ -11115,10 +11346,17 @@ const dashboardData = {
         },
         {
           "name": "Kongandoor Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "e79344ec-dfa5-49c8-b0b2-99e950f4852b"
+            ],
+            "start": [
+              "7d80fb85-e134-4767-8e7c-5fee40f2a54c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Konippadu Bridge",
@@ -11257,10 +11495,17 @@ const dashboardData = {
         },
         {
           "name": "Malikakadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "2ce61a6e-641a-4145-925d-f04a89f3daa9"
+            ],
+            "start": [
+              "487d38e3-148d-47dd-9683-248fe15f7ae5"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Manakattu bridge",
@@ -11621,10 +11866,17 @@ const dashboardData = {
         },
         {
           "name": "Pannikottu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "90431b46-cdbe-47eb-8321-abddde494039"
+            ],
+            "start": [
+              "c087f416-86f4-40a5-bc66-1877b0151071"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Paral palli Bridge",
@@ -11656,17 +11908,31 @@ const dashboardData = {
         },
         {
           "name": "Pathiyapilly kadavu palam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "d3dcd400-3142-4236-9fa0-af5ee09f971b"
+            ],
+            "start": [
+              "0ac95257-eb07-41b7-a1ad-2fd892c015c1"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pattyalamattom (vattitharamattom) bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "1c215a22-6e54-4a2e-9071-6853e748a539"
+            ],
+            "start": [
+              "7a59d2fe-c702-431d-b788-38ddeaa68b84"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pazhayidom cause way bridge",
@@ -11754,10 +12020,17 @@ const dashboardData = {
         },
         {
           "name": "Puthupally Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "01ebae0f-6018-4c76-822d-6b45eb1c92e1"
+            ],
+            "start": [
+              "4b43a943-9cfe-4cc4-8c14-ee6bcf738718"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "TB road bridge",
@@ -11963,8 +12236,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 48,
-      "completed": 48,
+      "bridges": 64,
+      "completed": 64,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -12029,10 +12302,17 @@ const dashboardData = {
         },
         {
           "name": "Aranjal Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "1aa5d358-a03e-4eb7-a069-33c2ab536c9b"
+            ],
+            "start": [
+              "bca044ac-fa87-4c30-a75c-fb944ecc2905"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Aruthootty Bridge",
@@ -12050,10 +12330,17 @@ const dashboardData = {
         },
         {
           "name": "Attakanal Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "48705437-fa38-403e-95bd-a7df3bc7be9f"
+            ],
+            "start": [
+              "1776c39f-dbed-42a0-973c-63b0888bcacc"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Attamangalam / Konathattu bridge",
@@ -12085,10 +12372,17 @@ const dashboardData = {
         },
         {
           "name": "Chakkini Palam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "8fe6bde8-5e43-4cc9-83a9-b73bd21246a7"
+            ],
+            "start": [
+              "ab22f01a-8af7-4122-bf3c-5c9dbe270501"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Chandappalam",
@@ -12414,10 +12708,17 @@ const dashboardData = {
         },
         {
           "name": "Kalloochira Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "acbeb3cf-beff-4cfe-974a-23d5d89ec7ad"
+            ],
+            "start": [
+              "4cbdcc6e-ebce-42bd-ae76-625c553a002c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kallukuthankadavu Bridge",
@@ -12603,10 +12904,17 @@ const dashboardData = {
         },
         {
           "name": "Kollappalli Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "4460f8c2-853e-4a46-8583-025f1c902e10"
+            ],
+            "start": [
+              "677b7329-c090-448b-aff9-7d5b980c7ada"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kolothu Bridge",
@@ -12645,10 +12953,17 @@ const dashboardData = {
         },
         {
           "name": "Kozhikomb Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "80815467-e284-4ab5-93be-fe7ca2cb3545"
+            ],
+            "start": [
+              "0537e3fb-6618-49d6-909a-da593c6e7769"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kudamaloor Bridge",
@@ -12694,17 +13009,31 @@ const dashboardData = {
         },
         {
           "name": "Kumpani Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "4f8cd282-90a6-4b89-902c-bf22464161c0"
+            ],
+            "start": [
+              "ca3b0510-01e1-4355-81e3-a43a7bbfd8f4"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kurianadu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "6690a734-dc4b-45b7-a2e0-511cb28b349c"
+            ],
+            "start": [
+              "b542882c-c1d2-45d3-b05f-5a2b441e134c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kurumithara bridge",
@@ -12785,10 +13114,17 @@ const dashboardData = {
         },
         {
           "name": "Makkuthara Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "3eeb0311-1a33-4a4e-a44d-68c6b541af8e"
+            ],
+            "start": [
+              "2329b375-0bf2-4168-92b4-5071c22e1ea8"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Manakkathazham Bridge",
@@ -12799,10 +13135,17 @@ const dashboardData = {
         },
         {
           "name": "Manalel Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "cd56af46-397e-47cd-a2cb-2a7a296508e6"
+            ],
+            "start": [
+              "9e38a30c-abae-42d8-9602-06791d76b226"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Manappuzha Bridge",
@@ -12911,10 +13254,17 @@ const dashboardData = {
         },
         {
           "name": "Mukkada Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "e431ea08-7140-480e-aac7-c69fe5f3341d"
+            ],
+            "start": [
+              "674a035f-96a4-49a9-b51a-7c817bd1e33c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "MULAKAMTHURUTHY CANAL BRIDGE",
@@ -12939,10 +13289,17 @@ const dashboardData = {
         },
         {
           "name": "Murijara Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "3d554eff-eeb2-4e23-a704-46725b97c846"
+            ],
+            "start": [
+              "55759d5d-cc19-4f71-98fe-e30d87655909"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Murinjapuzha Bridge",
@@ -13142,10 +13499,17 @@ const dashboardData = {
         },
         {
           "name": "Pizhaku Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "87c528eb-ca93-4b1a-9f3a-5729be8b230f"
+            ],
+            "start": [
+              "784c08db-cae0-483e-9de9-4512f431b324"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "PONPALLY (SHORT) BRIDGE 2ND",
@@ -13240,10 +13604,17 @@ const dashboardData = {
         },
         {
           "name": "Puliyannoor Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "f3a6d045-107c-4483-b651-daf560463bfb"
+            ],
+            "start": [
+              "e7cfcd61-5a82-43ad-aa7b-6eb5783c1b5a"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Punnathura Bridge",
@@ -13296,10 +13667,17 @@ const dashboardData = {
         },
         {
           "name": "Puthuvely Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "659f78ce-d9da-47fe-a226-806594efb7a4"
+            ],
+            "start": [
+              "2be0f143-cac8-40e3-9460-88986337d1a0"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pyarattu Bridge",
@@ -13464,10 +13842,17 @@ const dashboardData = {
         },
         {
           "name": "Vakakkad Causeway",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "c636d339-3179-4330-963e-8cd96fb2f956"
+            ],
+            "start": [
+              "c07ab4d8-0f26-4718-98a6-63884ad71485"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Valampally bridge",
@@ -14211,8 +14596,8 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "II Painavu",
       "records": 99,
-      "bridges": 65,
-      "completed": 65,
+      "bridges": 69,
+      "completed": 69,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -14485,10 +14870,17 @@ const dashboardData = {
         },
         {
           "name": "Irukkumpuzha Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "5230a780-1aee-49ca-9068-6fb3158f8d98"
+            ],
+            "start": [
+              "572aabe0-c3a5-4a2e-b640-59a9f7486ab5"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Jokercity Bridge",
@@ -14718,10 +15110,17 @@ const dashboardData = {
         },
         {
           "name": "Kuninji Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "6c8a76e7-d32b-4871-89b2-23013dbf32a5"
+            ],
+            "start": [
+              "ea41a386-16d5-43bf-b16a-40f3185979bc"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Malankara Canal Bridge",
@@ -14767,10 +15166,17 @@ const dashboardData = {
         },
         {
           "name": "Marika Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "4ba03db1-a258-4eac-ae56-04896f9ec6c2"
+            ],
+            "start": [
+              "62113f31-5f73-45ea-858a-f93d441a9216"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Marika Puthenpalli Bridge",
@@ -14844,10 +15250,17 @@ const dashboardData = {
         },
         {
           "name": "Mundiyadi Kuninji Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "142b886a-b703-4592-b446-a1032a03abf8"
+            ],
+            "start": [
+              "d132dcb2-2db3-4725-9a21-cdb6f0d3b03c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Muppilkadavu Bridge",
@@ -16867,8 +17280,8 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Muvattupuzha",
       "records": 120,
-      "bridges": 67,
-      "completed": 65,
+      "bridges": 74,
+      "completed": 72,
       "culverts": 0,
       "newBridges": 8,
       "newCulverts": 0,
@@ -16890,10 +17303,17 @@ const dashboardData = {
         },
         {
           "name": "Adivattu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "635c0521-53ff-4656-b3fd-4a3d45ae3b3f"
+            ],
+            "start": [
+              "b56fd84f-c22a-4614-a530-cafd650e279d"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Akanadu bridge",
@@ -16911,10 +17331,17 @@ const dashboardData = {
         },
         {
           "name": "Andichira Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "d9e4089a-dec7-45cd-9119-ecf055a833d2"
+            ],
+            "start": [
+              "a2b69db6-c522-44e7-9a05-7f1d6ffe2ba7"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Arakkuzha Bridge",
@@ -16939,17 +17366,31 @@ const dashboardData = {
         },
         {
           "name": "Arikkuzha bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "a478b2f3-39a2-4106-a693-3b65e759ab70"
+            ],
+            "start": [
+              "dee1f470-af43-4e06-83fb-bda958fbbdef"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Aroor Canal Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "ff65f319-b110-4ad7-8f37-a5b3052e87c3"
+            ],
+            "start": [
+              "6c457e77-783f-4e65-97bb-180beff8d970"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Asamannoor Bridge",
@@ -17128,10 +17569,17 @@ const dashboardData = {
         },
         {
           "name": "Kalamboor Bridge II",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "ca429732-7517-4dfb-be81-a5bb266ddd92"
+            ],
+            "start": [
+              "ac8461ca-81cf-4add-b300-ab19a0ef67d8"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kalamboor I",
@@ -17640,10 +18088,17 @@ const dashboardData = {
         },
         {
           "name": "Onakkur Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "da8a99c6-33e8-45f1-88b4-f40d4c09597f"
+            ],
+            "start": [
+              "be486a5e-d821-4812-89ed-3e979bf8ad55"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Padavetti Bridge",
@@ -18151,10 +18606,17 @@ const dashboardData = {
         },
         {
           "name": "Valamboor Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "c14c3f9f-5e65-4b88-a6f5-8686ad16067b"
+            ],
+            "start": [
+              "75805fb2-d638-4988-bd4d-129353284500"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Valappil Bridge",
@@ -18241,8 +18703,8 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "North Paravur",
       "records": 58,
-      "bridges": 32,
-      "completed": 32,
+      "bridges": 35,
+      "completed": 35,
       "culverts": 4,
       "newBridges": 0,
       "newCulverts": 0,
@@ -18376,10 +18838,17 @@ const dashboardData = {
         },
         {
           "name": "Cherai Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "ba4c7097-1182-4776-86bf-7deb9cb0dc4b"
+            ],
+            "start": [
+              "9a9fb93e-9d0f-42e2-a1f2-d23d53a4ac87"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Ettiyodam Bridge",
@@ -18508,10 +18977,17 @@ const dashboardData = {
         },
         {
           "name": "Maliankara-munambam bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "fec705ee-692c-4c7c-b0ad-11d741ad7553"
+            ],
+            "start": [
+              "50573f66-3fc4-499a-a95e-7e9f10638aa6"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Malipuram Bridge",
@@ -18536,10 +19012,17 @@ const dashboardData = {
         },
         {
           "name": "Mattumel thuruthu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "efd88d66-771b-463f-893e-7a4837455c4f"
+            ],
+            "start": [
+              "84d578ef-690e-49c7-8a8e-9dc0b3fba3fb"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Nedugad-Nayarambalam(pallilpalam)",
@@ -19330,10 +19813,10 @@ const dashboardData = {
       "subdivision": "Thrissur",
       "section": "Chalakudy",
       "records": 96,
-      "bridges": 68,
-      "completed": 59,
+      "bridges": 70,
+      "completed": 61,
       "culverts": 0,
-      "newBridges": 6,
+      "newBridges": 7,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -19783,10 +20266,17 @@ const dashboardData = {
         },
         {
           "name": "Kothara KLDC Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "8a88302a-8b20-4aac-b739-909355df3e77"
+            ],
+            "start": [
+              "e95a397d-eb62-4a9b-a9b6-83f0a708806d"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kotta Bridge",
@@ -20340,6 +20830,20 @@ const dashboardData = {
           "new": false,
           "points": {},
           "status": "Not started"
+        },
+        {
+          "name": "Thanissery KLDC palam",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "87ea4dfe-785d-4c1e-875f-1d9e8085aff9"
+            ],
+            "start": [
+              "22817fcc-7e91-4f90-9c05-e14fedbdadcf"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thoombumury Bridge",
@@ -20979,8 +21483,8 @@ const dashboardData = {
       "subdivision": "Thrissur",
       "section": "Thrissur",
       "records": 87,
-      "bridges": 76,
-      "completed": 73,
+      "bridges": 80,
+      "completed": 79,
       "culverts": 5,
       "newBridges": 2,
       "newCulverts": 0,
@@ -21066,10 +21570,14 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "a9f170b2-d927-4c09-a67a-4ba9ba3bd35f"
+              "a9f170b2-d927-4c09-a67a-4ba9ba3bd35f",
+              "0e9f7e6a-4024-4b1f-9726-0292965a8f46"
+            ],
+            "start": [
+              "f105bafa-2654-48fb-83d8-7978763df958"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Amala ROB",
@@ -21373,7 +21881,8 @@ const dashboardData = {
             ],
             "start": [
               "da2240fe-ed84-441c-8651-fd56556cb86f",
-              "50f3f386-e9b8-4b5b-bbba-476e824fb571"
+              "50f3f386-e9b8-4b5b-bbba-476e824fb571",
+              "a96e2847-3c1a-4268-917c-836d944db0ea"
             ]
           },
           "status": "Complete"
@@ -21452,10 +21961,17 @@ const dashboardData = {
         },
         {
           "name": "Kattachira Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "35f6ae69-e34d-4d69-b669-6283969e3f88"
+            ],
+            "start": [
+              "f35a4139-0ea2-47b6-b9b5-d59ade0915d4"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kechery Bridge",
@@ -21475,10 +21991,17 @@ const dashboardData = {
         },
         {
           "name": "Killimangalam Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "076a6009-49db-402c-9008-7d37558d0eb6"
+            ],
+            "start": [
+              "9ad0e671-b23c-4fdc-8ca5-cf932de8431e"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "KLDC Bridge - II",
@@ -21775,10 +22298,19 @@ const dashboardData = {
         },
         {
           "name": "PattilumkuzhiMylattumparaBridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "3e0f4c37-008c-43f1-8c6e-525c2d5f83ee",
+              "acbb771d-e201-4cc1-b2ee-d6d6a47d5036"
+            ],
+            "start": [
+              "440e495d-d2fe-4742-80f7-1f14aad1e87e",
+              "353958a7-ffeb-4ab9-b234-8d180d5ed73a"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pazhampalakkodu Bridge",
@@ -21968,10 +22500,17 @@ const dashboardData = {
         },
         {
           "name": "Puzhakkal MLA Road Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "159e918f-dd72-4f1d-84ab-0fdf39f11d13"
+            ],
+            "start": [
+              "1c5de55a-41d1-4664-b3a6-a96be914dff2"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Puzhappalam Bridge",
@@ -22029,10 +22568,14 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "1b574e94-9ef7-4e43-8a27-d1358f4cf8f7"
+              "1b574e94-9ef7-4e43-8a27-d1358f4cf8f7",
+              "48f32293-9650-4e8c-badd-cacbc534cda3"
+            ],
+            "start": [
+              "7cf89fd6-5a54-4f0d-ae36-ce01831bcd7d"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Thanokudam Bridge",
@@ -25430,8 +25973,8 @@ const dashboardData = {
       "subdivision": "Palakkad",
       "section": "Palakkad",
       "records": 108,
-      "bridges": 105,
-      "completed": 100,
+      "bridges": 106,
+      "completed": 101,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -26918,10 +27461,17 @@ const dashboardData = {
         },
         {
           "name": "Yakkara Thankam Thirunellai Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "6df2a9d6-d21b-493d-8997-d03e56c19da7"
+            ],
+            "start": [
+              "33fdd5c8-9e56-4b4f-96f6-3280b8c78427"
+            ]
+          },
+          "status": "Complete"
         }
       ],
       "completedAt": null
@@ -27618,8 +28168,8 @@ const dashboardData = {
       "subdivision": "Wayanad",
       "section": "Padinjarethara",
       "records": 82,
-      "bridges": 60,
-      "completed": 60,
+      "bridges": 72,
+      "completed": 72,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -28258,52 +28808,101 @@ const dashboardData = {
         },
         {
           "name": "Moolithode Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "0e7dc078-be38-4ebc-a438-dfc440df93a4"
+            ],
+            "start": [
+              "24aa8f11-98f4-405a-8cdc-925f2cdab546"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Mullal Bridge.",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "d3726577-e3d1-4df8-b3a0-fdf8de1e09f6"
+            ],
+            "start": [
+              "96990a02-767a-4399-bd61-eb1559769b0d"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Naiketty Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "2806c440-89d1-4240-8943-e90a86471365"
+            ],
+            "start": [
+              "35e53e4a-062c-4ab6-84a1-a571f68c060b"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Naikuppa Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "d2b7d987-068d-495f-9668-4e27487bc586"
+            ],
+            "start": [
+              "f4c16171-0642-469e-b878-6a5fd5b59eed"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Nambikolly Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "025f9d13-d926-4642-9a01-ccea2e295947"
+            ],
+            "start": [
+              "a44a03e8-a49c-4b49-91a9-8f7f5d896485"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Nellimunda Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "1f08d174-8ae1-4af6-9386-01f004726fa6"
+            ],
+            "start": [
+              "0c87a966-c3e9-4d79-9e70-6af3f8ee88c8"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Niravilppuzha Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "fcecd04a-f8a7-4b81-9505-a2fdf5805e5d"
+            ],
+            "start": [
+              "5d1cdfce-c536-4a39-a99a-3f25b3c8f247"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Noolpuzha Bridge",
@@ -28559,10 +29158,17 @@ const dashboardData = {
         },
         {
           "name": "Vaalavayal Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "a20f3f48-f472-428a-b2a1-4021b5dcfe8f"
+            ],
+            "start": [
+              "41286f25-52e8-44e5-99da-cf86018beed8"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Vakeri-Thazhethangadi Bridge",
@@ -28580,10 +29186,17 @@ const dashboardData = {
         },
         {
           "name": "Valad Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "8e7c3156-2113-4911-89b5-73b36ed88638"
+            ],
+            "start": [
+              "2e479a2e-8724-4621-8ad1-169c36585699"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Valad Junction Bridge",
@@ -28594,24 +29207,45 @@ const dashboardData = {
         },
         {
           "name": "Varadoor Major Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "c6800212-f6e5-4df6-9325-2dfef0272626"
+            ],
+            "start": [
+              "54a1031f-52fa-4129-9360-3231e679740c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Varadoor Mini Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "f387d118-96df-498e-9b97-e4695774fdcf"
+            ],
+            "start": [
+              "4362e71e-b11b-45c4-8b32-94361980dbda"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Varambetta Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "3772b179-0338-45a7-baef-f5d33d40b8db"
+            ],
+            "start": [
+              "c39e2c2d-b187-47e3-839d-5122febb80ba"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Varummalkadavu Bridge",
@@ -28628,10 +29262,10 @@ const dashboardData = {
       "subdivision": "Kozhikkodu",
       "section": "Kozhikkodu",
       "records": 63,
-      "bridges": 49,
-      "completed": 49,
+      "bridges": 64,
+      "completed": 62,
       "culverts": 0,
-      "newBridges": 0,
+      "newBridges": 8,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -28735,10 +29369,39 @@ const dashboardData = {
         },
         {
           "name": "Balussery mukku Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "de1f24d2-a524-429d-8404-9321a7939343"
+            ]
+          },
+          "status": "In progress"
+        },
+        {
+          "name": "Balussery Mukku Bridgw",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "start": [
+              "db9557fa-147d-4995-b7e8-0d6fd8402153"
+            ]
+          },
+          "status": "In progress"
+        },
+        {
+          "name": "Bridge connecting Kakkayam",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "8d433279-1301-44a4-98e1-14d0fcf43c9a"
+            ],
+            "start": [
+              "622e50b6-a83c-47b1-b7d6-a5be6215d41f"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Bridge Connecting Kakkayam Dam",
@@ -28875,17 +29538,31 @@ const dashboardData = {
         },
         {
           "name": "Kaithakkolly Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "4a07a3d0-3dd2-41b8-8c71-f0a76f83f6da"
+            ],
+            "start": [
+              "612e1ed0-3ad4-4ef8-9a88-43b18207b93e"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kakkayam bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "fdc5142f-e74d-452d-ac38-4770de30613f"
+            ],
+            "start": [
+              "5b040e4d-83bd-4801-9c4a-9e760628732e"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "KAKKODI BRIDGE",
@@ -28993,6 +29670,20 @@ const dashboardData = {
           "status": "Not started"
         },
         {
+          "name": "Kariyathumppara bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "1c0c99ca-b655-4b8e-9278-e2f71f6050d4"
+            ],
+            "start": [
+              "e71f243a-ef65-4dbe-b9ec-de86f047cda2"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
           "name": "Karuvanthiruthy Bridge",
           "type": "bridge",
           "new": false,
@@ -29014,6 +29705,20 @@ const dashboardData = {
           "status": "Not started"
         },
         {
+          "name": "Kattottil bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "14632848-164c-47f0-b50c-6d47105500c3"
+            ],
+            "start": [
+              "0aaffe7d-46c3-4e74-97d7-9422b615194f"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
           "name": "Kolathara Chungam Bridge",
           "type": "bridge",
           "new": false,
@@ -29023,6 +29728,20 @@ const dashboardData = {
             ],
             "start": [
               "6c9f487d-1e45-4c82-8299-6d81d5d7254f"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Koorachund Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "d0401478-de76-4fec-ac77-7afcbf457c51"
+            ],
+            "start": [
+              "9e72d3cb-5efd-40b9-a948-8843baafa5a5"
             ]
           },
           "status": "Complete"
@@ -29064,10 +29783,31 @@ const dashboardData = {
         },
         {
           "name": "Kottanada Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "4a1a2fcb-09c7-4ef3-b646-5c48aa2cb1f2"
+            ],
+            "start": [
+              "4de0b665-46f8-4de8-8300-3f97114f41e8"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Kovilakam thaazham bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "b31cb1a7-d076-47b8-8049-311b306ff0ec"
+            ],
+            "start": [
+              "3bcd615f-e5e5-4faf-adb4-86b2fb1ae791"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kunduparamaba Bridge",
@@ -29126,6 +29866,20 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "Manjapalam bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "c067ca8f-8209-481f-9e8c-020216904c32"
+            ],
+            "start": [
+              "0f1e1143-7ef8-4160-9a76-10f3f9fed29d"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
           "name": "Manjappalam Bridge",
           "type": "unconfirmed",
           "new": false,
@@ -29148,10 +29902,17 @@ const dashboardData = {
         },
         {
           "name": "Marappalam Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "dc76bcce-f4e0-4158-a9af-1fed76d7bc98"
+            ],
+            "start": [
+              "5a2efac2-4280-483d-aab9-441c3d936d12"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Mattummal thodu Bridge",
@@ -29359,17 +30120,31 @@ const dashboardData = {
         },
         {
           "name": "Thalayad bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "e9d30a05-7be7-4107-a344-79497e4b7e9f"
+            ],
+            "start": [
+              "85e4740c-5bb9-47ce-bfd1-db88a184c8e0"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thechi bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "8c429211-49ac-4c0a-86e9-092f469ec4ee"
+            ],
+            "start": [
+              "d90279b2-0f85-4369-927b-35b0a7c17a06"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thrikkuttisseri bridge",
@@ -29377,6 +30152,20 @@ const dashboardData = {
           "new": false,
           "points": {},
           "status": "Not started"
+        },
+        {
+          "name": "Thrikkuttissery bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "53347e21-6b53-4779-93f1-1eb8007c7ca2"
+            ],
+            "start": [
+              "eb7339f5-cf79-43a4-b096-e9aa9b57f432"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thurassery kadavu bridge",
@@ -29428,8 +30217,8 @@ const dashboardData = {
       "subdivision": "Kozhikkodu",
       "section": "Thiruvambady",
       "records": 71,
-      "bridges": 0,
-      "completed": 0,
+      "bridges": 36,
+      "completed": 35,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -29437,17 +30226,31 @@ const dashboardData = {
       "structures": [
         {
           "name": "Aryamkulam Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "9a600706-7b68-4bc0-bebf-856afb0e7bc5"
+            ],
+            "start": [
+              "cf725f54-e90f-4950-9a16-4a55d4b62db0"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Augastyamuzhi 1 Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "c918f312-caee-4391-862c-28561127041b"
+            ],
+            "start": [
+              "c39baaca-76ea-4d78-8a9b-e53acbaf250c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Augastyamuzhi Bridge",
@@ -29472,17 +30275,31 @@ const dashboardData = {
         },
         {
           "name": "Chembukadav Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "31d047ff-8a4c-4693-9472-6d83d462d33f"
+            ],
+            "start": [
+              "afa9e630-a110-4d2b-b5be-8d327d187ac2"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Chethukadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "57eafa25-cc77-43bf-a0dc-5332ceff6e10"
+            ],
+            "start": [
+              "137e699d-d4bf-4247-adb5-41c75cd22c1c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Chettakkadav Bridge",
@@ -29493,17 +30310,31 @@ const dashboardData = {
         },
         {
           "name": "Chettikadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "9d3d99dd-6bb5-4061-a356-6847d2763f0c"
+            ],
+            "start": [
+              "46df9d74-88cb-4d90-b9a0-4a4d8e8034d2"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Choyimadam Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "61c296ab-97cf-4fe2-bdd5-a8df93dfe3bd"
+            ],
+            "start": [
+              "62724edf-8ad2-4e66-8765-e6da9fba2d94"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Cylonkkadavu",
@@ -29514,10 +30345,17 @@ const dashboardData = {
         },
         {
           "name": "Edathara Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "8a3577fd-afae-408f-9c11-a697fce15a06"
+            ],
+            "start": [
+              "7f3379e7-db42-4f55-9ba4-8f8c82ebe6cb"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Edavazhikadavu",
@@ -29528,31 +30366,59 @@ const dashboardData = {
         },
         {
           "name": "Elanthukadavu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "845818be-8ebf-428d-9c29-56547885bca0"
+            ],
+            "start": [
+              "0d6666a9-6c8b-4135-ab20-d52c664e96cc"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Irumpakam bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "ea17be65-7234-4118-8ab1-ea22e78b4019"
+            ],
+            "start": [
+              "c500d14a-d769-4d82-afb6-5c7fef7bb1fe"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kakkeri Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "14aa25f2-fb7c-412b-b9ca-7e9938069526"
+            ],
+            "start": [
+              "488ec8b1-ea6a-47e2-9fc0-e5b6384d925b"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "kaliyampuzha bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "8c16164f-7ad5-4b89-be7c-3341fbbc114f"
+            ],
+            "start": [
+              "c77b6176-68bd-4234-b30d-4ea8b573f223"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kalleri Chettikkadav Bridge",
@@ -29570,45 +30436,87 @@ const dashboardData = {
         },
         {
           "name": "Kandappanchal Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "0e32f53b-e614-4fce-afb9-2f0c4a8065f7"
+            ],
+            "start": [
+              "a93ebae8-efaf-4720-aa21-47cdf16df792"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Katharammalkadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "e368274d-be30-440f-9060-f00d2e199d26"
+            ],
+            "start": [
+              "4ac42d98-684f-4e2a-9b4f-a9da5e5ef495"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Keezhedaththazham Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "6f3cad7b-698b-4e8b-afb0-4d9f6682f45e"
+            ],
+            "start": [
+              "8533b8a1-3702-4aed-bea5-9f4c89713e17"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Koduvallykadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "a3b74094-938d-4933-81ca-e231e682f88f"
+            ],
+            "start": [
+              "530701a2-05eb-428d-91ab-ec825b4ec328"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Koodathai Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "9f6a6df2-2089-479e-a520-3f31814e141a"
+            ],
+            "start": [
+              "6cd10b65-c21e-436d-a547-7ade32df1af1"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Koottakkara Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "b3f4dd0a-c7d3-4b21-8e9f-5ced591aea59"
+            ],
+            "start": [
+              "788fa60e-5507-40a9-baad-2f38c9b0c5a0"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kottamuzhi bridge",
@@ -29626,17 +30534,31 @@ const dashboardData = {
         },
         {
           "name": "Kuliranthiri Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "f1d5bab9-9503-4f55-be35-d59a626bfa98"
+            ],
+            "start": [
+              "1c1bb5f3-fe21-43d2-85be-9d866378ba8a"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kuppayakkode Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "7c6ec8ac-1616-4f2c-9d43-1b7dc9745821"
+            ],
+            "start": [
+              "9e78c65c-2f03-4890-9e2c-088e674839a4"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kurinjodath paalam",
@@ -29661,10 +30583,17 @@ const dashboardData = {
         },
         {
           "name": "Manipuram Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "32d92f16-34ee-40b2-8647-0214f57c65d2"
+            ],
+            "start": [
+              "87b2bd83-054b-474d-bdb3-f2b4a27ba34f"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Manjappoyil Bridge",
@@ -29682,24 +30611,45 @@ const dashboardData = {
         },
         {
           "name": "Matholathkadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "355cdcf1-40bd-4276-ad2c-c685f15a47ae"
+            ],
+            "start": [
+              "f29ed6c8-595e-4450-b9d9-2c03e1f50262"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Moyottakadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "1e22c92d-84f8-4d6f-b196-bc90313f4c91"
+            ],
+            "start": [
+              "4ded456d-5022-4f1a-a36e-6b09e06192dc"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Mukkam Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "f2f735f9-09e4-43ec-8f62-9d35bcbc339d"
+            ],
+            "start": [
+              "a216d61c-26a2-48e4-ba06-6c052153edff"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Mukkamkadavu Bridge",
@@ -29738,24 +30688,45 @@ const dashboardData = {
         },
         {
           "name": "Nellamkandy Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "b18ca6b7-21f8-4e2f-8498-f901eddad842"
+            ],
+            "start": [
+              "10a0d4c3-52cd-48a7-bf36-9d80ec9db3e3"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Padanilam Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "f821cafb-c6fa-418f-9a69-e43d0367d12d"
+            ],
+            "start": [
+              "24d28c49-8a65-4eaf-8510-9f673c12cdc2"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Paimbalussery Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "7cdf266a-40d3-42a8-a6da-098ffa33551b"
+            ],
+            "start": [
+              "dce263ff-a96a-43e3-9df2-d18792bcf96c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pandarapparamba",
@@ -29766,24 +30737,43 @@ const dashboardData = {
         },
         {
           "name": "Parakkadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "start": [
+              "103bc937-5afa-4719-9c17-18fe095cb618",
+              "e3a10ca1-b7e7-448e-b19a-d06e0703b575"
+            ]
+          },
+          "status": "In progress"
         },
         {
           "name": "Peruvazhikkadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "ce64e76e-030f-4bfc-82f6-f989f29030f9"
+            ],
+            "start": [
+              "2dcee742-9b87-4d15-9c5c-dab0bab4378e"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "poonoor Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "90cd6c34-4f06-4760-af67-93f73732ecbe"
+            ],
+            "start": [
+              "08c3d4dd-32da-4958-97c8-d5a270e68e98"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Poovaramthodu Pallippalam Bridge",
@@ -29794,10 +30784,17 @@ const dashboardData = {
         },
         {
           "name": "Pothundi Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "34b5e2c8-b17d-485e-96da-784d6a3e1117"
+            ],
+            "start": [
+              "683ab077-2d73-49a8-bc49-932d09dd1712"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pulikkayam BRIDGE",
@@ -29822,10 +30819,17 @@ const dashboardData = {
         },
         {
           "name": "Sulaiman Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "bb495b73-2551-4afc-9b7d-439ea9ccaf0d"
+            ],
+            "start": [
+              "2afce099-8231-45b9-8b25-bb977f9fd3aa"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thambalamanna Bridge",
@@ -29878,17 +30882,31 @@ const dashboardData = {
         },
         {
           "name": "Thottumukkam Kuzhinakkippara Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "afdda561-010a-4961-8490-2d3541804945"
+            ],
+            "start": [
+              "63f9590f-d899-41c1-ac19-2dcb32da0edb"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thusharagiri",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "f5880e71-1b12-400c-9df0-6d186bd758b9"
+            ],
+            "start": [
+              "888adb92-f81e-45fd-a261-669f23010262"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Urumi Bridge",
@@ -29913,24 +30931,45 @@ const dashboardData = {
         },
         {
           "name": "Vazhikkadav Kuliramutty",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "669d7732-03e7-42f7-aa07-c54063abef91"
+            ],
+            "start": [
+              "d4103cb6-1109-4534-bb8f-95d8bd46354d"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "veettippara bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "139c2295-4159-4fe3-90c7-99c61486b0ed"
+            ],
+            "start": [
+              "ef6152c3-494f-49bd-8d55-0c375a50a15c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Vencheri (Kaithappoyil ) Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "fd36487f-d7e2-440a-8da6-50ad6cd7d1a8"
+            ],
+            "start": [
+              "794e8c39-a360-4f15-a742-185eebca982e"
+            ]
+          },
+          "status": "Complete"
         }
       ],
       "completedAt": null
@@ -32779,8 +33818,8 @@ const dashboardData = {
       "subdivision": "Kannur",
       "section": "Thalassery",
       "records": 80,
-      "bridges": 43,
-      "completed": 43,
+      "bridges": 48,
+      "completed": 48,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -32935,10 +33974,17 @@ const dashboardData = {
         },
         {
           "name": "Cheruvanchery Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "c9ea1fa7-8e51-4198-a01d-96d80df3b75e"
+            ],
+            "start": [
+              "d7e9f3f3-e904-4127-b638-02fa3077cde2"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Chettakkandy",
@@ -33096,10 +34142,17 @@ const dashboardData = {
         },
         {
           "name": "Kalikeyam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "1e7792bc-df1c-4971-b1fd-f71fb778ab57"
+            ],
+            "start": [
+              "5954d3d7-9a69-43f8-880a-4f0efde468c4"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kallikkandy Bridge",
@@ -33145,10 +34198,17 @@ const dashboardData = {
         },
         {
           "name": "Kanjirapuzha Bridge (1)",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "9211bffd-ffdb-452d-925f-d5624e6e15fd"
+            ],
+            "start": [
+              "68325280-04ec-47c4-9610-8b0ae632d13b"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kannavam Bridge",
@@ -33222,10 +34282,17 @@ const dashboardData = {
         },
         {
           "name": "Kunderi",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "189131c0-7ab2-4a8f-9d70-340264fa0d55"
+            ],
+            "start": [
+              "efdccb99-4084-49e1-a331-7e55b8eaee9d"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kunderipoyil Kottayil Bridge",
@@ -33600,10 +34667,17 @@ const dashboardData = {
         },
         {
           "name": "Thondiyil",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "6d831f7b-8a8e-40c4-b425-156257e982cb"
+            ],
+            "start": [
+              "fdd1d366-e658-4a2e-bb18-3f8a04f6b313"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "ulliyil bridge",
@@ -34531,8 +35605,8 @@ const dashboardData = {
       "subdivision": "Kasaragod",
       "section": "Kasaragod",
       "records": 50,
-      "bridges": 14,
-      "completed": 14,
+      "bridges": 49,
+      "completed": 49,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -34540,10 +35614,17 @@ const dashboardData = {
       "structures": [
         {
           "name": "Adhur",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "e5e0ef4a-454a-4ae9-8e4b-0644e7b49b8a"
+            ],
+            "start": [
+              "c3f10449-8c1e-4950-9319-1a7999cceb5b"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Adkastala bridge 1",
@@ -34568,17 +35649,31 @@ const dashboardData = {
         },
         {
           "name": "Alampady Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "2b9bb33a-d1d5-4f20-be46-6cde3ab756be"
+            ],
+            "start": [
+              "fa0e7ef7-7b0b-4ede-8cf5-b74b347403d4"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Anakkallu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "627c5eab-df75-4986-9cf1-5e9f42a04304"
+            ],
+            "start": [
+              "c4fbdc6e-2a77-485e-bf36-fe80e840c1ba"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Angadimogar bridge",
@@ -34596,10 +35691,17 @@ const dashboardData = {
         },
         {
           "name": "Athanadi bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "81306e4d-e101-4ca0-9002-802643e08376"
+            ],
+            "start": [
+              "3a008a90-ee3a-404a-ae93-ed4d3ba43cae"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Ayamkadavu bridge",
@@ -34617,31 +35719,59 @@ const dashboardData = {
         },
         {
           "name": "Bangara Manjeswar Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "46dc600a-8c3b-4105-82f4-0f06087c27db"
+            ],
+            "start": [
+              "e35018b9-1c12-4db7-b55c-bc495fb4ff72"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Beejanthadka Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "8ae0dfd3-fdc7-43a9-bd5c-1c8f9e463e89"
+            ],
+            "start": [
+              "3cd03b3f-64f5-4adc-92e3-3c52e4f7bd67"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Bevinje bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "25d4c28e-46e6-40fc-92d4-d1aee86de52b"
+            ],
+            "start": [
+              "34d912c2-f26a-44d2-a2c1-2ba65f605402"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Chalakkara minor bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "fd8a9b96-1e03-4459-b8fc-238c3f0ab285"
+            ],
+            "start": [
+              "39814f66-b016-4341-b0ba-4d94f110e277"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Chaliyangod viaduct",
@@ -34687,38 +35817,73 @@ const dashboardData = {
         },
         {
           "name": "Elkana Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "2f2393b9-ff83-4211-be32-4dbbb97d2545"
+            ],
+            "start": [
+              "7d2e6d12-44cb-469a-b2b3-217083c80cc7"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Erinhilamkod Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "19b6508c-9387-4406-8b56-33bc27b1d385"
+            ],
+            "start": [
+              "be5e5f48-aad8-452a-9fc6-e88736469089"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Erinhippuzha bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "d02bbef0-34ff-4b53-8756-705420da27ea"
+            ],
+            "start": [
+              "24fa4a81-0a67-4c42-ab70-4979888f10b5"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Eruthumkadavu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "72bf9ddf-3817-4f84-a850-381430ac3c05"
+            ],
+            "start": [
+              "4621671f-d47e-44bc-bb03-ad67f647b925"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Honybagalu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "fb054ea3-5089-4641-b25a-7ea6835ba393"
+            ],
+            "start": [
+              "47039d23-f700-4610-92ac-2ba00dedc250"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kalanadu bridge",
@@ -34736,10 +35901,17 @@ const dashboardData = {
         },
         {
           "name": "Kallige bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "cbfbfb3e-7725-485b-a753-013e8e02c41c"
+            ],
+            "start": [
+              "df92337a-ca60-4de9-891f-f1ac67c3b578"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Karicheri Bridge",
@@ -34771,66 +35943,129 @@ const dashboardData = {
         },
         {
           "name": "Kattathemane",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "6cab5ff7-915e-4a65-b1c4-ea24c3e51c68"
+            ],
+            "start": [
+              "87fcfc76-2e69-4744-89de-6d51bb7d25e7"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Korathikkund Bridge(Kottekkanni)",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "65cf5ee3-215d-4ffb-a9e0-7dec1f56c9cb"
+            ],
+            "start": [
+              "e46dd810-0017-4510-a70e-e179c18b127f"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kottyadi Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "05f6a5ed-cdff-41a6-9fcf-c91c1f32f707"
+            ],
+            "start": [
+              "e412b27f-a300-4b78-a495-174f86d2cd71"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kuttelu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "1906d938-ba98-4151-bf68-248a3a328661"
+            ],
+            "start": [
+              "c5d00d4b-de4d-48fe-bf62-0f3c506ad8e3"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Madhur Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "855e1473-93ff-44d8-936f-3168276f6748"
+            ],
+            "start": [
+              "4399e375-28ff-4882-8cdd-7d6f750d4eed"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Maippady Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "3bc8341d-ef56-4899-8bc0-51f7789523de"
+            ],
+            "start": [
+              "9ee04879-3b4a-4ecd-b70e-51d2d599391c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Mallam bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "79ccac2e-0474-45f5-9aa8-544fea7ea360"
+            ],
+            "start": [
+              "2ae61670-2252-4219-92a8-23281bac7e27"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Moodambail bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "d6b27262-6b16-4c93-bb51-c50920115be6"
+            ],
+            "start": [
+              "2b85e1b0-5432-43a6-a886-fa04f349b017"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Muliyar Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "2ad0d0dd-2716-4f02-adab-da7318d3cf4d"
+            ],
+            "start": [
+              "c776c5a0-4e53-4892-880f-20c8ea27b39e"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Nekraje Bridge",
@@ -34848,31 +36083,59 @@ const dashboardData = {
         },
         {
           "name": "Nellikkunnu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "d96443be-5d51-40e9-9e20-edc2eb7260fe"
+            ],
+            "start": [
+              "19751e5c-c24c-4e53-84f8-e1369384f5f2"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Nerampady bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "5fca5a88-309f-4eb6-85fd-e9d4d7249ed3"
+            ],
+            "start": [
+              "93c8e936-f679-48e2-94e3-b60f0cb3030b"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Palathera bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "02e03a21-725d-4638-a798-8a8ffdbfc271"
+            ],
+            "start": [
+              "3c6e238c-97b8-48c6-ba5b-ac751970e123"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pallamkode bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "33c03336-831f-4b1e-a914-72ef0a2926da"
+            ],
+            "start": [
+              "b1784a40-bc71-40c8-9b53-fd1a4662a0b5"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pallathadka Bridge",
@@ -34890,24 +36153,45 @@ const dashboardData = {
         },
         {
           "name": "Pallathur bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "27168251-c713-44db-a5b0-fecf89894c00"
+            ],
+            "start": [
+              "92dce510-05a7-4a0a-95f0-fe33960d92da"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pathwadi Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "161ff1c6-6cbe-4ddd-a6cf-6761fbd7c319"
+            ],
+            "start": [
+              "d66615df-17be-4c9f-9dff-ac548154783d"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Patla Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "9b9ef3d8-15df-4e78-9650-13277b7b101a"
+            ],
+            "start": [
+              "09072039-3f7a-47b1-962e-a356ba8fcb8a"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Perdala Bridge",
@@ -34953,44 +36237,79 @@ const dashboardData = {
         },
         {
           "name": "Sanjakadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "668e2f04-a821-4f97-b624-e1b4f8c58d85"
+            ],
+            "start": [
+              "47a670b8-63bf-43d1-85e9-880d094faf1b"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Saralimoola Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "57c5aee5-77ca-41c7-a5e8-eb5fb2e05bbb"
+            ],
+            "start": [
+              "50224b76-adce-47e3-8a7c-ceda69e07f35"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thadiyanvalappu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "7647de62-6861-41f5-84d2-ab080c299766"
+            ],
+            "start": [
+              "fa47ac16-9b0f-44a3-b798-a431755f450e"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Vavadukkam Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "25bfc15b-9965-451b-ad78-823d935cbe88"
+            ],
+            "start": [
+              "572f8242-ce64-4db3-8721-3ca6a0a41026"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Vidyagiri Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "4a142fa8-23e1-473f-810a-720301254416"
+            ],
+            "start": [
+              "8648f14c-ebcf-462d-990a-3361eac978ee"
+            ]
+          },
+          "status": "Complete"
         }
       ],
       "completedAt": null
     }
   ],
-  "snapshotAt": "2026-12-15T17:00:51+05:30",
+  "snapshotAt": "2026-12-16T11:11:54+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
