@@ -26,7 +26,10 @@ EXCLUDED_STRUCTURES = {
     for section, entries in DROPDOWN_EXCLUSIONS.items()
 }
 EXACT_EXCLUDED_STRUCTURES = {
-    section_key(section): {entry["exactName"] for entry in entries if isinstance(entry, dict)}
+    section_key(section): {
+        (entry["exactName"], clean(entry.get("bridgeId")))
+        for entry in entries if isinstance(entry, dict)
+    }
     for section, entries in DROPDOWN_EXCLUSIONS.items()
 }
 STRUCTURE_RENAMES = {
@@ -43,10 +46,13 @@ def structure_name(section, value):
     return STRUCTURE_RENAMES.get(section, {}).get(clean(name), name)
 
 
-def excluded_structure(section, name):
+def excluded_structure(section, name, bridge_id=""):
+    exact_names = EXACT_EXCLUDED_STRUCTURES.get(section, ())
+    exact_name = str(name or "").strip()
     return (
         clean(name) in EXCLUDED_STRUCTURES.get(section, ())
-        or str(name or "").strip() in EXACT_EXCLUDED_STRUCTURES.get(section, ())
+        or (exact_name, "") in exact_names
+        or (exact_name, bridge_id) in exact_names
     )
 
 
@@ -88,7 +94,7 @@ def survey_totals(database, baseline):
         structure_id = clean(structure_id)
         name = structure_name(section, name)
         catalog_name = structure_name(section, catalog_name)
-        if excluded_structure(section, catalog_name or name) or clean(name) in EXCLUDED_STRUCTURES.get(section, ()):
+        if excluded_structure(section, catalog_name or name, structure_id) or clean(name) in EXCLUDED_STRUCTURES.get(section, ()):
             continue
         if clean(name) in {"test", "test bridge", "test culvert"}:
             continue

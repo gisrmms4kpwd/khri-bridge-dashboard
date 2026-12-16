@@ -37,7 +37,9 @@ const deletedRows = document.querySelector("#deleted-rows");
 for (const [section, entries] of Object.entries(dashboardData.dropdownExclusions ?? {})) {
   for (const entry of entries) {
     const row = deletedRows.insertRow();
-    row.append(element("td", section), element("td", Array.isArray(entry) ? entry.join(" / ") : entry.exactName));
+    const name = Array.isArray(entry) ? entry.join(" / ") :
+      entry.bridgeId ? `${entry.exactName} (${entry.bridgeId})` : entry.exactName;
+    row.append(element("td", section), element("td", name));
   }
 }
 

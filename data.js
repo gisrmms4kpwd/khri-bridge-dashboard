@@ -22023,10 +22023,10 @@ const dashboardData = {
       "subdivision": "Thrissur",
       "section": "Thrissur",
       "records": 86,
-      "bridges": 82,
-      "completed": 81,
+      "bridges": 81,
+      "completed": 80,
       "culverts": 6,
-      "newBridges": 2,
+      "newBridges": 1,
       "newCulverts": 0,
       "culvertsCompleted": 6,
       "structures": [
@@ -22168,28 +22168,6 @@ const dashboardData = {
             ],
             "start": [
               "4468111b-b642-4b8a-bac9-b56de1b3f265"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
-          "name": "Bridge",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "end": [
-              "6df4bad8-1960-40f0-9ddb-d8ca46d8c92d",
-              "50f779da-63f6-4b53-9a9f-8a572589fcef",
-              "8a61313c-beef-4c87-bcd2-fce80bc144cb",
-              "8b702e2f-8178-45a0-b6f0-1a049103e095",
-              "e7aeb6f9-e0b7-4d29-9519-9fa94fa7ab7e",
-              "e0539158-80c1-485f-b951-0a673b145acb",
-              "9aa061e5-dbec-488d-a278-92d69bfb63b9"
-            ],
-            "start": [
-              "28814cfe-bc8e-4072-b7bf-57564c8fd7c5",
-              "f8deafb6-8911-4b8f-b70a-811a17a2ccca",
-              "4c42e9a0-ad53-45b2-bc12-94a5713c95d6"
             ]
           },
           "status": "Complete"
@@ -37174,7 +37152,7 @@ const dashboardData = {
       "completedAt": null
     }
   ],
-  "snapshotAt": "2026-12-16T13:47:30+05:30",
+  "snapshotAt": "2026-12-16T13:48:56+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
@@ -37241,7 +37219,11 @@ const dashboardData = {
       [
         "Mulakkunnathukkavu ROB",
         "Mulakunnathukkavu ROB"
-      ]
+      ],
+      {
+        "exactName": "Bridge",
+        "bridgeId": "THR_B_31"
+      }
     ],
     "Tirur": [
       [

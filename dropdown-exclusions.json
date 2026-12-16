@@ -29,7 +29,8 @@
     ["Vempuzha bridge"]
   ],
   "Thrissur": [
-    ["Mulakkunnathukkavu ROB", "Mulakunnathukkavu ROB"]
+    ["Mulakkunnathukkavu ROB", "Mulakunnathukkavu ROB"],
+    {"exactName": "Bridge", "bridgeId": "THR_B_31"}
   ],
   "Tirur": [
     ["Kundayar Bridge"],
