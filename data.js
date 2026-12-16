@@ -11005,8 +11005,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Changanassery",
       "records": 136,
-      "bridges": 45,
-      "completed": 45,
+      "bridges": 46,
+      "completed": 46,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -11147,10 +11147,17 @@ const dashboardData = {
         },
         {
           "name": "Changala palam bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "b2d4abbd-c122-4cea-8d6d-107cff131826"
+            ],
+            "start": [
+              "279cbc25-3c6c-42ca-8e2a-a62f3833f034"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Chembithanam bridge",
@@ -12289,8 +12296,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 75,
-      "completed": 75,
+      "bridges": 76,
+      "completed": 76,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -13496,10 +13503,17 @@ const dashboardData = {
         },
         {
           "name": "Oormattomkara Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "9e8b7f4e-3207-431d-914c-dd96afe4e1aa"
+            ],
+            "start": [
+              "5d250f39-e3e0-41ab-a09c-a37b6d49192b"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pala bridge new",
@@ -26191,7 +26205,7 @@ const dashboardData = {
       "section": "Palakkad",
       "records": 108,
       "bridges": 104,
-      "completed": 99,
+      "completed": 98,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -27466,13 +27480,9 @@ const dashboardData = {
           "points": {
             "end": [
               "eee9590a-72a0-4198-a859-dab6b552c720"
-            ],
-            "start": [
-              "841264ec-f862-476d-8766-eb867dd2bc25",
-              "b42eca60-7a1d-4989-8651-7832b7c848a8"
             ]
           },
-          "status": "Complete"
+          "status": "In progress"
         },
         {
           "name": "Thottupalam(PP Road)",
@@ -34048,8 +34058,8 @@ const dashboardData = {
       "subdivision": "Kannur",
       "section": "Thalassery",
       "records": 77,
-      "bridges": 63,
-      "completed": 63,
+      "bridges": 64,
+      "completed": 64,
       "culverts": 0,
       "newBridges": 1,
       "newCulverts": 0,
@@ -34771,10 +34781,17 @@ const dashboardData = {
         },
         {
           "name": "New Kalarode Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "332f76f0-6472-46f3-b782-8783a8793d25"
+            ],
+            "start": [
+              "871fe2ef-7c29-46da-960a-ed21fc3c5953"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "New karetta Bridge",
@@ -36672,7 +36689,7 @@ const dashboardData = {
       "completedAt": null
     }
   ],
-  "snapshotAt": "2026-12-16T12:19:58+05:30",
+  "snapshotAt": "2026-12-16T12:27:03+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [

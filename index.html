@@ -37,6 +37,7 @@
         <button type="button" data-view="structures" aria-controls="structures-view" aria-pressed="false">Bridge and Culvert Details</button>
         <button type="button" data-view="outside" aria-controls="outside-view" aria-pressed="false">Outside the Provided List</button>
         <button type="button" data-view="incomplete" aria-controls="incomplete-view" aria-pressed="false">Incomplete Surveys</button>
+        <button type="button" data-view="duplication" aria-controls="duplication-view" aria-pressed="false">Duplication</button>
         <button type="button" data-view="deleted" aria-controls="deleted-view" aria-pressed="false">Deleted Structures</button>
         <button type="button" data-view="contact" aria-controls="contact-view" aria-pressed="false">Technical Help Contact</button>
       </nav>
@@ -304,6 +305,16 @@
         <table>
           <thead><tr><th scope="col">Structure</th><th scope="col">Division</th><th scope="col">Section</th><th scope="col">Type</th><th scope="col">Missing points</th><th scope="col">Status</th></tr></thead>
           <tbody id="incomplete-rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <section id="duplication-view" class="panel" aria-labelledby="duplication-title" hidden>
+      <h2 id="duplication-title">Duplication</h2>
+      <p id="duplication-results"></p>
+      <div id="duplication-table" class="table-scroll" tabindex="0" aria-label="Bridges with multiple Start or End points">
+        <table>
+          <thead><tr><th scope="col">Bridge</th><th scope="col">Division</th><th scope="col">Sub Division</th><th scope="col">Section</th><th scope="col" class="number">Start points</th><th scope="col" class="number">End points</th></tr></thead>
+          <tbody id="duplication-rows"></tbody>
         </table>
       </div>
     </section>

@@ -837,6 +837,33 @@ for (const [key, [label, offices]] of [["divisions", notStartedGroups[0]], ["sub
   }, "All have started.");
 }
 
+const duplicateBridges = sections.flatMap(section => section.structures
+  .filter(row => row.type === "bridge")
+  .map(row => ({
+    section, row,
+    start: row.points.start?.length ?? 0,
+    end: row.points.end?.length ?? 0,
+  }))
+  .filter(({ start, end }) => start > 1 || end > 1)
+).sort((a, b) => a.section.division.localeCompare(b.section.division) ||
+  a.section.section.localeCompare(b.section.section) || a.row.name.localeCompare(b.row.name));
+
+const duplicationRows = document.querySelector("#duplication-rows");
+for (const { section, row, start, end } of duplicateBridges) {
+  const name = element("td", "");
+  const button = element("button", row.name, "section-link");
+  button.type = "button";
+  button.addEventListener("click", () => openSection(section, row.points.start?.find(Boolean) || row.points.end?.find(Boolean) || row.name));
+  name.append(button);
+  duplicationRows.insertRow().append(name,
+    element("td", section.division), element("td", section.subdivision), element("td", section.section),
+    element("td", start, "number"), element("td", end, "number"));
+}
+document.querySelector("#duplication-table").hidden = !duplicateBridges.length;
+document.querySelector("#duplication-results").textContent = duplicateBridges.length
+  ? `${format.format(duplicateBridges.length)} ${duplicateBridges.length === 1 ? "bridge has" : "bridges have"} more than one Start or End point.`
+  : "No bridges have more than one Start or End point.";
+
 const outsideStructures = sections.flatMap(section =>
   section.structures.filter(row => row.new).map(row => ({ section, row }))
 ).sort((a, b) => a.row.name.localeCompare(b.row.name));

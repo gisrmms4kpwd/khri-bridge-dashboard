@@ -254,6 +254,7 @@ select, input[type="search"] { min-width: 0; width: 100%; min-height: 2.55rem; b
 table { font-size: .85rem; }
 #section-progress table { min-width: 960px; }
 #outside-table table { min-width: 680px; }
+#duplication-table table { min-width: 680px; }
 #outside-print-filters { display: none; }
 #deleted-view table { min-width: 0; }
 th, td { padding: .65rem .55rem; border-color: var(--line); }
