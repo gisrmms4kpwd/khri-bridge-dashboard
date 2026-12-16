@@ -868,6 +868,13 @@ for (const { section, row, start, end } of duplicateBridges) {
     element("td", start, "number"), element("td", end, "number"));
 }
 document.querySelector("#duplication-table").hidden = !duplicateBridges.length;
+const duplicationPrint = document.querySelector("#print-duplication");
+duplicationPrint.disabled = !duplicateBridges.length;
+duplicationPrint.addEventListener("click", () => {
+  document.body.classList.add("print-duplication");
+  window.addEventListener("afterprint", () => document.body.classList.remove("print-duplication"), { once: true });
+  window.print();
+});
 document.querySelector("#duplication-results").textContent = duplicateBridges.length
   ? `${format.format(duplicateBridges.length)} ${duplicateBridges.length === 1 ? "bridge has" : "bridges have"} more than one Start or End point.`
   : "No bridges have more than one Start or End point.";
