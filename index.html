@@ -271,8 +271,13 @@
       <h2 id="outside-title" tabindex="-1">Bridges and culverts outside the provided list</h2>
       <div class="filters">
         <label class="field">Structure type <select id="outside-type"><option value="">All types</option><option value="bridge">Bridges</option><option value="culvert">Culverts</option></select></label>
+        <label class="field">Survey status <select id="outside-status"><option value="">All statuses</option><option value="In progress">In progress</option><option value="Complete">Completed</option></select></label>
       </div>
-      <p id="outside-results" role="status"></p>
+      <div class="list-toolbar">
+        <p id="outside-results" role="status"></p>
+        <div class="list-actions"><button type="button" id="print-outside">Print / Save filtered PDF</button></div>
+      </div>
+      <p id="outside-print-filters"></p>
       <div id="outside-table" class="table-scroll" tabindex="0" aria-label="Structures outside the provided list">
         <table>
           <thead><tr><th scope="col">Structure</th><th scope="col">Type</th><th scope="col">Division</th><th scope="col">Sub Division</th><th scope="col">Section</th><th scope="col">Survey status</th></tr></thead>

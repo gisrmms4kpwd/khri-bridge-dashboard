@@ -841,12 +841,17 @@ const outsideStructures = sections.flatMap(section =>
   section.structures.filter(row => row.new).map(row => ({ section, row }))
 ).sort((a, b) => a.row.name.localeCompare(b.row.name));
 const outsideType = document.querySelector("#outside-type");
+const outsideStatus = document.querySelector("#outside-status");
 const outsideRows = document.querySelector("#outside-rows");
 const outsideTable = document.querySelector("#outside-table");
 const outsideResults = document.querySelector("#outside-results");
+const outsidePrint = document.querySelector("#print-outside");
 
 function renderOutsideStructures() {
-  const shown = outsideStructures.filter(({ row }) => !outsideType.value || row.type === outsideType.value);
+  const shown = outsideStructures.filter(({ row }) =>
+    (!outsideType.value || row.type === outsideType.value) &&
+    (!outsideStatus.value || row.status === outsideStatus.value)
+  );
   outsideRows.replaceChildren();
   for (const { section, row } of shown) {
     const tr = document.createElement("tr");
@@ -862,18 +867,28 @@ function renderOutsideStructures() {
     outsideRows.append(tr);
   }
   outsideTable.hidden = !shown.length;
+  outsidePrint.disabled = !shown.length;
   outsideResults.textContent = shown.length
     ? `Showing ${format.format(shown.length)} of ${format.format(outsideStructures.length)} structures`
-    : outsideStructures.length ? "No structures match this type." : "No structures outside the provided list have synced yet.";
+    : outsideStructures.length ? "No structures match these filters." : "No structures outside the provided list have synced yet.";
+  document.querySelector("#outside-print-filters").textContent =
+    [outsideType, outsideStatus].map(select => select.selectedOptions[0].textContent).join(" · ");
 }
 
 outsideType.addEventListener("change", renderOutsideStructures);
+outsideStatus.addEventListener("change", renderOutsideStructures);
+outsidePrint.addEventListener("click", () => {
+  document.body.classList.add("print-outside");
+  window.addEventListener("afterprint", () => document.body.classList.remove("print-outside"), { once: true });
+  window.print();
+});
 renderOutsideStructures();
 document.querySelector("#new-structures-panel").hidden = !outsideStructures.length;
 document.querySelector("#new-structure-summary").textContent =
   `${format.format(totals.newBridges)} ${totals.newBridges === 1 ? "bridge" : "bridges"} · ${format.format(totals.newCulverts)} ${totals.newCulverts === 1 ? "culvert" : "culverts"}`;
 document.querySelector("#show-outside").addEventListener("click", () => {
   outsideType.value = "";
+  outsideStatus.value = "";
   renderOutsideStructures();
   document.querySelector('[data-view="outside"]').click();
   document.querySelector("#outside-title").focus();
