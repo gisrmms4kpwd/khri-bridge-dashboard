@@ -39,6 +39,8 @@ STRUCTURE_RENAMES = {
         "avanoor rob": "Athani ROB",
     },
 }
+# This culvert was filed under the catalog entry for a bridge 7 km away.
+OUTSIDE_INVENTORY_IDS = {("thakazhi", "culvert", "tha1_c_27")}
 
 
 def structure_name(section, value):
@@ -104,7 +106,8 @@ def survey_totals(database, baseline):
         candidates = by_folded_name[section, clean(name)]
         if (section, name) not in baseline_names and len(candidates) == 1:
             name = next(iter(candidates))
-        if structure_id and (section, name) in baseline_names:
+        if (structure_id and (section, name) in baseline_names
+                and (section, kind, structure_id) not in OUTSIDE_INVENTORY_IDS):
             names_by_id[section, kind, structure_id].add(name)
         points.append((section, kind, structure_id, name, point_type, str(point_id or "").strip()))
 
@@ -114,7 +117,9 @@ def survey_totals(database, baseline):
     listed_types = {}
     for section, kind, structure_id, name, point_type, point_id in points:
         linked = names_by_id.get((section, kind, structure_id), set())
-        if (section, name) in baseline_names:
+        if (section, kind, structure_id) in OUTSIDE_INVENTORY_IDS:
+            identity = ("new", structure_id)
+        elif (section, name) in baseline_names:
             identity = ("baseline", name)
         elif len(linked) == 1:
             identity = ("baseline", next(iter(linked)))
