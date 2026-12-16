@@ -793,6 +793,11 @@ const completedSections = progressRows.filter(row => row.target > 0 && row.compl
 const mostSurveyedSections = rankedProgressRows.filter(row => row.completed + row.culvertsCompleted > 0)
   .sort((a, b) => (b.completed + b.culvertsCompleted) - (a.completed + a.culvertsCompleted))
   .slice(0, 5);
+const mostSurveyedDivisions = groupProgress(progressRows, "division")
+  .filter(row => row.completed + row.culvertsCompleted > 0)
+  .sort((a, b) => (b.completed + b.culvertsCompleted) - (a.completed + a.culvertsCompleted) ||
+    a.division.localeCompare(b.division))
+  .slice(0, 3);
 setupSectionStrip(document.querySelector("#started-strip"), document.querySelector("#started-pause"),
   completedSections.length, repeated => rankedGroup(completedSections, repeated, "reached"),
   "No sections have completed their QField survey target yet.");
@@ -801,6 +806,9 @@ setupSectionStrip(document.querySelector("#survey-volume-strip"), document.query
   "No structures have been surveyed yet.");
 setupSectionStrip(document.querySelector("#division-leaders-strip"), document.querySelector("#division-leaders-pause"),
   topDivisions.length, repeated => rankedGroup(topDivisions, repeated), "No divisions have completed a survey yet.");
+setupSectionStrip(document.querySelector("#division-volume-strip"), document.querySelector("#division-volume-pause"),
+  mostSurveyedDivisions.length, repeated => rankedGroup(mostSurveyedDivisions, repeated, "volume"),
+  "No structures have been surveyed yet.");
 setupSectionStrip(document.querySelector("#survey-started-strip"), document.querySelector("#survey-started-pause"),
   surveyStartedSections.length, surveyStartedGroup, "No sections have started a QField survey yet.");
 
