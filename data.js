@@ -19893,10 +19893,10 @@ const dashboardData = {
       "subdivision": "Thrissur",
       "section": "Chalakudy",
       "records": 96,
-      "bridges": 70,
-      "completed": 65,
+      "bridges": 69,
+      "completed": 66,
       "culverts": 0,
-      "newBridges": 5,
+      "newBridges": 4,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -20644,22 +20644,14 @@ const dashboardData = {
           "type": "bridge",
           "new": true,
           "points": {
+            "end": [
+              "371fa98e-cace-42ea-8060-53dba43bdbb4"
+            ],
             "start": [
               "73deb561-7256-406d-8bac-49a5b9d9e440"
             ]
           },
-          "status": "In progress"
-        },
-        {
-          "name": "OLIPUKKAZHA BRIDGE",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "end": [
-              "371fa98e-cace-42ea-8060-53dba43bdbb4"
-            ]
-          },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Palakadavu Bridge",
@@ -28253,7 +28245,7 @@ const dashboardData = {
       "subdivision": "Wayanad",
       "section": "Padinjarethara",
       "records": 82,
-      "bridges": 78,
+      "bridges": 79,
       "completed": 78,
       "culverts": 0,
       "newBridges": 0,
@@ -28396,10 +28388,15 @@ const dashboardData = {
         },
         {
           "name": "Bridge at Vellamunda Thondarnad boarder",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "aac0745d-1eec-4652-beb1-9209743e7c1a",
+              "1236651a-ab45-4b9c-8269-5c02080076cf"
+            ]
+          },
+          "status": "In progress"
         },
         {
           "name": "Chandanathode Bridge",
@@ -33902,8 +33899,8 @@ const dashboardData = {
       "subdivision": "Kannur",
       "section": "Thalassery",
       "records": 80,
-      "bridges": 52,
-      "completed": 52,
+      "bridges": 53,
+      "completed": 53,
       "culverts": 0,
       "newBridges": 1,
       "newCulverts": 0,
@@ -34100,10 +34097,17 @@ const dashboardData = {
         },
         {
           "name": "Chungakkunnu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "dc7c32a5-b0e9-47ad-a4ba-4e84f24813c3"
+            ],
+            "start": [
+              "c11ee9bf-d080-40bb-819b-22c429fbe2d7"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Elithodu",
@@ -36470,7 +36474,7 @@ const dashboardData = {
       "completedAt": null
     }
   ],
-  "snapshotAt": "2026-12-16T11:34:13+05:30",
+  "snapshotAt": "2026-12-16T11:38:07+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
