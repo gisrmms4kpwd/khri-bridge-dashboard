@@ -8784,7 +8784,7 @@ const dashboardData = {
       "division": "Thiruvananthapuram",
       "subdivision": "Thiruvananthapuram",
       "section": "I Thiruvananthapuram",
-      "records": 57,
+      "records": 56,
       "bridges": 63,
       "completed": 63,
       "culverts": 1,
@@ -8889,13 +8889,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Aryamkodu bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Attinpuram Bridge",
@@ -9708,7 +9701,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-17T15:00:23.274000+05:30"
     },
     {
       "division": "Thiruvananthapuram",
@@ -11716,8 +11709,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Changanassery",
       "records": 136,
-      "bridges": 107,
-      "completed": 107,
+      "bridges": 108,
+      "completed": 108,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -12961,10 +12954,17 @@ const dashboardData = {
         },
         {
           "name": "Panakkapalam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "d831ded1-4169-4a9e-9868-1ca2c4dfd816"
+            ],
+            "start": [
+              "327804d6-32ae-49f9-a1a4-ec63e8f2b682"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pannikottu bridge",
@@ -13436,8 +13436,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 135,
-      "completed": 135,
+      "bridges": 136,
+      "completed": 136,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -14434,10 +14434,17 @@ const dashboardData = {
         },
         {
           "name": "Kurupputhara Kadavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "93b3ef0f-a000-4037-b593-99b52b6cc56d"
+            ],
+            "start": [
+              "d8f71928-5cc1-4146-8222-3eab03db579d"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kuruvelithazham Bridge",
@@ -19272,8 +19279,8 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Muvattupuzha",
       "records": 120,
-      "bridges": 111,
-      "completed": 111,
+      "bridges": 112,
+      "completed": 112,
       "culverts": 0,
       "newBridges": 7,
       "newCulverts": 0,
@@ -19505,10 +19512,17 @@ const dashboardData = {
         },
         {
           "name": "Enanalloor/madathilthodu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "88c82c1b-bb33-4709-93ad-3f1604513906"
+            ],
+            "start": [
+              "e3dce609-e8ec-4a1a-a616-8fee075c01a1"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Erappungal Bridge",
@@ -39686,7 +39700,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-17T12:49:57+05:30",
+  "snapshotAt": "2026-12-17T12:55:50+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
@@ -39716,6 +39730,9 @@ const dashboardData = {
       [
         "Aryancode bridge",
         "Aryancode"
+      ],
+      [
+        "Aryamkodu bridge"
       ],
       [
         "Bridge across chittar"
