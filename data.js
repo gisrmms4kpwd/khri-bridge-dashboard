@@ -8785,10 +8785,10 @@ const dashboardData = {
       "subdivision": "Thiruvananthapuram",
       "section": "I Thiruvananthapuram",
       "records": 65,
-      "bridges": 65,
-      "completed": 63,
+      "bridges": 64,
+      "completed": 64,
       "culverts": 1,
-      "newBridges": 8,
+      "newBridges": 7,
       "newCulverts": 1,
       "culvertsCompleted": 1,
       "structures": [
@@ -9432,20 +9432,12 @@ const dashboardData = {
           "points": {
             "end": [
               "7b74ac3b-026e-46a1-94b0-80e53f46a079"
-            ]
-          },
-          "status": "In progress"
-        },
-        {
-          "name": "Mullaravila Kallupalam(NTA)",
-          "type": "bridge",
-          "new": true,
-          "points": {
+            ],
             "start": [
               "623b0a58-b4ea-46be-b52d-bdf2c6e2722e"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Mylottumoozhi Bridge-1",
@@ -16569,8 +16561,8 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "II Painavu",
       "records": 99,
-      "bridges": 77,
-      "completed": 77,
+      "bridges": 78,
+      "completed": 78,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -16920,10 +16912,17 @@ const dashboardData = {
         },
         {
           "name": "Kaniyamuzhi Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "11da0ad0-2485-46a0-984e-750883672c76"
+            ],
+            "start": [
+              "f84ba7f4-6a7e-4a9b-b206-6483d3ea9aa3"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kanjar bridge",
@@ -19298,8 +19297,8 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Muvattupuzha",
       "records": 120,
-      "bridges": 109,
-      "completed": 109,
+      "bridges": 110,
+      "completed": 110,
       "culverts": 0,
       "newBridges": 7,
       "newCulverts": 0,
@@ -19377,10 +19376,17 @@ const dashboardData = {
         },
         {
           "name": "Ariekkal bridge I",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "9257c558-87e8-4dd8-95e6-e0e324f4bcfb"
+            ],
+            "start": [
+              "46a0229d-f7ad-4966-8960-7cb7690feb1e"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Ariekkal bridge II",
@@ -35021,10 +35027,10 @@ const dashboardData = {
       "subdivision": "Kannur",
       "section": "I Payyannur",
       "records": 37,
-      "bridges": 37,
-      "completed": 37,
+      "bridges": 42,
+      "completed": 42,
       "culverts": 0,
-      "newBridges": 0,
+      "newBridges": 5,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -35155,6 +35161,20 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "Kokkottuvayal Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "9bf1b98c-0173-4922-8144-09e485f84d27"
+            ],
+            "start": [
+              "06e4c9ba-acd1-470f-aa15-a7a5d5953bd5"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
           "name": "Kozhibazar Bridge",
           "type": "bridge",
           "new": false,
@@ -35192,6 +35212,20 @@ const dashboardData = {
             ],
             "start": [
               "b7cd2e9a-545c-4206-939b-2d72ce3cb204"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Kunhithottam Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "0fa3a249-8c28-4f03-9a93-7e45a78eb710"
+            ],
+            "start": [
+              "b57decb2-9b1a-4abe-a0b8-75cad62cab1f"
             ]
           },
           "status": "Complete"
@@ -35545,9 +35579,51 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
+        },
+        {
+          "name": "Vadavanthoor New Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "f509943e-3633-4a01-9542-35e701a37978"
+            ],
+            "start": [
+              "ffffe9f2-7c9a-4546-841c-48a89bae581d"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Vannathikkadavu New Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "40fbd8dd-ac54-41c2-b206-ac455a51e27f"
+            ],
+            "start": [
+              "e296de66-34d1-47b4-b5db-389e1fc0708a"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Vannathikkadavu Old Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "f9c338ba-65f5-49a2-890a-8a3d121b8db0"
+            ],
+            "start": [
+              "4bfe459f-a6ac-4a5b-86ee-080402219de5"
+            ]
+          },
+          "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-15T18:26:28.957000+05:30"
+      "completedAt": "2026-12-17T17:56:22.778000+05:30"
     },
     {
       "division": "Kannur",
@@ -39621,7 +39697,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-17T12:30:45+05:30",
+  "snapshotAt": "2026-12-17T12:35:19+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
