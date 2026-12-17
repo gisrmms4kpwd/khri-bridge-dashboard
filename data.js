@@ -2040,12 +2040,12 @@ const dashboardData = {
       "subdivision": "Alappuzha",
       "section": "Thakazhi",
       "records": 150,
-      "bridges": 103,
-      "completed": 102,
-      "culverts": 41,
+      "bridges": 104,
+      "completed": 104,
+      "culverts": 44,
       "newBridges": 0,
       "newCulverts": 1,
-      "culvertsCompleted": 41,
+      "culvertsCompleted": 44,
       "structures": [
         {
           "name": "24 il Bridge",
@@ -2389,10 +2389,14 @@ const dashboardData = {
         },
         {
           "name": "Govendha Palam",
-          "type": "unconfirmed",
+          "type": "culvert",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "central": [
+              "c76a21d3-7a56-42e2-82b8-6ab1daa74311"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kainady bridge",
@@ -3161,10 +3165,14 @@ const dashboardData = {
         },
         {
           "name": "muppathil palam",
-          "type": "unconfirmed",
+          "type": "culvert",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "central": [
+              "851a4b40-a1e3-4a4c-aaed-cfe47a5848ef"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Muppathinalilpadi Bridge",
@@ -3572,10 +3580,14 @@ const dashboardData = {
         },
         {
           "name": "Pazhayakattu palam",
-          "type": "unconfirmed",
+          "type": "culvert",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "central": [
+              "eebfbf23-6ed4-4af2-88b9-3cbca5975819"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pazhoor palam",
@@ -3685,10 +3697,17 @@ const dashboardData = {
         },
         {
           "name": "Puthanthodu palam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "f9bc0594-ad75-43f6-bbbf-0d9415931b2f"
+            ],
+            "start": [
+              "883b9dc9-38fd-4f51-bfce-a3c38550c9d2"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Puthenthodu bridge",
@@ -3856,9 +3875,12 @@ const dashboardData = {
           "points": {
             "end": [
               "06e2601b-5512-4720-868b-39663fce7fdb"
+            ],
+            "start": [
+              "b81f2305-4d3c-486f-8a67-a36ad4a3b9db"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Vaisyambhagom Bridge",
@@ -13554,8 +13576,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 153,
-      "completed": 153,
+      "bridges": 154,
+      "completed": 154,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -13943,10 +13965,17 @@ const dashboardData = {
         },
         {
           "name": "Elanji Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "d2b43782-6ca9-45d7-9293-bd3f771004aa"
+            ],
+            "start": [
+              "abb7e4a9-bb60-4801-b258-8a908a912d7c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Eranjal Bridge",
@@ -24477,7 +24506,6 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "36fd30de-3f71-460a-9990-08db6603d351",
               "749f5bbf-b5bb-4811-8ada-77736dbd9ec9"
             ],
             "start": [
@@ -24822,7 +24850,6 @@ const dashboardData = {
               "b8d7ebe1-2235-4bfd-9112-0e2423329b65"
             ],
             "start": [
-              "da2240fe-ed84-441c-8651-fd56556cb86f",
               "a96e2847-3c1a-4268-917c-836d944db0ea"
             ]
           },
@@ -25500,7 +25527,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "36120b23-4e8a-4ac1-b40f-444eb5f653fa"
+              "36120b23-4e8a-4ac1-b40f-444eb5f653fa",
+              "7921e348-dc42-4e13-ae34-26ec8091e3c5",
+              "00873c81-4be5-429a-8b9b-2690266b0bc4",
+              "7308e9e6-5a0e-43af-86c9-260dff4efba6"
             ],
             "start": [
               "156a0439-3d27-401d-828b-72a85dbac753"
@@ -35403,10 +35433,10 @@ const dashboardData = {
       "subdivision": "Kannur",
       "section": "I Payyannur",
       "records": 37,
-      "bridges": 42,
+      "bridges": 44,
       "completed": 42,
       "culverts": 0,
-      "newBridges": 5,
+      "newBridges": 7,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -35563,6 +35593,28 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
+        },
+        {
+          "name": "Kozhichal Meenthulli Bidge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "start": [
+              "790172db-a2d2-468b-b4a9-9f9676e83102"
+            ]
+          },
+          "status": "In progress"
+        },
+        {
+          "name": "Kozhichal Meenthulli Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "610b5d0a-078d-4670-b674-15852d69146e"
+            ]
+          },
+          "status": "In progress"
         },
         {
           "name": "Kozhummal vayal bridge",
@@ -35999,7 +36051,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-17T17:56:22.778000+05:30"
+      "completedAt": null
     },
     {
       "division": "Kannur",
@@ -40080,7 +40132,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-17T16:21:59+05:30",
+  "snapshotAt": "2026-12-17T16:28:10+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
