@@ -4004,8 +4004,8 @@ const dashboardData = {
       "subdivision": "Pathanamthitta",
       "section": "Pathanamthitta",
       "records": 99,
-      "bridges": 73,
-      "completed": 73,
+      "bridges": 74,
+      "completed": 74,
       "culverts": 1,
       "newBridges": 0,
       "newCulverts": 0,
@@ -5133,10 +5133,17 @@ const dashboardData = {
         },
         {
           "name": "Thottuva kollayickal bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "7fd3ef7a-1f41-4be8-8478-2e347588b801"
+            ],
+            "start": [
+              "05869562-eac5-418b-a930-d7b4972e9b2d"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thumpamon bridge",
@@ -19460,8 +19467,8 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Muvattupuzha",
       "records": 120,
-      "bridges": 119,
-      "completed": 119,
+      "bridges": 120,
+      "completed": 120,
       "culverts": 0,
       "newBridges": 7,
       "newCulverts": 0,
@@ -20820,10 +20827,17 @@ const dashboardData = {
         },
         {
           "name": "Ponekkavu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "0d497040-60a6-47f4-a2b6-10a014bd7b81"
+            ],
+            "start": [
+              "14329a74-4e8f-4a33-b822-bb98d56323ef"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pulinthanam Bridge",
@@ -25381,7 +25395,6 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "7d5f7bfb-4c84-4437-aef3-d1b4148791df",
               "07cf70ce-ab72-41bf-8eaf-178d5f36a997"
             ],
             "start": [
@@ -39930,7 +39943,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-17T14:42:30+05:30",
+  "snapshotAt": "2026-12-17T14:49:13+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
