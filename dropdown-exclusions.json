@@ -12,8 +12,15 @@
     ["Thavam ROB"]
   ],
   "I Thiruvananthapuram": [
+    ["Aryancode bridge", "Aryancode"],
+    ["Bridge across chittar"],
+    {"exactName": "Chappath Bridge"},
     ["Choottayil Bridge"],
-    ["Karyavattom Bridge"]
+    ["Kannankuzhy bridge"],
+    ["Karyavattom Bridge"],
+    ["Marayamuttom bridge", "Marayamuttaom Bridge"],
+    ["pravachambalam bridge"],
+    ["Punnavoor Bridge"]
   ],
   "III Thiruvananthapuram": [
     ["Udiyanoor Bridge", "Udiyanor Bridge"]

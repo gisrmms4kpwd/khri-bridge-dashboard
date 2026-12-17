@@ -8784,9 +8784,9 @@ const dashboardData = {
       "division": "Thiruvananthapuram",
       "subdivision": "Thiruvananthapuram",
       "section": "I Thiruvananthapuram",
-      "records": 65,
-      "bridges": 64,
-      "completed": 64,
+      "records": 58,
+      "bridges": 63,
+      "completed": 63,
       "culverts": 1,
       "newBridges": 7,
       "newCulverts": 1,
@@ -8898,20 +8898,6 @@ const dashboardData = {
           "status": "Not started"
         },
         {
-          "name": "Aryancode bridge",
-          "type": "bridge",
-          "new": false,
-          "points": {
-            "end": [
-              "c9c05613-b897-4b88-8b6b-75546237f770"
-            ],
-            "start": [
-              "1bbb04c8-92de-4bd2-a9ed-b8bfb18f7aa0"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
           "name": "Attinpuram Bridge",
           "type": "bridge",
           "new": false,
@@ -8980,13 +8966,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Bridge across chittar",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Chappath bridge",
           "type": "bridge",
           "new": false,
@@ -8999,13 +8978,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Chappath Bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Chittattinkara Bridge",
@@ -9149,13 +9121,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Kannankuzhy bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Karibu Mannadi Bridge",
@@ -9375,13 +9340,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Marayamuttom bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Mavilakadavu Bridge",
@@ -9623,20 +9581,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "pravachambalam bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
-          "name": "Punnavoor Bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Puthukulam bridge",
@@ -13483,8 +13427,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 133,
-      "completed": 133,
+      "bridges": 134,
+      "completed": 134,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -15131,10 +15075,17 @@ const dashboardData = {
         },
         {
           "name": "Poovassery Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "b8216b91-bd2c-4445-ae62-69e20175b514"
+            ],
+            "start": [
+              "4ba5db7d-c1b1-4289-87f7-fd0b6d4ad3bf"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Poovathumalikadavu Bridge",
@@ -19297,8 +19248,8 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Muvattupuzha",
       "records": 120,
-      "bridges": 110,
-      "completed": 110,
+      "bridges": 111,
+      "completed": 111,
       "culverts": 0,
       "newBridges": 7,
       "newCulverts": 0,
@@ -19390,10 +19341,17 @@ const dashboardData = {
         },
         {
           "name": "Ariekkal bridge II",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "6676881b-bf82-4376-9aa3-80b6965cde54"
+            ],
+            "start": [
+              "f5d6800d-51e8-4357-9a06-df334aa30e46"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Arikkuzha bridge",
@@ -20973,8 +20931,8 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "North Paravur",
       "records": 58,
-      "bridges": 52,
-      "completed": 52,
+      "bridges": 53,
+      "completed": 53,
       "culverts": 5,
       "newBridges": 0,
       "newCulverts": 0,
@@ -21122,10 +21080,17 @@ const dashboardData = {
         },
         {
           "name": "Belbow Bridge 2",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "1f8c4209-6289-415f-a6ef-7265a554f280"
+            ],
+            "start": [
+              "cedf6f58-ec48-4b8f-9dbb-c328f55a9f6a"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Chendamangalam Bridge",
@@ -21781,7 +21746,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-17T03:35:14.972000+05:30"
     },
     {
       "division": "Ernakulam",
@@ -39697,7 +39662,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-17T12:35:19+05:30",
+  "snapshotAt": "2026-12-17T12:42:51+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
@@ -39725,10 +39690,33 @@ const dashboardData = {
     ],
     "I Thiruvananthapuram": [
       [
+        "Aryancode bridge",
+        "Aryancode"
+      ],
+      [
+        "Bridge across chittar"
+      ],
+      {
+        "exactName": "Chappath Bridge"
+      },
+      [
         "Choottayil Bridge"
       ],
       [
+        "Kannankuzhy bridge"
+      ],
+      [
         "Karyavattom Bridge"
+      ],
+      [
+        "Marayamuttom bridge",
+        "Marayamuttaom Bridge"
+      ],
+      [
+        "pravachambalam bridge"
+      ],
+      [
+        "Punnavoor Bridge"
       ]
     ],
     "III Thiruvananthapuram": [
