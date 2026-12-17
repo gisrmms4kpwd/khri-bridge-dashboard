@@ -8784,7 +8784,7 @@ const dashboardData = {
       "division": "Thiruvananthapuram",
       "subdivision": "Thiruvananthapuram",
       "section": "I Thiruvananthapuram",
-      "records": 58,
+      "records": 57,
       "bridges": 63,
       "completed": 63,
       "culverts": 1,
@@ -9163,13 +9163,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Kottampally bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Kulathoor Bridge",
@@ -11723,8 +11716,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Changanassery",
       "records": 136,
-      "bridges": 106,
-      "completed": 106,
+      "bridges": 107,
+      "completed": 107,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -12933,10 +12926,17 @@ const dashboardData = {
         },
         {
           "name": "Palamattom bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "e548d833-298d-4b8d-be7f-58c79cba67c6"
+            ],
+            "start": [
+              "18a561b3-bc44-4fae-a20e-5566d1103b3f"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Palumadakal bridge",
@@ -13436,8 +13436,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 134,
-      "completed": 134,
+      "bridges": 135,
+      "completed": 135,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -13684,7 +13684,8 @@ const dashboardData = {
               "f0bb79a6-68ac-473f-9ced-764ce024b008"
             ],
             "start": [
-              "bdd5ea26-e470-4890-b978-844017b5cfd8"
+              "bdd5ea26-e470-4890-b978-844017b5cfd8",
+              "d6ee082c-4850-499c-8f0d-152c5b167804"
             ]
           },
           "status": "Complete"
@@ -13719,10 +13720,17 @@ const dashboardData = {
         },
         {
           "name": "Cherpunkal Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "1a1a5d31-623d-409b-98bb-459ab8d73cdb"
+            ],
+            "start": [
+              "5d2b58d4-c7cf-4d92-8a85-33a38de7989e"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Cherukara bridge",
@@ -16521,8 +16529,8 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "II Painavu",
       "records": 99,
-      "bridges": 78,
-      "completed": 78,
+      "bridges": 79,
+      "completed": 79,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -16674,10 +16682,17 @@ const dashboardData = {
         },
         {
           "name": "Cheruthottinkara Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "26597a4e-bad8-46bd-82aa-652587ac72c8"
+            ],
+            "start": [
+              "35982598-0732-4c2c-98f7-23542f2cb12d"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Chinnar Bridge",
@@ -39671,7 +39686,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-17T12:45:40+05:30",
+  "snapshotAt": "2026-12-17T12:49:57+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
@@ -39716,6 +39731,9 @@ const dashboardData = {
       ],
       [
         "Karyavattom Bridge"
+      ],
+      [
+        "Kottampally bridge"
       ],
       [
         "Marayamuttom bridge",
