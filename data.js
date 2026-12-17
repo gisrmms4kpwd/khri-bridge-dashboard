@@ -35589,10 +35589,10 @@ const dashboardData = {
       "subdivision": "Kannur",
       "section": "I Payyannur",
       "records": 37,
-      "bridges": 44,
-      "completed": 42,
+      "bridges": 43,
+      "completed": 43,
       "culverts": 0,
-      "newBridges": 7,
+      "newBridges": 6,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -35751,26 +35751,18 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Kozhichal Meenthulli Bidge",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "start": [
-              "790172db-a2d2-468b-b4a9-9f9676e83102"
-            ]
-          },
-          "status": "In progress"
-        },
-        {
           "name": "Kozhichal Meenthulli Bridge",
           "type": "bridge",
           "new": true,
           "points": {
             "end": [
               "610b5d0a-078d-4670-b674-15852d69146e"
+            ],
+            "start": [
+              "790172db-a2d2-468b-b4a9-9f9676e83102"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Kozhummal vayal bridge",
@@ -36207,7 +36199,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-17T21:50:59.820000+05:30"
     },
     {
       "division": "Kannur",
@@ -40288,7 +40280,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-17T20:03:47+05:30",
+  "snapshotAt": "2026-12-17T20:13:59+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
