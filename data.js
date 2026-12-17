@@ -2037,7 +2037,7 @@ const dashboardData = {
       "division": "Alappuzha",
       "subdivision": "Alappuzha",
       "section": "Thakazhi",
-      "records": 150,
+      "records": 147,
       "bridges": 104,
       "completed": 104,
       "culverts": 44,
@@ -3032,13 +3032,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Melpadam (Vallakkalil) Bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Milma palam",
           "type": "culvert",
           "new": false,
@@ -3134,13 +3127,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Muppalam East-West Bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Muppalam South bridge",
           "type": "bridge",
           "new": false,
@@ -3153,13 +3139,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Muppalam West Bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "muppathil palam",
@@ -4012,7 +3991,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-17T21:54:23.154000+05:30"
     },
     {
       "division": "Alappuzha",
@@ -11819,8 +11798,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Changanassery",
       "records": 136,
-      "bridges": 121,
-      "completed": 121,
+      "bridges": 122,
+      "completed": 122,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -12863,10 +12842,17 @@ const dashboardData = {
         },
         {
           "name": "Nadamadathu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "e0a34893-09a8-43b6-ae60-2ccad7711314"
+            ],
+            "start": [
+              "12a0eef2-d096-4bf6-baf0-cac4e06d3b37"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Naduvakkal Bridge",
@@ -40302,7 +40288,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-17T19:51:02+05:30",
+  "snapshotAt": "2026-12-17T20:03:47+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
@@ -40392,6 +40378,17 @@ const dashboardData = {
       ],
       [
         "KPIP CANAL BRIDGE 2"
+      ]
+    ],
+    "Thakazhi": [
+      [
+        "Melpadam (Vallakkalil) Bridge"
+      ],
+      [
+        "Muppalam East-West Bridge"
+      ],
+      [
+        "Muppalam West Bridge"
       ]
     ],
     "Thalassery": [
