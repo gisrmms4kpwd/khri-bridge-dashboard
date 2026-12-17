@@ -3855,7 +3855,6 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "193664be-ee88-4454-a03a-2f8479a514d1",
               "06e2601b-5512-4720-868b-39663fce7fdb"
             ]
           },
@@ -3942,7 +3941,6 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "52e1f035-a1fb-48a9-834a-8b31971838f4",
               "e45dff2c-df37-4dbb-ba3e-4ce8814b6635"
             ],
             "start": [
@@ -4001,8 +3999,8 @@ const dashboardData = {
       "subdivision": "Pathanamthitta",
       "section": "Pathanamthitta",
       "records": 99,
-      "bridges": 77,
-      "completed": 77,
+      "bridges": 76,
+      "completed": 76,
       "culverts": 1,
       "newBridges": 0,
       "newCulverts": 0,
@@ -4259,17 +4257,10 @@ const dashboardData = {
         },
         {
           "name": "Eruthodu bridge",
-          "type": "bridge",
+          "type": "unconfirmed",
           "new": false,
-          "points": {
-            "end": [
-              "125d872f-1f67-48c6-aa17-b97d63daceda"
-            ],
-            "start": [
-              "90e1e8a8-dcc0-4783-8ba1-59a929dcb33d"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Ezhamkulam bridge",
@@ -15931,8 +15922,8 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "I Painavu",
       "records": 69,
-      "bridges": 52,
-      "completed": 52,
+      "bridges": 53,
+      "completed": 53,
       "culverts": 0,
       "newBridges": 1,
       "newCulverts": 0,
@@ -16786,10 +16777,17 @@ const dashboardData = {
         },
         {
           "name": "Vettikkamatom",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "a088be26-99c5-4c4c-96ed-6f71ce40dce8"
+            ],
+            "start": [
+              "97c6eaf7-d839-4612-9ae0-a0880751b629"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Vettukadu",
@@ -40082,7 +40080,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-17T16:19:44+05:30",
+  "snapshotAt": "2026-12-17T16:21:59+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
