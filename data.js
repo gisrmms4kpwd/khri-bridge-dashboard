@@ -13435,8 +13435,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 124,
-      "completed": 124,
+      "bridges": 125,
+      "completed": 125,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -15470,10 +15470,17 @@ const dashboardData = {
         },
         {
           "name": "Valiyathodu Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "9655ce14-dbca-4c6e-b4b0-40d2f5fa1dcd"
+            ],
+            "start": [
+              "7da671d6-7bae-4765-b5f1-8e00d0120698"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Vallakom Bridge",
@@ -23860,8 +23867,8 @@ const dashboardData = {
       "subdivision": "Thrissur",
       "section": "Thrissur",
       "records": 86,
-      "bridges": 81,
-      "completed": 81,
+      "bridges": 80,
+      "completed": 80,
       "culverts": 6,
       "newBridges": 1,
       "newCulverts": 0,
@@ -23869,17 +23876,10 @@ const dashboardData = {
       "structures": [
         {
           "name": "Akamala Bridge",
-          "type": "bridge",
+          "type": "unconfirmed",
           "new": false,
-          "points": {
-            "end": [
-              "bb29ad62-4790-486c-b3a2-5d8adc011672"
-            ],
-            "start": [
-              "1bbc0965-388f-4963-9392-f7c29834ce82"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Akamala ROB",
@@ -25074,7 +25074,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-17T16:32:14.918000+05:30"
+      "completedAt": null
     },
     {
       "division": "Palakkad",
@@ -39424,7 +39424,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-17T11:16:49+05:30",
+  "snapshotAt": "2026-12-17T11:21:05+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
