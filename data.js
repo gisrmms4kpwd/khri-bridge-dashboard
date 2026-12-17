@@ -15602,8 +15602,8 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "I Painavu",
       "records": 69,
-      "bridges": 45,
-      "completed": 45,
+      "bridges": 48,
+      "completed": 48,
       "culverts": 0,
       "newBridges": 1,
       "newCulverts": 0,
@@ -16015,10 +16015,17 @@ const dashboardData = {
         },
         {
           "name": "Makulam bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "362a3d34-54ab-458b-ac02-61aba8fe22aa"
+            ],
+            "start": [
+              "d7c51849-fc10-4137-841e-635bc062b7ec"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Manathodu",
@@ -16036,10 +16043,17 @@ const dashboardData = {
         },
         {
           "name": "Manjappady",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "abb88798-80fa-4eff-9f6c-604e1af30892"
+            ],
+            "start": [
+              "07161249-6c15-4ea3-9b64-58f4353473b5"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Mankadavu",
@@ -16260,10 +16274,17 @@ const dashboardData = {
         },
         {
           "name": "Perumbankuth",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "14363fed-86af-497b-b4e5-77f93921f932"
+            ],
+            "start": [
+              "2dc69d18-16de-4d98-b9e4-8db9b5160e16"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Ponmudi",
@@ -23870,16 +23891,23 @@ const dashboardData = {
       "bridges": 80,
       "completed": 80,
       "culverts": 6,
-      "newBridges": 1,
+      "newBridges": 0,
       "newCulverts": 0,
       "culvertsCompleted": 6,
       "structures": [
         {
           "name": "Akamala Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "bb29ad62-4790-486c-b3a2-5d8adc011672"
+            ],
+            "start": [
+              "1bbc0965-388f-4963-9392-f7c29834ce82"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Akamala ROB",
@@ -24002,20 +24030,6 @@ const dashboardData = {
             ],
             "start": [
               "51256bee-a716-4707-9c64-f1d4e5941688"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
-          "name": "BRIDGE",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "end": [
-              "3b77140c-052b-4758-badb-46428577a3eb"
-            ],
-            "start": [
-              "bb154123-4164-4483-b909-2ee265ee5ece"
             ]
           },
           "status": "Complete"
@@ -25074,7 +25088,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-17T16:32:14.918000+05:30"
     },
     {
       "division": "Palakkad",
@@ -39424,7 +39438,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-17T11:21:05+05:30",
+  "snapshotAt": "2026-12-17T11:26:00+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
