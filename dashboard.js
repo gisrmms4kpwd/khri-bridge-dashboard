@@ -596,6 +596,28 @@ function completionDetail(label, rate) {
   return detail;
 }
 
+const lowCompletionSections = progressRows
+  .filter(row => row.target > 0 && row.completion < .9)
+  .sort((a, b) => a.completion - b.completion ||
+    a.section.localeCompare(b.section) || a.division.localeCompare(b.division));
+const lowCompletionList = document.querySelector("#low-completion-sections");
+document.querySelector("#low-completion-empty").hidden = lowCompletionSections.length > 0;
+for (const section of lowCompletionSections) {
+  const button = element("button", "", "status-item");
+  button.type = "button";
+  const completed = format.format(section.completed + section.culvertsCompleted);
+  const target = format.format(section.target);
+  button.append(element("strong", section.section),
+    completionDetail(`${section.division} · ${completed} of ${target} complete`, section.completion));
+  button.addEventListener("click", () => openSection(section.row));
+  lowCompletionList.append(button);
+}
+document.querySelector("#print-low-completion").addEventListener("click", () => {
+  document.body.classList.add("print-low-completion");
+  window.addEventListener("afterprint", () => document.body.classList.remove("print-low-completion"), { once: true });
+  window.print();
+});
+
 function renderSectionStatus() {
   const shown = rankedProgressRows.filter(row => !statusFilter.value || sectionStatus(row) === statusFilter.value);
   const list = document.querySelector("#section-status-list");

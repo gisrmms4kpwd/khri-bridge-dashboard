@@ -128,6 +128,14 @@
     <section id="status-view" aria-labelledby="status-title" hidden>
       <h2 id="status-title">Survey status</h2>
       <div id="status-metrics" class="metrics"></div>
+      <section id="low-completion-panel" class="panel" aria-labelledby="low-completion-title">
+        <div class="list-toolbar">
+          <h3 id="low-completion-title">Sections with low completion (below 90%)</h3>
+          <div class="list-actions"><button type="button" id="print-low-completion">Print / Save PDF</button></div>
+        </div>
+        <div id="low-completion-sections" class="status-list"></div>
+        <p id="low-completion-empty" hidden>No sections are below 90% completion.</p>
+      </section>
       <section class="panel top-sections-panel" aria-labelledby="completed-sections-title">
         <h3 id="completed-sections-title">Completed Sections</h3>
         <div id="completed-sections" class="status-list"></div>

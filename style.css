@@ -346,6 +346,10 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
   .print-outside #outside-table tr, .print-duplication #duplication-table tr { break-inside: avoid; }
   .print-outside #outside-table .section-link, .print-duplication #duplication-table .section-link { color: inherit; text-decoration: none; }
   .print-outside footer, .print-duplication footer { display: none; }
+  .print-low-completion #status-view > :not(#low-completion-panel), .print-low-completion footer { display: none; }
+  .print-low-completion #low-completion-panel { margin-top: 0; }
+  .print-low-completion #low-completion-title { break-after: avoid; }
+  .print-low-completion #low-completion-sections .status-item { width: 100%; break-inside: avoid; }
   .print-progress .masthead { padding: .25rem 0 .6rem; }
   .print-progress .masthead h1 { font-size: 1.8rem; }
   .print-progress .masthead p { margin: .2rem 0; }
