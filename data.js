@@ -3971,8 +3971,8 @@ const dashboardData = {
       "subdivision": "Pathanamthitta",
       "section": "Pathanamthitta",
       "records": 99,
-      "bridges": 67,
-      "completed": 67,
+      "bridges": 68,
+      "completed": 68,
       "culverts": 1,
       "newBridges": 0,
       "newCulverts": 0,
@@ -4376,10 +4376,17 @@ const dashboardData = {
         },
         {
           "name": "Karimanthodu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "38c427a4-3713-4f85-b7c0-3beb1478cb2e"
+            ],
+            "start": [
+              "46411221-5bdf-4df4-bbf4-97a0dd4d88fc"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Karuvatta bridge",
@@ -5169,7 +5176,7 @@ const dashboardData = {
       "section": "Thiruvalla",
       "records": 100,
       "bridges": 99,
-      "completed": 96,
+      "completed": 97,
       "culverts": 1,
       "newBridges": 2,
       "newCulverts": 0,
@@ -6196,9 +6203,12 @@ const dashboardData = {
             "end": [
               "8a4682cd-4110-49c4-a176-69a209f014bc",
               "7e689327-13b4-4df6-b577-9dff632a3c1d"
+            ],
+            "start": [
+              "c7481184-5e3d-4bf1-82a7-e73976cef101"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Puthenkavu Kidangannur Bridge",
@@ -6984,8 +6994,8 @@ const dashboardData = {
       "subdivision": "Kollam",
       "section": "Karunagappally",
       "records": 18,
-      "bridges": 19,
-      "completed": 19,
+      "bridges": 20,
+      "completed": 20,
       "culverts": 0,
       "newBridges": 2,
       "newCulverts": 0,
@@ -7091,10 +7101,17 @@ const dashboardData = {
         },
         {
           "name": "KAROOR KADAVU BRIDGE",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "1cffa71a-b6d3-49a6-9fae-e6d44b027cf4"
+            ],
+            "start": [
+              "4bda19e6-fc34-483c-81c8-64d0eb5791f1"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "KOORIKKUZHI BRIDGE",
@@ -7265,7 +7282,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-17T17:04:12.656000+05:30"
     },
     {
       "division": "Thiruvananthapuram",
@@ -13435,8 +13452,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 125,
-      "completed": 125,
+      "bridges": 127,
+      "completed": 127,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -14124,10 +14141,17 @@ const dashboardData = {
         },
         {
           "name": "Kattachira Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "3fcaa2df-98e6-4463-9a74-d9d1b2b49c00"
+            ],
+            "start": [
+              "9dd16391-c5f5-46cb-9459-5509008bcc84"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kavalackal Bridge",
@@ -14824,10 +14848,17 @@ const dashboardData = {
         },
         {
           "name": "Njeezhoor bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "6dff0d0a-aad6-459f-ae51-664f98b61b9d"
+            ],
+            "start": [
+              "aac53d30-8674-404c-ac52-db223ba6afc1"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Oormattomkara Bridge",
@@ -19151,8 +19182,8 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Muvattupuzha",
       "records": 120,
-      "bridges": 104,
-      "completed": 104,
+      "bridges": 105,
+      "completed": 105,
       "culverts": 0,
       "newBridges": 7,
       "newCulverts": 0,
@@ -20553,10 +20584,17 @@ const dashboardData = {
         },
         {
           "name": "Thamarachal Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "d646460c-122a-4464-9e8b-63f96838e64f"
+            ],
+            "start": [
+              "6a05e0f5-5617-468b-be00-ec44e323babf"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thannikkottu Bridge",
@@ -39438,7 +39476,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-17T11:26:00+05:30",
+  "snapshotAt": "2026-12-17T11:39:54+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
