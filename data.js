@@ -10730,7 +10730,7 @@ const dashboardData = {
       "division": "Thiruvananthapuram",
       "subdivision": "Thiruvananthapuram",
       "section": "III Thiruvananthapuram",
-      "records": 69,
+      "records": 70,
       "bridges": 66,
       "completed": 66,
       "culverts": 4,
@@ -10891,6 +10891,13 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
+        },
+        {
+          "name": "Choottayil Bridge",
+          "type": "unconfirmed",
+          "new": false,
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Edapazhanji bridge",
@@ -11709,7 +11716,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-17T17:27:07.500000+05:30"
+      "completedAt": null
     },
     {
       "division": "Kottayam",
@@ -12023,10 +12030,12 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "548f47ca-829f-4896-8b02-28c6ab8282d2"
+              "548f47ca-829f-4896-8b02-28c6ab8282d2",
+              "214d5635-858b-4784-94ce-9432634f9bbe"
             ],
             "start": [
-              "9cca69f5-522c-4fb4-aec5-1992e572e80a"
+              "9cca69f5-522c-4fb4-aec5-1992e572e80a",
+              "222f1d7a-6cf7-42fe-aedd-bb19ac7fb44e"
             ]
           },
           "status": "Complete"
@@ -39662,7 +39671,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-17T12:42:51+05:30",
+  "snapshotAt": "2026-12-17T12:45:40+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [

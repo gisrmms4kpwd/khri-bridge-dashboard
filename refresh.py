@@ -39,6 +39,9 @@ STRUCTURE_RENAMES = {
         "avanoor rob": "Athani ROB",
     },
 }
+BASELINE_TRANSFERS = {
+    ("i thiruvananthapuram", "choottayil bridge"): ("iii thiruvananthapuram", "Choottayil Bridge"),
+}
 # This culvert was filed under the catalog entry for a bridge 7 km away.
 OUTSIDE_INVENTORY_IDS = {("thakazhi", "culvert", "tha1_c_27")}
 
@@ -61,12 +64,16 @@ def excluded_structure(section, name, bridge_id=""):
 def load_baseline(path):
     workbook = openpyxl.load_workbook(path, read_only=True, data_only=True)
     try:
-        return [
-            (section_key(row[5]), structure_name(section_key(row[5]), row[2]))
-            for row in workbook.worksheets[0].values
-            if row[0] == "Bridge" and clean(row[2])
-            and not excluded_structure(section_key(row[5]), row[2])
-        ]
+        baseline = []
+        for row in workbook.worksheets[0].values:
+            if row[0] != "Bridge" or not clean(row[2]):
+                continue
+            section = section_key(row[5])
+            name = structure_name(section, row[2])
+            section, name = BASELINE_TRANSFERS.get((section, clean(name)), (section, name))
+            if not excluded_structure(section, name):
+                baseline.append((section, name))
+        return baseline
     finally:
         workbook.close()
 
