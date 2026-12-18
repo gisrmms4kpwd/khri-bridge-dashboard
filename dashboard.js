@@ -828,43 +828,65 @@ for (const [key, [label, offices]] of [["divisions", notStartedGroups[0]], ["sub
   }, "All have started.");
 }
 
-const duplicateStructures = sections.flatMap(section => section.structures
+const duplicationGroups = sections.map(section => ({
+  section,
+  structures: section.structures
   .map(row => ({
-    section, row,
+    row,
     start: row.points.start?.length ?? 0,
     end: row.points.end?.length ?? 0,
     central: row.points.central?.length ?? 0,
   }))
-  .filter(({ row, start, end, central }) =>
-    (row.type === "bridge" && (start > 1 || end > 1)) ||
-    (row.type === "culvert" && central > 1)
-  )
-).sort((a, b) => a.section.division.localeCompare(b.section.division) ||
-  a.section.section.localeCompare(b.section.section) || a.row.name.localeCompare(b.row.name));
+  .map(entry => ({
+    ...entry,
+    duplicates: entry.row.type === "bridge" ? entry.start + entry.end - 2 :
+      entry.row.type === "culvert" ? entry.central - 1 : 0,
+  }))
+  .filter(({ duplicates }) => duplicates > 0)
+  .sort((a, b) => a.row.name.localeCompare(b.row.name)),
+})).filter(group => group.structures.length)
+  .sort((a, b) => a.section.section.localeCompare(b.section.section) ||
+    a.section.division.localeCompare(b.section.division) ||
+    a.section.subdivision.localeCompare(b.section.subdivision));
 
 const duplicationRows = document.querySelector("#duplication-rows");
-for (const { section, row, start, end, central } of duplicateStructures) {
-  const name = element("td", "");
-  const button = element("button", row.name, "section-link");
-  button.type = "button";
-  button.addEventListener("click", () => openSection(section, Object.values(row.points).flat().find(Boolean) || row.name));
-  name.append(button);
-  const isBridge = row.type === "bridge";
-  duplicationRows.insertRow().append(name, element("td", structureTypeLabels[row.type]),
-    element("td", section.division), element("td", section.subdivision), element("td", section.section),
-    element("td", isBridge ? start : "—", "number"), element("td", isBridge ? end : "—", "number"),
-    element("td", isBridge ? "—" : central, "number"));
+for (const { section, structures } of duplicationGroups) {
+  const group = duplicationRows.createTBody();
+  const heading = element("th", section.section);
+  heading.scope = "rowgroup";
+  heading.colSpan = 6;
+  const pointCount = structures.reduce((count, row) => count + row.duplicates, 0);
+  heading.append(element("span", `${section.division} / ${section.subdivision} · ${format.format(structures.length)} ${structures.length === 1 ? "structure" : "structures"} · ${format.format(pointCount)} duplicate ${pointCount === 1 ? "point" : "points"}`));
+  const headingRow = group.insertRow();
+  headingRow.className = "duplication-section";
+  headingRow.append(heading);
+
+  for (const { row, start, end, central, duplicates } of structures) {
+    const name = element("td", "");
+    const button = element("button", row.name, "section-link");
+    button.type = "button";
+    button.addEventListener("click", () => openSection(section, Object.values(row.points).flat().find(Boolean) || row.name));
+    name.append(button);
+    const isBridge = row.type === "bridge";
+    group.insertRow().append(name, element("td", structureTypeLabels[row.type]),
+      element("td", isBridge ? start : "—", "number"), element("td", isBridge ? end : "—", "number"),
+      element("td", isBridge ? "—" : central, "number"),
+      element("td", format.format(duplicates), "number"));
+  }
 }
-document.querySelector("#duplication-table").hidden = !duplicateStructures.length;
+const duplicationCount = duplicationGroups.reduce((count, group) => count + group.structures.length, 0);
+const duplicatePointCount = duplicationGroups.reduce((count, group) =>
+  count + group.structures.reduce((subtotal, row) => subtotal + row.duplicates, 0), 0);
+document.querySelector("#duplication-table").hidden = !duplicationCount;
 const duplicationPrint = document.querySelector("#print-duplication");
-duplicationPrint.disabled = !duplicateStructures.length;
+duplicationPrint.disabled = !duplicationCount;
 duplicationPrint.addEventListener("click", () => {
   document.body.classList.add("print-duplication");
   window.addEventListener("afterprint", () => document.body.classList.remove("print-duplication"), { once: true });
   window.print();
 });
-document.querySelector("#duplication-results").textContent = duplicateStructures.length
-  ? `${format.format(duplicateStructures.length)} ${duplicateStructures.length === 1 ? "structure has" : "structures have"} duplicate survey points.`
+document.querySelector("#duplication-results").textContent = duplicationCount
+  ? `${format.format(duplicatePointCount)} duplicate ${duplicatePointCount === 1 ? "point" : "points"} in ${format.format(duplicationCount)} ${duplicationCount === 1 ? "structure" : "structures"} across ${format.format(duplicationGroups.length)} ${duplicationGroups.length === 1 ? "section" : "sections"}.`
   : "No structures have duplicate survey points.";
 
 const outsideStructures = sections.flatMap(section =>

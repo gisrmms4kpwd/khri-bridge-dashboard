@@ -250,6 +250,8 @@ table { font-size: .85rem; }
 #section-progress table { min-width: 960px; }
 #outside-table table { min-width: 680px; }
 #duplication-table table { min-width: 680px; }
+.duplication-section th { background: #edf4ed; text-align: left; }
+.duplication-section span { display: block; font-size: .85rem; font-weight: 400; }
 #outside-print-filters { display: none; }
 #deleted-view table { min-width: 0; }
 th, td { padding: .65rem .55rem; border-color: var(--line); }
@@ -344,6 +346,7 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
   .print-outside #outside-print-filters { display: block; margin-block: .25rem .75rem; }
   .print-outside #outside-table thead, .print-duplication #duplication-table thead { display: table-header-group; }
   .print-outside #outside-table tr, .print-duplication #duplication-table tr { break-inside: avoid; }
+  .print-duplication .duplication-section { break-after: avoid; }
   .print-outside #outside-table .section-link, .print-duplication #duplication-table .section-link { color: inherit; text-decoration: none; }
   .print-outside footer, .print-duplication footer { display: none; }
   .print-low-completion #status-view > :not(#low-completion-panel), .print-low-completion footer { display: none; }
