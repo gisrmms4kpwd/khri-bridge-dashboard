@@ -5284,10 +5284,10 @@ const dashboardData = {
       "subdivision": "Pathanamthitta",
       "section": "Thiruvalla",
       "records": 100,
-      "bridges": 99,
-      "completed": 99,
+      "bridges": 100,
+      "completed": 100,
       "culverts": 1,
-      "newBridges": 2,
+      "newBridges": 3,
       "newCulverts": 0,
       "culvertsCompleted": 1,
       "structures": [
@@ -6360,6 +6360,20 @@ const dashboardData = {
             ],
             "start": [
               "b2923a4f-af04-4a60-a060-8d77eaf8b081"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Temple road bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "cc92d4bd-dbbf-4cfb-a556-e40f16a84e53"
+            ],
+            "start": [
+              "be1662a3-4261-488f-b849-44d8ad495f91"
             ]
           },
           "status": "Complete"
@@ -13688,8 +13702,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 169,
-      "completed": 169,
+      "bridges": 174,
+      "completed": 174,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -13972,10 +13986,17 @@ const dashboardData = {
         },
         {
           "name": "Cheriyapalam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "d638dab9-6dde-4309-8d0e-c80feb4f4b08"
+            ],
+            "start": [
+              "8d767e4d-c8d0-442b-baae-1673b58523ea"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Cherpunkal Bridge",
@@ -14842,10 +14863,17 @@ const dashboardData = {
         },
         {
           "name": "Madakkakunu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "7765e9bb-85bd-4279-ab5d-870bef4fe9e7"
+            ],
+            "start": [
+              "43024a90-a059-464f-b145-5cd24fb8c784"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Makkil Bridge",
@@ -14976,10 +15004,17 @@ const dashboardData = {
         },
         {
           "name": "Marangad Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "ff73b635-86ce-48a7-9ab4-8562f1e626f3"
+            ],
+            "start": [
+              "d9571d0d-f213-49d0-8383-b3c34ddc458c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Marozhika bridge",
@@ -15419,10 +15454,17 @@ const dashboardData = {
         },
         {
           "name": "Peruveli Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "9799d9ac-8a53-4ba3-a11a-eb8de77af66e"
+            ],
+            "start": [
+              "3fd01abe-318f-4eea-9425-a7bcfd353134"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pizhaku Bridge",
@@ -16103,10 +16145,19 @@ const dashboardData = {
         },
         {
           "name": "Velormangalam bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "01322971-8460-44b9-8816-0da15d26d41e",
+              "7d9663d2-2601-440a-8217-0b0e39109a62"
+            ],
+            "start": [
+              "11a11702-b5cb-4d68-9cb6-75b86a403545",
+              "2e53b168-9b06-4160-b50c-ab88f990fe0e"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Vempally Bridge",
@@ -16172,10 +16223,10 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "I Painavu",
       "records": 67,
-      "bridges": 62,
-      "completed": 62,
+      "bridges": 66,
+      "completed": 66,
       "culverts": 0,
-      "newBridges": 1,
+      "newBridges": 2,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -16496,17 +16547,31 @@ const dashboardData = {
         },
         {
           "name": "Karimutti 2",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "e0ba4334-4e2c-4029-b466-4d5dbbd57376"
+            ],
+            "start": [
+              "789c5d04-5f50-4b02-aafa-ce005f641699"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Karimutti Bridge 1",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "1d2be979-027e-4fec-80ac-2cad16f401a6"
+            ],
+            "start": [
+              "b253f6a0-a45e-4768-9a5d-8210c59a1d5a"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Keezhanthoor",
@@ -16628,6 +16693,20 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "Lakkom",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "9539bf5b-1463-480b-a565-4a20b410bad5"
+            ],
+            "start": [
+              "6b14272f-0ebe-49ac-bcc3-d9fd81a0896a"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
           "name": "Makulam bridge",
           "type": "bridge",
           "new": false,
@@ -16699,10 +16778,17 @@ const dashboardData = {
         },
         {
           "name": "Meladi",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "46f83ebd-39f5-41e9-9ffa-a9d7967dca28"
+            ],
+            "start": [
+              "6e6f239c-343b-4d45-9bbf-34de5448d05c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Melechinnar",
@@ -22484,13 +22570,13 @@ const dashboardData = {
       "division": "Ernakulam",
       "subdivision": "Ernakulam",
       "section": "Tripunithara",
-      "records": 27,
+      "records": 26,
       "bridges": 27,
       "completed": 27,
-      "culverts": 2,
+      "culverts": 1,
       "newBridges": 2,
       "newCulverts": 0,
-      "culvertsCompleted": 2,
+      "culvertsCompleted": 1,
       "structures": [
         {
           "name": "Andhakarathodu Bridge",
@@ -22807,17 +22893,6 @@ const dashboardData = {
             ],
             "start": [
               "d75d6144-ec31-40fd-98df-028d0ed48692"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
-          "name": "Refinary road bridge",
-          "type": "culvert",
-          "new": false,
-          "points": {
-            "central": [
-              "88ca53ea-62f8-4473-8b1e-8a04d5330bc6"
             ]
           },
           "status": "Complete"
@@ -33038,10 +33113,12 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "42331d79-a145-442a-96a0-504c604da4d3"
+              "42331d79-a145-442a-96a0-504c604da4d3",
+              "c135d3c9-8eac-48b5-83c4-c6c93a85c48e"
             ],
             "start": [
-              "d4eb0e51-84d2-4338-90fd-6a17d3eeb661"
+              "d4eb0e51-84d2-4338-90fd-6a17d3eeb661",
+              "0153ae06-1180-40d7-88df-e56312dfeec4"
             ]
           },
           "status": "Complete"
@@ -40432,7 +40509,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-18T13:17:38+05:30",
+  "snapshotAt": "2026-12-18T13:55:45+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
@@ -40583,6 +40660,12 @@ const dashboardData = {
         "exactName": "Bridge",
         "bridgeId": "THR_B_31"
       }
+    ],
+    "Tripunithara": [
+      [
+        "Refinary road bridge",
+        "Refinery Road Bridge"
+      ]
     ],
     "Tirur": [
       [

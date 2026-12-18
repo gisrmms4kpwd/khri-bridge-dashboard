@@ -64,6 +64,9 @@
     ["Mulakkunnathukkavu ROB", "Mulakunnathukkavu ROB"],
     {"exactName": "Bridge", "bridgeId": "THR_B_31"}
   ],
+  "Tripunithara": [
+    ["Refinary road bridge", "Refinery Road Bridge"]
+  ],
   "Tirur": [
     ["Kundayar Bridge"],
     ["ROB Devadhar bridge"],
