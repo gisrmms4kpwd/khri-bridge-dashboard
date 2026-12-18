@@ -8972,7 +8972,6 @@ const dashboardData = {
               "79f351cf-d709-472f-96a1-4ee2689a74f7"
             ],
             "start": [
-              "20c0a848-a599-484b-9e3a-52fce878d4cd",
               "a96d6dce-a8e4-4cc2-86f8-58ee79bc92a2"
             ]
           },
@@ -9163,8 +9162,7 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "a3f94e73-0ae3-4d07-bf4a-7d9058430ff2",
-              "df1b2e54-ca85-4db6-907d-3cba17f549a4"
+              "a3f94e73-0ae3-4d07-bf4a-7d9058430ff2"
             ],
             "start": [
               "8691b3fe-0595-4b09-8493-c7a757f7d709"
@@ -9181,8 +9179,7 @@ const dashboardData = {
               "2a2fc31a-d84a-4de0-ac6a-f7c52b21c851"
             ],
             "start": [
-              "e0bb470a-0cc6-40fa-9ab9-09a4dc07109e",
-              "bb42b4a6-8f6c-4823-bef7-bf2ff39a5b85"
+              "e0bb470a-0cc6-40fa-9ab9-09a4dc07109e"
             ]
           },
           "status": "Complete"
@@ -9305,11 +9302,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "49bdb85b-b44a-436e-bbc3-89c779eaafe3",
               "a78c0ce1-3a1d-43c3-9219-4d1fdd9ee31f"
             ],
             "start": [
-              "7ee5e249-8c62-463c-8841-518de402ac41",
               "f0464cea-1773-4e7b-a303-c59f920b452e"
             ]
           },
@@ -9517,12 +9512,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "037c2228-5851-42d5-a5c9-59132899c0a4",
               "89829cf7-3999-47b7-a607-f841dcf6b01f"
             ],
             "start": [
-              "42a564bb-212c-4bf2-94c3-db3244aef7af",
-              "ae660365-1cd6-4d9f-ba60-116892f18bac"
+              "42a564bb-212c-4bf2-94c3-db3244aef7af"
             ]
           },
           "status": "Complete"
@@ -9533,8 +9526,6 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "0bf33e7a-a2e1-4d48-ae1e-1678da654036",
-              "44803a48-6024-40ec-9ca0-4c78a632ee88",
               "bdb659e6-0882-44e5-92a5-1ef9c2438d09"
             ],
             "start": [
@@ -9675,11 +9666,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "68b1d0d1-8d75-4485-86cb-81cd54df3c0c",
               "f781fd7c-3031-44d8-85b7-c665cdd2bedd"
             ],
             "start": [
-              "8fb6bc72-7fe0-4370-af2e-dde20f3e47e8",
               "d9099cbf-8451-45a3-8bcf-6cfba9067abd"
             ]
           },
@@ -9777,11 +9766,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "b793fa29-a0f5-4329-93d3-e49fbc94bc77",
               "301a5feb-94e1-46e8-bcc9-d7934f9b47fd"
             ],
             "start": [
-              "7fc85c11-184d-4188-9074-ccb45a60195f",
               "064a74e3-8d7b-4655-9fca-2c7412ed823e"
             ]
           },
@@ -16125,8 +16112,8 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "I Painavu",
       "records": 67,
-      "bridges": 61,
-      "completed": 61,
+      "bridges": 60,
+      "completed": 60,
       "culverts": 0,
       "newBridges": 1,
       "newCulverts": 0,
@@ -16152,11 +16139,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "756da96b-5b51-44cd-9283-f8e05c97bba9",
               "1dd31fd7-3033-4974-b7c1-c29e8e7884ad"
             ],
             "start": [
-              "11ac3fce-3bfb-4847-8dfa-e1d5edb98f2e",
               "bf027914-7557-4686-b107-fe9637be7d37"
             ]
           },
@@ -16164,17 +16149,10 @@ const dashboardData = {
         },
         {
           "name": "Ambazhachal New Bridge",
-          "type": "bridge",
+          "type": "unconfirmed",
           "new": false,
-          "points": {
-            "end": [
-              "68250680-7a75-4cd4-b965-d89e9feaf058"
-            ],
-            "start": [
-              "6db7d9e2-ce91-4e5f-9af1-d8b6caf8d2db"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Anakkulam Check Dam bridge",
@@ -16423,7 +16401,6 @@ const dashboardData = {
               "0e2eae75-3b82-44db-8cf0-161d003613ea"
             ],
             "start": [
-              "1733c7ff-8b06-45dc-b1d1-4611aa28dc8c",
               "b492c619-ca47-4326-919d-ef240758a651"
             ]
           },
@@ -16435,11 +16412,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "9e5a927d-c0e4-446c-8e10-43c60b7e9f33",
               "21701446-cc81-4539-9b23-4a4b805ea775"
             ],
             "start": [
-              "8e1dec09-9804-49ea-83c9-021d5527218f",
               "1c329584-7190-4970-90c0-19bf187c13d8"
             ]
           },
@@ -16899,11 +16874,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "6e706d32-af25-4378-8047-b0fda7c4825e",
               "5284f4ab-2758-4440-989e-dce307374402"
             ],
             "start": [
-              "91144d11-71de-4d47-9e40-e013624ab94d",
               "01bc1c8f-5488-4e8b-a56e-24a0cac7d1b5"
             ]
           },
@@ -40441,7 +40414,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-18T10:43:03+05:30",
+  "snapshotAt": "2026-12-18T11:04:57+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
