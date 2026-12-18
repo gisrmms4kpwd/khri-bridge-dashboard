@@ -13688,8 +13688,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 165,
-      "completed": 165,
+      "bridges": 166,
+      "completed": 166,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -15751,10 +15751,17 @@ const dashboardData = {
         },
         {
           "name": "Thalappally Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "f5f6c3ff-723d-45d9-aef0-53cfcb0feecc"
+            ],
+            "start": [
+              "1d8fbf3b-d5b2-496c-9a85-d8bfb3ffa20d"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thalayolaparamb Bridge",
@@ -22944,7 +22951,6 @@ const dashboardData = {
               "4645fdc0-5a92-4597-b677-2e9db2585517"
             ],
             "start": [
-              "e0efec8d-56a2-4b28-921c-bd8893e61b68",
               "3d7556dc-9c0d-4cde-a7ec-2a62ecaaa411"
             ]
           },
@@ -31827,10 +31833,12 @@ const dashboardData = {
             "end": [
               "aac0745d-1eec-4652-beb1-9209743e7c1a",
               "1236651a-ab45-4b9c-8269-5c02080076cf",
-              "eda66747-49fb-4d03-b123-47b8591b19c9"
+              "eda66747-49fb-4d03-b123-47b8591b19c9",
+              "ec3c17dc-728e-4513-9a2e-e3d1b8bf1018"
             ],
             "start": [
-              "f8402f6d-f9f0-4dbd-a28a-e35ccfb305fa"
+              "f8402f6d-f9f0-4dbd-a28a-e35ccfb305fa",
+              "3007aec1-ff19-4834-a45e-e9e4bdd929c4"
             ]
           },
           "status": "Complete"
@@ -40445,7 +40453,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-18T12:51:02+05:30",
+  "snapshotAt": "2026-12-18T13:09:07+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
