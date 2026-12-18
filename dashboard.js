@@ -843,19 +843,22 @@ const duplicationGroups = sections.map(section => ({
       entry.row.type === "culvert" ? entry.central - 1 : 0,
   }))
   .filter(({ duplicates }) => duplicates > 0)
-  .sort((a, b) => a.row.name.localeCompare(b.row.name)),
+  .sort((a, b) => b.duplicates - a.duplicates || a.row.name.localeCompare(b.row.name)),
 })).filter(group => group.structures.length)
-  .sort((a, b) => a.section.section.localeCompare(b.section.section) ||
+  .map(group => ({
+    ...group,
+    pointCount: group.structures.reduce((count, row) => count + row.duplicates, 0),
+  }))
+  .sort((a, b) => b.pointCount - a.pointCount || a.section.section.localeCompare(b.section.section) ||
     a.section.division.localeCompare(b.section.division) ||
     a.section.subdivision.localeCompare(b.section.subdivision));
 
 const duplicationRows = document.querySelector("#duplication-rows");
-for (const { section, structures } of duplicationGroups) {
+for (const { section, structures, pointCount } of duplicationGroups) {
   const group = duplicationRows.createTBody();
   const heading = element("th", section.section);
   heading.scope = "rowgroup";
   heading.colSpan = 6;
-  const pointCount = structures.reduce((count, row) => count + row.duplicates, 0);
   heading.append(element("span", `${section.division} / ${section.subdivision} · ${format.format(structures.length)} ${structures.length === 1 ? "structure" : "structures"} · ${format.format(pointCount)} duplicate ${pointCount === 1 ? "point" : "points"}`));
   const headingRow = group.insertRow();
   headingRow.className = "duplication-section";
@@ -875,8 +878,7 @@ for (const { section, structures } of duplicationGroups) {
   }
 }
 const duplicationCount = duplicationGroups.reduce((count, group) => count + group.structures.length, 0);
-const duplicatePointCount = duplicationGroups.reduce((count, group) =>
-  count + group.structures.reduce((subtotal, row) => subtotal + row.duplicates, 0), 0);
+const duplicatePointCount = duplicationGroups.reduce((count, group) => count + group.pointCount, 0);
 document.querySelector("#duplication-table").hidden = !duplicationCount;
 const duplicationPrint = document.querySelector("#print-duplication");
 duplicationPrint.disabled = !duplicationCount;
