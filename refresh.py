@@ -43,7 +43,11 @@ BASELINE_TRANSFERS = {
     ("i thiruvananthapuram", "choottayil bridge"): ("iii thiruvananthapuram", "Choottayil Bridge"),
 }
 # This culvert was filed under the catalog entry for a bridge 7 km away.
-OUTSIDE_INVENTORY_IDS = {("thakazhi", "culvert", "tha1_c_27")}
+OUTSIDE_INVENTORY_IDS = {
+    ("thakazhi", "culvert", "tha1_c_27"),
+    # NOR_B_35 is the inventoried bridge. The central point belongs to a separate culvert.
+    ("north paravur", "culvert", "nor_c_2"),
+}
 
 
 def structure_name(section, value):
