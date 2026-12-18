@@ -13702,8 +13702,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 174,
-      "completed": 174,
+      "bridges": 175,
+      "completed": 175,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -15389,10 +15389,17 @@ const dashboardData = {
         },
         {
           "name": "Panjipalam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "595a6c91-995e-4e33-8746-42ac98cde53d"
+            ],
+            "start": [
+              "5d244068-a2d5-4d69-a2d5-4bc61a201a0f"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Parachal Bridge",
@@ -16223,10 +16230,10 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "I Painavu",
       "records": 67,
-      "bridges": 66,
-      "completed": 66,
+      "bridges": 67,
+      "completed": 67,
       "culverts": 0,
-      "newBridges": 2,
+      "newBridges": 3,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -16478,6 +16485,20 @@ const dashboardData = {
             ],
             "start": [
               "0b510570-7319-4742-a01a-da0c631ca1e8"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Kallarkutty",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "183d7352-28fd-4ec5-8a93-64449c727bda"
+            ],
+            "start": [
+              "626516e8-c9e6-472f-8c0e-4d959d46e4a4"
             ]
           },
           "status": "Complete"
@@ -18528,7 +18549,7 @@ const dashboardData = {
       "division": "Ernakulam",
       "subdivision": "Ernakulam",
       "section": "Aluva",
-      "records": 60,
+      "records": 57,
       "bridges": 56,
       "completed": 56,
       "culverts": 1,
@@ -18622,13 +18643,6 @@ const dashboardData = {
         },
         {
           "name": "Ayyampuzha bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
-          "name": "Bharanipparambu bridge",
           "type": "unconfirmed",
           "new": false,
           "points": {},
@@ -19150,13 +19164,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Puliyanam ROB",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Puthiya road Bridge",
           "type": "bridge",
           "new": false,
@@ -19169,13 +19176,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "PVIP Canal Bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "ROB Aluva Perumbavoor Road",
@@ -40509,8 +40509,20 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-18T13:55:45+05:30",
+  "snapshotAt": "2026-12-18T14:29:14+05:30",
   "dropdownExclusions": {
+    "Aluva": [
+      [
+        "Puliyanam ROB"
+      ],
+      [
+        "PVIP Canal Bridge"
+      ],
+      [
+        "Bharanipparambu bridge",
+        "Bharaniparambu bridge"
+      ]
+    ],
     "Ernakulam": [
       [
         "Thoppumpady BOT Bridge(Gate way of Cochin Bridge)"
