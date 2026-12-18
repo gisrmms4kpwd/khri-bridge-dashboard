@@ -13688,8 +13688,8 @@ const dashboardData = {
       "subdivision": "Kottayam",
       "section": "Kottayam",
       "records": 182,
-      "bridges": 166,
-      "completed": 166,
+      "bridges": 169,
+      "completed": 169,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -15744,10 +15744,17 @@ const dashboardData = {
         },
         {
           "name": "ROB lakshmipuram",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "2ae79519-2c88-446a-9955-575ae5e79b72"
+            ],
+            "start": [
+              "c2e71bd7-f0be-4957-8632-f5afcbad8ea0"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thalappally Bridge",
@@ -15942,10 +15949,17 @@ const dashboardData = {
         },
         {
           "name": "Vadayar Puthenpalam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "7e8aed7b-1b52-4b23-be10-4a985773e213"
+            ],
+            "start": [
+              "30f619f9-e9f3-43ba-b4f7-678e54777fc1"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Vakakkad Causeway",
@@ -15991,10 +16005,17 @@ const dashboardData = {
         },
         {
           "name": "Valiyanapuzha bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "f60a3dbe-296f-40d4-882a-6697db22c8d5"
+            ],
+            "start": [
+              "2f1500e6-8aea-4edd-ae2f-a1142c8be885"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Valiyathodu Bridge",
@@ -32849,7 +32870,7 @@ const dashboardData = {
       "division": "Kozhikode",
       "subdivision": "Kozhikkodu",
       "section": "Kozhikkodu",
-      "records": 63,
+      "records": 57,
       "bridges": 64,
       "completed": 64,
       "culverts": 0,
@@ -32982,13 +33003,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Bridge Connecting Kakkayam Dam",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "C.H Mohammed Koya Over Bridge (C.H Flyover)",
@@ -33243,13 +33257,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Kariyathanpara bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Kariyathumppara bridge",
           "type": "bridge",
           "new": true,
@@ -33276,13 +33283,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Kattotil bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Kattottil bridge",
@@ -33325,13 +33325,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Koorachundu bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Kothi Pallikkandy Bridge",
@@ -33458,13 +33451,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Manjappalam Bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Mankavu Bridge",
@@ -33734,13 +33720,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Thrikkuttisseri bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Thrikkuttissery bridge",
           "type": "bridge",
           "new": true,
@@ -33797,7 +33776,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-16T16:51:20.122000+05:30"
     },
     {
       "division": "Kozhikode",
@@ -40453,7 +40432,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-18T13:09:07+05:30",
+  "snapshotAt": "2026-12-18T13:17:38+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
@@ -40534,6 +40513,26 @@ const dashboardData = {
       {
         "exactName": "VEYKKAL BRIDGE"
       }
+    ],
+    "Kozhikkodu": [
+      [
+        "Bridge Connecting Kakkayam Dam"
+      ],
+      [
+        "Kariyathanpara bridge"
+      ],
+      [
+        "Kattotil bridge"
+      ],
+      [
+        "Koorachundu bridge"
+      ],
+      [
+        "Manjappalam Bridge"
+      ],
+      [
+        "Thrikkuttisseri bridge"
+      ]
     ],
     "Mannarkkad": [
       [
