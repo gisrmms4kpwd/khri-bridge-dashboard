@@ -16112,8 +16112,8 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "I Painavu",
       "records": 67,
-      "bridges": 60,
-      "completed": 60,
+      "bridges": 61,
+      "completed": 61,
       "culverts": 0,
       "newBridges": 1,
       "newCulverts": 0,
@@ -16506,10 +16506,17 @@ const dashboardData = {
         },
         {
           "name": "Kundala bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "712b36c8-f72e-45a8-b6fe-07bc40f09610"
+            ],
+            "start": [
+              "2259545c-a390-4a6a-bb9a-9c124fab626a"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kunjithanny",
@@ -40414,7 +40421,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-18T11:04:57+05:30",
+  "snapshotAt": "2026-12-18T11:34:25+05:30",
   "dropdownExclusions": {
     "Ernakulam": [
       [
