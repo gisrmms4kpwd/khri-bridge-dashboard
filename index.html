@@ -317,8 +317,21 @@
       <h2 id="duplication-title">Duplication</h2>
       <div class="list-toolbar">
         <p id="duplication-results"></p>
-        <div class="list-actions"><button type="button" id="print-duplication">Print / Save PDF</button></div>
+        <div class="list-actions">
+          <button type="button" id="print-duplication-summary">Print / Save Summary PDF</button>
+          <button type="button" id="print-duplication">Print / Save Detailed PDF</button>
+        </div>
       </div>
+      <section id="duplication-summary" aria-labelledby="duplication-summary-title" hidden>
+        <h3 id="duplication-summary-title">Section-wise duplication summary</h3>
+        <div class="table-scroll" tabindex="0" aria-labelledby="duplication-summary-title">
+          <table>
+            <thead><tr><th scope="col">Section</th><th scope="col">Sub Division</th><th scope="col">Division</th><th scope="col" class="number">Bridges</th><th scope="col" class="number">Culverts</th><th scope="col" class="number">Duplicate points to delete</th></tr></thead>
+            <tbody id="duplication-summary-rows"></tbody>
+            <tfoot id="duplication-summary-total"></tfoot>
+          </table>
+        </div>
+      </section>
       <div id="duplication-table" class="table-scroll" tabindex="0" aria-label="Bridges and culverts with duplicate survey points">
         <table id="duplication-rows">
           <thead><tr><th scope="col">Structure</th><th scope="col">Type</th><th scope="col" class="number">Start points</th><th scope="col" class="number">End points</th><th scope="col" class="number">Central points</th><th scope="col" class="number">Duplicate points</th></tr></thead>

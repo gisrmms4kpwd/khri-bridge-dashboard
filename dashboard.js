@@ -879,14 +879,36 @@ for (const { section, structures, pointCount } of duplicationGroups) {
 }
 const duplicationCount = duplicationGroups.reduce((count, group) => count + group.structures.length, 0);
 const duplicatePointCount = duplicationGroups.reduce((count, group) => count + group.pointCount, 0);
+const duplicationSummaryRows = document.querySelector("#duplication-summary-rows");
+let duplicateBridgeCount = 0;
+for (const { section, structures, pointCount } of duplicationGroups) {
+  const bridges = structures.filter(({ row }) => row.type === "bridge").length;
+  duplicateBridgeCount += bridges;
+  const label = element("th", section.section);
+  label.scope = "row";
+  duplicationSummaryRows.insertRow().append(label, element("td", section.subdivision),
+    element("td", section.division), element("td", format.format(bridges), "number"),
+    element("td", format.format(structures.length - bridges), "number"),
+    element("td", format.format(pointCount), "number"));
+}
+const duplicationTotal = element("th", "Total");
+duplicationTotal.scope = "row";
+duplicationTotal.colSpan = 3;
+document.querySelector("#duplication-summary-total").insertRow().append(duplicationTotal,
+  element("td", format.format(duplicateBridgeCount), "number"),
+  element("td", format.format(duplicationCount - duplicateBridgeCount), "number"),
+  element("td", format.format(duplicatePointCount), "number"));
+document.querySelector("#duplication-summary").hidden = !duplicationCount;
 document.querySelector("#duplication-table").hidden = !duplicationCount;
-const duplicationPrint = document.querySelector("#print-duplication");
-duplicationPrint.disabled = !duplicationCount;
-duplicationPrint.addEventListener("click", () => {
-  document.body.classList.add("print-duplication");
-  window.addEventListener("afterprint", () => document.body.classList.remove("print-duplication"), { once: true });
-  window.print();
-});
+for (const [id, mode] of [["print-duplication-summary", "print-duplication-summary"], ["print-duplication", "print-duplication-detail"]]) {
+  const button = document.getElementById(id);
+  button.disabled = !duplicationCount;
+  button.addEventListener("click", () => {
+    document.body.classList.add("print-duplication", mode);
+    window.addEventListener("afterprint", () => document.body.classList.remove("print-duplication", mode), { once: true });
+    window.print();
+  });
+}
 document.querySelector("#duplication-results").textContent = duplicationCount
   ? `${format.format(duplicatePointCount)} duplicate ${duplicatePointCount === 1 ? "point" : "points"} in ${format.format(duplicationCount)} ${duplicationCount === 1 ? "structure" : "structures"} across ${format.format(duplicationGroups.length)} ${duplicationGroups.length === 1 ? "section" : "sections"}.`
   : "No structures have duplicate survey points.";
