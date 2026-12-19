@@ -9754,11 +9754,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "deb506e7-3671-4763-b280-e075c2841fff",
               "dd9dda50-098e-4a76-97fb-b4b11f1708c8"
             ],
             "start": [
-              "34112256-ddfb-4ebb-a7f4-471744981fcf",
               "68695492-942f-4592-b5d4-7a898929a455"
             ]
           },
@@ -16653,11 +16651,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "21701446-cc81-4539-9b23-4a4b805ea775",
               "482a6ea7-f4d3-4c41-9d28-8391f07d3d34"
             ],
             "start": [
-              "1c329584-7190-4970-90c0-19bf187c13d8",
               "781ab182-add6-49d6-a775-a097b07817ab"
             ]
           },
@@ -16963,11 +16959,9 @@ const dashboardData = {
           "new": true,
           "points": {
             "end": [
-              "655b4fda-0d7e-4b30-837e-235e83da36f1",
               "dd1fa96f-e99c-4554-928c-1b02a16db184"
             ],
             "start": [
-              "2280bc4a-8b0d-4566-a461-28b7158f74c8",
               "6bb64053-fa9e-42e4-9ca7-68397833f5bf"
             ]
           },
@@ -17021,11 +17015,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "c467309d-7297-4076-9272-538d1f7db1ea",
               "4553a9c7-c39f-41ee-a05c-7897821481ae"
             ],
             "start": [
-              "98922e76-ee9a-4450-8266-178325324a81",
               "1ab89449-7acd-470d-8efd-bd06a3767500"
             ]
           },
@@ -17121,11 +17113,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "ec7c5ce8-14c9-4c32-93ec-3ff7a142ff64",
               "901bcec3-212f-4897-942b-e3ee6db18467"
             ],
             "start": [
-              "aa65463b-301b-4bd4-b598-526cbe44ab3a",
               "0a5e3fb9-4f67-4d48-ac88-82a9d91afc8e"
             ]
           },
@@ -17179,11 +17169,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "5284f4ab-2758-4440-989e-dce307374402",
               "8d1ee84e-31fb-40d6-9f51-ed06e1d22687"
             ],
             "start": [
-              "01bc1c8f-5488-4e8b-a56e-24a0cac7d1b5",
               "40fcc44d-ec88-4761-afbc-222c5540866d"
             ]
           },
@@ -17330,15 +17318,15 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-18T22:08:38.545000+05:30"
+      "completedAt": "2026-12-19T03:37:59.656000+05:30"
     },
     {
       "division": "Kottayam",
       "subdivision": "Idukki",
       "section": "II Painavu",
       "records": 99,
-      "bridges": 91,
-      "completed": 91,
+      "bridges": 93,
+      "completed": 93,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -17870,10 +17858,17 @@ const dashboardData = {
         },
         {
           "name": "Kottappalam -2",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "baf69a57-b149-4a3d-af95-74751a0fd86f"
+            ],
+            "start": [
+              "12703119-692f-4a00-be40-e586f390e7a1"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kottappalam -I",
@@ -18024,10 +18019,17 @@ const dashboardData = {
         },
         {
           "name": "Moongalar Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "4de1dbe6-3ffe-4e21-92d7-bc404bc3ddc9"
+            ],
+            "start": [
+              "a4a68fcd-c66f-4fb0-9b5f-2824eea75236"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Mulappuram Bridge",
@@ -23533,7 +23535,6 @@ const dashboardData = {
               "34148bc0-e131-4c94-a4f7-1aa72cf5dc2b"
             ],
             "start": [
-              "5ad7df98-d11a-41bd-b0dd-e690ef433ede",
               "f117df69-93ac-434f-a142-4c86b84a9f5c"
             ]
           },
@@ -23903,7 +23904,6 @@ const dashboardData = {
           "new": true,
           "points": {
             "end": [
-              "7f00579e-6a14-492d-9b74-cf6cd4854d11",
               "03f1d631-159b-4771-881f-300374e57e4a"
             ],
             "start": [
@@ -24523,7 +24523,7 @@ const dashboardData = {
       "section": "Chavakad",
       "records": 31,
       "bridges": 34,
-      "completed": 34,
+      "completed": 33,
       "culverts": 0,
       "newBridges": 3,
       "newCulverts": 0,
@@ -24898,14 +24898,11 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
-            "end": [
-              "bbf237a7-04e4-47c8-851c-0b0cf6d38a22"
-            ],
             "start": [
               "9136ed37-f963-4ab7-8060-6c4ecd84834f"
             ]
           },
-          "status": "Complete"
+          "status": "In progress"
         },
         {
           "name": "Pullu Manakkody Bridge",
@@ -25006,7 +25003,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-16T21:47:28.592000+05:30"
+      "completedAt": null
     },
     {
       "division": "Ernakulam",
@@ -40674,7 +40671,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-19T11:50:01+05:30",
+  "snapshotAt": "2026-12-19T12:04:17+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
