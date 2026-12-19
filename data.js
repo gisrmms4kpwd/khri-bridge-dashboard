@@ -17325,8 +17325,8 @@ const dashboardData = {
       "subdivision": "Idukki",
       "section": "II Painavu",
       "records": 99,
-      "bridges": 93,
-      "completed": 93,
+      "bridges": 99,
+      "completed": 98,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -17872,10 +17872,17 @@ const dashboardData = {
         },
         {
           "name": "Kottappalam -I",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "f8f21dc1-16aa-47b3-90fd-369bc757e74d"
+            ],
+            "start": [
+              "07734c35-94a2-4d7f-b199-964bbae5ed04"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kumbankallu Bridge",
@@ -18263,10 +18270,17 @@ const dashboardData = {
         },
         {
           "name": "Pariyaram Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "c2565685-668b-4538-9e16-1271c7c3897b"
+            ],
+            "start": [
+              "686ead66-aa79-4543-9821-d26fc9d199de"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Pattayam kavala Canal Bridge",
@@ -18328,10 +18342,15 @@ const dashboardData = {
         },
         {
           "name": "Poonthotta Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "996c058a-9d4f-4b9c-a76b-7a9d1a257027",
+              "eb471698-295a-46a6-bb54-e96fd18a4864"
+            ]
+          },
+          "status": "In progress"
         },
         {
           "name": "Pothupara Bridge",
@@ -18420,10 +18439,17 @@ const dashboardData = {
         },
         {
           "name": "Thekkinkoottam Kambippalam Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "4921fee8-db6f-4625-bba0-56f2cc99acf7"
+            ],
+            "start": [
+              "babd0710-21f0-42c4-bfce-75052f2c76b8"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thommankuthu Bridge",
@@ -18553,10 +18579,17 @@ const dashboardData = {
         },
         {
           "name": "VANDAMATTAMCHERUTHODU",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "211a0b0c-3913-49fc-84f6-004ebec9154c"
+            ],
+            "start": [
+              "0dca34e8-15d3-4cd3-bf0c-2cf589dfd024"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Vandamattom Bridge",
@@ -18574,10 +18607,17 @@ const dashboardData = {
         },
         {
           "name": "Vattapparambil Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "0b07193b-6f38-488f-b6cf-59ffb77141a5"
+            ],
+            "start": [
+              "dd2520f8-2c69-4cc6-a6f8-c9486cce1195"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Vellakkayam - Thalakkod Bridge",
@@ -20145,8 +20185,8 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Muvattupuzha",
       "records": 120,
-      "bridges": 125,
-      "completed": 125,
+      "bridges": 126,
+      "completed": 126,
       "culverts": 0,
       "newBridges": 7,
       "newCulverts": 0,
@@ -20770,10 +20810,17 @@ const dashboardData = {
         },
         {
           "name": "Kuroor bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "6839136d-8f72-441d-988e-501c00f07530"
+            ],
+            "start": [
+              "261fa64d-cc5a-4f5b-a183-d90f3433fb2e"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kuruppampady- Koottichal road Bridge",
@@ -40671,7 +40718,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-19T12:04:17+05:30",
+  "snapshotAt": "2026-12-19T12:46:18+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
