@@ -17326,7 +17326,7 @@ const dashboardData = {
       "section": "II Painavu",
       "records": 99,
       "bridges": 99,
-      "completed": 98,
+      "completed": 99,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -18346,11 +18346,13 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "996c058a-9d4f-4b9c-a76b-7a9d1a257027",
+              "996c058a-9d4f-4b9c-a76b-7a9d1a257027"
+            ],
+            "start": [
               "eb471698-295a-46a6-bb54-e96fd18a4864"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Pothupara Bridge",
@@ -18732,7 +18734,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-19T18:12:52.956000+05:30"
     },
     {
       "division": "Ernakulam",
@@ -40718,7 +40720,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-19T12:46:18+05:30",
+  "snapshotAt": "2026-12-19T12:54:25+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
