@@ -1589,11 +1589,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "5b2d97bc-d6ec-42ef-bc48-f2f8c66f49e1",
               "081b7c6c-d7a8-4a2a-8a52-00a6e635156d"
             ],
             "start": [
-              "492ef097-2a86-4838-b2a7-04ed36670717",
               "8848c266-1a9a-438a-95ea-5145338ef01c"
             ]
           },
@@ -2031,7 +2029,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-15T19:54:07.013000+05:30"
+      "completedAt": "2026-12-21T17:13:09.945000+05:30"
     },
     {
       "division": "Alappuzha",
@@ -2458,7 +2456,6 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "8ef8c2ec-68d0-4352-995b-0a95734d7ba4",
               "f3508005-6252-4095-aaf7-7a49e856d2d7"
             ],
             "start": [
@@ -2618,7 +2615,6 @@ const dashboardData = {
           "new": true,
           "points": {
             "central": [
-              "cb1fb07b-c12f-4be3-a343-a7455de50fea",
               "e8dfc8c7-47ff-428b-87a3-8ee643ba50ef"
             ]
           },
@@ -2697,11 +2693,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "cf40e9a5-afd3-45a6-b0e5-9fadf741cbba",
               "4ce5eec1-3447-4644-a91d-3a502f2da959"
             ],
             "start": [
-              "1b50d5e1-7b61-4b8b-8732-db933f53ec43",
               "9203e2f2-7e9b-46b4-ab37-e3f88485c8cb"
             ]
           },
@@ -17441,11 +17435,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "8e13efd2-efc2-41a0-a8ba-5e9a44cd333a",
               "77f191d6-949b-4145-aa6d-be5b64ec6937"
             ],
             "start": [
-              "266f2ffe-b78b-4132-9415-3b9fbed08c6e",
               "5c8e2de9-b8ed-4b30-8223-d07752972e01"
             ]
           },
@@ -17625,12 +17617,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "7026d673-1b1b-4c8e-8178-75b53838160c",
-              "c9f0c4f2-46b1-48fd-9bd6-095cd7baacc2"
+              "7026d673-1b1b-4c8e-8178-75b53838160c"
             ],
             "start": [
-              "69b89c4b-1b41-40fc-82ed-17638e94e3b4",
-              "87b8dd9d-c9fb-4b87-8664-2e8f22f5ff7b"
+              "69b89c4b-1b41-40fc-82ed-17638e94e3b4"
             ]
           },
           "status": "Complete"
@@ -18175,13 +18165,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "57ca9bb0-eba9-4438-bfeb-ae27d5ac930b",
-              "703f07fe-4b02-4c51-8dfe-953b138c923d",
               "511c084c-8a2b-4972-ac84-aeeb4d788df3"
             ],
             "start": [
-              "22e1f85a-d191-4bf5-8830-23a3550a22ac",
-              "ea2686a8-12d2-463d-921d-22c36582ed81",
               "14a840fc-7347-4416-8f1d-1a8f00188210"
             ]
           },
@@ -18466,7 +18452,6 @@ const dashboardData = {
               "cbc22c67-4bbb-483e-a1d9-3082eed3f22b"
             ],
             "start": [
-              "8f04e1cc-7ad9-4057-a19b-1d39e0345e63",
               "389a7cb0-fab6-47c0-9de2-e4805597451e"
             ]
           },
@@ -20276,10 +20261,10 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Muvattupuzha",
       "records": 120,
-      "bridges": 126,
-      "completed": 126,
+      "bridges": 119,
+      "completed": 119,
       "culverts": 0,
-      "newBridges": 7,
+      "newBridges": 2,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -20886,20 +20871,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Kunnuvazhy",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "end": [
-              "7d7896bb-6b3e-4dea-97bc-ca7893d17b45"
-            ],
-            "start": [
-              "e55d5504-c7eb-4eba-a31d-fd0c367a80ac"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
           "name": "Kuroor bridge",
           "type": "bridge",
           "new": false,
@@ -21181,17 +21152,10 @@ const dashboardData = {
         },
         {
           "name": "Moozhi Bridge",
-          "type": "bridge",
+          "type": "unconfirmed",
           "new": false,
-          "points": {
-            "end": [
-              "89f4483d-96bf-47a3-8250-6517a880c4a8"
-            ],
-            "start": [
-              "c096c56b-44db-46c2-a31f-d215bcff055c"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Mudakkil bridge",
@@ -21357,34 +21321,6 @@ const dashboardData = {
             ],
             "start": [
               "6d5dc6cc-dcc3-4a04-b923-daaf6ccd95f5"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
-          "name": "Palakkattuthazham New",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "end": [
-              "0fb14836-500c-4871-8abc-993ec50e4f24"
-            ],
-            "start": [
-              "077d40a5-3d73-4859-bde8-7eb3fc870d67"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
-          "name": "Palakkattuthazham Old",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "end": [
-              "56edc79d-9353-43db-8741-779c89a3a2c2"
-            ],
-            "start": [
-              "9e36bd89-b9d9-41d6-8ab0-aa2b53eb93d5"
             ]
           },
           "status": "Complete"
@@ -21635,20 +21571,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Ponekkavu",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "end": [
-              "5968f44c-d578-499e-a016-7cbc69b8213f"
-            ],
-            "start": [
-              "0ba9d0b7-0823-45b2-bef7-a5d08a7c1e06"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
           "name": "Ponekkavu Bridge",
           "type": "bridge",
           "new": false,
@@ -21714,20 +21636,6 @@ const dashboardData = {
             ],
             "start": [
               "ae466336-a8ba-4a1b-81e7-e8ebabd19cd0"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
-          "name": "Rayonpuram",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "end": [
-              "18aa2688-4721-4d07-b0a3-2e8070018a4c"
-            ],
-            "start": [
-              "24b6d6ed-940c-4516-a6e6-3218f4e8bb34"
             ]
           },
           "status": "Complete"
@@ -21859,22 +21767,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Thodupuzha Road Bridge",
-          "type": "bridge",
-          "new": false,
-          "points": {
-            "end": [
-              "d0b67baa-2ce2-4c45-967c-07b05185845c",
-              "273eba36-67e5-4d92-981c-44eea612aa59"
-            ],
-            "start": [
-              "a21f7311-9d97-4995-a476-259d41ec2d10",
-              "13b27feb-8232-4d0e-8d0a-b74a5daeb4cc"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
           "name": "Thodupuzha road bridge",
           "type": "bridge",
           "new": false,
@@ -21887,6 +21779,13 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
+        },
+        {
+          "name": "Thodupuzha Road Bridge",
+          "type": "unconfirmed",
+          "new": false,
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Thondu Kadavu Bridge",
@@ -40812,7 +40711,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T12:10:56+05:30",
+  "snapshotAt": "2026-12-21T12:19:30+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
