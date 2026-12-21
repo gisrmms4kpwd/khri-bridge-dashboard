@@ -4788,10 +4788,12 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "dd408889-0422-4ec9-abef-3a4fc4467543"
+              "dd408889-0422-4ec9-abef-3a4fc4467543",
+              "167e4cc9-fc14-4138-a880-537f9de2fac0"
             ],
             "start": [
-              "7f842edd-2add-4156-b673-b6f0a789e882"
+              "7f842edd-2add-4156-b673-b6f0a789e882",
+              "60f736b1-73a0-4748-952e-2f6549fb0661"
             ]
           },
           "status": "Complete"
@@ -20260,7 +20262,7 @@ const dashboardData = {
       "division": "Ernakulam",
       "subdivision": "Ernakulam",
       "section": "Muvattupuzha",
-      "records": 120,
+      "records": 119,
       "bridges": 119,
       "completed": 119,
       "culverts": 0,
@@ -21149,13 +21151,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Moozhi Bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Mudakkil bridge",
@@ -22777,7 +22772,7 @@ const dashboardData = {
       "section": "Tripunithara",
       "records": 26,
       "bridges": 28,
-      "completed": 26,
+      "completed": 28,
       "culverts": 1,
       "newBridges": 3,
       "newCulverts": 0,
@@ -22927,9 +22922,12 @@ const dashboardData = {
           "points": {
             "end": [
               "93a8b0ea-3012-46c6-a1ca-387a2fd2ee31"
+            ],
+            "start": [
+              "a53dd2d9-4fca-4baf-a4bb-fa52e16f8822"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Kandanad Bridge",
@@ -23048,11 +23046,14 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
+            "end": [
+              "4ae62bf7-a568-41f9-b0cd-6a677c76966d"
+            ],
             "start": [
               "7022c818-08b9-47b2-9437-839a73a355f9"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Padivattom Sluice cum Bridge",
@@ -23181,7 +23182,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-21T20:16:08.109000+05:30"
     },
     {
       "division": "Ernakulam",
@@ -40724,7 +40725,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T14:51:20+05:30",
+  "snapshotAt": "2026-12-21T15:02:24+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
@@ -40842,6 +40843,11 @@ const dashboardData = {
       [
         "Vazhakkal potty palam"
       ]
+    ],
+    "Muvattupuzha": [
+      {
+        "exactName": "Moozhi Bridge"
+      }
     ],
     "Shornur": [
       [
