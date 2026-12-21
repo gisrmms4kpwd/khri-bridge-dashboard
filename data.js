@@ -4006,8 +4006,8 @@ const dashboardData = {
       "subdivision": "Pathanamthitta",
       "section": "Pathanamthitta",
       "records": 99,
-      "bridges": 91,
-      "completed": 91,
+      "bridges": 90,
+      "completed": 90,
       "culverts": 1,
       "newBridges": 0,
       "newCulverts": 0,
@@ -4414,17 +4414,10 @@ const dashboardData = {
         },
         {
           "name": "Kannampalam",
-          "type": "bridge",
+          "type": "unconfirmed",
           "new": false,
-          "points": {
-            "end": [
-              "dd32fa7f-b804-4f74-bcda-2d369b230ec8"
-            ],
-            "start": [
-              "8a6a1b2c-b32d-42a3-8f1e-a44d65a5da50"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Karakkakuzhy bridge",
@@ -40819,7 +40812,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T17:04:13+05:30",
+  "snapshotAt": "2026-12-21T17:06:07+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
