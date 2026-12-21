@@ -22781,10 +22781,10 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Tripunithara",
       "records": 26,
-      "bridges": 28,
-      "completed": 28,
+      "bridges": 29,
+      "completed": 29,
       "culverts": 1,
-      "newBridges": 3,
+      "newBridges": 4,
       "newCulverts": 0,
       "culvertsCompleted": 1,
       "structures": [
@@ -22893,6 +22893,20 @@ const dashboardData = {
             ],
             "start": [
               "3b15ec78-d12a-4c9e-b236-1accc7745a44"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Eroor ROB",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "9eaec537-c2c4-48e9-ba91-85ae68490f54"
+            ],
+            "start": [
+              "d72c5741-dee5-4f61-a5ef-f432e33ce4a5"
             ]
           },
           "status": "Complete"
@@ -40735,7 +40749,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T16:09:10+05:30",
+  "snapshotAt": "2026-12-21T16:14:58+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
