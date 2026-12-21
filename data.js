@@ -18912,11 +18912,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "c57d3e9e-6810-44d7-bdf0-ab68747cd8d2",
               "84c364f4-4395-4d1d-a12f-07f1dbc72c8c"
             ],
             "start": [
-              "c464c4c8-534f-4c86-8929-6b03a9945a56",
               "8ae996cb-c0e6-496c-ae0e-0455d35cf9bf"
             ]
           },
@@ -18956,11 +18954,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "269c7ab5-2809-4e90-8b0b-b010c5b09f4f",
               "49c8f089-422b-4374-924c-843ad9fe4c11"
             ],
             "start": [
-              "cdd74e46-6f8d-4730-9fce-e7f862831fc7",
               "02b46a52-d993-43a6-93f9-d68fc441ad47"
             ]
           },
@@ -19238,11 +19234,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "a198c577-7564-4e7a-987d-6a4eeafcf09b",
               "88d9edda-0972-48dc-99a4-8fdbc75780c0"
             ],
             "start": [
-              "6521cf1d-f9d4-435f-bb74-71ee8ac85e73",
               "6a84f8ac-090a-4db3-a874-c02493d01dd1"
             ]
           },
@@ -19335,11 +19329,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "40483672-95b0-4ebf-8fca-7d71a51b50d8",
               "78deb164-d592-4051-a2d2-e8df7f17b521"
             ],
             "start": [
-              "93acf00e-f7fe-4154-a394-e788aedc1677",
               "7297cc15-f4b9-4fe2-9d3c-d683e96830ef"
             ]
           },
@@ -19665,7 +19657,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-19T16:45:40.886000+05:30"
+      "completedAt": "2026-12-19T16:49:39.230000+05:30"
     },
     {
       "division": "Ernakulam",
@@ -40711,7 +40703,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T12:19:30+05:30",
+  "snapshotAt": "2026-12-21T12:27:45+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
