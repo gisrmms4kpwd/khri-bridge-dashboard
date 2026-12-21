@@ -23297,8 +23297,8 @@ const dashboardData = {
       "subdivision": "Thrissur",
       "section": "Chalakudy",
       "records": 96,
-      "bridges": 96,
-      "completed": 91,
+      "bridges": 97,
+      "completed": 92,
       "culverts": 0,
       "newBridges": 5,
       "newCulverts": 0,
@@ -23474,10 +23474,17 @@ const dashboardData = {
         },
         {
           "name": "Cheriyapalam",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "dd1242f0-80ef-4ec1-8750-1da04ba0fee9"
+            ],
+            "start": [
+              "460ac044-f317-4e40-9e56-291f760f35c4"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Cheruvaloor Bridge",
@@ -40833,7 +40840,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T16:27:37+05:30",
+  "snapshotAt": "2026-12-21T16:32:07+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
