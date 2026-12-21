@@ -3992,8 +3992,8 @@ const dashboardData = {
       "subdivision": "Pathanamthitta",
       "section": "Pathanamthitta",
       "records": 99,
-      "bridges": 90,
-      "completed": 90,
+      "bridges": 91,
+      "completed": 91,
       "culverts": 1,
       "newBridges": 0,
       "newCulverts": 0,
@@ -4271,10 +4271,17 @@ const dashboardData = {
         },
         {
           "name": "Eruthodu bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "4451a124-7d55-4512-9151-c67de5a10c0c"
+            ],
+            "start": [
+              "8b312b3f-7ced-4ff9-bc95-4d8c880d594e"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Ezhamkulam bridge",
@@ -9209,10 +9216,12 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "5c6f8524-816a-4f90-8434-f6cbc54c2394"
+              "5c6f8524-816a-4f90-8434-f6cbc54c2394",
+              "c1bc1cf8-7dd9-478d-a4ed-1d7de61384dd"
             ],
             "start": [
-              "c049d8b6-7cb7-4315-b619-1215cdf9dac5"
+              "c049d8b6-7cb7-4315-b619-1215cdf9dac5",
+              "99db1a18-f73d-497a-aea2-fb7155acd4fe"
             ]
           },
           "status": "Complete"
@@ -9312,7 +9321,8 @@ const dashboardData = {
               "b10abf88-e640-4873-b68d-2f78c77a0eb0"
             ],
             "start": [
-              "69914417-e1e5-41ad-88e0-877f2688838d"
+              "69914417-e1e5-41ad-88e0-877f2688838d",
+              "4185d2d6-d2e9-4c4f-9278-1e1fe72f544c"
             ]
           },
           "status": "Complete"
@@ -40725,7 +40735,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T15:02:24+05:30",
+  "snapshotAt": "2026-12-21T16:09:10+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
