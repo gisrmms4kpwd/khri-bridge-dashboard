@@ -18815,10 +18815,10 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Aluva",
       "records": 57,
-      "bridges": 58,
-      "completed": 58,
+      "bridges": 59,
+      "completed": 57,
       "culverts": 2,
-      "newBridges": 2,
+      "newBridges": 3,
       "newCulverts": 1,
       "culvertsCompleted": 2,
       "structures": [
@@ -19386,12 +19386,20 @@ const dashboardData = {
           "points": {
             "end": [
               "9b249d9a-46be-4785-9a4f-d2c807125852"
-            ],
+            ]
+          },
+          "status": "In progress"
+        },
+        {
+          "name": "Panaikkulam bridge 1",
+          "type": "bridge",
+          "new": true,
+          "points": {
             "start": [
               "3fded2d4-ad33-4115-8265-66e438a4fed3"
             ]
           },
-          "status": "Complete"
+          "status": "In progress"
         },
         {
           "name": "Panaikulam Bridge 2",
@@ -19657,7 +19665,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-19T16:49:39.230000+05:30"
+      "completedAt": null
     },
     {
       "division": "Ernakulam",
@@ -22768,10 +22776,10 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Tripunithara",
       "records": 26,
-      "bridges": 27,
-      "completed": 27,
+      "bridges": 28,
+      "completed": 26,
       "culverts": 1,
-      "newBridges": 2,
+      "newBridges": 3,
       "newCulverts": 0,
       "culvertsCompleted": 1,
       "structures": [
@@ -22913,6 +22921,17 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "Irumpanam Railway Over Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "93a8b0ea-3012-46c6-a1ca-387a2fd2ee31"
+            ]
+          },
+          "status": "In progress"
+        },
+        {
           "name": "Kandanad Bridge",
           "type": "bridge",
           "new": false,
@@ -23029,14 +23048,11 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
-            "end": [
-              "93a8b0ea-3012-46c6-a1ca-387a2fd2ee31"
-            ],
             "start": [
               "7022c818-08b9-47b2-9437-839a73a355f9"
             ]
           },
-          "status": "Complete"
+          "status": "In progress"
         },
         {
           "name": "Padivattom Sluice cum Bridge",
@@ -23165,17 +23181,17 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-15T18:21:12.771000+05:30"
+      "completedAt": null
     },
     {
       "division": "Ernakulam",
       "subdivision": "Thrissur",
       "section": "Chalakudy",
       "records": 96,
-      "bridges": 95,
-      "completed": 92,
+      "bridges": 96,
+      "completed": 91,
       "culverts": 0,
-      "newBridges": 4,
+      "newBridges": 5,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -23932,14 +23948,11 @@ const dashboardData = {
           "type": "bridge",
           "new": true,
           "points": {
-            "end": [
-              "03f1d631-159b-4771-881f-300374e57e4a"
-            ],
             "start": [
               "86b23984-9c10-4c6a-8c3c-adb0ab25e7b9"
             ]
           },
-          "status": "Complete"
+          "status": "In progress"
         },
         {
           "name": "Muttikkal Naithakudy Bridge",
@@ -24499,6 +24512,17 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
+        },
+        {
+          "name": "vettilapara bridge 2",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "03f1d631-159b-4771-881f-300374e57e4a"
+            ]
+          },
+          "status": "In progress"
         },
         {
           "name": "Vettilappara Bridge",
@@ -40703,7 +40727,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T14:13:04+05:30",
+  "snapshotAt": "2026-12-21T14:15:55+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
