@@ -2051,7 +2051,7 @@ const dashboardData = {
       "section": "Thakazhi",
       "records": 147,
       "bridges": 104,
-      "completed": 103,
+      "completed": 104,
       "culverts": 44,
       "newBridges": 0,
       "newCulverts": 1,
@@ -2454,11 +2454,14 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
+            "end": [
+              "ade34500-9674-4d24-9790-528dfd79350f"
+            ],
             "start": [
               "190adbb0-b9b8-4090-9b35-43eedc3d1b72"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Kandankary bridge",
@@ -3995,7 +3998,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-17T21:54:23.154000+05:30"
     },
     {
       "division": "Alappuzha",
@@ -40805,7 +40808,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T17:15:39+05:30",
+  "snapshotAt": "2026-12-21T17:18:48+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
