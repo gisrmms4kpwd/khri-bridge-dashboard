@@ -2051,7 +2051,7 @@ const dashboardData = {
       "section": "Thakazhi",
       "records": 147,
       "bridges": 104,
-      "completed": 104,
+      "completed": 103,
       "culverts": 44,
       "newBridges": 0,
       "newCulverts": 1,
@@ -2102,8 +2102,7 @@ const dashboardData = {
           "new": false,
           "points": {
             "central": [
-              "cdb547d4-dc1c-4b1c-9feb-cf5c7d8b1187",
-              "e3e1743f-a1ec-4944-a080-991a45ddd1f1"
+              "cdb547d4-dc1c-4b1c-9feb-cf5c7d8b1187"
             ]
           },
           "status": "Complete"
@@ -2455,14 +2454,11 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
-            "end": [
-              "ade34500-9674-4d24-9790-528dfd79350f"
-            ],
             "start": [
               "190adbb0-b9b8-4090-9b35-43eedc3d1b72"
             ]
           },
-          "status": "Complete"
+          "status": "In progress"
         },
         {
           "name": "Kandankary bridge",
@@ -3999,7 +3995,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-17T21:54:23.154000+05:30"
+      "completedAt": null
     },
     {
       "division": "Alappuzha",
@@ -5728,8 +5724,6 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "f5919fc8-9a70-4fa9-b852-5f7c0b26839e",
-              "dc57484d-cfbb-4c60-8492-5caa7ec21ded",
               "41006b5d-aa0a-45be-b0a1-a208c22f0b2a"
             ],
             "start": [
@@ -6581,8 +6575,6 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "d92b60e8-58e7-4e9d-8557-511bc3238e9c",
-              "25b7c9f3-62db-4b62-a0ee-f87e561bb4f5",
               "152bb94a-c557-421d-8ec6-bd1457ef1273"
             ],
             "start": [
@@ -40813,7 +40805,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T17:12:34+05:30",
+  "snapshotAt": "2026-12-21T17:15:39+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
