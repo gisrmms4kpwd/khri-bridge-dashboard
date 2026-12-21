@@ -9221,10 +9221,12 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "1a5ad6b6-91e4-43a1-9414-7b1e65853759"
+              "1a5ad6b6-91e4-43a1-9414-7b1e65853759",
+              "598c9d44-b332-4256-8c4d-8eb63f3942ad"
             ],
             "start": [
-              "e7dcbd07-23b0-4589-829b-564c1e31319f"
+              "e7dcbd07-23b0-4589-829b-564c1e31319f",
+              "608867ed-c753-4e08-9bb0-90346d1e2053"
             ]
           },
           "status": "Complete"
@@ -10890,10 +10892,10 @@ const dashboardData = {
       "subdivision": "Thiruvananthapuram",
       "section": "III Thiruvananthapuram",
       "records": 70,
-      "bridges": 67,
-      "completed": 67,
+      "bridges": 68,
+      "completed": 68,
       "culverts": 4,
-      "newBridges": 1,
+      "newBridges": 2,
       "newCulverts": 0,
       "culvertsCompleted": 4,
       "structures": [
@@ -11452,6 +11454,20 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "Myladikkadavu Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "a9e4c762-17ab-4e8e-9a8a-715d40b70b6d"
+            ],
+            "start": [
+              "e443f31d-2b80-4b36-b2de-fd7807dbbf66"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
           "name": "Nadayara bridge",
           "type": "bridge",
           "new": false,
@@ -11485,12 +11501,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "6b0e2429-b009-467c-98ab-ee8ec84437df",
-              "a9e4c762-17ab-4e8e-9a8a-715d40b70b6d"
+              "6b0e2429-b009-467c-98ab-ee8ec84437df"
             ],
             "start": [
-              "cd89b63a-7fa0-44f4-9775-7db5e7fa89dc",
-              "e443f31d-2b80-4b36-b2de-fd7807dbbf66"
+              "cd89b63a-7fa0-44f4-9775-7db5e7fa89dc"
             ]
           },
           "status": "Complete"
@@ -40689,7 +40703,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T14:08:37+05:30",
+  "snapshotAt": "2026-12-21T14:13:04+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
