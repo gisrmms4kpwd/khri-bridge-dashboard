@@ -1363,10 +1363,12 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "7c1b9c4f-9fc1-4f86-b552-8b2e37d7b476"
+              "7c1b9c4f-9fc1-4f86-b552-8b2e37d7b476",
+              "6e68f63c-6d8e-4c12-abe9-0b132e0ad565"
             ],
             "start": [
-              "c05a4fe6-19f5-4aef-9b6d-bce5fc1b0fa6"
+              "c05a4fe6-19f5-4aef-9b6d-bce5fc1b0fa6",
+              "090f8695-bedd-4962-8c47-366c7e9531eb"
             ]
           },
           "status": "Complete"
@@ -1587,10 +1589,12 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "5b2d97bc-d6ec-42ef-bc48-f2f8c66f49e1"
+              "5b2d97bc-d6ec-42ef-bc48-f2f8c66f49e1",
+              "081b7c6c-d7a8-4a2a-8a52-00a6e635156d"
             ],
             "start": [
-              "492ef097-2a86-4838-b2a7-04ed36670717"
+              "492ef097-2a86-4838-b2a7-04ed36670717",
+              "8848c266-1a9a-438a-95ea-5145338ef01c"
             ]
           },
           "status": "Complete"
@@ -24657,7 +24661,7 @@ const dashboardData = {
       "section": "Chavakad",
       "records": 31,
       "bridges": 34,
-      "completed": 33,
+      "completed": 34,
       "culverts": 0,
       "newBridges": 3,
       "newCulverts": 0,
@@ -25032,11 +25036,14 @@ const dashboardData = {
           "type": "bridge",
           "new": false,
           "points": {
+            "end": [
+              "bbf237a7-04e4-47c8-851c-0b0cf6d38a22"
+            ],
             "start": [
               "9136ed37-f963-4ab7-8060-6c4ecd84834f"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Pullu Manakkody Bridge",
@@ -25137,7 +25144,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-16T21:47:28.592000+05:30"
     },
     {
       "division": "Ernakulam",
@@ -40805,7 +40812,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T11:07:42+05:30",
+  "snapshotAt": "2026-12-21T12:10:56+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
