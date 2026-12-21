@@ -1140,10 +1140,10 @@ const dashboardData = {
       "subdivision": "Alappuzha",
       "section": "Mannar",
       "records": 58,
-      "bridges": 62,
-      "completed": 62,
+      "bridges": 63,
+      "completed": 63,
       "culverts": 1,
-      "newBridges": 5,
+      "newBridges": 6,
       "newCulverts": 0,
       "culvertsCompleted": 1,
       "structures": [
@@ -1241,6 +1241,20 @@ const dashboardData = {
             ],
             "start": [
               "1efd914a-7173-4f6e-8e02-9619e1e79f88"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "chillithuruthu bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "3435df8a-b38b-4f28-ba75-553e291d4d40"
+            ],
+            "start": [
+              "db2cc67d-f97a-41c1-aaa3-0488b06f1965"
             ]
           },
           "status": "Complete"
@@ -18827,10 +18841,10 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Aluva",
       "records": 57,
-      "bridges": 59,
-      "completed": 57,
+      "bridges": 64,
+      "completed": 62,
       "culverts": 2,
-      "newBridges": 3,
+      "newBridges": 8,
       "newCulverts": 1,
       "culvertsCompleted": 2,
       "structures": [
@@ -19442,6 +19456,20 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "Parakkadavu Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "08890622-8d51-49e9-aec3-3221247d8aee"
+            ],
+            "start": [
+              "0f5ccd56-3af9-4313-84de-47c77842bfbb"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
           "name": "Parappuram Vallamkadavu Bridge",
           "type": "bridge",
           "new": true,
@@ -19509,6 +19537,34 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "ROB Aluva",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "edf77e16-456a-46a1-be0d-bd7ed2989327"
+            ],
+            "start": [
+              "05e1f9a5-29ec-4120-a992-4bd2c8b760a4"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "ROB Aluva Perumbavoor Road",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "c57d3e9e-6810-44d7-bdf0-ab68747cd8d2"
+            ],
+            "start": [
+              "c464c4c8-534f-4c86-8929-6b03a9945a56"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
           "name": "ROB at HMT Junction",
           "type": "bridge",
           "new": false,
@@ -19518,6 +19574,20 @@ const dashboardData = {
             ],
             "start": [
               "f13be780-f1b3-4579-b431-e4378796f9d5"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "ROB Town limit Road",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "a198c577-7564-4e7a-987d-6a4eeafcf09b"
+            ],
+            "start": [
+              "6521cf1d-f9d4-435f-bb74-71ee8ac85e73"
             ]
           },
           "status": "Complete"
@@ -19616,6 +19686,20 @@ const dashboardData = {
             ],
             "start": [
               "b14364a1-1b70-48cc-bbd0-6a67ab6d6bf2"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Thottumugham Bridge",
+          "type": "bridge",
+          "new": true,
+          "points": {
+            "end": [
+              "40483672-95b0-4ebf-8fca-7d71a51b50d8"
+            ],
+            "start": [
+              "93acf00e-f7fe-4154-a394-e788aedc1677"
             ]
           },
           "status": "Complete"
@@ -40749,7 +40833,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T16:14:58+05:30",
+  "snapshotAt": "2026-12-21T16:27:37+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
