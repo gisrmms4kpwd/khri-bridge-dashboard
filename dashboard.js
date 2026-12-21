@@ -854,11 +854,14 @@ const duplicationGroups = sections.map(section => ({
     a.section.subdivision.localeCompare(b.section.subdivision));
 
 const duplicationRows = document.querySelector("#duplication-rows");
+const duplicationHeadings = [];
 for (const { section, structures, pointCount } of duplicationGroups) {
   const group = duplicationRows.createTBody();
   const heading = element("th", section.section);
   heading.scope = "rowgroup";
   heading.colSpan = 7;
+  heading.tabIndex = -1;
+  duplicationHeadings.push(heading);
   heading.append(element("span", `${section.division} / ${section.subdivision} · ${format.format(structures.length)} ${structures.length === 1 ? "structure" : "structures"} · ${format.format(pointCount)} duplicate ${pointCount === 1 ? "point" : "points"}`));
   const headingRow = group.insertRow();
   headingRow.className = "duplication-section";
@@ -888,16 +891,27 @@ for (const { section, structures, pointCount } of duplicationGroups) {
 const duplicationCount = duplicationGroups.reduce((count, group) => count + group.structures.length, 0);
 const duplicatePointCount = duplicationGroups.reduce((count, group) => count + group.pointCount, 0);
 const duplicationSummaryRows = document.querySelector("#duplication-summary-rows");
+const largestDuplicateCount = duplicationGroups[0]?.pointCount ?? 0;
 let duplicateBridgeCount = 0;
-for (const { section, structures, pointCount } of duplicationGroups) {
+for (const [index, { section, structures, pointCount }] of duplicationGroups.entries()) {
   const bridges = structures.filter(({ row }) => row.type === "bridge").length;
   duplicateBridgeCount += bridges;
-  const label = element("th", section.section);
+  const label = element("th", "");
   label.scope = "row";
+  const review = element("button", section.section, "section-link");
+  review.type = "button";
+  review.addEventListener("click", () => {
+    const heading = duplicationHeadings[index];
+    heading.focus({ preventScroll: true });
+    heading.scrollIntoView({ block: "start" });
+  });
+  label.append(review);
+  const count = element("td", format.format(pointCount), "number duplication-review-count");
+  count.style.setProperty("--duplicate-intensity", `${Math.round(pointCount / largestDuplicateCount * 78)}%`);
   duplicationSummaryRows.insertRow().append(label, element("td", section.subdivision),
     element("td", section.division), element("td", format.format(bridges), "number"),
     element("td", format.format(structures.length - bridges), "number"),
-    element("td", format.format(pointCount), "number"));
+    count);
 }
 const duplicationTotal = element("th", "Total");
 duplicationTotal.scope = "row";
@@ -908,6 +922,7 @@ document.querySelector("#duplication-summary-total").insertRow().append(duplicat
   element("td", format.format(duplicatePointCount), "number"));
 document.querySelector("#duplication-summary").hidden = !duplicationCount;
 document.querySelector("#duplication-table").hidden = !duplicationCount;
+document.querySelector("#duplication-detail-title").hidden = !duplicationCount;
 document.querySelector("#duplication-point-id-help").hidden = !duplicationCount;
 for (const [id, mode] of [["print-duplication-summary", "print-duplication-summary"], ["print-duplication", "print-duplication-detail"]]) {
   const button = document.getElementById(id);

@@ -323,15 +323,17 @@
         </div>
       </div>
       <section id="duplication-summary" aria-labelledby="duplication-summary-title" hidden>
-        <h3 id="duplication-summary-title">Section-wise duplication summary</h3>
+        <h3 id="duplication-summary-title">Sections to review</h3>
+        <p class="duplication-review-help">Sections with the most duplicate points appear first. Darker red indicates more points to review. Select a section to see its Point IDs.</p>
         <div class="table-scroll" tabindex="0" aria-labelledby="duplication-summary-title">
           <table>
-            <thead><tr><th scope="col">Section</th><th scope="col">Sub Division</th><th scope="col">Division</th><th scope="col" class="number">Bridges</th><th scope="col" class="number">Culverts</th><th scope="col" class="number">Duplicate points to delete</th></tr></thead>
+            <thead><tr><th scope="col">Section</th><th scope="col">Sub Division</th><th scope="col">Division</th><th scope="col" class="number">Bridges</th><th scope="col" class="number">Culverts</th><th scope="col" class="number" aria-sort="descending">Duplicate points</th></tr></thead>
             <tbody id="duplication-summary-rows"></tbody>
             <tfoot id="duplication-summary-total"></tfoot>
           </table>
         </div>
       </section>
+      <h3 id="duplication-detail-title">Points to review</h3>
       <p id="duplication-point-id-help">Review the points listed for each repeated point type. Include the exact Point ID of each point selected for deletion in the Google Sheet.</p>
       <div id="duplication-table" class="table-scroll" tabindex="0" aria-label="Bridges and culverts with duplicate survey points">
         <table id="duplication-rows">
