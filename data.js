@@ -25067,7 +25067,7 @@ const dashboardData = {
       "section": "Thrissur",
       "records": 86,
       "bridges": 80,
-      "completed": 80,
+      "completed": 79,
       "culverts": 6,
       "newBridges": 0,
       "newCulverts": 0,
@@ -25561,12 +25561,9 @@ const dashboardData = {
           "points": {
             "end": [
               "df951d40-9117-4c66-a502-663ba21f6d0c"
-            ],
-            "start": [
-              "d16c2d65-f1bd-403e-b643-dc226fa366d8"
             ]
           },
-          "status": "Complete"
+          "status": "In progress"
         },
         {
           "name": "KLDC Bridge II",
@@ -26260,7 +26257,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-17T16:32:14.918000+05:30"
+      "completedAt": null
     },
     {
       "division": "Palakkad",
@@ -40727,7 +40724,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T14:15:55+05:30",
+  "snapshotAt": "2026-12-21T14:17:26+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
