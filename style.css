@@ -249,7 +249,10 @@ select, input[type="search"] { min-width: 0; width: 100%; min-height: 2.55rem; b
 table { font-size: .85rem; }
 #section-progress table { min-width: 960px; }
 #outside-table table { min-width: 680px; }
-#duplication-table table { min-width: 680px; }
+#duplication-table table { min-width: 960px; }
+.duplication-point-ids { overflow-wrap: anywhere; }
+.duplication-point-ids ul { list-style: none; margin: 0 0 .4rem; padding: 0; }
+.duplication-point-ids ul:last-child { margin-bottom: 0; }
 #duplication-summary { margin-bottom: 1.25rem; }
 #duplication-summary table { min-width: 620px; }
 .duplication-section th { background: #edf4ed; text-align: left; }
@@ -349,7 +352,9 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
   .print-outside #outside-table thead, .print-duplication #duplication-table thead { display: table-header-group; }
   .print-outside #outside-table tr, .print-duplication #duplication-table tr { break-inside: avoid; }
   .print-duplication .duplication-section { break-after: avoid; }
-  .print-duplication-summary #duplication-table, .print-duplication-detail #duplication-summary { display: none; }
+  .print-duplication-summary #duplication-table,
+  .print-duplication-summary #duplication-point-id-help,
+  .print-duplication-detail #duplication-summary { display: none; }
   .print-duplication-summary #duplication-summary th,
   .print-duplication-summary #duplication-summary td { padding: .25rem .4rem; }
   .print-duplication-summary #duplication-summary tr { break-inside: avoid; }

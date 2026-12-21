@@ -839,8 +839,8 @@ const duplicationGroups = sections.map(section => ({
   }))
   .map(entry => ({
     ...entry,
-    duplicates: entry.row.type === "bridge" ? entry.start + entry.end - 2 :
-      entry.row.type === "culvert" ? entry.central - 1 : 0,
+    duplicates: entry.row.type === "bridge" ? Math.max(0, entry.start - 1) + Math.max(0, entry.end - 1) :
+      entry.row.type === "culvert" ? Math.max(0, entry.central - 1) : 0,
   }))
   .filter(({ duplicates }) => duplicates > 0)
   .sort((a, b) => b.duplicates - a.duplicates || a.row.name.localeCompare(b.row.name)),
@@ -858,7 +858,7 @@ for (const { section, structures, pointCount } of duplicationGroups) {
   const group = duplicationRows.createTBody();
   const heading = element("th", section.section);
   heading.scope = "rowgroup";
-  heading.colSpan = 6;
+  heading.colSpan = 7;
   heading.append(element("span", `${section.division} / ${section.subdivision} · ${format.format(structures.length)} ${structures.length === 1 ? "structure" : "structures"} · ${format.format(pointCount)} duplicate ${pointCount === 1 ? "point" : "points"}`));
   const headingRow = group.insertRow();
   headingRow.className = "duplication-section";
@@ -871,10 +871,18 @@ for (const { section, structures, pointCount } of duplicationGroups) {
     button.addEventListener("click", () => openSection(section, Object.values(row.points).flat().find(Boolean) || row.name));
     name.append(button);
     const isBridge = row.type === "bridge";
+    const pointIds = element("td", "", "duplication-point-ids");
+    for (const [type, label] of isBridge ? [["start", "Start"], ["end", "End"]] : [["central", "Central"]]) {
+      const ids = row.points[type] ?? [];
+      if (ids.length < 2) continue;
+      const list = element("ul", "");
+      for (const id of ids) list.append(element("li", id || "Point ID unavailable"));
+      pointIds.append(element("strong", label), list);
+    }
     group.insertRow().append(name, element("td", structureTypeLabels[row.type]),
       element("td", isBridge ? start : "—", "number"), element("td", isBridge ? end : "—", "number"),
       element("td", isBridge ? "—" : central, "number"),
-      element("td", format.format(duplicates), "number"));
+      element("td", format.format(duplicates), "number"), pointIds);
   }
 }
 const duplicationCount = duplicationGroups.reduce((count, group) => count + group.structures.length, 0);
@@ -900,6 +908,7 @@ document.querySelector("#duplication-summary-total").insertRow().append(duplicat
   element("td", format.format(duplicatePointCount), "number"));
 document.querySelector("#duplication-summary").hidden = !duplicationCount;
 document.querySelector("#duplication-table").hidden = !duplicationCount;
+document.querySelector("#duplication-point-id-help").hidden = !duplicationCount;
 for (const [id, mode] of [["print-duplication-summary", "print-duplication-summary"], ["print-duplication", "print-duplication-detail"]]) {
   const button = document.getElementById(id);
   button.disabled = !duplicationCount;
