@@ -5352,7 +5352,7 @@ const dashboardData = {
       "division": "Alappuzha",
       "subdivision": "Pathanamthitta",
       "section": "Thiruvalla",
-      "records": 100,
+      "records": 98,
       "bridges": 100,
       "completed": 100,
       "culverts": 1,
@@ -5865,13 +5865,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Kuravanpady Bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Kuttappuzha Bridge",
@@ -6571,13 +6564,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Thumpamon Bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Upadesikadavu Bridge",
           "type": "bridge",
           "new": true,
@@ -6790,7 +6776,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-18T18:58:04.502000+05:30"
     },
     {
       "division": "Thiruvananthapuram",
@@ -40703,7 +40689,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T12:27:45+05:30",
+  "snapshotAt": "2026-12-21T12:39:29+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
@@ -40871,6 +40857,16 @@ const dashboardData = {
       [
         "Refinary road bridge",
         "Refinery Road Bridge"
+      ]
+    ],
+    "Thiruvalla": [
+      [
+        "Thumpamon Bridge",
+        "Thumbamon Bridge"
+      ],
+      [
+        "Kuravanpady Bridge",
+        "Kuravanpadi Bridge"
       ]
     ],
     "Tirur": [
