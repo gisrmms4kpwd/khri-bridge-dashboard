@@ -4061,12 +4061,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "96da85a0-a128-4b2c-b9a3-f22f9058eabb",
               "c1c7f1b3-5b45-4153-9fd9-f9335463c60b"
             ],
             "start": [
-              "d0613a60-84a5-43f8-9f00-f9823690f9c4",
-              "b56b6aa7-e1f6-400d-9667-33224d9fa88f"
+              "d0613a60-84a5-43f8-9f00-f9823690f9c4"
             ]
           },
           "status": "Complete"
@@ -4217,12 +4215,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "22db0bb9-b333-469d-a689-114b1185a39f",
-              "8f290afd-8aa4-4425-b110-fd528a8304c3"
+              "22db0bb9-b333-469d-a689-114b1185a39f"
             ],
             "start": [
-              "2c282afc-fafd-42c7-83a1-6dd28ab2ea13",
-              "bf61d855-d910-492c-bb80-31b6c9a46540"
+              "2c282afc-fafd-42c7-83a1-6dd28ab2ea13"
             ]
           },
           "status": "Complete"
@@ -4653,11 +4649,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "1ce1e99a-f28d-46c2-848c-7c7717385b38",
               "400e733e-898c-491c-ac4d-930a429034ca"
             ],
             "start": [
-              "8435e732-f49b-4604-bb75-0bad161cef7c",
               "a02a1ba9-aaf2-43f7-8585-da10409b19bd"
             ]
           },
@@ -4669,11 +4663,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "71560c22-9499-4dfa-8ea5-3441a55bab7c",
               "299a64fc-5def-4b0d-b097-59b4c1fff037"
             ],
             "start": [
-              "f266599f-788e-427b-a085-c1b18240f699",
               "fe87e752-5604-4b93-bc6f-0f048815299e"
             ]
           },
@@ -4965,12 +4957,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "129d6e82-a677-4378-9e4c-fa4aad274ce9",
-              "f6e41862-9337-4f8e-ae9e-12091288b0c4"
+              "129d6e82-a677-4378-9e4c-fa4aad274ce9"
             ],
             "start": [
-              "5df4dc5b-d113-4d15-84f6-e59eadc759aa",
-              "097eed79-c70d-4c17-92f9-62fd1913c8d2"
+              "5df4dc5b-d113-4d15-84f6-e59eadc759aa"
             ]
           },
           "status": "Complete"
@@ -5009,11 +4999,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "98e03e41-88c1-4dcf-a4c7-47555bc6b476",
               "1b708300-a547-457e-b73f-4716f9dd24df"
             ],
             "start": [
-              "c602e8ce-5650-4d6f-8726-d39f86d1fb3a",
               "f548fea2-efe4-4268-9994-8f44c2430d47"
             ]
           },
@@ -5137,11 +5125,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "e056192f-cf09-4beb-9c88-c620b66e84b6",
               "d2864f49-c80d-402b-951f-ccb2e964b09b"
             ],
             "start": [
-              "2c5be631-315b-47fb-9004-e137e8ab6a49",
               "596525f7-8b6e-44e9-95d0-7d1b7ea9ccb5"
             ]
           },
@@ -5153,11 +5139,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "4a14c465-2bc5-45a6-a5e6-ec6032b95f0d",
               "e52e9165-2b32-4d61-aaaf-3427b462262a"
             ],
             "start": [
-              "97c11ed8-007c-48e6-805d-6b5aba3f480d",
               "d6377878-1b14-48dd-a65f-f620f6209554"
             ]
           },
@@ -5281,12 +5265,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "5f8291a4-ea90-494b-a44a-44a9ef7780eb",
-              "60b5280a-768a-4fa3-814f-eae9986428d3"
+              "5f8291a4-ea90-494b-a44a-44a9ef7780eb"
             ],
             "start": [
-              "d267c898-c7b7-4961-8440-91f25bff9a9a",
-              "97747f5e-7ea8-4458-a545-556429c24b7b"
+              "d267c898-c7b7-4961-8440-91f25bff9a9a"
             ]
           },
           "status": "Complete"
@@ -9246,11 +9228,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "1a5ad6b6-91e4-43a1-9414-7b1e65853759",
               "598c9d44-b332-4256-8c4d-8eb63f3942ad"
             ],
             "start": [
-              "e7dcbd07-23b0-4589-829b-564c1e31319f",
               "608867ed-c753-4e08-9bb0-90346d1e2053"
             ]
           },
@@ -9335,7 +9315,6 @@ const dashboardData = {
               "b10abf88-e640-4873-b68d-2f78c77a0eb0"
             ],
             "start": [
-              "69914417-e1e5-41ad-88e0-877f2688838d",
               "4185d2d6-d2e9-4c4f-9278-1e1fe72f544c"
             ]
           },
@@ -9902,7 +9881,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-19T21:09:37.520000+05:30"
+      "completedAt": "2026-12-21T21:04:37.522000+05:30"
     },
     {
       "division": "Thiruvananthapuram",
@@ -40840,7 +40819,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T16:32:07+05:30",
+  "snapshotAt": "2026-12-21T17:04:13+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
