@@ -40,6 +40,7 @@
         <button type="button" data-view="outside" aria-controls="outside-view" aria-pressed="false">Outside the Provided List</button>
         <button type="button" data-view="incomplete" aria-controls="incomplete-view" aria-pressed="false">Incomplete Surveys</button>
         <button type="button" data-view="duplication" aria-controls="duplication-view" aria-pressed="false">Duplication</button>
+        <button type="button" data-view="same-name" aria-controls="same-name-view" aria-pressed="false">Same Structure Name Across Sections</button>
         <button type="button" data-view="deleted" aria-controls="deleted-view" aria-pressed="false">Deleted Structures</button>
         <button type="button" data-view="contact" aria-controls="contact-view" aria-pressed="false">Technical Help Contact</button>
       </nav>
@@ -238,7 +239,7 @@
         <label>Structure type <select id="structure-type"><option value="">All types</option><option value="bridge">Bridge</option><option value="culvert">Culvert</option><option value="unconfirmed">Type unconfirmed</option></select></label>
         <label>Inventory <select id="structure-inventory"><option value="">All structures</option><option value="new">New structures</option><option value="baseline">Provided list</option></select></label>
         <label>Survey points <select id="structure-status"><option value="">All structures</option><option value="incomplete">Survey not completed</option><option>Complete</option><option>In progress</option><option>Not started</option></select></label>
-        <label>Find a structure or point ID <input id="structure-search" type="search" placeholder="Structure name or point ID"></label>
+        <label>Find a structure <input id="structure-search" type="search" placeholder="Structure name, Bridge ID or point ID"></label>
       </div>
       <div class="list-toolbar">
         <p id="structure-results" role="status"></p>
@@ -286,8 +287,21 @@
       <p id="outside-print-filters"></p>
       <div id="outside-table" class="table-scroll" tabindex="0" aria-label="Structures outside the provided list">
         <table>
-          <thead><tr><th scope="col">Structure</th><th scope="col">Type</th><th scope="col">Division</th><th scope="col">Sub Division</th><th scope="col">Section</th><th scope="col">Survey status</th></tr></thead>
+          <thead><tr><th scope="col">Structure</th><th scope="col">Bridge ID</th><th scope="col">Type</th><th scope="col">Division</th><th scope="col">Sub Division</th><th scope="col">Section</th><th scope="col">Survey status</th></tr></thead>
           <tbody id="outside-rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <section id="same-name-view" class="panel" aria-labelledby="same-name-title" hidden>
+      <h2 id="same-name-title">Same Structure Name Across Sections</h2>
+      <div class="list-toolbar">
+        <p id="same-name-results" role="status"></p>
+        <div class="list-actions"><button type="button" id="print-same-name" disabled>Print / Save PDF</button></div>
+      </div>
+      <div class="table-scroll" id="same-name-table" tabindex="0" aria-label="Structure name and survey locations by section">
+        <table>
+          <thead><tr><th scope="col">Structure name</th><th scope="col">Bridge ID</th><th scope="col">Section</th><th scope="col">Subdivision</th><th scope="col">Division</th><th scope="col">Start location</th><th scope="col">End location</th><th scope="col">Central location</th></tr></thead>
+          <tbody id="same-name-rows"></tbody>
         </table>
       </div>
     </section>
@@ -297,7 +311,7 @@
         <label>Division <select id="incomplete-division"><option value="">All divisions</option></select></label>
         <label>Section <select id="incomplete-section"><option value="">All sections</option></select></label>
         <label>Survey activity <select id="incomplete-activity"><option value="">All incomplete surveys</option><option>In progress</option><option>Not started</option></select></label>
-        <label>Search <input id="incomplete-search" type="search" placeholder="Structure name"></label>
+        <label>Search <input id="incomplete-search" type="search" placeholder="Structure name or Bridge ID"></label>
       </div>
       <div class="list-toolbar">
         <p id="incomplete-results" role="status"></p>
@@ -308,7 +322,7 @@
       </div>
       <div class="table-scroll" tabindex="0" aria-label="Incomplete structure surveys">
         <table>
-          <thead><tr><th scope="col">Structure</th><th scope="col">Division</th><th scope="col">Section</th><th scope="col">Type</th><th scope="col">Missing points</th><th scope="col">Status</th></tr></thead>
+          <thead><tr><th scope="col">Structure</th><th scope="col">Bridge ID</th><th scope="col">Division</th><th scope="col">Section</th><th scope="col">Type</th><th scope="col">Missing points</th><th scope="col">Status</th></tr></thead>
           <tbody id="incomplete-rows"></tbody>
         </table>
       </div>
@@ -334,10 +348,10 @@
         </div>
       </section>
       <h3 id="duplication-detail-title">Points to review</h3>
-      <p id="duplication-point-id-help">Review the points listed for each repeated point type. Include the exact Point ID of each point selected for deletion in the Google Sheet.</p>
+      <p id="duplication-point-id-help">Points are grouped by Bridge ID within each section. Review each repeated point type and include the exact Point ID selected for deletion in the Google Sheet.</p>
       <div id="duplication-table" class="table-scroll" tabindex="0" aria-label="Bridges and culverts with duplicate survey points">
         <table id="duplication-rows">
-          <thead><tr><th scope="col">Structure</th><th scope="col">Type</th><th scope="col" class="number">Start points</th><th scope="col" class="number">End points</th><th scope="col" class="number">Central points</th><th scope="col" class="number">Duplicate points</th><th scope="col">Point IDs for review</th></tr></thead>
+          <thead><tr><th scope="col">Structure</th><th scope="col">Bridge ID</th><th scope="col">Type</th><th scope="col" class="number">Start points</th><th scope="col" class="number">End points</th><th scope="col" class="number">Central points</th><th scope="col" class="number">Duplicate points</th><th scope="col">Point IDs for review</th></tr></thead>
         </table>
       </div>
     </section>

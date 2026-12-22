@@ -94,6 +94,7 @@ def survey_totals(database, baseline):
             AND p.bridge_id IS NULL AND p.structure_name IS NULL
             AND p.structure_catalog_id IS NULL AND p.point_type IS NULL
         )
+        ORDER BY p.fid
     """)
     points = []
     names_by_id = defaultdict(set)
@@ -101,10 +102,10 @@ def survey_totals(database, baseline):
     by_folded_name = defaultdict(set)
     for section, name in baseline:
         by_folded_name[section, clean(name)].add(name)
-    for section, kind, structure_id, name, point_type, catalog_name, point_id in records:
+    for section, kind, raw_id, name, point_type, catalog_name, point_id in records:
         section, kind = section_key(section), clean(kind)
         point_type = clean(point_type)
-        structure_id = clean(structure_id)
+        structure_id = clean(raw_id)
         name = structure_name(section, name)
         catalog_name = structure_name(section, catalog_name)
         if excluded_structure(section, catalog_name or name, structure_id) or clean(name) in EXCLUDED_STRUCTURES.get(section, ()):
@@ -120,13 +121,14 @@ def survey_totals(database, baseline):
         if (structure_id and (section, name) in baseline_names
                 and (section, kind, structure_id) not in OUTSIDE_INVENTORY_IDS):
             names_by_id[section, kind, structure_id].add(name)
-        points.append((section, kind, structure_id, name, point_type, str(point_id or "").strip()))
+        points.append((section, kind, structure_id, name, point_type, str(point_id or "").strip(), str(raw_id or "").strip()))
 
     structures = defaultdict(set)
     point_details = defaultdict(lambda: defaultdict(list))
     labels = {}
+    bridge_ids = {}
     listed_types = {}
-    for section, kind, structure_id, name, point_type, point_id in points:
+    for section, kind, structure_id, name, point_type, point_id, raw_id in points:
         linked = names_by_id.get((section, kind, structure_id), set())
         if (section, kind, structure_id) in OUTSIDE_INVENTORY_IDS:
             identity = ("new", structure_id)
@@ -146,6 +148,9 @@ def survey_totals(database, baseline):
         structures[section, kind, identity].add(point_type)
         point_details[section, kind, identity][point_type].append(point_id)
         labels.setdefault((section, kind, identity), name or structure_id)
+        # Keep the ID on the first recorded required point with an ID.
+        if raw_id:
+            bridge_ids.setdefault((section, kind, identity), raw_id)
 
     totals = defaultdict(Counter)
     details = defaultdict(list)
@@ -163,6 +168,7 @@ def survey_totals(database, baseline):
         details[section].append({
             "name": identity[1] if identity[0] == "baseline" else labels[section, kind, identity],
             "type": kind,
+            "bridgeId": bridge_ids.get((section, kind, identity)),
             "new": identity[0] == "new",
             "points": {point: point_details[section, kind, identity][point] for point in sorted(point_types & required)},
             "status": "Complete" if complete else "In progress",
@@ -171,7 +177,7 @@ def survey_totals(database, baseline):
         kind = listed_types.get((section, name), "unconfirmed")
         if (section, kind, ("baseline", name)) not in structures:
             details[section].append({
-                "name": name, "type": kind, "new": False, "points": {}, "status": "Not started",
+                "name": name, "type": kind, "bridgeId": None, "new": False, "points": {}, "status": "Not started",
             })
     return totals, details
 

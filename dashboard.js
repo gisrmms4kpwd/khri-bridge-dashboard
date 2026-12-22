@@ -1,6 +1,20 @@
 "use strict";
 
 const { date, snapshotAt, sections } = dashboardData;
+const repeatedNameCatalogIds = new Map([
+  ["VAT_B_40", 2004],
+  ["VAT_B_L_2005", 2005],
+  ["KAN1_B_L_1272", 1272],
+  ["KAN1_B_L_1273", 1273],
+  ["CHA1_B_L_824", 824],
+  ["CHA1_B_64", 825],
+]);
+
+function structureLabel(row) {
+  const catalogId = repeatedNameCatalogIds.get(row.bridgeId);
+  return catalogId ? `${row.name} (${catalogId})` : row.name;
+}
+
 const format = new Intl.NumberFormat("en-IN");
 const division = document.querySelector("#division");
 const progressLevel = document.querySelector("#progress-level");
@@ -391,7 +405,8 @@ function renderStructures() {
     (!structureType.value || row.type === structureType.value)
     && (!structureInventory.value || row.new === (structureInventory.value === "new"))
     && (!status || (status === "incomplete" ? row.status !== "Complete" : row.status === status))
-    && (row.name.toLowerCase().includes(query)
+    && (structureLabel(row).toLowerCase().includes(query)
+      || row.bridgeId?.toLowerCase().includes(query)
       || Object.values(row.points).flat().some(id => id.toLowerCase().includes(query)))
   );
   visibleStructures = shown;
@@ -404,12 +419,14 @@ function renderStructures() {
     const statusLabel = row.status;
     const counts = element("span", "", "point-counts");
     counts.append(element("span", structureTypeLabels[row.type]));
+    counts.append(element("span", row.bridgeId ? `Bridge ID ${row.bridgeId}` : "Bridge ID unavailable"));
     for (const label of required) {
       counts.append(element("span", `${label} points ${row.points[label.toLowerCase()]?.length ?? 0}`));
     }
     const state = element("span", statusLabel, row.status === "Complete" ? "point-state" : "point-state pending");
     if (missing.length) state.append(element("small", `${missing.join(" and ")} ${missing.length === 1 ? "point" : "points"} pending`));
-    const name = row.new ? `${row.name} (Outside the provided list)` : row.name;
+    const label = structureLabel(row);
+    const name = row.new ? `${label} (Outside the provided list)` : label;
     summary.append(element("strong", name), state, counts);
     const body = element("div", "", "structure-entry-body");
     if (!required.length) body.append(element("p", "Structure type is awaiting a QField entry."));
@@ -453,8 +470,70 @@ for (const button of document.querySelectorAll(".views button")) {
       document.querySelector(`#${tab.dataset.view}-view`).hidden = !active;
     }
     if (button.dataset.view === "incomplete") renderIncomplete();
+    if (button.dataset.view === "same-name") loadSameNameStructures();
   });
 }
+
+let sameNameLoading = false;
+async function loadSameNameStructures() {
+  if (sameNameLoading) return;
+  sameNameLoading = true;
+  const results = document.querySelector("#same-name-results");
+  const printButton = document.querySelector("#print-same-name");
+  results.textContent = "Loading survey locations…";
+  try {
+    const response = await fetch(`survey-points.json?snapshot=${encodeURIComponent(snapshotAt ?? date)}`);
+    if (!response.ok) throw new Error("Survey point download failed");
+    const data = await response.json();
+    if (data.snapshotAt !== snapshotAt) throw new Error("Survey point snapshot differs from dashboard");
+    const coordinates = new Map(data.features.map(({ properties, geometry }) => [
+      properties.pointId, geometry.coordinates,
+    ]));
+    const byName = new Map();
+    for (const section of sections) {
+      for (const row of section.structures) {
+        const key = row.name.toLowerCase().replace(/\s+/g, "");
+        if (!byName.has(key)) byName.set(key, []);
+        byName.get(key).push({ section, row });
+      }
+    }
+    const groups = [...byName.values()]
+      .filter(rows => new Set(rows.map(({ section }) => section.section)).size > 1)
+      .sort((a, b) => a[0].row.name.localeCompare(b[0].row.name));
+    const fragment = document.createDocumentFragment();
+    let recordCount = 0;
+    for (const group of groups) {
+      group.sort((a, b) => a.section.section.localeCompare(b.section.section));
+      for (const { section, row } of group) {
+        const tr = document.createElement("tr");
+        tr.append(element("td", structureLabel(row)), element("td", row.bridgeId ?? "—"),
+          element("td", section.section), element("td", section.subdivision), element("td", section.division));
+        for (const type of ["start", "end", "central"]) {
+          const locations = (row.points[type] ?? []).map(id => coordinates.get(id)).filter(Boolean);
+          const cell = element("td", locations.length ? "" : "—");
+          for (const [longitude, latitude] of locations) {
+            cell.append(element("div", `${latitude.toFixed(6)}, ${longitude.toFixed(6)}`, "survey-coordinate"));
+          }
+          tr.append(cell);
+        }
+        fragment.append(tr);
+        recordCount++;
+      }
+    }
+    document.querySelector("#same-name-rows").replaceChildren(fragment);
+    results.textContent = `${format.format(groups.length)} shared names · ${format.format(recordCount)} records · Coordinates in latitude, longitude`;
+    printButton.disabled = !recordCount;
+  } catch {
+    sameNameLoading = false;
+    results.textContent = "Survey locations could not be loaded. Open this tab again to retry.";
+  }
+}
+
+document.querySelector("#print-same-name").addEventListener("click", () => {
+  document.body.classList.add("print-same-name");
+  window.addEventListener("afterprint", () => document.body.classList.remove("print-same-name"), { once: true });
+  window.print();
+});
 structureDivision.addEventListener("change", updateStructureSections);
 structureSection.addEventListener("change", renderStructures);
 structureType.addEventListener("change", renderStructures);
@@ -480,10 +559,10 @@ function downloadCsv(filename, headers, rows) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-const headers = ["Division", "Section", "Structure", "Type", "Inventory", "Start point IDs", "End point IDs", "Central point IDs", "Missing points", "Status"];
+const headers = ["Division", "Section", "Structure", "Bridge ID", "Type", "Inventory", "Start point IDs", "End point IDs", "Central point IDs", "Missing points", "Status"];
 function exportRow(section, row) {
   return [
-    section.division, section.section, row.name, structureTypeLabels[row.type], row.new ? "New" : "Baseline",
+    section.division, section.section, structureLabel(row), row.bridgeId ?? "", structureTypeLabels[row.type], row.new ? "New" : "Baseline",
     ...["start", "end", "central"].map(key => (row.points[key] ?? []).join("; ")),
     missingPoints(row).join(", "), row.status,
   ];
@@ -657,17 +736,17 @@ function renderIncomplete() {
       && (!incompleteSection.value || row.section === incompleteSection.value))
     .flatMap(section => section.structures
       .filter(row => row.status !== "Complete" && (!incompleteActivity.value || row.status === incompleteActivity.value)
-        && row.name.toLowerCase().includes(query))
+        && (structureLabel(row).toLowerCase().includes(query) || row.bridgeId?.toLowerCase().includes(query)))
       .map(row => ({ section, row })));
   const fragment = document.createDocumentFragment();
   for (const { section, row } of visibleIncomplete) {
     const tr = document.createElement("tr");
     const td = element("td", "");
-    const button = element("button", row.name, "section-link");
+    const button = element("button", structureLabel(row), "section-link");
     button.type = "button";
-    button.addEventListener("click", () => openSection(section, row.name));
+    button.addEventListener("click", () => openSection(section, structureLabel(row)));
     td.append(button);
-    tr.append(td, element("td", section.division), element("td", section.section),
+    tr.append(td, element("td", row.bridgeId ?? "—"), element("td", section.division), element("td", section.section),
       element("td", structureTypeLabels[row.type]), element("td", missingPoints(row).join(", ") || "—"),
       element("td", row.status));
     fragment.append(tr);
@@ -828,9 +907,27 @@ for (const [key, [label, offices]] of [["divisions", notStartedGroups[0]], ["sub
   }, "All have started.");
 }
 
+function structuresByBridgeId(structures) {
+  const groups = new Map();
+  for (const row of structures) {
+    // Rows without an assigned ID keep their own survey points.
+    const key = row.bridgeId ? `${row.type}:${row.bridgeId.trim().toUpperCase()}` : row;
+    if (!groups.has(key)) groups.set(key, { ...row, points: {} });
+    const group = groups.get(key);
+    for (const [type, points] of Object.entries(row.points)) {
+      const combined = group.points[type] ?? [];
+      for (const id of points) {
+        if (!id || !combined.includes(id)) combined.push(id);
+      }
+      group.points[type] = combined;
+    }
+  }
+  return [...groups.values()];
+}
+
 const duplicationGroups = sections.map(section => ({
   section,
-  structures: section.structures
+  structures: structuresByBridgeId(section.structures)
   .map(row => ({
     row,
     start: row.points.start?.length ?? 0,
@@ -859,7 +956,7 @@ for (const { section, structures, pointCount } of duplicationGroups) {
   const group = duplicationRows.createTBody();
   const heading = element("th", section.section);
   heading.scope = "rowgroup";
-  heading.colSpan = 7;
+  heading.colSpan = 8;
   heading.tabIndex = -1;
   duplicationHeadings.push(heading);
   heading.append(element("span", `${section.division} / ${section.subdivision} · ${format.format(structures.length)} ${structures.length === 1 ? "structure" : "structures"} · ${format.format(pointCount)} duplicate ${pointCount === 1 ? "point" : "points"}`));
@@ -869,7 +966,7 @@ for (const { section, structures, pointCount } of duplicationGroups) {
 
   for (const { row, start, end, central, duplicates } of structures) {
     const name = element("td", "");
-    const button = element("button", row.name, "section-link");
+    const button = element("button", structureLabel(row), "section-link");
     button.type = "button";
     button.addEventListener("click", () => openSection(section, Object.values(row.points).flat().find(Boolean) || row.name));
     name.append(button);
@@ -882,7 +979,7 @@ for (const { section, structures, pointCount } of duplicationGroups) {
       for (const id of ids) list.append(element("li", id || "Point ID unavailable"));
       pointIds.append(element("strong", label), list);
     }
-    group.insertRow().append(name, element("td", structureTypeLabels[row.type]),
+    group.insertRow().append(name, element("td", row.bridgeId ?? "—"), element("td", structureTypeLabels[row.type]),
       element("td", isBridge ? start : "—", "number"), element("td", isBridge ? end : "—", "number"),
       element("td", isBridge ? "—" : central, "number"),
       element("td", format.format(duplicates), "number"), pointIds);
@@ -956,11 +1053,12 @@ function renderOutsideStructures() {
   for (const { section, row } of shown) {
     const tr = document.createElement("tr");
     const name = document.createElement("td");
-    const button = element("button", row.name, "section-link");
+    const button = element("button", structureLabel(row), "section-link");
     button.type = "button";
-    button.addEventListener("click", () => openSection(section, row.name));
+    button.addEventListener("click", () => openSection(section, structureLabel(row)));
     name.append(button);
     tr.append(name,
+      element("td", row.bridgeId ?? "—"),
       element("td", structureTypeLabels[row.type]),
       element("td", section.division), element("td", section.subdivision),
       element("td", section.section), element("td", row.status));

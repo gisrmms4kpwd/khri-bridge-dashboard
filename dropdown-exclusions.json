@@ -4,6 +4,9 @@
     ["PVIP Canal Bridge"],
     ["Bharanipparambu bridge", "Bharaniparambu bridge"]
   ],
+  "Chalakudy": [
+    {"exactName": "Kappathode bridge"}
+  ],
   "Ernakulam": [
     ["Thoppumpady BOT Bridge(Gate way of Cochin Bridge)"]
   ],
@@ -51,7 +54,8 @@
     ["Vazhakkal potty palam"]
   ],
   "Muvattupuzha": [
-    {"exactName": "Moozhi Bridge"}
+    {"exactName": "Moozhi Bridge"},
+    {"exactName": "Thodupuzha Road Bridge"}
   ],
   "Shornur": [
     ["East ottapalam", "East ottappalam"],

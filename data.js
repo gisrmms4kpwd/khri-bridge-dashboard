@@ -1,5 +1,5 @@
 const dashboardData = {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "sections": [
     {
       "division": "Alappuzha",
@@ -16,6 +16,7 @@ const dashboardData = {
         {
           "name": "Anjilippalam",
           "type": "culvert",
+          "bridgeId": "ALA_C_14",
           "new": false,
           "points": {
             "central": [
@@ -27,6 +28,7 @@ const dashboardData = {
         {
           "name": "Arookkutty Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_2",
           "new": false,
           "points": {
             "end": [
@@ -41,6 +43,7 @@ const dashboardData = {
         {
           "name": "Arthunkal Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_15",
           "new": false,
           "points": {
             "central": [
@@ -52,6 +55,7 @@ const dashboardData = {
         {
           "name": "Aspinwall Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_22",
           "new": false,
           "points": {
             "central": [
@@ -63,6 +67,7 @@ const dashboardData = {
         {
           "name": "Chandiroor Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_13",
           "new": false,
           "points": {
             "end": [
@@ -77,6 +82,7 @@ const dashboardData = {
         {
           "name": "Chathanchira Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_14",
           "new": false,
           "points": {
             "end": [
@@ -91,6 +97,7 @@ const dashboardData = {
         {
           "name": "Chenganda Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_5",
           "new": false,
           "points": {
             "end": [
@@ -105,6 +112,7 @@ const dashboardData = {
         {
           "name": "Chennaveli Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_19",
           "new": false,
           "points": {
             "central": [
@@ -116,6 +124,7 @@ const dashboardData = {
         {
           "name": "Cheriyapozhy Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_35",
           "new": false,
           "points": {
             "central": [
@@ -127,6 +136,7 @@ const dashboardData = {
         {
           "name": "chethi Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_20",
           "new": false,
           "points": {
             "central": [
@@ -138,6 +148,7 @@ const dashboardData = {
         {
           "name": "Chirackal Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_2",
           "new": false,
           "points": {
             "central": [
@@ -149,6 +160,7 @@ const dashboardData = {
         {
           "name": "Illickal Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_6",
           "new": false,
           "points": {
             "central": [
@@ -160,6 +172,7 @@ const dashboardData = {
         {
           "name": "Iron Bridge, Cherthala",
           "type": "bridge",
+          "bridgeId": "ALA_B_21",
           "new": false,
           "points": {
             "end": [
@@ -174,6 +187,7 @@ const dashboardData = {
         {
           "name": "Kadakkarappally Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_17",
           "new": false,
           "points": {
             "end": [
@@ -188,6 +202,7 @@ const dashboardData = {
         {
           "name": "Kalavamkodam bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_7",
           "new": false,
           "points": {
             "central": [
@@ -199,6 +214,7 @@ const dashboardData = {
         {
           "name": "Kalavoor Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_25",
           "new": false,
           "points": {
             "central": [
@@ -210,6 +226,7 @@ const dashboardData = {
         {
           "name": "Kandakarnam Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_9",
           "new": false,
           "points": {
             "central": [
@@ -221,6 +238,7 @@ const dashboardData = {
         {
           "name": "Kandakkappally Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_8",
           "new": false,
           "points": {
             "central": [
@@ -232,6 +250,7 @@ const dashboardData = {
         {
           "name": "Kanichukulangara Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_38",
           "new": false,
           "points": {
             "central": [
@@ -243,6 +262,7 @@ const dashboardData = {
         {
           "name": "Kanjikuzhi Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_18",
           "new": false,
           "points": {
             "central": [
@@ -254,6 +274,7 @@ const dashboardData = {
         {
           "name": "Karipozhy Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_36",
           "new": false,
           "points": {
             "central": [
@@ -265,6 +286,7 @@ const dashboardData = {
         {
           "name": "Kattachira Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_18",
           "new": false,
           "points": {
             "end": [
@@ -279,6 +301,7 @@ const dashboardData = {
         {
           "name": "Kavil North",
           "type": "culvert",
+          "bridgeId": "ALA_C_3",
           "new": false,
           "points": {
             "central": [
@@ -290,6 +313,7 @@ const dashboardData = {
         {
           "name": "Kavil South Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_10",
           "new": false,
           "points": {
             "central": [
@@ -301,6 +325,7 @@ const dashboardData = {
         {
           "name": "Komalapuram Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_30",
           "new": false,
           "points": {
             "central": [
@@ -312,6 +337,7 @@ const dashboardData = {
         {
           "name": "Komgeri bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_9",
           "new": false,
           "points": {
             "end": [
@@ -326,6 +352,7 @@ const dashboardData = {
         {
           "name": "Kommady Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_22",
           "new": false,
           "points": {
             "end": [
@@ -340,6 +367,7 @@ const dashboardData = {
         {
           "name": "Kumbalangi bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_12",
           "new": false,
           "points": {
             "end": [
@@ -354,6 +382,7 @@ const dashboardData = {
         {
           "name": "Kurumbil Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_10",
           "new": false,
           "points": {
             "end": [
@@ -368,6 +397,7 @@ const dashboardData = {
         {
           "name": "Kuthiyathodu Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_5",
           "new": false,
           "points": {
             "central": [
@@ -379,6 +409,7 @@ const dashboardData = {
         {
           "name": "Kuttanchal bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_6",
           "new": false,
           "points": {
             "end": [
@@ -393,6 +424,7 @@ const dashboardData = {
         {
           "name": "mannancherry/Adivaram Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_29",
           "new": false,
           "points": {
             "central": [
@@ -404,6 +436,7 @@ const dashboardData = {
         {
           "name": "Mattancherry Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_23",
           "new": false,
           "points": {
             "end": [
@@ -418,6 +451,7 @@ const dashboardData = {
         {
           "name": "Muhamma Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_20",
           "new": false,
           "points": {
             "end": [
@@ -432,6 +466,7 @@ const dashboardData = {
         {
           "name": "Murikkumthara Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_11",
           "new": false,
           "points": {
             "central": [
@@ -443,6 +478,7 @@ const dashboardData = {
         {
           "name": "Muthalapozhy Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_31",
           "new": false,
           "points": {
             "central": [
@@ -454,6 +490,7 @@ const dashboardData = {
         {
           "name": "Muttathiparambu Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_17",
           "new": false,
           "points": {
             "central": [
@@ -465,6 +502,7 @@ const dashboardData = {
         {
           "name": "Omanappuzha Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_32",
           "new": false,
           "points": {
             "central": [
@@ -476,6 +514,7 @@ const dashboardData = {
         {
           "name": "Pallithodu Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_4",
           "new": false,
           "points": {
             "end": [
@@ -490,6 +529,7 @@ const dashboardData = {
         {
           "name": "Pathirapally Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_26",
           "new": false,
           "points": {
             "central": [
@@ -501,6 +541,7 @@ const dashboardData = {
         {
           "name": "Pattukulangara Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_11",
           "new": false,
           "points": {
             "end": [
@@ -515,6 +556,7 @@ const dashboardData = {
         {
           "name": "Pazhamkulam Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_7",
           "new": false,
           "points": {
             "end": [
@@ -529,6 +571,7 @@ const dashboardData = {
         {
           "name": "Pollethai",
           "type": "culvert",
+          "bridgeId": "ALA_C_33",
           "new": true,
           "points": {
             "central": [
@@ -540,6 +583,7 @@ const dashboardData = {
         {
           "name": "Poochackal Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_8",
           "new": false,
           "points": {
             "end": [
@@ -554,6 +598,7 @@ const dashboardData = {
         {
           "name": "Pooniyil Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_23",
           "new": false,
           "points": {
             "central": [
@@ -565,6 +610,7 @@ const dashboardData = {
         {
           "name": "Poothotta bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_13",
           "new": false,
           "points": {
             "central": [
@@ -576,6 +622,7 @@ const dashboardData = {
         {
           "name": "Puthoor",
           "type": "culvert",
+          "bridgeId": "ALA_C_1",
           "new": false,
           "points": {
             "central": [
@@ -587,6 +634,7 @@ const dashboardData = {
         {
           "name": "Srayi Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_37",
           "new": false,
           "points": {
             "central": [
@@ -598,6 +646,7 @@ const dashboardData = {
         {
           "name": "St. Mary's Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_15",
           "new": false,
           "points": {
             "end": [
@@ -612,6 +661,7 @@ const dashboardData = {
         {
           "name": "Thanky Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_12",
           "new": false,
           "points": {
             "central": [
@@ -623,6 +673,7 @@ const dashboardData = {
         {
           "name": "Thessery Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_25",
           "new": false,
           "points": {
             "end": [
@@ -637,6 +688,7 @@ const dashboardData = {
         {
           "name": "Thottathodu East Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_24",
           "new": false,
           "points": {
             "central": [
@@ -648,6 +700,7 @@ const dashboardData = {
         {
           "name": "Thottathodu West Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_21",
           "new": false,
           "points": {
             "central": [
@@ -659,6 +712,7 @@ const dashboardData = {
         {
           "name": "Thumpoly Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_34",
           "new": false,
           "points": {
             "central": [
@@ -670,6 +724,7 @@ const dashboardData = {
         {
           "name": "Thykkal Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_16",
           "new": false,
           "points": {
             "central": [
@@ -681,6 +736,7 @@ const dashboardData = {
         {
           "name": "Thykkattusserry Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_3",
           "new": false,
           "points": {
             "end": [
@@ -695,6 +751,7 @@ const dashboardData = {
         {
           "name": "Vakkayil Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_1",
           "new": false,
           "points": {
             "end": [
@@ -709,6 +766,7 @@ const dashboardData = {
         {
           "name": "Vallethodu Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_4",
           "new": false,
           "points": {
             "central": [
@@ -720,6 +778,7 @@ const dashboardData = {
         {
           "name": "Varanadu Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_19",
           "new": false,
           "points": {
             "end": [
@@ -734,6 +793,7 @@ const dashboardData = {
         {
           "name": "Vayalar Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_16",
           "new": false,
           "points": {
             "end": [
@@ -748,6 +808,7 @@ const dashboardData = {
         {
           "name": "Vazhakoottam Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_24",
           "new": false,
           "points": {
             "end": [
@@ -762,6 +823,7 @@ const dashboardData = {
         {
           "name": "Vazhicherry Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_28",
           "new": false,
           "points": {
             "central": [
@@ -773,6 +835,7 @@ const dashboardData = {
         {
           "name": "YMCA Bridge",
           "type": "culvert",
+          "bridgeId": "ALA_C_27",
           "new": false,
           "points": {
             "central": [
@@ -784,6 +847,7 @@ const dashboardData = {
         {
           "name": "Zilla Court Bridge",
           "type": "bridge",
+          "bridgeId": "ALA_B_26",
           "new": false,
           "points": {
             "end": [
@@ -813,6 +877,7 @@ const dashboardData = {
         {
           "name": "Anjilimoodu Bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_1",
           "new": false,
           "points": {
             "end": [
@@ -827,6 +892,7 @@ const dashboardData = {
         {
           "name": "Cheruthanakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_17",
           "new": false,
           "points": {
             "end": [
@@ -841,6 +907,7 @@ const dashboardData = {
         {
           "name": "Danpady Bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_16",
           "new": false,
           "points": {
             "end": [
@@ -855,6 +922,7 @@ const dashboardData = {
         {
           "name": "Eruva bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_11",
           "new": false,
           "points": {
             "end": [
@@ -869,6 +937,7 @@ const dashboardData = {
         {
           "name": "Karipuzha Bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_15",
           "new": false,
           "points": {
             "end": [
@@ -883,6 +952,7 @@ const dashboardData = {
         {
           "name": "Karipuzha Old Bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_14",
           "new": false,
           "points": {
             "end": [
@@ -897,6 +967,7 @@ const dashboardData = {
         {
           "name": "Kariyathu bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_5",
           "new": false,
           "points": {
             "end": [
@@ -911,6 +982,7 @@ const dashboardData = {
         {
           "name": "Karthikappally bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_19",
           "new": false,
           "points": {
             "end": [
@@ -925,6 +997,7 @@ const dashboardData = {
         {
           "name": "Kochiyude jetty bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_9",
           "new": false,
           "points": {
             "end": [
@@ -939,6 +1012,7 @@ const dashboardData = {
         {
           "name": "Kootamvathukal kadavu Bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_13",
           "new": false,
           "points": {
             "end": [
@@ -953,6 +1027,7 @@ const dashboardData = {
         {
           "name": "Kumarakody Bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_22",
           "new": false,
           "points": {
             "end": [
@@ -967,6 +1042,7 @@ const dashboardData = {
         {
           "name": "Kuttitheruvu bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_6",
           "new": false,
           "points": {
             "end": [
@@ -981,6 +1057,7 @@ const dashboardData = {
         {
           "name": "Mabrakunnel bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_10",
           "new": false,
           "points": {
             "end": [
@@ -995,6 +1072,7 @@ const dashboardData = {
         {
           "name": "Mankuzhi bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_20",
           "new": false,
           "points": {
             "end": [
@@ -1009,6 +1087,7 @@ const dashboardData = {
         {
           "name": "Market bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_8",
           "new": false,
           "points": {
             "end": [
@@ -1023,6 +1102,7 @@ const dashboardData = {
         {
           "name": "Muttam bazar bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_12",
           "new": false,
           "points": {
             "end": [
@@ -1037,6 +1117,7 @@ const dashboardData = {
         {
           "name": "Muttel bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_3",
           "new": false,
           "points": {
             "end": [
@@ -1051,6 +1132,7 @@ const dashboardData = {
         {
           "name": "Parayankerikadavu Bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_18",
           "new": false,
           "points": {
             "end": [
@@ -1065,6 +1147,7 @@ const dashboardData = {
         {
           "name": "Park junction bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_4",
           "new": false,
           "points": {
             "end": [
@@ -1079,6 +1162,7 @@ const dashboardData = {
         {
           "name": "Pathiyur bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_23",
           "new": false,
           "points": {
             "end": [
@@ -1093,6 +1177,7 @@ const dashboardData = {
         {
           "name": "Pulukki Bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_21",
           "new": false,
           "points": {
             "end": [
@@ -1107,6 +1192,7 @@ const dashboardData = {
         {
           "name": "Thottukadavu Bridge",
           "type": "bridge",
+          "bridgeId": "HAR_B_7",
           "new": false,
           "points": {
             "end": [
@@ -1121,6 +1207,7 @@ const dashboardData = {
         {
           "name": "Valiyazheekal bridge connecting Kollam and Alappuzha Districts",
           "type": "bridge",
+          "bridgeId": "HAR_B_2",
           "new": false,
           "points": {
             "end": [
@@ -1150,6 +1237,7 @@ const dashboardData = {
         {
           "name": "Aicadu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_42",
           "new": false,
           "points": {
             "end": [
@@ -1164,6 +1252,7 @@ const dashboardData = {
         {
           "name": "Ampattu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_17",
           "new": false,
           "points": {
             "end": [
@@ -1178,6 +1267,7 @@ const dashboardData = {
         {
           "name": "Athalakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_43",
           "new": false,
           "points": {
             "end": [
@@ -1192,6 +1282,7 @@ const dashboardData = {
         {
           "name": "Athiyam Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_36",
           "new": false,
           "points": {
             "end": [
@@ -1206,6 +1297,7 @@ const dashboardData = {
         {
           "name": "Chakkulathukadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_12",
           "new": true,
           "points": {
             "end": [
@@ -1220,6 +1312,7 @@ const dashboardData = {
         {
           "name": "chathiyara bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_33",
           "new": true,
           "points": {
             "end": [
@@ -1234,6 +1327,7 @@ const dashboardData = {
         {
           "name": "Cheloorkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_16",
           "new": false,
           "points": {
             "end": [
@@ -1248,6 +1342,7 @@ const dashboardData = {
         {
           "name": "chillithuruthu bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_62",
           "new": true,
           "points": {
             "end": [
@@ -1262,6 +1357,7 @@ const dashboardData = {
         {
           "name": "Edamuri Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_47",
           "new": false,
           "points": {
             "end": [
@@ -1276,6 +1372,7 @@ const dashboardData = {
         {
           "name": "Edanadu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_29",
           "new": false,
           "points": {
             "end": [
@@ -1290,6 +1387,7 @@ const dashboardData = {
         {
           "name": "Eramallikkara Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_L_94",
           "new": false,
           "points": {
             "end": [
@@ -1304,6 +1402,7 @@ const dashboardData = {
         {
           "name": "Erappan Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_34",
           "new": false,
           "points": {
             "end": [
@@ -1318,6 +1417,7 @@ const dashboardData = {
         {
           "name": "Ezhikkal Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_59",
           "new": false,
           "points": {
             "end": [
@@ -1332,6 +1432,7 @@ const dashboardData = {
         {
           "name": "Illimala Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_2",
           "new": false,
           "points": {
             "end": [
@@ -1346,6 +1447,7 @@ const dashboardData = {
         {
           "name": "Illimala Palam",
           "type": "bridge",
+          "bridgeId": "MAN2_B_52",
           "new": false,
           "points": {
             "end": [
@@ -1360,6 +1462,7 @@ const dashboardData = {
         {
           "name": "Iranikuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_14",
           "new": false,
           "points": {
             "end": [
@@ -1374,14 +1477,13 @@ const dashboardData = {
         {
           "name": "Ittinayarkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_61",
           "new": false,
           "points": {
             "end": [
-              "7c1b9c4f-9fc1-4f86-b552-8b2e37d7b476",
               "6e68f63c-6d8e-4c12-abe9-0b132e0ad565"
             ],
             "start": [
-              "c05a4fe6-19f5-4aef-9b6d-bce5fc1b0fa6",
               "090f8695-bedd-4962-8c47-366c7e9531eb"
             ]
           },
@@ -1390,6 +1492,7 @@ const dashboardData = {
         {
           "name": "Kadampoor Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_57",
           "new": false,
           "points": {
             "end": [
@@ -1404,6 +1507,7 @@ const dashboardData = {
         {
           "name": "Kadanthodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_44",
           "new": false,
           "points": {
             "end": [
@@ -1418,6 +1522,7 @@ const dashboardData = {
         {
           "name": "Kaippalakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_15",
           "new": false,
           "points": {
             "end": [
@@ -1432,6 +1537,7 @@ const dashboardData = {
         {
           "name": "Kakkada Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_L_104",
           "new": false,
           "points": {
             "end": [
@@ -1446,6 +1552,7 @@ const dashboardData = {
         {
           "name": "Kalkkulathal Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_32",
           "new": false,
           "points": {
             "end": [
@@ -1460,6 +1567,7 @@ const dashboardData = {
         {
           "name": "Kallissery new Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_38",
           "new": false,
           "points": {
             "end": [
@@ -1474,6 +1582,7 @@ const dashboardData = {
         {
           "name": "Kallissery Old Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_37",
           "new": false,
           "points": {
             "end": [
@@ -1488,6 +1597,7 @@ const dashboardData = {
         {
           "name": "Kambisseri Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_31",
           "new": false,
           "points": {
             "end": [
@@ -1502,6 +1612,7 @@ const dashboardData = {
         {
           "name": "Keecherikkadavu bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_24",
           "new": true,
           "points": {
             "end": [
@@ -1516,6 +1627,7 @@ const dashboardData = {
         {
           "name": "Keecheryvalkkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_18",
           "new": false,
           "points": {
             "end": [
@@ -1530,6 +1642,7 @@ const dashboardData = {
         {
           "name": "Kochikkal Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_30",
           "new": false,
           "points": {
             "end": [
@@ -1544,6 +1657,7 @@ const dashboardData = {
         {
           "name": "Kodamchira Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_8",
           "new": false,
           "points": {
             "end": [
@@ -1558,6 +1672,7 @@ const dashboardData = {
         {
           "name": "Kudassanad Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_45",
           "new": false,
           "points": {
             "end": [
@@ -1572,6 +1687,7 @@ const dashboardData = {
         {
           "name": "Kurathikadu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_50",
           "new": false,
           "points": {
             "end": [
@@ -1586,6 +1702,7 @@ const dashboardData = {
         {
           "name": "kuthiyathodu bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_27",
           "new": true,
           "points": {
             "end": [
@@ -1600,6 +1717,7 @@ const dashboardData = {
         {
           "name": "Kuttamperoor Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_1",
           "new": false,
           "points": {
             "end": [
@@ -1614,6 +1732,7 @@ const dashboardData = {
         {
           "name": "Madathilkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_20",
           "new": false,
           "points": {
             "end": [
@@ -1628,6 +1747,7 @@ const dashboardData = {
         {
           "name": "Mankuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_40",
           "new": false,
           "points": {
             "end": [
@@ -1642,6 +1762,7 @@ const dashboardData = {
         {
           "name": "Mithramadom Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_3",
           "new": false,
           "points": {
             "end": [
@@ -1656,6 +1777,7 @@ const dashboardData = {
         {
           "name": "Mithrappuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_28",
           "new": false,
           "points": {
             "end": [
@@ -1670,6 +1792,7 @@ const dashboardData = {
         {
           "name": "Mukkadu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_35",
           "new": false,
           "points": {
             "end": [
@@ -1684,6 +1807,7 @@ const dashboardData = {
         {
           "name": "Mulakuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_41",
           "new": false,
           "points": {
             "end": [
@@ -1698,6 +1822,7 @@ const dashboardData = {
         {
           "name": "Mundolikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_25",
           "new": false,
           "points": {
             "end": [
@@ -1712,6 +1837,7 @@ const dashboardData = {
         {
           "name": "Paduthal Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_54",
           "new": false,
           "points": {
             "end": [
@@ -1726,6 +1852,7 @@ const dashboardData = {
         {
           "name": "Parayankuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_55",
           "new": false,
           "points": {
             "end": [
@@ -1740,6 +1867,7 @@ const dashboardData = {
         {
           "name": "Pilakuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_60",
           "new": false,
           "points": {
             "end": [
@@ -1754,6 +1882,7 @@ const dashboardData = {
         {
           "name": "Pottamel Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_22",
           "new": false,
           "points": {
             "end": [
@@ -1768,6 +1897,7 @@ const dashboardData = {
         {
           "name": "Prayikkara Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_39",
           "new": false,
           "points": {
             "end": [
@@ -1782,6 +1912,7 @@ const dashboardData = {
         {
           "name": "Pulakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_10",
           "new": false,
           "points": {
             "end": [
@@ -1796,6 +1927,7 @@ const dashboardData = {
         {
           "name": "Pulimoottil Bridge",
           "type": "culvert",
+          "bridgeId": "MAN2_C_1",
           "new": false,
           "points": {
             "central": [
@@ -1807,6 +1939,7 @@ const dashboardData = {
         {
           "name": "Pullamplavil Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_49",
           "new": false,
           "points": {
             "end": [
@@ -1821,6 +1954,7 @@ const dashboardData = {
         {
           "name": "Puthencavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_46",
           "new": false,
           "points": {
             "end": [
@@ -1835,6 +1969,7 @@ const dashboardData = {
         {
           "name": "Puthenveettilpadi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_53",
           "new": false,
           "points": {
             "end": [
@@ -1849,6 +1984,7 @@ const dashboardData = {
         {
           "name": "Puthiyakavu Market Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_48",
           "new": false,
           "points": {
             "end": [
@@ -1863,6 +1999,7 @@ const dashboardData = {
         {
           "name": "Sarangakkavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_L_133",
           "new": false,
           "points": {
             "end": [
@@ -1877,6 +2014,7 @@ const dashboardData = {
         {
           "name": "Sharangakkavu bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_13",
           "new": true,
           "points": {
             "end": [
@@ -1891,6 +2029,7 @@ const dashboardData = {
         {
           "name": "Tharayilkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_58",
           "new": false,
           "points": {
             "end": [
@@ -1905,6 +2044,7 @@ const dashboardData = {
         {
           "name": "Thulakuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_9",
           "new": false,
           "points": {
             "end": [
@@ -1919,6 +2059,7 @@ const dashboardData = {
         {
           "name": "Ulunthi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_19",
           "new": false,
           "points": {
             "end": [
@@ -1933,6 +2074,7 @@ const dashboardData = {
         {
           "name": "Uthukuzhy Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_56",
           "new": false,
           "points": {
             "end": [
@@ -1947,6 +2089,7 @@ const dashboardData = {
         {
           "name": "Valiya Perumpuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_23",
           "new": false,
           "points": {
             "end": [
@@ -1961,6 +2104,7 @@ const dashboardData = {
         {
           "name": "Vallakali Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_L_139",
           "new": false,
           "points": {
             "end": [
@@ -1975,6 +2119,7 @@ const dashboardData = {
         {
           "name": "Vazhakoottam Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_26",
           "new": false,
           "points": {
             "end": [
@@ -1989,6 +2134,7 @@ const dashboardData = {
         {
           "name": "Vazhappally Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_L_141",
           "new": false,
           "points": {
             "end": [
@@ -2003,6 +2149,7 @@ const dashboardData = {
         {
           "name": "Vazhuvadikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_21",
           "new": false,
           "points": {
             "end": [
@@ -2017,6 +2164,7 @@ const dashboardData = {
         {
           "name": "Vetticode Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_51",
           "new": false,
           "points": {
             "end": [
@@ -2031,6 +2179,7 @@ const dashboardData = {
         {
           "name": "Vettiyar Bridge",
           "type": "bridge",
+          "bridgeId": "MAN2_B_11",
           "new": false,
           "points": {
             "end": [
@@ -2060,6 +2209,7 @@ const dashboardData = {
         {
           "name": "24 il Bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_39",
           "new": false,
           "points": {
             "central": [
@@ -2071,6 +2221,7 @@ const dashboardData = {
         {
           "name": "30 il palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_65",
           "new": false,
           "points": {
             "end": [
@@ -2085,6 +2236,7 @@ const dashboardData = {
         {
           "name": "88 il chira palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_64",
           "new": false,
           "points": {
             "end": [
@@ -2099,6 +2251,7 @@ const dashboardData = {
         {
           "name": "Ammanapilli Palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_13",
           "new": false,
           "points": {
             "central": [
@@ -2110,6 +2263,7 @@ const dashboardData = {
         {
           "name": "Ammar thodu palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_57",
           "new": false,
           "points": {
             "end": [
@@ -2124,6 +2278,7 @@ const dashboardData = {
         {
           "name": "Anjagadi palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_30",
           "new": false,
           "points": {
             "central": [
@@ -2135,6 +2290,7 @@ const dashboardData = {
         {
           "name": "Arappapozhi",
           "type": "bridge",
+          "bridgeId": "THA1_B_27",
           "new": false,
           "points": {
             "end": [
@@ -2149,6 +2305,7 @@ const dashboardData = {
         {
           "name": "Ayurvedha Hospital Bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_12",
           "new": false,
           "points": {
             "central": [
@@ -2160,6 +2317,7 @@ const dashboardData = {
         {
           "name": "Bridge near K S R TC Bus stand Edathua",
           "type": "culvert",
+          "bridgeId": "THA1_C_1",
           "new": false,
           "points": {
             "central": [
@@ -2171,6 +2329,7 @@ const dashboardData = {
         {
           "name": "Chakkachampakka Vazhathoppil bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_39",
           "new": false,
           "points": {
             "end": [
@@ -2185,6 +2344,7 @@ const dashboardData = {
         {
           "name": "Chalikadavu bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_96",
           "new": false,
           "points": {
             "end": [
@@ -2199,6 +2359,7 @@ const dashboardData = {
         {
           "name": "Champakulam canal jetty bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_8",
           "new": false,
           "points": {
             "end": [
@@ -2213,6 +2374,7 @@ const dashboardData = {
         {
           "name": "Changala Palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_20",
           "new": false,
           "points": {
             "central": [
@@ -2224,6 +2386,7 @@ const dashboardData = {
         {
           "name": "Chekkidikkadu(Pacha)bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_4",
           "new": false,
           "points": {
             "end": [
@@ -2238,6 +2401,7 @@ const dashboardData = {
         {
           "name": "Choothanadi Bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_35",
           "new": false,
           "points": {
             "central": [
@@ -2249,6 +2413,7 @@ const dashboardData = {
         {
           "name": "Chungam North Bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_21",
           "new": false,
           "points": {
             "central": [
@@ -2260,6 +2425,7 @@ const dashboardData = {
         {
           "name": "Chungam South Bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_22",
           "new": false,
           "points": {
             "central": [
@@ -2271,6 +2437,7 @@ const dashboardData = {
         {
           "name": "Cullen Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_90",
           "new": false,
           "points": {
             "end": [
@@ -2285,6 +2452,7 @@ const dashboardData = {
         {
           "name": "Edathua Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_2",
           "new": false,
           "points": {
             "end": [
@@ -2299,6 +2467,7 @@ const dashboardData = {
         {
           "name": "Edathua Pallithodu Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_33",
           "new": false,
           "points": {
             "end": [
@@ -2313,6 +2482,7 @@ const dashboardData = {
         {
           "name": "Eravankary east (Puthurpadi) Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_36",
           "new": false,
           "points": {
             "end": [
@@ -2327,6 +2497,7 @@ const dashboardData = {
         {
           "name": "Eravankary West",
           "type": "bridge",
+          "bridgeId": "THA1_B_35",
           "new": false,
           "points": {
             "end": [
@@ -2341,6 +2512,7 @@ const dashboardData = {
         {
           "name": "Ettupara Palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_9",
           "new": false,
           "points": {
             "central": [
@@ -2352,6 +2524,7 @@ const dashboardData = {
         {
           "name": "Ezhupathil chira",
           "type": "culvert",
+          "bridgeId": "THA1_C_17",
           "new": false,
           "points": {
             "central": [
@@ -2363,6 +2536,7 @@ const dashboardData = {
         {
           "name": "G-Mangalam Bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_37",
           "new": false,
           "points": {
             "central": [
@@ -2374,6 +2548,7 @@ const dashboardData = {
         {
           "name": "Garudakary-Madathil bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_71",
           "new": false,
           "points": {
             "end": [
@@ -2388,6 +2563,7 @@ const dashboardData = {
         {
           "name": "Govendha Bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_5",
           "new": false,
           "points": {
             "central": [
@@ -2399,6 +2575,7 @@ const dashboardData = {
         {
           "name": "Govendha Palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_42",
           "new": false,
           "points": {
             "central": [
@@ -2410,6 +2587,7 @@ const dashboardData = {
         {
           "name": "Kainady bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_79",
           "new": false,
           "points": {
             "end": [
@@ -2424,6 +2602,7 @@ const dashboardData = {
         {
           "name": "Kaithathodu Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_67",
           "new": false,
           "points": {
             "end": [
@@ -2438,6 +2617,7 @@ const dashboardData = {
         {
           "name": "Kalangara bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_66",
           "new": false,
           "points": {
             "end": [
@@ -2452,6 +2632,7 @@ const dashboardData = {
         {
           "name": "Kandamkary thuruthy palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_100",
           "new": false,
           "points": {
             "end": [
@@ -2466,6 +2647,7 @@ const dashboardData = {
         {
           "name": "Kandankary bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_59",
           "new": false,
           "points": {
             "end": [
@@ -2480,6 +2662,7 @@ const dashboardData = {
         {
           "name": "Kandankary temple bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_16",
           "new": false,
           "points": {
             "central": [
@@ -2491,6 +2674,7 @@ const dashboardData = {
         {
           "name": "Kaniyammukku(parathra) Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_5",
           "new": false,
           "points": {
             "end": [
@@ -2505,6 +2689,7 @@ const dashboardData = {
         {
           "name": "Kankayithodu palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_63",
           "new": false,
           "points": {
             "end": [
@@ -2519,6 +2704,7 @@ const dashboardData = {
         {
           "name": "Kannanvarkey Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_93",
           "new": false,
           "points": {
             "end": [
@@ -2533,6 +2719,7 @@ const dashboardData = {
         {
           "name": "Kannittaparambu (GPM) palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_78",
           "new": false,
           "points": {
             "end": [
@@ -2547,6 +2734,7 @@ const dashboardData = {
         {
           "name": "Kariyar thodu bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_29",
           "new": false,
           "points": {
             "end": [
@@ -2561,6 +2749,7 @@ const dashboardData = {
         {
           "name": "Karukayil Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_19",
           "new": false,
           "points": {
             "end": [
@@ -2575,6 +2764,7 @@ const dashboardData = {
         {
           "name": "Karumady bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_6",
           "new": false,
           "points": {
             "end": [
@@ -2589,6 +2779,7 @@ const dashboardData = {
         {
           "name": "Karuvelichira kalinku",
           "type": "culvert",
+          "bridgeId": "THA1_C_41",
           "new": false,
           "points": {
             "central": [
@@ -2600,6 +2791,7 @@ const dashboardData = {
         {
           "name": "Kattakkuzhy palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_33",
           "new": false,
           "points": {
             "central": [
@@ -2611,6 +2803,7 @@ const dashboardData = {
         {
           "name": "Kavumpadipalam",
           "type": "bridge",
+          "bridgeId": "THA1_B_72",
           "new": false,
           "points": {
             "end": [
@@ -2625,6 +2818,7 @@ const dashboardData = {
         {
           "name": "Kavumpadipalam",
           "type": "culvert",
+          "bridgeId": "THA1_C_27",
           "new": true,
           "points": {
             "central": [
@@ -2636,6 +2830,7 @@ const dashboardData = {
         {
           "name": "KC Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_80",
           "new": false,
           "points": {
             "end": [
@@ -2650,6 +2845,7 @@ const dashboardData = {
         {
           "name": "Kelamangalam bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_2",
           "new": false,
           "points": {
             "central": [
@@ -2661,6 +2857,7 @@ const dashboardData = {
         {
           "name": "Kidangaara bazar kalinku palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_103",
           "new": false,
           "points": {
             "end": [
@@ -2675,6 +2872,7 @@ const dashboardData = {
         {
           "name": "Kidangara bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_42",
           "new": false,
           "points": {
             "end": [
@@ -2689,6 +2887,7 @@ const dashboardData = {
         {
           "name": "Kidangara Canal palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_68",
           "new": false,
           "points": {
             "end": [
@@ -2703,6 +2902,7 @@ const dashboardData = {
         {
           "name": "Kidangara east bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_41",
           "new": false,
           "points": {
             "end": [
@@ -2717,6 +2917,7 @@ const dashboardData = {
         {
           "name": "Kiliyanveli Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_38",
           "new": false,
           "points": {
             "end": [
@@ -2731,6 +2932,7 @@ const dashboardData = {
         {
           "name": "Kochukada Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_95",
           "new": false,
           "points": {
             "end": [
@@ -2745,6 +2947,7 @@ const dashboardData = {
         {
           "name": "Koikattu palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_75",
           "new": false,
           "points": {
             "end": [
@@ -2759,6 +2962,7 @@ const dashboardData = {
         {
           "name": "Konthankary Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_31",
           "new": false,
           "points": {
             "end": [
@@ -2773,6 +2977,7 @@ const dashboardData = {
         {
           "name": "Kopparakkadavu Bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_6",
           "new": false,
           "points": {
             "central": [
@@ -2784,6 +2989,7 @@ const dashboardData = {
         {
           "name": "Kothuval Chavady Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_94",
           "new": false,
           "points": {
             "end": [
@@ -2798,6 +3004,7 @@ const dashboardData = {
         {
           "name": "Kottaram Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_56",
           "new": false,
           "points": {
             "end": [
@@ -2812,6 +3019,7 @@ const dashboardData = {
         {
           "name": "Krishnapuram bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_19",
           "new": false,
           "points": {
             "central": [
@@ -2823,6 +3031,7 @@ const dashboardData = {
         {
           "name": "KSEB substation thakazhy( Kalathil) bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_32",
           "new": false,
           "points": {
             "end": [
@@ -2837,6 +3046,7 @@ const dashboardData = {
         {
           "name": "Kumarankary Randam palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_98",
           "new": false,
           "points": {
             "end": [
@@ -2851,6 +3061,7 @@ const dashboardData = {
         {
           "name": "Kumbalamchira Cartable bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_82",
           "new": false,
           "points": {
             "end": [
@@ -2865,6 +3076,7 @@ const dashboardData = {
         {
           "name": "Kunnamkary MLA bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_97",
           "new": false,
           "points": {
             "end": [
@@ -2879,6 +3091,7 @@ const dashboardData = {
         {
           "name": "Kunnumma Market Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_30",
           "new": false,
           "points": {
             "end": [
@@ -2893,6 +3106,7 @@ const dashboardData = {
         {
           "name": "Kurishummoodu bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_81",
           "new": false,
           "points": {
             "end": [
@@ -2907,6 +3121,7 @@ const dashboardData = {
         {
           "name": "Lisieux bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_25",
           "new": false,
           "points": {
             "central": [
@@ -2918,6 +3133,7 @@ const dashboardData = {
         {
           "name": "Madathil thodu palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_9",
           "new": false,
           "points": {
             "end": [
@@ -2932,6 +3148,7 @@ const dashboardData = {
         {
           "name": "Madhavassery bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_53",
           "new": false,
           "points": {
             "end": [
@@ -2946,6 +3163,7 @@ const dashboardData = {
         {
           "name": "Mambuzhakkary bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_43",
           "new": false,
           "points": {
             "end": [
@@ -2960,6 +3178,7 @@ const dashboardData = {
         {
           "name": "Mamoodu Palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_4",
           "new": false,
           "points": {
             "central": [
@@ -2971,6 +3190,7 @@ const dashboardData = {
         {
           "name": "Mampra palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_61",
           "new": false,
           "points": {
             "end": [
@@ -2985,6 +3205,7 @@ const dashboardData = {
         {
           "name": "Mampuzhakary palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_87",
           "new": false,
           "points": {
             "end": [
@@ -2999,6 +3220,7 @@ const dashboardData = {
         {
           "name": "Mancombu Civil Station Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_10",
           "new": false,
           "points": {
             "end": [
@@ -3013,6 +3235,7 @@ const dashboardData = {
         {
           "name": "Manimalamuttu palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_37",
           "new": false,
           "points": {
             "end": [
@@ -3027,6 +3250,7 @@ const dashboardData = {
         {
           "name": "Mankottachira bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_17",
           "new": false,
           "points": {
             "end": [
@@ -3041,6 +3265,7 @@ const dashboardData = {
         {
           "name": "Milma palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_3",
           "new": false,
           "points": {
             "central": [
@@ -3052,6 +3277,7 @@ const dashboardData = {
         {
           "name": "Mithrakari Temple Thodu Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_92",
           "new": false,
           "points": {
             "end": [
@@ -3066,6 +3292,7 @@ const dashboardData = {
         {
           "name": "Moncombu palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_51",
           "new": false,
           "points": {
             "end": [
@@ -3080,6 +3307,7 @@ const dashboardData = {
         {
           "name": "Moolayil palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_62",
           "new": false,
           "points": {
             "end": [
@@ -3094,6 +3322,7 @@ const dashboardData = {
         {
           "name": "Moolesseri bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_86",
           "new": false,
           "points": {
             "end": [
@@ -3108,6 +3337,7 @@ const dashboardData = {
         {
           "name": "Mulakkamthuruthy bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_84",
           "new": false,
           "points": {
             "end": [
@@ -3122,6 +3352,7 @@ const dashboardData = {
         {
           "name": "Mundakkal Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_99",
           "new": false,
           "points": {
             "end": [
@@ -3136,6 +3367,7 @@ const dashboardData = {
         {
           "name": "Muppalam South bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_85",
           "new": false,
           "points": {
             "end": [
@@ -3150,6 +3382,7 @@ const dashboardData = {
         {
           "name": "muppathil palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_43",
           "new": false,
           "points": {
             "central": [
@@ -3161,6 +3394,7 @@ const dashboardData = {
         {
           "name": "Muppathinalilpadi Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_21",
           "new": false,
           "points": {
             "end": [
@@ -3175,6 +3409,7 @@ const dashboardData = {
         {
           "name": "Murikkolimuttu Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_101",
           "new": false,
           "points": {
             "end": [
@@ -3189,6 +3424,7 @@ const dashboardData = {
         {
           "name": "Murinjapuzha south bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_29",
           "new": false,
           "points": {
             "central": [
@@ -3200,6 +3436,7 @@ const dashboardData = {
         {
           "name": "Muttar Panchayath Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_70",
           "new": false,
           "points": {
             "end": [
@@ -3214,6 +3451,7 @@ const dashboardData = {
         {
           "name": "Muttarpalli Palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_69",
           "new": false,
           "points": {
             "end": [
@@ -3228,6 +3466,7 @@ const dashboardData = {
         {
           "name": "Muttinkal palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_14",
           "new": false,
           "points": {
             "central": [
@@ -3239,6 +3478,7 @@ const dashboardData = {
         {
           "name": "Nalpathilchira palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_73",
           "new": false,
           "points": {
             "end": [
@@ -3253,6 +3493,7 @@ const dashboardData = {
         {
           "name": "Narakathara bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_89",
           "new": false,
           "points": {
             "end": [
@@ -3267,6 +3508,7 @@ const dashboardData = {
         {
           "name": "Nedumudy bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_45",
           "new": false,
           "points": {
             "end": [
@@ -3281,6 +3523,7 @@ const dashboardData = {
         {
           "name": "Neerettupuram Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_3",
           "new": false,
           "points": {
             "end": [
@@ -3295,6 +3538,7 @@ const dashboardData = {
         {
           "name": "NSS Karayogam bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_102",
           "new": false,
           "points": {
             "end": [
@@ -3309,6 +3553,7 @@ const dashboardData = {
         {
           "name": "Onnamkara palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_46",
           "new": false,
           "points": {
             "end": [
@@ -3323,6 +3568,7 @@ const dashboardData = {
         {
           "name": "Ottarakkal Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_34",
           "new": false,
           "points": {
             "end": [
@@ -3337,6 +3583,7 @@ const dashboardData = {
         {
           "name": "Pakkalli palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_32",
           "new": false,
           "points": {
             "central": [
@@ -3348,6 +3595,7 @@ const dashboardData = {
         {
           "name": "Palakkaiathil bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_23",
           "new": false,
           "points": {
             "end": [
@@ -3362,6 +3610,7 @@ const dashboardData = {
         {
           "name": "Pallathuruthy bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_40",
           "new": false,
           "points": {
             "end": [
@@ -3376,6 +3625,7 @@ const dashboardData = {
         {
           "name": "Pallathuruthy west bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_49",
           "new": false,
           "points": {
             "end": [
@@ -3390,6 +3640,7 @@ const dashboardData = {
         {
           "name": "Pallikkuttumma palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_47",
           "new": false,
           "points": {
             "end": [
@@ -3404,6 +3655,7 @@ const dashboardData = {
         {
           "name": "Palliyarakkavu west bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_31",
           "new": false,
           "points": {
             "central": [
@@ -3415,6 +3667,7 @@ const dashboardData = {
         {
           "name": "Panakkal Bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_10",
           "new": false,
           "points": {
             "central": [
@@ -3426,6 +3679,7 @@ const dashboardData = {
         {
           "name": "Panamootil kadavu bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_24",
           "new": false,
           "points": {
             "end": [
@@ -3440,6 +3694,7 @@ const dashboardData = {
         {
           "name": "Pandankary (Pallipalam) bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_22",
           "new": false,
           "points": {
             "end": [
@@ -3454,6 +3709,7 @@ const dashboardData = {
         {
           "name": "Pandarakulam palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_50",
           "new": false,
           "points": {
             "end": [
@@ -3468,6 +3724,7 @@ const dashboardData = {
         {
           "name": "Parapalli palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_40",
           "new": false,
           "points": {
             "central": [
@@ -3479,6 +3736,7 @@ const dashboardData = {
         {
           "name": "Parassery bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_52",
           "new": false,
           "points": {
             "end": [
@@ -3493,6 +3751,7 @@ const dashboardData = {
         {
           "name": "Parethodu Bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_8",
           "new": false,
           "points": {
             "central": [
@@ -3504,6 +3763,7 @@ const dashboardData = {
         {
           "name": "Paruthykalam palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_15",
           "new": false,
           "points": {
             "central": [
@@ -3515,6 +3775,7 @@ const dashboardData = {
         {
           "name": "Pathil palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_7",
           "new": false,
           "points": {
             "central": [
@@ -3526,6 +3787,7 @@ const dashboardData = {
         {
           "name": "Pathilpalam",
           "type": "bridge",
+          "bridgeId": "THA1_B_76",
           "new": false,
           "points": {
             "end": [
@@ -3540,6 +3802,7 @@ const dashboardData = {
         {
           "name": "Payattupakka Palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_26",
           "new": false,
           "points": {
             "central": [
@@ -3551,6 +3814,7 @@ const dashboardData = {
         {
           "name": "Payipadu bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_12",
           "new": false,
           "points": {
             "end": [
@@ -3565,6 +3829,7 @@ const dashboardData = {
         {
           "name": "Pazhayakattu palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_44",
           "new": false,
           "points": {
             "central": [
@@ -3576,6 +3841,7 @@ const dashboardData = {
         {
           "name": "Pazhoor palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_74",
           "new": false,
           "points": {
             "end": [
@@ -3590,6 +3856,7 @@ const dashboardData = {
         {
           "name": "Ponga bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_48",
           "new": false,
           "points": {
             "end": [
@@ -3604,6 +3871,7 @@ const dashboardData = {
         {
           "name": "Poomeenpozhi bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_25",
           "new": false,
           "points": {
             "end": [
@@ -3618,6 +3886,7 @@ const dashboardData = {
         {
           "name": "Pothukunnel palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_16",
           "new": false,
           "points": {
             "end": [
@@ -3632,6 +3901,7 @@ const dashboardData = {
         {
           "name": "Priyadarshini (Areethodu) Palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_20",
           "new": false,
           "points": {
             "end": [
@@ -3646,6 +3916,7 @@ const dashboardData = {
         {
           "name": "Pulikkalkavu palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_54",
           "new": false,
           "points": {
             "end": [
@@ -3660,6 +3931,7 @@ const dashboardData = {
         {
           "name": "Pulimoottil bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_18",
           "new": false,
           "points": {
             "central": [
@@ -3671,6 +3943,7 @@ const dashboardData = {
         {
           "name": "Pulinthazham palam bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_28",
           "new": false,
           "points": {
             "central": [
@@ -3682,6 +3955,7 @@ const dashboardData = {
         {
           "name": "Puthanthodu palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_104",
           "new": false,
           "points": {
             "end": [
@@ -3696,6 +3970,7 @@ const dashboardData = {
         {
           "name": "Puthenthodu bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_83",
           "new": false,
           "points": {
             "end": [
@@ -3710,6 +3985,7 @@ const dashboardData = {
         {
           "name": "Ramankary bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_44",
           "new": false,
           "points": {
             "end": [
@@ -3724,6 +4000,7 @@ const dashboardData = {
         {
           "name": "Stone Bridge(Kallupalam)",
           "type": "bridge",
+          "bridgeId": "THA1_B_91",
           "new": false,
           "points": {
             "end": [
@@ -3738,6 +4015,7 @@ const dashboardData = {
         {
           "name": "Thaichery palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_55",
           "new": false,
           "points": {
             "end": [
@@ -3752,6 +4030,7 @@ const dashboardData = {
         {
           "name": "Thakazhy bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_1",
           "new": false,
           "points": {
             "end": [
@@ -3766,6 +4045,7 @@ const dashboardData = {
         {
           "name": "Thanni palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_11",
           "new": false,
           "points": {
             "central": [
@@ -3777,6 +4057,7 @@ const dashboardData = {
         {
           "name": "Thattel palam",
           "type": "culvert",
+          "bridgeId": "THA1_C_24",
           "new": false,
           "points": {
             "central": [
@@ -3788,6 +4069,7 @@ const dashboardData = {
         {
           "name": "Thottuvathala bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_77",
           "new": false,
           "points": {
             "end": [
@@ -3802,6 +4084,7 @@ const dashboardData = {
         {
           "name": "Thuruthel Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_14",
           "new": false,
           "points": {
             "end": [
@@ -3816,6 +4099,7 @@ const dashboardData = {
         {
           "name": "Tittanic palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_60",
           "new": false,
           "points": {
             "end": [
@@ -3830,6 +4114,7 @@ const dashboardData = {
         {
           "name": "Uppootti Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_88",
           "new": false,
           "points": {
             "end": [
@@ -3844,6 +4129,7 @@ const dashboardData = {
         {
           "name": "Vadaparambil Bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_36",
           "new": false,
           "points": {
             "central": [
@@ -3855,6 +4141,7 @@ const dashboardData = {
         {
           "name": "Vadapozhy Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_26",
           "new": false,
           "points": {
             "end": [
@@ -3869,6 +4156,7 @@ const dashboardData = {
         {
           "name": "Vaisyambhagom Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_7",
           "new": false,
           "points": {
             "end": [
@@ -3883,6 +4171,7 @@ const dashboardData = {
         {
           "name": "Valady onnam kalunku",
           "type": "culvert",
+          "bridgeId": "THA1_C_38",
           "new": false,
           "points": {
             "central": [
@@ -3894,6 +4183,7 @@ const dashboardData = {
         {
           "name": "Valady Randam kalunk",
           "type": "culvert",
+          "bridgeId": "THA1_C_23",
           "new": false,
           "points": {
             "central": [
@@ -3905,6 +4195,7 @@ const dashboardData = {
         {
           "name": "Vavakkad Pozhi palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_28",
           "new": false,
           "points": {
             "end": [
@@ -3919,6 +4210,7 @@ const dashboardData = {
         {
           "name": "Vayalattu bridge",
           "type": "culvert",
+          "bridgeId": "THA1_C_34",
           "new": false,
           "points": {
             "central": [
@@ -3930,6 +4222,7 @@ const dashboardData = {
         {
           "name": "Veeyapuram depot bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_11",
           "new": false,
           "points": {
             "end": [
@@ -3944,6 +4237,7 @@ const dashboardData = {
         {
           "name": "Veeyapuram palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_13",
           "new": false,
           "points": {
             "end": [
@@ -3958,6 +4252,7 @@ const dashboardData = {
         {
           "name": "Velassery Bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_58",
           "new": false,
           "points": {
             "end": [
@@ -3972,6 +4267,7 @@ const dashboardData = {
         {
           "name": "Venattu palam",
           "type": "bridge",
+          "bridgeId": "THA1_B_15",
           "new": false,
           "points": {
             "end": [
@@ -3986,6 +4282,7 @@ const dashboardData = {
         {
           "name": "Vettuthodu bridge",
           "type": "bridge",
+          "bridgeId": "THA1_B_18",
           "new": false,
           "points": {
             "end": [
@@ -4015,6 +4312,7 @@ const dashboardData = {
         {
           "name": "Adoor byepass bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_50",
           "new": false,
           "points": {
             "end": [
@@ -4029,6 +4327,7 @@ const dashboardData = {
         {
           "name": "Adoor town bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_L_296",
           "new": false,
           "points": {
             "end": [
@@ -4043,6 +4342,7 @@ const dashboardData = {
         {
           "name": "Ambalakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_23",
           "new": false,
           "points": {
             "end": [
@@ -4057,6 +4357,7 @@ const dashboardData = {
         {
           "name": "Angamoozhy bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_74",
           "new": false,
           "points": {
             "end": [
@@ -4071,6 +4372,7 @@ const dashboardData = {
         {
           "name": "Angamoozhy small bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_42",
           "new": false,
           "points": {
             "end": [
@@ -4085,6 +4387,7 @@ const dashboardData = {
         {
           "name": "Angelwaley bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_44",
           "new": false,
           "points": {
             "end": [
@@ -4099,6 +4402,7 @@ const dashboardData = {
         {
           "name": "Athikkayam bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_10",
           "new": false,
           "points": {
             "end": [
@@ -4113,6 +4417,7 @@ const dashboardData = {
         {
           "name": "Banglowkadavu mukkam bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_16",
           "new": false,
           "points": {
             "end": [
@@ -4127,6 +4432,7 @@ const dashboardData = {
         {
           "name": "Bridge at penstock",
           "type": "bridge",
+          "bridgeId": "PAT_B_70",
           "new": false,
           "points": {
             "end": [
@@ -4141,6 +4447,7 @@ const dashboardData = {
         {
           "name": "Chakkappalam bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_18",
           "new": false,
           "points": {
             "end": [
@@ -4155,6 +4462,7 @@ const dashboardData = {
         {
           "name": "Chandanappally bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_5",
           "new": false,
           "points": {
             "end": [
@@ -4169,6 +4477,7 @@ const dashboardData = {
         {
           "name": "Chathakulam bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_8",
           "new": false,
           "points": {
             "end": [
@@ -4183,6 +4492,7 @@ const dashboardData = {
         {
           "name": "Chempakappalam",
           "type": "bridge",
+          "bridgeId": "PAT_B_54",
           "new": false,
           "points": {
             "end": [
@@ -4197,6 +4507,7 @@ const dashboardData = {
         {
           "name": "Cheruvalli Bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_7",
           "new": false,
           "points": {
             "end": [
@@ -4211,6 +4522,7 @@ const dashboardData = {
         {
           "name": "Chethomkara small bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_75",
           "new": false,
           "points": {
             "end": [
@@ -4225,6 +4537,7 @@ const dashboardData = {
         {
           "name": "Chittar Thodu Bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_L_310",
           "new": false,
           "points": {
             "end": [
@@ -4239,6 +4552,7 @@ const dashboardData = {
         {
           "name": "Church bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_71",
           "new": false,
           "points": {
             "end": [
@@ -4253,6 +4567,7 @@ const dashboardData = {
         {
           "name": "Edayam bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_60",
           "new": false,
           "points": {
             "end": [
@@ -4267,6 +4582,7 @@ const dashboardData = {
         {
           "name": "Enathu small bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_46",
           "new": false,
           "points": {
             "end": [
@@ -4281,6 +4597,7 @@ const dashboardData = {
         {
           "name": "Eruthodu bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_L_314",
           "new": false,
           "points": {
             "end": [
@@ -4295,6 +4612,7 @@ const dashboardData = {
         {
           "name": "Ezhamkulam bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_9",
           "new": false,
           "points": {
             "end": [
@@ -4309,6 +4627,7 @@ const dashboardData = {
         {
           "name": "Ganeshavilasm bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_3",
           "new": false,
           "points": {
             "end": [
@@ -4323,6 +4642,7 @@ const dashboardData = {
         {
           "name": "Gavi bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -4330,6 +4650,7 @@ const dashboardData = {
         {
           "name": "Kadakkad bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_22",
           "new": false,
           "points": {
             "end": [
@@ -4344,6 +4665,7 @@ const dashboardData = {
         {
           "name": "Kalamala bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_29",
           "new": false,
           "points": {
             "end": [
@@ -4358,6 +4680,7 @@ const dashboardData = {
         {
           "name": "Kalanjoor bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_43",
           "new": false,
           "points": {
             "end": [
@@ -4372,6 +4695,7 @@ const dashboardData = {
         {
           "name": "Kalleli bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_L_321",
           "new": false,
           "points": {
             "end": [
@@ -4386,6 +4710,7 @@ const dashboardData = {
         {
           "name": "Kanamala Bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_1",
           "new": false,
           "points": {
             "end": [
@@ -4400,6 +4725,7 @@ const dashboardData = {
         {
           "name": "Kannamkodu bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_65",
           "new": false,
           "points": {
             "end": [
@@ -4414,6 +4740,7 @@ const dashboardData = {
         {
           "name": "Kannampalam",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -4421,6 +4748,7 @@ const dashboardData = {
         {
           "name": "Karakkakuzhy bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -4428,6 +4756,7 @@ const dashboardData = {
         {
           "name": "Karimanthodu bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_49",
           "new": false,
           "points": {
             "end": [
@@ -4442,6 +4771,7 @@ const dashboardData = {
         {
           "name": "Karuvatta bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_28",
           "new": false,
           "points": {
             "end": [
@@ -4456,6 +4786,7 @@ const dashboardData = {
         {
           "name": "Kidanganmoozhy bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_66",
           "new": false,
           "points": {
             "end": [
@@ -4470,6 +4801,7 @@ const dashboardData = {
         {
           "name": "Kiliyanickal bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_12",
           "new": false,
           "points": {
             "end": [
@@ -4484,6 +4816,7 @@ const dashboardData = {
         {
           "name": "Killirikkal bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_72",
           "new": false,
           "points": {
             "end": [
@@ -4498,6 +4831,7 @@ const dashboardData = {
         {
           "name": "Kochukoickal bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_41",
           "new": false,
           "points": {
             "end": [
@@ -4512,6 +4846,7 @@ const dashboardData = {
         {
           "name": "Koloorpadi bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_L_332",
           "new": false,
           "points": {
             "end": [
@@ -4526,6 +4861,7 @@ const dashboardData = {
         {
           "name": "Koodal bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_68",
           "new": false,
           "points": {
             "end": [
@@ -4540,6 +4876,7 @@ const dashboardData = {
         {
           "name": "Kottamukal bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_L_334",
           "new": false,
           "points": {
             "end": [
@@ -4554,6 +4891,7 @@ const dashboardData = {
         {
           "name": "Kottangal bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_39",
           "new": false,
           "points": {
             "end": [
@@ -4568,6 +4906,7 @@ const dashboardData = {
         {
           "name": "Kottapuram bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_26",
           "new": false,
           "points": {
             "end": [
@@ -4582,6 +4921,7 @@ const dashboardData = {
         {
           "name": "Kulathoormoozhy bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_36",
           "new": false,
           "points": {
             "end": [
@@ -4596,6 +4936,7 @@ const dashboardData = {
         {
           "name": "Kurumbakara bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_61",
           "new": false,
           "points": {
             "end": [
@@ -4610,6 +4951,7 @@ const dashboardData = {
         {
           "name": "Kuzhimannil bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -4617,6 +4959,7 @@ const dashboardData = {
         {
           "name": "Mamomood bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_25",
           "new": false,
           "points": {
             "end": [
@@ -4631,6 +4974,7 @@ const dashboardData = {
         {
           "name": "Mamukk bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -4638,6 +4982,7 @@ const dashboardData = {
         {
           "name": "Mamukk new Bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_76",
           "new": false,
           "points": {
             "end": [
@@ -4652,6 +4997,7 @@ const dashboardData = {
         {
           "name": "Mamukk old bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_77",
           "new": false,
           "points": {
             "end": [
@@ -4666,6 +5012,7 @@ const dashboardData = {
         {
           "name": "Mancod bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -4673,6 +5020,7 @@ const dashboardData = {
         {
           "name": "Mandiram bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_38",
           "new": false,
           "points": {
             "end": [
@@ -4687,6 +5035,7 @@ const dashboardData = {
         {
           "name": "Maniyar bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_L_346",
           "new": false,
           "points": {
             "end": [
@@ -4701,6 +5050,7 @@ const dashboardData = {
         {
           "name": "Meenmuttickal bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -4708,6 +5058,7 @@ const dashboardData = {
         {
           "name": "Mundamoozhy bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_53",
           "new": false,
           "points": {
             "end": [
@@ -4722,6 +5073,7 @@ const dashboardData = {
         {
           "name": "Muttar bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_51",
           "new": false,
           "points": {
             "end": [
@@ -4736,6 +5088,7 @@ const dashboardData = {
         {
           "name": "Naranamhodu bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_30",
           "new": false,
           "points": {
             "end": [
@@ -4751,6 +5104,7 @@ const dashboardData = {
         {
           "name": "Nedumoncavu bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_67",
           "new": false,
           "points": {
             "end": [
@@ -4765,6 +5119,7 @@ const dashboardData = {
         {
           "name": "Nellimoottilpadi bridge (bypass)",
           "type": "culvert",
+          "bridgeId": "PAT_C_1",
           "new": false,
           "points": {
             "central": [
@@ -4776,6 +5131,7 @@ const dashboardData = {
         {
           "name": "Nellimukal bride",
           "type": "bridge",
+          "bridgeId": "PAT_B_4",
           "new": false,
           "points": {
             "end": [
@@ -4790,6 +5146,7 @@ const dashboardData = {
         {
           "name": "Nirathupara bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_55",
           "new": false,
           "points": {
             "end": [
@@ -4806,6 +5163,7 @@ const dashboardData = {
         {
           "name": "Oottupara bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_63",
           "new": false,
           "points": {
             "end": [
@@ -4820,6 +5178,7 @@ const dashboardData = {
         {
           "name": "Ozhuvanpara bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_47",
           "new": false,
           "points": {
             "end": [
@@ -4834,6 +5193,7 @@ const dashboardData = {
         {
           "name": "Pandalam bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_20",
           "new": false,
           "points": {
             "end": [
@@ -4848,6 +5208,7 @@ const dashboardData = {
         {
           "name": "Pandalam Kurunthottayam bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_21",
           "new": false,
           "points": {
             "end": [
@@ -4862,6 +5223,7 @@ const dashboardData = {
         {
           "name": "Pannivizha bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_6",
           "new": false,
           "points": {
             "end": [
@@ -4876,6 +5238,7 @@ const dashboardData = {
         {
           "name": "Pappanad bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_37",
           "new": false,
           "points": {
             "end": [
@@ -4890,6 +5253,7 @@ const dashboardData = {
         {
           "name": "Paranthal bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_64",
           "new": false,
           "points": {
             "end": [
@@ -4904,6 +5268,7 @@ const dashboardData = {
         {
           "name": "Paruthippara bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_69",
           "new": false,
           "points": {
             "end": [
@@ -4918,6 +5283,7 @@ const dashboardData = {
         {
           "name": "Pattazhimukku bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_L_363",
           "new": false,
           "points": {
             "end": [
@@ -4932,6 +5298,7 @@ const dashboardData = {
         {
           "name": "Pazhakulam bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_L_364",
           "new": false,
           "points": {
             "end": [
@@ -4946,6 +5313,7 @@ const dashboardData = {
         {
           "name": "Pazhakulam PASS bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_78",
           "new": false,
           "points": {
             "end": [
@@ -4960,6 +5328,7 @@ const dashboardData = {
         {
           "name": "Peroorchal bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_17",
           "new": false,
           "points": {
             "end": [
@@ -4974,6 +5343,7 @@ const dashboardData = {
         {
           "name": "Perunad Arch Bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_15",
           "new": false,
           "points": {
             "end": [
@@ -4988,6 +5358,7 @@ const dashboardData = {
         {
           "name": "Placherry small bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_79",
           "new": false,
           "points": {
             "end": [
@@ -5002,6 +5373,7 @@ const dashboardData = {
         {
           "name": "Plavilathara Bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_27",
           "new": false,
           "points": {
             "end": [
@@ -5016,6 +5388,7 @@ const dashboardData = {
         {
           "name": "Poovanmala bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_48",
           "new": false,
           "points": {
             "end": [
@@ -5030,6 +5403,7 @@ const dashboardData = {
         {
           "name": "Poovathummmodu Bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_11",
           "new": false,
           "points": {
             "end": [
@@ -5044,6 +5418,7 @@ const dashboardData = {
         {
           "name": "Pulimukk bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_L_372",
           "new": false,
           "points": {
             "end": [
@@ -5058,6 +5433,7 @@ const dashboardData = {
         {
           "name": "Puthamon bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_19",
           "new": false,
           "points": {
             "end": [
@@ -5072,6 +5448,7 @@ const dashboardData = {
         {
           "name": "Puthuval bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_62",
           "new": false,
           "points": {
             "end": [
@@ -5086,6 +5463,7 @@ const dashboardData = {
         {
           "name": "Rajagiri estate - Hospital bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_73",
           "new": false,
           "points": {
             "end": [
@@ -5100,6 +5478,7 @@ const dashboardData = {
         {
           "name": "Ranni bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_14",
           "new": false,
           "points": {
             "end": [
@@ -5114,6 +5493,7 @@ const dashboardData = {
         {
           "name": "Ranni Bye pass bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_80",
           "new": false,
           "points": {
             "end": [
@@ -5128,6 +5508,7 @@ const dashboardData = {
         {
           "name": "Ranni new bye pass bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_81",
           "new": false,
           "points": {
             "end": [
@@ -5142,6 +5523,7 @@ const dashboardData = {
         {
           "name": "Sanchayathukadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_13",
           "new": false,
           "points": {
             "end": [
@@ -5156,6 +5538,7 @@ const dashboardData = {
         {
           "name": "Seethathodu bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_L_380",
           "new": false,
           "points": {
             "end": [
@@ -5170,6 +5553,7 @@ const dashboardData = {
         {
           "name": "Tannithodumoozhi bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_58",
           "new": false,
           "points": {
             "end": [
@@ -5184,6 +5568,7 @@ const dashboardData = {
         {
           "name": "Thazhoormoozhipalam",
           "type": "bridge",
+          "bridgeId": "PAT_B_57",
           "new": false,
           "points": {
             "end": [
@@ -5198,6 +5583,7 @@ const dashboardData = {
         {
           "name": "Thekkeppuram bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_40",
           "new": false,
           "points": {
             "end": [
@@ -5212,6 +5598,7 @@ const dashboardData = {
         {
           "name": "Thekkuthodu bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_52",
           "new": false,
           "points": {
             "end": [
@@ -5226,6 +5613,7 @@ const dashboardData = {
         {
           "name": "Thottuva kollayickal bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_56",
           "new": false,
           "points": {
             "end": [
@@ -5240,6 +5628,7 @@ const dashboardData = {
         {
           "name": "Thumpamon bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_24",
           "new": false,
           "points": {
             "end": [
@@ -5254,6 +5643,7 @@ const dashboardData = {
         {
           "name": "Vadasserikkara bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_82",
           "new": false,
           "points": {
             "end": [
@@ -5268,6 +5658,7 @@ const dashboardData = {
         {
           "name": "Vadasserikkara Kannampalam",
           "type": "bridge",
+          "bridgeId": "PAT_B_34",
           "new": false,
           "points": {
             "end": [
@@ -5282,6 +5673,7 @@ const dashboardData = {
         {
           "name": "Vazhakkunnam bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_35",
           "new": false,
           "points": {
             "end": [
@@ -5296,6 +5688,7 @@ const dashboardData = {
         {
           "name": "Vazhappara bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_59",
           "new": false,
           "points": {
             "end": [
@@ -5310,6 +5703,7 @@ const dashboardData = {
         {
           "name": "Vellakulangara bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_2",
           "new": false,
           "points": {
             "end": [
@@ -5324,6 +5718,7 @@ const dashboardData = {
         {
           "name": "Vellanchi bridge",
           "type": "bridge",
+          "bridgeId": "PAT_B_45",
           "new": false,
           "points": {
             "end": [
@@ -5338,6 +5733,7 @@ const dashboardData = {
         {
           "name": "Veluthodu bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -5360,6 +5756,7 @@ const dashboardData = {
         {
           "name": "Alumthuruthy bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_23",
           "new": false,
           "points": {
             "end": [
@@ -5374,6 +5771,7 @@ const dashboardData = {
         {
           "name": "Ancham Palam",
           "type": "bridge",
+          "bridgeId": "THI1_B_11",
           "new": false,
           "points": {
             "end": [
@@ -5388,6 +5786,7 @@ const dashboardData = {
         {
           "name": "Anjilimoottilkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_20",
           "new": false,
           "points": {
             "end": [
@@ -5402,6 +5801,7 @@ const dashboardData = {
         {
           "name": "Arangattu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_74",
           "new": false,
           "points": {
             "end": [
@@ -5416,6 +5816,7 @@ const dashboardData = {
         {
           "name": "Arattupuzha Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_19",
           "new": false,
           "points": {
             "end": [
@@ -5430,6 +5831,7 @@ const dashboardData = {
         {
           "name": "Attakulam Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_99",
           "new": true,
           "points": {
             "end": [
@@ -5444,6 +5846,7 @@ const dashboardData = {
         {
           "name": "Chakrashalakadavu bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_43",
           "new": false,
           "points": {
             "end": [
@@ -5458,6 +5861,7 @@ const dashboardData = {
         {
           "name": "Chathankery bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_79",
           "new": false,
           "points": {
             "end": [
@@ -5472,6 +5876,7 @@ const dashboardData = {
         {
           "name": "Cheeramuttadathi bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_77",
           "new": false,
           "points": {
             "end": [
@@ -5486,6 +5891,7 @@ const dashboardData = {
         {
           "name": "Cheloorkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_85",
           "new": false,
           "points": {
             "end": [
@@ -5500,6 +5906,7 @@ const dashboardData = {
         {
           "name": "Cherukolpuzha Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_38",
           "new": false,
           "points": {
             "end": [
@@ -5514,6 +5921,7 @@ const dashboardData = {
         {
           "name": "Convension Nagar Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_65",
           "new": false,
           "points": {
             "end": [
@@ -5528,6 +5936,7 @@ const dashboardData = {
         {
           "name": "Elanthoor Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_35",
           "new": false,
           "points": {
             "end": [
@@ -5542,6 +5951,7 @@ const dashboardData = {
         {
           "name": "Erathodu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_49",
           "new": false,
           "points": {
             "end": [
@@ -5556,6 +5966,7 @@ const dashboardData = {
         {
           "name": "Ezhikkadu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_61",
           "new": false,
           "points": {
             "end": [
@@ -5570,6 +5981,7 @@ const dashboardData = {
         {
           "name": "Idinjillam bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_40",
           "new": false,
           "points": {
             "end": [
@@ -5584,6 +5996,7 @@ const dashboardData = {
         {
           "name": "Kaduvampara Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_63",
           "new": false,
           "points": {
             "end": [
@@ -5598,6 +6011,7 @@ const dashboardData = {
         {
           "name": "Kaippattoor Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_16",
           "new": false,
           "points": {
             "end": [
@@ -5612,6 +6026,7 @@ const dashboardData = {
         {
           "name": "Kaithathodu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_95",
           "new": false,
           "points": {
             "end": [
@@ -5626,6 +6041,7 @@ const dashboardData = {
         {
           "name": "Kaleekkalpady Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_32",
           "new": false,
           "points": {
             "end": [
@@ -5640,6 +6056,7 @@ const dashboardData = {
         {
           "name": "Kallarakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_37",
           "new": false,
           "points": {
             "end": [
@@ -5654,6 +6071,7 @@ const dashboardData = {
         {
           "name": "Kannanchira bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_87",
           "new": false,
           "points": {
             "end": [
@@ -5668,6 +6086,7 @@ const dashboardData = {
         {
           "name": "Kannankara Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_14",
           "new": false,
           "points": {
             "end": [
@@ -5682,6 +6101,7 @@ const dashboardData = {
         {
           "name": "Kannattakuzhy bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_59",
           "new": false,
           "points": {
             "end": [
@@ -5696,6 +6116,7 @@ const dashboardData = {
         {
           "name": "Kareelamukku Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_54",
           "new": false,
           "points": {
             "end": [
@@ -5710,6 +6131,7 @@ const dashboardData = {
         {
           "name": "Karuthavadassery Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_7",
           "new": false,
           "points": {
             "end": [
@@ -5724,6 +6146,7 @@ const dashboardData = {
         {
           "name": "Kattanattukuzhy Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_60",
           "new": false,
           "points": {
             "end": [
@@ -5738,6 +6161,7 @@ const dashboardData = {
         {
           "name": "Kattodu bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_3",
           "new": false,
           "points": {
             "end": [
@@ -5752,6 +6176,7 @@ const dashboardData = {
         {
           "name": "Kavanalkadavu bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_39",
           "new": false,
           "points": {
             "end": [
@@ -5766,6 +6191,7 @@ const dashboardData = {
         {
           "name": "Kavumbhagom bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_29",
           "new": false,
           "points": {
             "end": [
@@ -5780,6 +6206,7 @@ const dashboardData = {
         {
           "name": "Kollanchira Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_84",
           "new": false,
           "points": {
             "end": [
@@ -5794,6 +6221,7 @@ const dashboardData = {
         {
           "name": "Komalam Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_6",
           "new": false,
           "points": {
             "end": [
@@ -5808,6 +6236,7 @@ const dashboardData = {
         {
           "name": "Kotta Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_12",
           "new": false,
           "points": {
             "end": [
@@ -5822,6 +6251,7 @@ const dashboardData = {
         {
           "name": "Kozhenchery Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_10",
           "new": false,
           "points": {
             "end": [
@@ -5836,6 +6266,7 @@ const dashboardData = {
         {
           "name": "Kozhipalam Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_18",
           "new": false,
           "points": {
             "end": [
@@ -5850,6 +6281,7 @@ const dashboardData = {
         {
           "name": "Kumbazha Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_15",
           "new": false,
           "points": {
             "end": [
@@ -5864,6 +6296,7 @@ const dashboardData = {
         {
           "name": "Kuttappuzha Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_91",
           "new": false,
           "points": {
             "end": [
@@ -5878,6 +6311,7 @@ const dashboardData = {
         {
           "name": "Mallappally Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_9",
           "new": false,
           "points": {
             "end": [
@@ -5892,6 +6326,7 @@ const dashboardData = {
         {
           "name": "Manackachira bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_4",
           "new": false,
           "points": {
             "end": [
@@ -5906,6 +6341,7 @@ const dashboardData = {
         {
           "name": "Manipuzha bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_30",
           "new": false,
           "points": {
             "end": [
@@ -5920,6 +6356,7 @@ const dashboardData = {
         {
           "name": "Mannamkarachira bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_41",
           "new": false,
           "points": {
             "end": [
@@ -5934,6 +6371,7 @@ const dashboardData = {
         {
           "name": "Manthrathodu bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_80",
           "new": false,
           "points": {
             "end": [
@@ -5948,6 +6386,7 @@ const dashboardData = {
         {
           "name": "Marthoma College Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_48",
           "new": false,
           "points": {
             "end": [
@@ -5962,6 +6401,7 @@ const dashboardData = {
         {
           "name": "Maruthoorkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_96",
           "new": false,
           "points": {
             "end": [
@@ -5976,6 +6416,7 @@ const dashboardData = {
         {
           "name": "Mathoor Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_53",
           "new": false,
           "points": {
             "end": [
@@ -5990,6 +6431,7 @@ const dashboardData = {
         {
           "name": "Mazhuvangadu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_86",
           "new": false,
           "points": {
             "end": [
@@ -6004,6 +6446,7 @@ const dashboardData = {
         {
           "name": "Meluparambil bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_76",
           "new": false,
           "points": {
             "end": [
@@ -6018,6 +6461,7 @@ const dashboardData = {
         {
           "name": "Mullelil Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_56",
           "new": false,
           "points": {
             "end": [
@@ -6032,6 +6476,7 @@ const dashboardData = {
         {
           "name": "Murippara Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_52",
           "new": false,
           "points": {
             "end": [
@@ -6046,6 +6491,7 @@ const dashboardData = {
         {
           "name": "Mylapra Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_33",
           "new": false,
           "points": {
             "end": [
@@ -6060,6 +6506,7 @@ const dashboardData = {
         {
           "name": "Mylapra Bridge II",
           "type": "bridge",
+          "bridgeId": "THI1_B_100",
           "new": false,
           "points": {
             "end": [
@@ -6074,6 +6521,7 @@ const dashboardData = {
         {
           "name": "Nalamvelipady Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_88",
           "new": false,
           "points": {
             "end": [
@@ -6088,6 +6536,7 @@ const dashboardData = {
         {
           "name": "Nalkalilkkal Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_51",
           "new": false,
           "points": {
             "end": [
@@ -6102,6 +6551,7 @@ const dashboardData = {
         {
           "name": "Ottafficekadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_57",
           "new": false,
           "points": {
             "end": [
@@ -6116,6 +6566,7 @@ const dashboardData = {
         {
           "name": "Padathu Palam",
           "type": "bridge",
+          "bridgeId": "THI1_B_67",
           "new": false,
           "points": {
             "end": [
@@ -6130,6 +6581,7 @@ const dashboardData = {
         {
           "name": "Paduthodu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_8",
           "new": false,
           "points": {
             "end": [
@@ -6144,6 +6596,7 @@ const dashboardData = {
         {
           "name": "Pallippalam old bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_28",
           "new": false,
           "points": {
             "end": [
@@ -6158,6 +6611,7 @@ const dashboardData = {
         {
           "name": "Panachimoottilkadavu bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_50",
           "new": false,
           "points": {
             "end": [
@@ -6172,6 +6626,7 @@ const dashboardData = {
         {
           "name": "Pannai bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_24",
           "new": false,
           "points": {
             "end": [
@@ -6186,6 +6641,7 @@ const dashboardData = {
         {
           "name": "Pannikuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_90",
           "new": false,
           "points": {
             "end": [
@@ -6200,6 +6656,7 @@ const dashboardData = {
         {
           "name": "Parakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_31",
           "new": false,
           "points": {
             "end": [
@@ -6214,6 +6671,7 @@ const dashboardData = {
         {
           "name": "Parumala bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_25",
           "new": false,
           "points": {
             "end": [
@@ -6228,6 +6686,7 @@ const dashboardData = {
         {
           "name": "Parumala steel foot bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_26",
           "new": false,
           "points": {
             "end": [
@@ -6242,6 +6701,7 @@ const dashboardData = {
         {
           "name": "Peringara bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_45",
           "new": false,
           "points": {
             "end": [
@@ -6256,6 +6716,7 @@ const dashboardData = {
         {
           "name": "Peringara new bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_44",
           "new": false,
           "points": {
             "end": [
@@ -6270,6 +6731,7 @@ const dashboardData = {
         {
           "name": "Perumpady Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_81",
           "new": false,
           "points": {
             "end": [
@@ -6284,6 +6746,7 @@ const dashboardData = {
         {
           "name": "Perumpalam bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_58",
           "new": false,
           "points": {
             "end": [
@@ -6298,6 +6761,7 @@ const dashboardData = {
         {
           "name": "PIP Canal Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_93",
           "new": false,
           "points": {
             "end": [
@@ -6312,6 +6776,7 @@ const dashboardData = {
         {
           "name": "Podiyadi bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_21",
           "new": false,
           "points": {
             "end": [
@@ -6326,6 +6791,7 @@ const dashboardData = {
         {
           "name": "Pulikeezhu bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_22",
           "new": false,
           "points": {
             "end": [
@@ -6340,6 +6806,7 @@ const dashboardData = {
         {
           "name": "Pulimoottilkadavu bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_94",
           "new": false,
           "points": {
             "end": [
@@ -6354,6 +6821,7 @@ const dashboardData = {
         {
           "name": "Pulimukku Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_73",
           "new": false,
           "points": {
             "end": [
@@ -6368,6 +6836,7 @@ const dashboardData = {
         {
           "name": "Puliyathodu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_75",
           "new": false,
           "points": {
             "end": [
@@ -6382,6 +6851,7 @@ const dashboardData = {
         {
           "name": "Puthenkavu Kidangannur Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_92",
           "new": false,
           "points": {
             "end": [
@@ -6396,6 +6866,7 @@ const dashboardData = {
         {
           "name": "Ramanchira Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_34",
           "new": false,
           "points": {
             "end": [
@@ -6410,6 +6881,7 @@ const dashboardData = {
         {
           "name": "Swamipalam",
           "type": "bridge",
+          "bridgeId": "THI1_B_42",
           "new": false,
           "points": {
             "end": [
@@ -6424,6 +6896,7 @@ const dashboardData = {
         {
           "name": "Temple road bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_101",
           "new": true,
           "points": {
             "end": [
@@ -6438,6 +6911,7 @@ const dashboardData = {
         {
           "name": "Thanungattil bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_13",
           "new": false,
           "points": {
             "end": [
@@ -6452,6 +6926,7 @@ const dashboardData = {
         {
           "name": "Thazhe vettipuram Bridge",
           "type": "culvert",
+          "bridgeId": "THI1_C_1",
           "new": false,
           "points": {
             "central": [
@@ -6463,6 +6938,7 @@ const dashboardData = {
         {
           "name": "Thazhoorkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_17",
           "new": false,
           "points": {
             "end": [
@@ -6477,6 +6953,7 @@ const dashboardData = {
         {
           "name": "Thevery Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_78",
           "new": false,
           "points": {
             "end": [
@@ -6491,6 +6968,7 @@ const dashboardData = {
         {
           "name": "Thikkappuzha bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_66",
           "new": false,
           "points": {
             "end": [
@@ -6505,6 +6983,7 @@ const dashboardData = {
         {
           "name": "Thirumanapuram Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_64",
           "new": false,
           "points": {
             "end": [
@@ -6519,6 +6998,7 @@ const dashboardData = {
         {
           "name": "Thondara new Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_68",
           "new": false,
           "points": {
             "end": [
@@ -6533,6 +7013,7 @@ const dashboardData = {
         {
           "name": "Thondara Old Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_69",
           "new": false,
           "points": {
             "end": [
@@ -6547,6 +7028,7 @@ const dashboardData = {
         {
           "name": "Thottappuzha Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_72",
           "new": false,
           "points": {
             "end": [
@@ -6561,6 +7043,7 @@ const dashboardData = {
         {
           "name": "Upadesikadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_98",
           "new": true,
           "points": {
             "end": [
@@ -6575,6 +7058,7 @@ const dashboardData = {
         {
           "name": "Uthumpalam Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_36",
           "new": false,
           "points": {
             "end": [
@@ -6589,6 +7073,7 @@ const dashboardData = {
         {
           "name": "Uzhutholil bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_83",
           "new": false,
           "points": {
             "end": [
@@ -6603,6 +7088,7 @@ const dashboardData = {
         {
           "name": "Vadakkemury Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_47",
           "new": false,
           "points": {
             "end": [
@@ -6617,6 +7103,7 @@ const dashboardData = {
         {
           "name": "Vaikathillathil Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_82",
           "new": false,
           "points": {
             "end": [
@@ -6631,6 +7118,7 @@ const dashboardData = {
         {
           "name": "Valakathil Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_27",
           "new": false,
           "points": {
             "end": [
@@ -6645,6 +7133,7 @@ const dashboardData = {
         {
           "name": "Valichail Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_46",
           "new": false,
           "points": {
             "end": [
@@ -6659,6 +7148,7 @@ const dashboardData = {
         {
           "name": "Vallamkulam bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_2",
           "new": false,
           "points": {
             "end": [
@@ -6673,6 +7163,7 @@ const dashboardData = {
         {
           "name": "Vallamkulam new bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_1",
           "new": false,
           "points": {
             "end": [
@@ -6687,6 +7178,7 @@ const dashboardData = {
         {
           "name": "Varal Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_5",
           "new": false,
           "points": {
             "end": [
@@ -6701,6 +7193,7 @@ const dashboardData = {
         {
           "name": "Varattar Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_62",
           "new": false,
           "points": {
             "end": [
@@ -6715,6 +7208,7 @@ const dashboardData = {
         {
           "name": "Varattar new Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_70",
           "new": false,
           "points": {
             "end": [
@@ -6729,6 +7223,7 @@ const dashboardData = {
         {
           "name": "Varattar Old Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_71",
           "new": false,
           "points": {
             "end": [
@@ -6743,6 +7238,7 @@ const dashboardData = {
         {
           "name": "Vattakkavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_97",
           "new": false,
           "points": {
             "end": [
@@ -6757,6 +7253,7 @@ const dashboardData = {
         {
           "name": "Vettipuram Bridge",
           "type": "bridge",
+          "bridgeId": "THI1_B_89",
           "new": false,
           "points": {
             "end": [
@@ -6786,6 +7283,7 @@ const dashboardData = {
         {
           "name": "Aduthala",
           "type": "bridge",
+          "bridgeId": "KOL1_B_2",
           "new": false,
           "points": {
             "end": [
@@ -6800,6 +7298,7 @@ const dashboardData = {
         {
           "name": "Chathannoor",
           "type": "bridge",
+          "bridgeId": "KOL1_B_10",
           "new": false,
           "points": {
             "end": [
@@ -6814,6 +7313,7 @@ const dashboardData = {
         {
           "name": "Chenkulam",
           "type": "bridge",
+          "bridgeId": "KOL1_B_3",
           "new": false,
           "points": {
             "end": [
@@ -6828,6 +7328,7 @@ const dashboardData = {
         {
           "name": "Edachal",
           "type": "bridge",
+          "bridgeId": "KOL1_B_5",
           "new": false,
           "points": {
             "end": [
@@ -6842,6 +7343,7 @@ const dashboardData = {
         {
           "name": "Ediyakadavu",
           "type": "bridge",
+          "bridgeId": "KOL1_B_6",
           "new": false,
           "points": {
             "end": [
@@ -6856,6 +7358,7 @@ const dashboardData = {
         {
           "name": "Karuthrakadavu",
           "type": "bridge",
+          "bridgeId": "KOL1_B_12",
           "new": false,
           "points": {
             "end": [
@@ -6870,6 +7373,7 @@ const dashboardData = {
         {
           "name": "Kattayil",
           "type": "bridge",
+          "bridgeId": "KOL1_B_11",
           "new": false,
           "points": {
             "end": [
@@ -6884,6 +7388,7 @@ const dashboardData = {
         {
           "name": "Kummalloor",
           "type": "bridge",
+          "bridgeId": "KOL1_B_1",
           "new": false,
           "points": {
             "end": [
@@ -6898,6 +7403,7 @@ const dashboardData = {
         {
           "name": "kuttoor",
           "type": "bridge",
+          "bridgeId": "KOL1_B_7",
           "new": false,
           "points": {
             "end": [
@@ -6912,6 +7418,7 @@ const dashboardData = {
         {
           "name": "Maniyamkulam",
           "type": "bridge",
+          "bridgeId": "KOL1_B_8",
           "new": false,
           "points": {
             "end": [
@@ -6926,6 +7433,7 @@ const dashboardData = {
         {
           "name": "Mannayam",
           "type": "culvert",
+          "bridgeId": "KOL1_C_1",
           "new": false,
           "points": {
             "central": [
@@ -6937,6 +7445,7 @@ const dashboardData = {
         {
           "name": "Marakkulam Bridge",
           "type": "bridge",
+          "bridgeId": "KOL1_B_14",
           "new": false,
           "points": {
             "end": [
@@ -6951,6 +7460,7 @@ const dashboardData = {
         {
           "name": "Meenadu",
           "type": "bridge",
+          "bridgeId": "KOL1_B_13",
           "new": false,
           "points": {
             "end": [
@@ -6965,6 +7475,7 @@ const dashboardData = {
         {
           "name": "Pallimon",
           "type": "bridge",
+          "bridgeId": "KOL1_B_9",
           "new": false,
           "points": {
             "end": [
@@ -6979,6 +7490,7 @@ const dashboardData = {
         {
           "name": "Plakkadu",
           "type": "bridge",
+          "bridgeId": "KOL1_B_4",
           "new": false,
           "points": {
             "end": [
@@ -7008,6 +7520,7 @@ const dashboardData = {
         {
           "name": "Ashramam link road phase 3",
           "type": "bridge",
+          "bridgeId": "KOL2_B_9",
           "new": true,
           "points": {
             "end": [
@@ -7022,6 +7535,7 @@ const dashboardData = {
         {
           "name": "Ayathil bridge",
           "type": "bridge",
+          "bridgeId": "KOL2_B_5",
           "new": false,
           "points": {
             "end": [
@@ -7036,6 +7550,7 @@ const dashboardData = {
         {
           "name": "Choorangal Bridge",
           "type": "culvert",
+          "bridgeId": "KOL2_C_1",
           "new": false,
           "points": {
             "central": [
@@ -7047,6 +7562,7 @@ const dashboardData = {
         {
           "name": "Eravipuram Bridge",
           "type": "bridge",
+          "bridgeId": "KOL2_B_1",
           "new": false,
           "points": {
             "end": [
@@ -7061,6 +7577,7 @@ const dashboardData = {
         {
           "name": "Ezhavappalam",
           "type": "culvert",
+          "bridgeId": "KOL2_C_2",
           "new": false,
           "points": {
             "central": [
@@ -7072,6 +7589,7 @@ const dashboardData = {
         {
           "name": "Kandachira Brdge",
           "type": "bridge",
+          "bridgeId": "KOL2_B_4",
           "new": false,
           "points": {
             "end": [
@@ -7086,6 +7604,7 @@ const dashboardData = {
         {
           "name": "Kochupilammoodu Bridge",
           "type": "bridge",
+          "bridgeId": "KOL2_B_6",
           "new": false,
           "points": {
             "end": [
@@ -7100,6 +7619,7 @@ const dashboardData = {
         {
           "name": "Muttakkavu bridge",
           "type": "bridge",
+          "bridgeId": "KOL2_B_8",
           "new": false,
           "points": {
             "end": [
@@ -7114,6 +7634,7 @@ const dashboardData = {
         {
           "name": "Pandakassala Bridge",
           "type": "bridge",
+          "bridgeId": "KOL2_B_3",
           "new": false,
           "points": {
             "end": [
@@ -7128,6 +7649,7 @@ const dashboardData = {
         {
           "name": "ROB near SP office",
           "type": "bridge",
+          "bridgeId": "KOL2_B_7",
           "new": false,
           "points": {
             "end": [
@@ -7142,6 +7664,7 @@ const dashboardData = {
         {
           "name": "Thanni Bridge",
           "type": "bridge",
+          "bridgeId": "KOL2_B_2",
           "new": false,
           "points": {
             "end": [
@@ -7156,6 +7679,7 @@ const dashboardData = {
         {
           "name": "Valiyamadam - Oottukuzhy bridge",
           "type": "culvert",
+          "bridgeId": "KOL2_C_3",
           "new": false,
           "points": {
             "central": [
@@ -7182,6 +7706,7 @@ const dashboardData = {
         {
           "name": "Ayiramthengu Bridge",
           "type": "bridge",
+          "bridgeId": "KAR_B_13",
           "new": true,
           "points": {
             "end": [
@@ -7196,6 +7721,7 @@ const dashboardData = {
         {
           "name": "CHAMPAKADAVU BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_9",
           "new": false,
           "points": {
             "end": [
@@ -7210,6 +7736,7 @@ const dashboardData = {
         {
           "name": "CHEEKKAL KADAVU BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_4",
           "new": false,
           "points": {
             "end": [
@@ -7224,6 +7751,7 @@ const dashboardData = {
         {
           "name": "DALAVAPURAM PALLIKKODI BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_5",
           "new": false,
           "points": {
             "end": [
@@ -7238,6 +7766,7 @@ const dashboardData = {
         {
           "name": "KALLUKADAVU BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_2",
           "new": false,
           "points": {
             "end": [
@@ -7252,6 +7781,7 @@ const dashboardData = {
         {
           "name": "Kallumoottilkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KAR_B_11",
           "new": false,
           "points": {
             "end": [
@@ -7266,6 +7796,7 @@ const dashboardData = {
         {
           "name": "Karimpinpuzha bridge",
           "type": "bridge",
+          "bridgeId": "KAR_B_17",
           "new": false,
           "points": {
             "end": [
@@ -7280,6 +7811,7 @@ const dashboardData = {
         {
           "name": "KAROOR KADAVU BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_22",
           "new": false,
           "points": {
             "end": [
@@ -7294,6 +7826,7 @@ const dashboardData = {
         {
           "name": "KOORIKKUZHI BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_18",
           "new": false,
           "points": {
             "end": [
@@ -7308,6 +7841,7 @@ const dashboardData = {
         {
           "name": "KULASHEKARAPURAM BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_20",
           "new": false,
           "points": {
             "end": [
@@ -7322,6 +7856,7 @@ const dashboardData = {
         {
           "name": "malumel kadavu bridge",
           "type": "bridge",
+          "bridgeId": "KAR_B_3",
           "new": false,
           "points": {
             "end": [
@@ -7336,6 +7871,7 @@ const dashboardData = {
         {
           "name": "MUKUNDAPURAM BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_8",
           "new": false,
           "points": {
             "end": [
@@ -7350,6 +7886,7 @@ const dashboardData = {
         {
           "name": "OLD DALAVAPURAM BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_10",
           "new": false,
           "points": {
             "end": [
@@ -7364,6 +7901,7 @@ const dashboardData = {
         {
           "name": "PALATHIN KADAVU BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_19",
           "new": false,
           "points": {
             "end": [
@@ -7378,6 +7916,7 @@ const dashboardData = {
         {
           "name": "PANIKKAR KADAVU BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_7",
           "new": false,
           "points": {
             "end": [
@@ -7392,6 +7931,7 @@ const dashboardData = {
         {
           "name": "PAVUMBA BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_6",
           "new": false,
           "points": {
             "end": [
@@ -7406,6 +7946,7 @@ const dashboardData = {
         {
           "name": "PAVUMBA BRIDGE - KARUNAGAPPALLY",
           "type": "bridge",
+          "bridgeId": "KAR_B_15",
           "new": true,
           "points": {
             "end": [
@@ -7420,6 +7961,7 @@ const dashboardData = {
         {
           "name": "THODIYOOR BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_16",
           "new": false,
           "points": {
             "end": [
@@ -7434,6 +7976,7 @@ const dashboardData = {
         {
           "name": "VEETINAL BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAR_B_21",
           "new": false,
           "points": {
             "end": [
@@ -7448,6 +7991,7 @@ const dashboardData = {
         {
           "name": "VETTIYATHODU",
           "type": "bridge",
+          "bridgeId": "KAR_B_12",
           "new": false,
           "points": {
             "end": [
@@ -7477,6 +8021,7 @@ const dashboardData = {
         {
           "name": "Annoor Cherukunnu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_57",
           "new": false,
           "points": {
             "end": [
@@ -7491,6 +8036,7 @@ const dashboardData = {
         {
           "name": "Anthamon Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2561",
           "new": false,
           "points": {
             "end": [
@@ -7505,6 +8051,7 @@ const dashboardData = {
         {
           "name": "Arattupuzha Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2562",
           "new": false,
           "points": {
             "end": [
@@ -7519,6 +8066,7 @@ const dashboardData = {
         {
           "name": "Arkkannoor Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2563",
           "new": false,
           "points": {
             "end": [
@@ -7533,6 +8081,7 @@ const dashboardData = {
         {
           "name": "Aruvalakkuzhy Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_48",
           "new": false,
           "points": {
             "end": [
@@ -7547,6 +8096,7 @@ const dashboardData = {
         {
           "name": "Avaneeswaram Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2565",
           "new": false,
           "points": {
             "end": [
@@ -7561,6 +8111,7 @@ const dashboardData = {
         {
           "name": "Avaneeswaram Small Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2566",
           "new": false,
           "points": {
             "end": [
@@ -7575,6 +8126,7 @@ const dashboardData = {
         {
           "name": "Ayathila bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_27",
           "new": false,
           "points": {
             "end": [
@@ -7589,6 +8141,7 @@ const dashboardData = {
         {
           "name": "Ayiranalloor Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2568",
           "new": false,
           "points": {
             "end": [
@@ -7603,6 +8156,7 @@ const dashboardData = {
         {
           "name": "Ayoor Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_1",
           "new": false,
           "points": {
             "end": [
@@ -7617,6 +8171,7 @@ const dashboardData = {
         {
           "name": "Chadayamangalam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2570",
           "new": false,
           "points": {
             "end": [
@@ -7631,6 +8186,7 @@ const dashboardData = {
         {
           "name": "Chakkuvaraykal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_44",
           "new": false,
           "points": {
             "end": [
@@ -7645,6 +8201,7 @@ const dashboardData = {
         {
           "name": "Channattumukku bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_24",
           "new": false,
           "points": {
             "end": [
@@ -7659,6 +8216,7 @@ const dashboardData = {
         {
           "name": "Chemman Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_62",
           "new": false,
           "points": {
             "end": [
@@ -7673,6 +8231,7 @@ const dashboardData = {
         {
           "name": "Chemmanthoor Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2574",
           "new": false,
           "points": {
             "end": [
@@ -7687,6 +8246,7 @@ const dashboardData = {
         {
           "name": "cherukulam bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_28",
           "new": false,
           "points": {
             "end": [
@@ -7701,6 +8261,7 @@ const dashboardData = {
         {
           "name": "Cherupoika Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_56",
           "new": false,
           "points": {
             "end": [
@@ -7715,6 +8276,7 @@ const dashboardData = {
         {
           "name": "Edakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_59",
           "new": false,
           "points": {
             "end": [
@@ -7729,6 +8291,7 @@ const dashboardData = {
         {
           "name": "Edamon Canal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2578",
           "new": false,
           "points": {
             "end": [
@@ -7743,6 +8306,7 @@ const dashboardData = {
         {
           "name": "Elikattoor New Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_58",
           "new": false,
           "points": {
             "end": [
@@ -7757,6 +8321,7 @@ const dashboardData = {
         {
           "name": "Elikkattoor Old Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2580",
           "new": false,
           "points": {
             "end": [
@@ -7771,6 +8336,7 @@ const dashboardData = {
         {
           "name": "Enathu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_54",
           "new": false,
           "points": {
             "end": [
@@ -7785,6 +8351,7 @@ const dashboardData = {
         {
           "name": "enjempu Canal Bridge ( KIP Canal )",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2582",
           "new": false,
           "points": {
             "end": [
@@ -7799,6 +8366,7 @@ const dashboardData = {
         {
           "name": "ERAPPIL BRIDGE",
           "type": "bridge",
+          "bridgeId": "KOT1_B_26",
           "new": false,
           "points": {
             "end": [
@@ -7813,6 +8381,7 @@ const dashboardData = {
         {
           "name": "Injakadu Kodiyattukadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_51",
           "new": false,
           "points": {
             "end": [
@@ -7827,6 +8396,7 @@ const dashboardData = {
         {
           "name": "Kaavikadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2585",
           "new": false,
           "points": {
             "end": [
@@ -7841,6 +8411,7 @@ const dashboardData = {
         {
           "name": "Kadakkamon Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2586",
           "new": false,
           "points": {
             "end": [
@@ -7855,6 +8426,7 @@ const dashboardData = {
         {
           "name": "Kadakkod Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_66",
           "new": false,
           "points": {
             "end": [
@@ -7869,6 +8441,7 @@ const dashboardData = {
         {
           "name": "Kadavaram Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_7",
           "new": false,
           "points": {
             "end": [
@@ -7883,6 +8456,7 @@ const dashboardData = {
         {
           "name": "Kaduvathodu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2589",
           "new": false,
           "points": {
             "end": [
@@ -7897,6 +8471,7 @@ const dashboardData = {
         {
           "name": "Kakkodu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_21",
           "new": false,
           "points": {
             "end": [
@@ -7911,6 +8486,7 @@ const dashboardData = {
         {
           "name": "Kalayapuram Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2591",
           "new": false,
           "points": {
             "end": [
@@ -7925,6 +8501,7 @@ const dashboardData = {
         {
           "name": "Kalladathanni Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_23",
           "new": false,
           "points": {
             "end": [
@@ -7939,6 +8516,7 @@ const dashboardData = {
         {
           "name": "Kallumkadvu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_61",
           "new": false,
           "points": {
             "end": [
@@ -7953,6 +8531,7 @@ const dashboardData = {
         {
           "name": "Kampancode Choola Bridge New",
           "type": "bridge",
+          "bridgeId": "KOT1_B_52",
           "new": false,
           "points": {
             "end": [
@@ -7967,6 +8546,7 @@ const dashboardData = {
         {
           "name": "Kampancode Choola Bridge Old",
           "type": "bridge",
+          "bridgeId": "KOT1_B_53",
           "new": false,
           "points": {
             "end": [
@@ -7981,6 +8561,7 @@ const dashboardData = {
         {
           "name": "kaniyampadikkal bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_65",
           "new": false,
           "points": {
             "end": [
@@ -7995,6 +8576,7 @@ const dashboardData = {
         {
           "name": "Karinganoor Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_40",
           "new": false,
           "points": {
             "end": [
@@ -8009,6 +8591,7 @@ const dashboardData = {
         {
           "name": "Kattayil Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2598",
           "new": false,
           "points": {
             "end": [
@@ -8023,6 +8606,7 @@ const dashboardData = {
         {
           "name": "KIP Canal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_46",
           "new": false,
           "points": {
             "end": [
@@ -8037,6 +8621,7 @@ const dashboardData = {
         {
           "name": "KIP Cnal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2600",
           "new": false,
           "points": {
             "end": [
@@ -8051,6 +8636,7 @@ const dashboardData = {
         {
           "name": "Kollera Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_4",
           "new": false,
           "points": {
             "end": [
@@ -8065,6 +8651,7 @@ const dashboardData = {
         {
           "name": "Kottara Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_36",
           "new": false,
           "points": {
             "end": [
@@ -8079,6 +8666,7 @@ const dashboardData = {
         {
           "name": "Kovoor Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2603",
           "new": false,
           "points": {
             "end": [
@@ -8093,6 +8681,7 @@ const dashboardData = {
         {
           "name": "Kozhipalam ( SN puram )",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2604",
           "new": false,
           "points": {
             "end": [
@@ -8107,6 +8696,7 @@ const dashboardData = {
         {
           "name": "Kulathupuzha Temple Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_11",
           "new": false,
           "points": {
             "end": [
@@ -8121,6 +8711,7 @@ const dashboardData = {
         {
           "name": "kumbhavuruty bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_15",
           "new": false,
           "points": {
             "end": [
@@ -8135,6 +8726,7 @@ const dashboardData = {
         {
           "name": "Kundarapadi Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2607",
           "new": false,
           "points": {
             "end": [
@@ -8149,6 +8741,7 @@ const dashboardData = {
         {
           "name": "Kundayam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2608",
           "new": false,
           "points": {
             "end": [
@@ -8163,6 +8756,7 @@ const dashboardData = {
         {
           "name": "Kunnathur Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_3",
           "new": false,
           "points": {
             "end": [
@@ -8177,6 +8771,7 @@ const dashboardData = {
         {
           "name": "Kura Overbridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2610",
           "new": false,
           "points": {
             "end": [
@@ -8191,6 +8786,7 @@ const dashboardData = {
         {
           "name": "Madathil Ambalam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2611",
           "new": false,
           "points": {
             "end": [
@@ -8205,6 +8801,7 @@ const dashboardData = {
         {
           "name": "Makkulam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_63",
           "new": false,
           "points": {
             "end": [
@@ -8219,6 +8816,7 @@ const dashboardData = {
         {
           "name": "Maloor Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2613",
           "new": false,
           "points": {
             "end": [
@@ -8233,6 +8831,7 @@ const dashboardData = {
         {
           "name": "Manalar Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2614",
           "new": false,
           "points": {
             "end": [
@@ -8247,6 +8846,7 @@ const dashboardData = {
         {
           "name": "Manaluvattam",
           "type": "bridge",
+          "bridgeId": "KOT1_B_30",
           "new": false,
           "points": {
             "end": [
@@ -8261,6 +8861,7 @@ const dashboardData = {
         {
           "name": "Mangadu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2616",
           "new": false,
           "points": {
             "end": [
@@ -8275,6 +8876,7 @@ const dashboardData = {
         {
           "name": "Maruthamonpally Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_37",
           "new": false,
           "points": {
             "end": [
@@ -8289,6 +8891,7 @@ const dashboardData = {
         {
           "name": "Mathira Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_9",
           "new": false,
           "points": {
             "end": [
@@ -8303,6 +8906,7 @@ const dashboardData = {
         {
           "name": "Medathal Chappath Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_14",
           "new": false,
           "points": {
             "end": [
@@ -8317,6 +8921,7 @@ const dashboardData = {
         {
           "name": "Mellila Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_42",
           "new": false,
           "points": {
             "end": [
@@ -8331,6 +8936,7 @@ const dashboardData = {
         {
           "name": "Mukkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_12",
           "new": false,
           "points": {
             "end": [
@@ -8345,6 +8951,7 @@ const dashboardData = {
         {
           "name": "Muppathadi Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_10",
           "new": false,
           "points": {
             "end": [
@@ -8359,6 +8966,7 @@ const dashboardData = {
         {
           "name": "Muttathukadavu ( Muttathara ) Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_60",
           "new": false,
           "points": {
             "end": [
@@ -8373,6 +8981,7 @@ const dashboardData = {
         {
           "name": "Mylom Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_50",
           "new": false,
           "points": {
             "end": [
@@ -8387,6 +8996,7 @@ const dashboardData = {
         {
           "name": "Nadutherry Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2625",
           "new": false,
           "points": {
             "end": [
@@ -8401,6 +9011,7 @@ const dashboardData = {
         {
           "name": "Nedumbara Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_13",
           "new": false,
           "points": {
             "end": [
@@ -8415,6 +9026,7 @@ const dashboardData = {
         {
           "name": "Nedumonkavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_47",
           "new": false,
           "points": {
             "end": [
@@ -8429,6 +9041,7 @@ const dashboardData = {
         {
           "name": "Neduvanoor Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_8",
           "new": false,
           "points": {
             "end": [
@@ -8443,6 +9056,7 @@ const dashboardData = {
         {
           "name": "Neeleswaram - Chungathara Box Culvert",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2629",
           "new": false,
           "points": {
             "end": [
@@ -8457,6 +9071,7 @@ const dashboardData = {
         {
           "name": "Nilamel Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_32",
           "new": false,
           "points": {
             "end": [
@@ -8471,6 +9086,7 @@ const dashboardData = {
         {
           "name": "Njankkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2631",
           "new": false,
           "points": {
             "end": [
@@ -8485,6 +9101,7 @@ const dashboardData = {
         {
           "name": "Pallickal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_2",
           "new": false,
           "points": {
             "end": [
@@ -8499,6 +9116,7 @@ const dashboardData = {
         {
           "name": "Pallikkal Puzhakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_38",
           "new": false,
           "points": {
             "end": [
@@ -8513,6 +9131,7 @@ const dashboardData = {
         {
           "name": "pallimundan bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_31",
           "new": false,
           "points": {
             "end": [
@@ -8527,6 +9146,7 @@ const dashboardData = {
         {
           "name": "Pallivasal bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2635",
           "new": false,
           "points": {
             "end": [
@@ -8541,6 +9161,7 @@ const dashboardData = {
         {
           "name": "Panampatta Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_64",
           "new": false,
           "points": {
             "end": [
@@ -8555,6 +9176,7 @@ const dashboardData = {
         {
           "name": "Paruthiyara Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_49",
           "new": false,
           "points": {
             "end": [
@@ -8569,6 +9191,7 @@ const dashboardData = {
         {
           "name": "Pazhanjikadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2638",
           "new": false,
           "points": {
             "end": [
@@ -8583,6 +9206,7 @@ const dashboardData = {
         {
           "name": "Perappayam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_22",
           "new": false,
           "points": {
             "end": [
@@ -8597,6 +9221,7 @@ const dashboardData = {
         {
           "name": "Peringalloor (Kozhippalam) Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_33",
           "new": false,
           "points": {
             "end": [
@@ -8611,6 +9236,7 @@ const dashboardData = {
         {
           "name": "Pirakkal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2641",
           "new": false,
           "points": {
             "end": [
@@ -8625,6 +9251,7 @@ const dashboardData = {
         {
           "name": "Plapallu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2642",
           "new": false,
           "points": {
             "end": [
@@ -8639,6 +9266,7 @@ const dashboardData = {
         {
           "name": "Poothottam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_16",
           "new": false,
           "points": {
             "end": [
@@ -8653,6 +9281,7 @@ const dashboardData = {
         {
           "name": "Puthaar Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_18",
           "new": false,
           "points": {
             "end": [
@@ -8667,6 +9296,7 @@ const dashboardData = {
         {
           "name": "Puthayam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_34",
           "new": false,
           "points": {
             "end": [
@@ -8681,6 +9311,7 @@ const dashboardData = {
         {
           "name": "Randam Division Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2646",
           "new": false,
           "points": {
             "end": [
@@ -8695,6 +9326,7 @@ const dashboardData = {
         {
           "name": "Sadanandapuram KIP Canal Bridge New",
           "type": "bridge",
+          "bridgeId": "KOT1_B_43",
           "new": false,
           "points": {
             "end": [
@@ -8709,6 +9341,7 @@ const dashboardData = {
         {
           "name": "Sadanandapuram KIP Canal Bridge Old",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2648",
           "new": false,
           "points": {
             "end": [
@@ -8723,6 +9356,7 @@ const dashboardData = {
         {
           "name": "Sadananthapuram Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_55",
           "new": false,
           "points": {
             "end": [
@@ -8737,6 +9371,7 @@ const dashboardData = {
         {
           "name": "Thandankadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_45",
           "new": false,
           "points": {
             "end": [
@@ -8751,6 +9386,7 @@ const dashboardData = {
         {
           "name": "Thenmala Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_6",
           "new": false,
           "points": {
             "end": [
@@ -8765,6 +9401,7 @@ const dashboardData = {
         {
           "name": "Tholikkodu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2652",
           "new": false,
           "points": {
             "end": [
@@ -8779,6 +9416,7 @@ const dashboardData = {
         {
           "name": "Thottathara Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_39",
           "new": false,
           "points": {
             "end": [
@@ -8793,6 +9431,7 @@ const dashboardData = {
         {
           "name": "Thrangodu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_17",
           "new": false,
           "points": {
             "end": [
@@ -8807,6 +9446,7 @@ const dashboardData = {
         {
           "name": "Vallabhankara Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_41",
           "new": false,
           "points": {
             "end": [
@@ -8821,6 +9461,7 @@ const dashboardData = {
         {
           "name": "Vayala Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2657",
           "new": false,
           "points": {
             "end": [
@@ -8835,6 +9476,7 @@ const dashboardData = {
         {
           "name": "Velinalloor Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_35",
           "new": false,
           "points": {
             "end": [
@@ -8849,6 +9491,7 @@ const dashboardData = {
         {
           "name": "Vettipuzha Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2659",
           "new": false,
           "points": {
             "end": [
@@ -8863,6 +9506,7 @@ const dashboardData = {
         {
           "name": "Vettipuzha large Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_5",
           "new": false,
           "points": {
             "end": [
@@ -8877,6 +9521,7 @@ const dashboardData = {
         {
           "name": "Veyakal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_20",
           "new": false,
           "points": {
             "end": [
@@ -8891,6 +9536,7 @@ const dashboardData = {
         {
           "name": "VILAYIL BHAGAM BRIDGE",
           "type": "bridge",
+          "bridgeId": "KOT1_B_29",
           "new": false,
           "points": {
             "end": [
@@ -8905,6 +9551,7 @@ const dashboardData = {
         {
           "name": "Yakshikuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "KOT1_B_L_2664",
           "new": false,
           "points": {
             "end": [
@@ -8934,6 +9581,7 @@ const dashboardData = {
         {
           "name": "Adimalathura Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_L_2874",
           "new": false,
           "points": {
             "end": [
@@ -8948,6 +9596,7 @@ const dashboardData = {
         {
           "name": "Aduvally bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_L_2875",
           "new": false,
           "points": {
             "end": [
@@ -8962,6 +9611,7 @@ const dashboardData = {
         {
           "name": "Alathoor Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_38",
           "new": false,
           "points": {
             "end": [
@@ -8976,6 +9626,7 @@ const dashboardData = {
         {
           "name": "Anappad Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_9",
           "new": false,
           "points": {
             "end": [
@@ -8990,6 +9641,7 @@ const dashboardData = {
         {
           "name": "Anappadu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_10",
           "new": false,
           "points": {
             "end": [
@@ -9004,6 +9656,7 @@ const dashboardData = {
         {
           "name": "Arakkunathukadavu bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_25",
           "new": false,
           "points": {
             "end": [
@@ -9018,6 +9671,7 @@ const dashboardData = {
         {
           "name": "Aruvikkara Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_48",
           "new": true,
           "points": {
             "end": [
@@ -9032,6 +9686,7 @@ const dashboardData = {
         {
           "name": "Aryamkodu bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_60",
           "new": false,
           "points": {
             "end": [
@@ -9046,6 +9701,7 @@ const dashboardData = {
         {
           "name": "Attinpuram Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_L_2882",
           "new": false,
           "points": {
             "end": [
@@ -9060,6 +9716,7 @@ const dashboardData = {
         {
           "name": "Attipra bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_33",
           "new": false,
           "points": {
             "end": [
@@ -9074,6 +9731,7 @@ const dashboardData = {
         {
           "name": "Attipra Culvert",
           "type": "culvert",
+          "bridgeId": "TVM1_C_1",
           "new": true,
           "points": {
             "central": [
@@ -9085,6 +9743,7 @@ const dashboardData = {
         {
           "name": "Ayira Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_26",
           "new": false,
           "points": {
             "end": [
@@ -9099,6 +9758,7 @@ const dashboardData = {
         {
           "name": "Ayiroor-Aruvippuramram Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_39",
           "new": false,
           "points": {
             "end": [
@@ -9113,6 +9773,7 @@ const dashboardData = {
         {
           "name": "Chappath bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_L_2888",
           "new": false,
           "points": {
             "end": [
@@ -9127,6 +9788,7 @@ const dashboardData = {
         {
           "name": "Chittattinkara Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_24",
           "new": false,
           "points": {
             "end": [
@@ -9141,6 +9803,7 @@ const dashboardData = {
         {
           "name": "Chulliyoor Chadachi Marthandam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_49",
           "new": true,
           "points": {
             "end": [
@@ -9155,6 +9818,7 @@ const dashboardData = {
         {
           "name": "ILAVANGAMOOLA",
           "type": "bridge",
+          "bridgeId": "TVM1_B_56",
           "new": false,
           "points": {
             "end": [
@@ -9169,6 +9833,7 @@ const dashboardData = {
         {
           "name": "Janardhanapuram Ottasekharamangalam",
           "type": "bridge",
+          "bridgeId": "TVM1_B_61",
           "new": true,
           "points": {
             "end": [
@@ -9183,6 +9848,7 @@ const dashboardData = {
         {
           "name": "Kadakulam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_8",
           "new": false,
           "points": {
             "end": [
@@ -9197,6 +9863,7 @@ const dashboardData = {
         {
           "name": "Kallikkad - Neyyar Dam new Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_63",
           "new": false,
           "points": {
             "end": [
@@ -9213,6 +9880,7 @@ const dashboardData = {
         {
           "name": "Kallikkadu Mukkunnara bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_3",
           "new": false,
           "points": {
             "end": [
@@ -9227,6 +9895,7 @@ const dashboardData = {
         {
           "name": "Kallupalam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_16",
           "new": false,
           "points": {
             "end": [
@@ -9241,6 +9910,7 @@ const dashboardData = {
         {
           "name": "Kallupalam Bridge(NTA)",
           "type": "bridge",
+          "bridgeId": "TVM1_B_57",
           "new": false,
           "points": {
             "end": [
@@ -9255,6 +9925,7 @@ const dashboardData = {
         {
           "name": "Kalluvarambu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_20",
           "new": false,
           "points": {
             "end": [
@@ -9269,6 +9940,7 @@ const dashboardData = {
         {
           "name": "Kalumugham Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_41",
           "new": false,
           "points": {
             "end": [
@@ -9283,6 +9955,7 @@ const dashboardData = {
         {
           "name": "Karibu Mannadi Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_42",
           "new": false,
           "points": {
             "end": [
@@ -9297,6 +9970,7 @@ const dashboardData = {
         {
           "name": "Keezharoor Kadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_34",
           "new": false,
           "points": {
             "end": [
@@ -9311,6 +9985,7 @@ const dashboardData = {
         {
           "name": "Kollamkonam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_13",
           "new": false,
           "points": {
             "end": [
@@ -9325,6 +10000,7 @@ const dashboardData = {
         {
           "name": "Kulathoor Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_55",
           "new": true,
           "points": {
             "end": [
@@ -9339,6 +10015,7 @@ const dashboardData = {
         {
           "name": "Kundamankadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_5",
           "new": false,
           "points": {
             "end": [
@@ -9353,6 +10030,7 @@ const dashboardData = {
         {
           "name": "Kundamonkadavu Steel bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_4",
           "new": false,
           "points": {
             "end": [
@@ -9367,6 +10045,7 @@ const dashboardData = {
         {
           "name": "Kundaramuzhi bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_11",
           "new": false,
           "points": {
             "end": [
@@ -9381,6 +10060,7 @@ const dashboardData = {
         {
           "name": "Maavilakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_L_2908",
           "new": false,
           "points": {
             "end": [
@@ -9395,6 +10075,7 @@ const dashboardData = {
         {
           "name": "Machel Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_43",
           "new": false,
           "points": {
             "end": [
@@ -9409,6 +10090,7 @@ const dashboardData = {
         {
           "name": "Malayam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_31",
           "new": false,
           "points": {
             "end": [
@@ -9423,6 +10105,7 @@ const dashboardData = {
         {
           "name": "Mambazhakkara Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_36",
           "new": false,
           "points": {
             "end": [
@@ -9437,6 +10120,7 @@ const dashboardData = {
         {
           "name": "Mandapathinkadavu bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_22",
           "new": false,
           "points": {
             "end": [
@@ -9451,6 +10135,7 @@ const dashboardData = {
         {
           "name": "Mangattukadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_18",
           "new": false,
           "points": {
             "end": [
@@ -9465,6 +10150,7 @@ const dashboardData = {
         {
           "name": "Mannadickonam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_53",
           "new": true,
           "points": {
             "end": [
@@ -9479,6 +10165,7 @@ const dashboardData = {
         {
           "name": "Marappalam bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_46",
           "new": false,
           "points": {
             "end": [
@@ -9493,6 +10180,7 @@ const dashboardData = {
         {
           "name": "Mavilakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_15",
           "new": false,
           "points": {
             "end": [
@@ -9507,6 +10195,7 @@ const dashboardData = {
         {
           "name": "Mechira Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_L_2917",
           "new": false,
           "points": {
             "end": [
@@ -9521,6 +10210,7 @@ const dashboardData = {
         {
           "name": "Moonnattumukku bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_19",
           "new": false,
           "points": {
             "end": [
@@ -9535,6 +10225,7 @@ const dashboardData = {
         {
           "name": "Mullaravila Kallupalam (NTA)",
           "type": "bridge",
+          "bridgeId": "TVM1_B_58",
           "new": true,
           "points": {
             "end": [
@@ -9549,6 +10240,7 @@ const dashboardData = {
         {
           "name": "Mylottumoozhi Bridge-1",
           "type": "bridge",
+          "bridgeId": "TVM1_B_45",
           "new": false,
           "points": {
             "end": [
@@ -9563,6 +10255,7 @@ const dashboardData = {
         {
           "name": "Mylottumoozhi Canal bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_44",
           "new": false,
           "points": {
             "end": [
@@ -9577,6 +10270,7 @@ const dashboardData = {
         {
           "name": "Nediyamcode bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_29",
           "new": false,
           "points": {
             "end": [
@@ -9591,6 +10285,7 @@ const dashboardData = {
         {
           "name": "Ottasekharamangalam bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_30",
           "new": false,
           "points": {
             "end": [
@@ -9605,6 +10300,7 @@ const dashboardData = {
         {
           "name": "Palakadavu bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_17",
           "new": false,
           "points": {
             "end": [
@@ -9619,6 +10315,7 @@ const dashboardData = {
         {
           "name": "Panchikkattukadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_1",
           "new": false,
           "points": {
             "end": [
@@ -9633,6 +10330,7 @@ const dashboardData = {
         {
           "name": "Pazhanjipara bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_27",
           "new": false,
           "points": {
             "end": [
@@ -9647,6 +10345,7 @@ const dashboardData = {
         {
           "name": "Pirayimodu old bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_40",
           "new": false,
           "points": {
             "end": [
@@ -9661,6 +10360,7 @@ const dashboardData = {
         {
           "name": "Pirayimoodu Big Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_54",
           "new": true,
           "points": {
             "end": [
@@ -9675,6 +10375,7 @@ const dashboardData = {
         {
           "name": "Plampazhinji bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_14",
           "new": false,
           "points": {
             "end": [
@@ -9689,6 +10390,7 @@ const dashboardData = {
         {
           "name": "Pongamoodu Punnavoor Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_6",
           "new": false,
           "points": {
             "end": [
@@ -9703,6 +10405,7 @@ const dashboardData = {
         {
           "name": "Pongummoodu Archana Nagure",
           "type": "bridge",
+          "bridgeId": "TVM1_B_47",
           "new": false,
           "points": {
             "end": [
@@ -9717,6 +10420,7 @@ const dashboardData = {
         {
           "name": "Poovar old bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_28",
           "new": false,
           "points": {
             "end": [
@@ -9731,6 +10435,7 @@ const dashboardData = {
         {
           "name": "Puthukulam bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_32",
           "new": false,
           "points": {
             "end": [
@@ -9745,6 +10450,7 @@ const dashboardData = {
         {
           "name": "Thottinkara Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_7",
           "new": false,
           "points": {
             "end": [
@@ -9759,6 +10465,7 @@ const dashboardData = {
         {
           "name": "Thrippalavoor bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_35",
           "new": false,
           "points": {
             "end": [
@@ -9773,6 +10480,7 @@ const dashboardData = {
         {
           "name": "Thuruthimoola Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_51",
           "new": true,
           "points": {
             "end": [
@@ -9787,6 +10495,7 @@ const dashboardData = {
         {
           "name": "Venkodu Kodinjamoola Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_37",
           "new": false,
           "points": {
             "end": [
@@ -9801,6 +10510,7 @@ const dashboardData = {
         {
           "name": "Venkulam bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_12",
           "new": false,
           "points": {
             "end": [
@@ -9815,6 +10525,7 @@ const dashboardData = {
         {
           "name": "Vettiyaram Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_62",
           "new": true,
           "points": {
             "end": [
@@ -9829,6 +10540,7 @@ const dashboardData = {
         {
           "name": "Vishnupuram Muttakkade Bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_21",
           "new": false,
           "points": {
             "end": [
@@ -9843,6 +10555,7 @@ const dashboardData = {
         {
           "name": "Vizhinjam bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_2",
           "new": false,
           "points": {
             "end": [
@@ -9858,6 +10571,7 @@ const dashboardData = {
         {
           "name": "Vizhinjam old bridge",
           "type": "bridge",
+          "bridgeId": "TVM1_B_L_2939",
           "new": false,
           "points": {
             "end": [
@@ -9887,6 +10601,7 @@ const dashboardData = {
         {
           "name": "10th mile stone Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_11",
           "new": false,
           "points": {
             "end": [
@@ -9901,6 +10616,7 @@ const dashboardData = {
         {
           "name": "Anad Bridge (Nagachery)",
           "type": "bridge",
+          "bridgeId": "TVM2_B_41",
           "new": false,
           "points": {
             "end": [
@@ -9915,6 +10631,7 @@ const dashboardData = {
         {
           "name": "Anad minor Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_44",
           "new": false,
           "points": {
             "end": [
@@ -9929,6 +10646,7 @@ const dashboardData = {
         {
           "name": "Anappara Minor Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_25",
           "new": false,
           "points": {
             "end": [
@@ -9943,6 +10661,7 @@ const dashboardData = {
         {
           "name": "Aniyilakadavu bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_21",
           "new": false,
           "points": {
             "end": [
@@ -9957,6 +10676,7 @@ const dashboardData = {
         {
           "name": "Aruvikkara Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_34",
           "new": false,
           "points": {
             "end": [
@@ -9971,6 +10691,7 @@ const dashboardData = {
         {
           "name": "Aruvippuram Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_48",
           "new": false,
           "points": {
             "end": [
@@ -9985,6 +10706,7 @@ const dashboardData = {
         {
           "name": "Aryanad Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_29",
           "new": false,
           "points": {
             "end": [
@@ -9999,6 +10721,7 @@ const dashboardData = {
         {
           "name": "Attinpuram Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_46",
           "new": false,
           "points": {
             "end": [
@@ -10013,6 +10736,7 @@ const dashboardData = {
         {
           "name": "Chalakuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_61",
           "new": false,
           "points": {
             "end": [
@@ -10027,6 +10751,7 @@ const dashboardData = {
         {
           "name": "Chanichalkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_26",
           "new": false,
           "points": {
             "end": [
@@ -10041,6 +10766,7 @@ const dashboardData = {
         {
           "name": "Chappath Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_20",
           "new": false,
           "points": {
             "end": [
@@ -10055,6 +10781,7 @@ const dashboardData = {
         {
           "name": "Chellangi Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_55",
           "new": false,
           "points": {
             "end": [
@@ -10069,6 +10796,7 @@ const dashboardData = {
         {
           "name": "Chippanchira Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_57",
           "new": false,
           "points": {
             "end": [
@@ -10083,6 +10811,7 @@ const dashboardData = {
         {
           "name": "Chippanchira Old Iron Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_56",
           "new": false,
           "points": {
             "end": [
@@ -10097,6 +10826,7 @@ const dashboardData = {
         {
           "name": "Chittar Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_35",
           "new": false,
           "points": {
             "end": [
@@ -10111,6 +10841,7 @@ const dashboardData = {
         {
           "name": "EMS Park Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_71",
           "new": true,
           "points": {
             "end": [
@@ -10125,6 +10856,7 @@ const dashboardData = {
         {
           "name": "Kallampara Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_12",
           "new": false,
           "points": {
             "end": [
@@ -10139,6 +10871,7 @@ const dashboardData = {
         {
           "name": "Kambipalam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_62",
           "new": false,
           "points": {
             "end": [
@@ -10153,6 +10886,7 @@ const dashboardData = {
         {
           "name": "Kandukuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_2",
           "new": false,
           "points": {
             "end": [
@@ -10167,6 +10901,7 @@ const dashboardData = {
         {
           "name": "Kaniyapuram Bridge (Singappoormukku Bridge)",
           "type": "bridge",
+          "bridgeId": "TVM2_B_50",
           "new": false,
           "points": {
             "end": [
@@ -10181,6 +10916,7 @@ const dashboardData = {
         {
           "name": "Kannanmoola Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_67",
           "new": false,
           "points": {
             "end": [
@@ -10195,6 +10931,7 @@ const dashboardData = {
         {
           "name": "Karakulam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_7",
           "new": false,
           "points": {
             "end": [
@@ -10209,6 +10946,7 @@ const dashboardData = {
         {
           "name": "Kariyodu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_33",
           "new": false,
           "points": {
             "end": [
@@ -10223,6 +10961,7 @@ const dashboardData = {
         {
           "name": "Koovakkudy New Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_24",
           "new": false,
           "points": {
             "end": [
@@ -10237,6 +10976,7 @@ const dashboardData = {
         {
           "name": "Koovakkudy Old Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_23",
           "new": false,
           "points": {
             "end": [
@@ -10251,6 +10991,7 @@ const dashboardData = {
         {
           "name": "Kovilkkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_22",
           "new": false,
           "points": {
             "end": [
@@ -10265,6 +11006,7 @@ const dashboardData = {
         {
           "name": "Kulashekaram Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_59",
           "new": false,
           "points": {
             "end": [
@@ -10279,6 +11021,7 @@ const dashboardData = {
         {
           "name": "Kumbilmoodu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_36",
           "new": false,
           "points": {
             "end": [
@@ -10293,6 +11036,7 @@ const dashboardData = {
         {
           "name": "Manikandeswaram Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_60",
           "new": false,
           "points": {
             "end": [
@@ -10307,6 +11051,7 @@ const dashboardData = {
         {
           "name": "Mannamoola Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_65",
           "new": false,
           "points": {
             "end": [
@@ -10321,6 +11066,7 @@ const dashboardData = {
         {
           "name": "Marapalam bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_66",
           "new": false,
           "points": {
             "end": [
@@ -10335,6 +11081,7 @@ const dashboardData = {
         {
           "name": "Maruthankuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_68",
           "new": false,
           "points": {
             "end": [
@@ -10349,6 +11096,7 @@ const dashboardData = {
         {
           "name": "Maruthoor bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_4",
           "new": false,
           "points": {
             "end": [
@@ -10363,6 +11111,7 @@ const dashboardData = {
         {
           "name": "Meenmoodu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_52",
           "new": false,
           "points": {
             "end": [
@@ -10377,6 +11126,7 @@ const dashboardData = {
         {
           "name": "Moolayam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_54",
           "new": false,
           "points": {
             "end": [
@@ -10391,6 +11141,7 @@ const dashboardData = {
         {
           "name": "Mullassery Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_1",
           "new": false,
           "points": {
             "end": [
@@ -10405,6 +11156,7 @@ const dashboardData = {
         {
           "name": "Murinjapalam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_69",
           "new": false,
           "points": {
             "end": [
@@ -10419,6 +11171,7 @@ const dashboardData = {
         {
           "name": "Muthiyankavu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_30",
           "new": false,
           "points": {
             "end": [
@@ -10433,6 +11186,7 @@ const dashboardData = {
         {
           "name": "Mylamoodu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_49",
           "new": false,
           "points": {
             "end": [
@@ -10447,6 +11201,7 @@ const dashboardData = {
         {
           "name": "Mylottumoozhi New Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_37",
           "new": false,
           "points": {
             "end": [
@@ -10461,6 +11216,7 @@ const dashboardData = {
         {
           "name": "Mylottumoozhi Old Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_38",
           "new": false,
           "points": {
             "end": [
@@ -10475,6 +11231,7 @@ const dashboardData = {
         {
           "name": "Pallipuram Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_17",
           "new": false,
           "points": {
             "end": [
@@ -10489,6 +11246,7 @@ const dashboardData = {
         {
           "name": "Palode Bridge (New)",
           "type": "bridge",
+          "bridgeId": "TVM2_B_42",
           "new": false,
           "points": {
             "end": [
@@ -10503,6 +11261,7 @@ const dashboardData = {
         {
           "name": "Palode old Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_43",
           "new": false,
           "points": {
             "end": [
@@ -10517,6 +11276,7 @@ const dashboardData = {
         {
           "name": "Panayamuttom Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_58",
           "new": false,
           "points": {
             "end": [
@@ -10531,6 +11291,7 @@ const dashboardData = {
         {
           "name": "Parambil Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_16",
           "new": false,
           "points": {
             "end": [
@@ -10545,6 +11306,7 @@ const dashboardData = {
         {
           "name": "Paruthikuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_31",
           "new": false,
           "points": {
             "end": [
@@ -10559,6 +11321,7 @@ const dashboardData = {
         {
           "name": "Pazhakutty Bridge 2",
           "type": "bridge",
+          "bridgeId": "TVM2_B_3",
           "new": false,
           "points": {
             "end": [
@@ -10573,6 +11336,7 @@ const dashboardData = {
         {
           "name": "Perukoor Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_10",
           "new": false,
           "points": {
             "end": [
@@ -10587,6 +11351,7 @@ const dashboardData = {
         {
           "name": "Ponnamchundu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_32",
           "new": false,
           "points": {
             "end": [
@@ -10601,6 +11366,7 @@ const dashboardData = {
         {
           "name": "Pullampara Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_51",
           "new": false,
           "points": {
             "end": [
@@ -10615,6 +11381,7 @@ const dashboardData = {
         {
           "name": "Puthenpalam",
           "type": "bridge",
+          "bridgeId": "TVM2_B_63",
           "new": true,
           "points": {
             "end": [
@@ -10629,6 +11396,7 @@ const dashboardData = {
         {
           "name": "Puthenpalam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_45",
           "new": false,
           "points": {
             "end": [
@@ -10643,6 +11411,7 @@ const dashboardData = {
         {
           "name": "Puthukulangara Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_28",
           "new": false,
           "points": {
             "end": [
@@ -10657,6 +11426,7 @@ const dashboardData = {
         {
           "name": "Sooryakanthi Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_27",
           "new": false,
           "points": {
             "end": [
@@ -10671,6 +11441,7 @@ const dashboardData = {
         {
           "name": "Thekkada Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_6",
           "new": false,
           "points": {
             "end": [
@@ -10685,6 +11456,7 @@ const dashboardData = {
         {
           "name": "Thennoor Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_40",
           "new": false,
           "points": {
             "end": [
@@ -10699,6 +11471,7 @@ const dashboardData = {
         {
           "name": "Thottumukku Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_15",
           "new": false,
           "points": {
             "end": [
@@ -10713,6 +11486,7 @@ const dashboardData = {
         {
           "name": "Thycad Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_8",
           "new": false,
           "points": {
             "end": [
@@ -10727,6 +11501,7 @@ const dashboardData = {
         {
           "name": "Udiyanoor Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_64",
           "new": false,
           "points": {
             "end": [
@@ -10741,6 +11516,7 @@ const dashboardData = {
         {
           "name": "UthirapettyNeduveli Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_39",
           "new": false,
           "points": {
             "end": [
@@ -10755,6 +11531,7 @@ const dashboardData = {
         {
           "name": "Valicode Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_18",
           "new": false,
           "points": {
             "end": [
@@ -10769,6 +11546,7 @@ const dashboardData = {
         {
           "name": "Vanchuvam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_47",
           "new": false,
           "points": {
             "end": [
@@ -10783,6 +11561,7 @@ const dashboardData = {
         {
           "name": "Vayyattinkara Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_70",
           "new": false,
           "points": {
             "end": [
@@ -10797,6 +11576,7 @@ const dashboardData = {
         {
           "name": "Vazhayila Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_14",
           "new": false,
           "points": {
             "end": [
@@ -10811,6 +11591,7 @@ const dashboardData = {
         {
           "name": "Vellanad Eliyavoor Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_19",
           "new": false,
           "points": {
             "end": [
@@ -10825,6 +11606,7 @@ const dashboardData = {
         {
           "name": "Vellumannady Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_53",
           "new": false,
           "points": {
             "end": [
@@ -10839,6 +11621,7 @@ const dashboardData = {
         {
           "name": "Vembayam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM2_B_9",
           "new": false,
           "points": {
             "end": [
@@ -10853,6 +11636,7 @@ const dashboardData = {
         {
           "name": "Vettinad Bridge 1",
           "type": "bridge",
+          "bridgeId": "TVM2_B_13",
           "new": false,
           "points": {
             "end": [
@@ -10867,6 +11651,7 @@ const dashboardData = {
         {
           "name": "Vettinad Bridge 2",
           "type": "bridge",
+          "bridgeId": "TVM2_B_5",
           "new": false,
           "points": {
             "end": [
@@ -10896,6 +11681,7 @@ const dashboardData = {
         {
           "name": "Anamugham new bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_57",
           "new": false,
           "points": {
             "end": [
@@ -10910,6 +11696,7 @@ const dashboardData = {
         {
           "name": "Anamugham old bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_56",
           "new": false,
           "points": {
             "end": [
@@ -10924,6 +11711,7 @@ const dashboardData = {
         {
           "name": "Arattuvazhi bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_28",
           "new": false,
           "points": {
             "end": [
@@ -10938,6 +11726,7 @@ const dashboardData = {
         {
           "name": "Attukal bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_25",
           "new": false,
           "points": {
             "end": [
@@ -10952,6 +11741,7 @@ const dashboardData = {
         {
           "name": "Ayilam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_21",
           "new": false,
           "points": {
             "end": [
@@ -10966,6 +11756,7 @@ const dashboardData = {
         {
           "name": "Ayiroor bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_20",
           "new": false,
           "points": {
             "end": [
@@ -10980,6 +11771,7 @@ const dashboardData = {
         {
           "name": "Azhoorkadavu bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_16",
           "new": false,
           "points": {
             "end": [
@@ -10994,6 +11786,7 @@ const dashboardData = {
         {
           "name": "Chanankara bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_4",
           "new": false,
           "points": {
             "end": [
@@ -11008,6 +11801,7 @@ const dashboardData = {
         {
           "name": "Cherkaram bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_9",
           "new": false,
           "points": {
             "end": [
@@ -11022,6 +11816,7 @@ const dashboardData = {
         {
           "name": "Cheruvalli Mukku Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_45",
           "new": false,
           "points": {
             "end": [
@@ -11036,6 +11831,7 @@ const dashboardData = {
         {
           "name": "Chevattikkadu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_41",
           "new": false,
           "points": {
             "end": [
@@ -11050,6 +11846,7 @@ const dashboardData = {
         {
           "name": "Choottayil Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_68",
           "new": false,
           "points": {
             "end": [
@@ -11064,6 +11861,7 @@ const dashboardData = {
         {
           "name": "Edapazhanji bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_33",
           "new": false,
           "points": {
             "end": [
@@ -11078,6 +11876,7 @@ const dashboardData = {
         {
           "name": "Erappupalam",
           "type": "bridge",
+          "bridgeId": "TVM3_B_63",
           "new": false,
           "points": {
             "end": [
@@ -11092,6 +11891,7 @@ const dashboardData = {
         {
           "name": "Gandhipuram bridge",
           "type": "culvert",
+          "bridgeId": "TVM3_C_1",
           "new": false,
           "points": {
             "central": [
@@ -11103,6 +11903,7 @@ const dashboardData = {
         {
           "name": "Iranimuttom bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_48",
           "new": false,
           "points": {
             "end": [
@@ -11117,6 +11918,7 @@ const dashboardData = {
         {
           "name": "Irattakalangu bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_59",
           "new": false,
           "points": {
             "end": [
@@ -11131,6 +11933,7 @@ const dashboardData = {
         {
           "name": "Jagathy new bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_32",
           "new": false,
           "points": {
             "end": [
@@ -11145,6 +11948,7 @@ const dashboardData = {
         {
           "name": "Jagathy old bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_31",
           "new": false,
           "points": {
             "end": [
@@ -11159,6 +11963,7 @@ const dashboardData = {
         {
           "name": "Kadakkavoor Thodu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_53",
           "new": false,
           "points": {
             "end": [
@@ -11173,6 +11978,7 @@ const dashboardData = {
         {
           "name": "Kallana bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_17",
           "new": false,
           "points": {
             "end": [
@@ -11187,6 +11993,7 @@ const dashboardData = {
         {
           "name": "Kandu Krishi palam/ Sai Gramam Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_47",
           "new": false,
           "points": {
             "end": [
@@ -11201,6 +12008,7 @@ const dashboardData = {
         {
           "name": "Kaniyapuram Bridge(Singappoormukku bridge)",
           "type": "bridge",
+          "bridgeId": "TVM3_B_67",
           "new": false,
           "points": {
             "end": [
@@ -11215,6 +12023,7 @@ const dashboardData = {
         {
           "name": "Kappil bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_10",
           "new": false,
           "points": {
             "end": [
@@ -11229,6 +12038,7 @@ const dashboardData = {
         {
           "name": "Karichara bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_49",
           "new": false,
           "points": {
             "end": [
@@ -11243,6 +12053,7 @@ const dashboardData = {
         {
           "name": "Karunilacode bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_14",
           "new": false,
           "points": {
             "end": [
@@ -11257,6 +12068,7 @@ const dashboardData = {
         {
           "name": "Kattiyadu Bridge",
           "type": "culvert",
+          "bridgeId": "TVM3_C_4",
           "new": false,
           "points": {
             "central": [
@@ -11268,6 +12080,7 @@ const dashboardData = {
         {
           "name": "Kavalayoor bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_40",
           "new": false,
           "points": {
             "end": [
@@ -11282,6 +12095,7 @@ const dashboardData = {
         {
           "name": "Kazhakuttom railway overbridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_3",
           "new": false,
           "points": {
             "end": [
@@ -11296,6 +12110,7 @@ const dashboardData = {
         {
           "name": "Kollampuzha",
           "type": "bridge",
+          "bridgeId": "TVM3_B_42",
           "new": false,
           "points": {
             "end": [
@@ -11310,6 +12125,7 @@ const dashboardData = {
         {
           "name": "Kozhimada bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_64",
           "new": false,
           "points": {
             "end": [
@@ -11324,6 +12140,7 @@ const dashboardData = {
         {
           "name": "Kulathoor bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_51",
           "new": false,
           "points": {
             "end": [
@@ -11338,6 +12155,7 @@ const dashboardData = {
         {
           "name": "Madamanmoozhi Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_46",
           "new": false,
           "points": {
             "end": [
@@ -11352,6 +12170,7 @@ const dashboardData = {
         {
           "name": "maruthoorkadavu bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_27",
           "new": false,
           "points": {
             "end": [
@@ -11366,6 +12185,7 @@ const dashboardData = {
         {
           "name": "Meerankadavu bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_18",
           "new": false,
           "points": {
             "end": [
@@ -11380,6 +12200,7 @@ const dashboardData = {
         {
           "name": "MLA Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_65",
           "new": false,
           "points": {
             "end": [
@@ -11394,6 +12215,7 @@ const dashboardData = {
         {
           "name": "Moonnattumukku bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_34",
           "new": false,
           "points": {
             "end": [
@@ -11408,6 +12230,7 @@ const dashboardData = {
         {
           "name": "Moothala",
           "type": "bridge",
+          "bridgeId": "TVM3_B_37",
           "new": false,
           "points": {
             "end": [
@@ -11422,6 +12245,7 @@ const dashboardData = {
         {
           "name": "Mudavanmugal Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_61",
           "new": true,
           "points": {
             "end": [
@@ -11436,6 +12260,7 @@ const dashboardData = {
         {
           "name": "Muthana bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_38",
           "new": false,
           "points": {
             "end": [
@@ -11450,6 +12275,7 @@ const dashboardData = {
         {
           "name": "Myladikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_69",
           "new": true,
           "points": {
             "end": [
@@ -11464,6 +12290,7 @@ const dashboardData = {
         {
           "name": "Nadayara bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_30",
           "new": false,
           "points": {
             "end": [
@@ -11478,6 +12305,7 @@ const dashboardData = {
         {
           "name": "Nagaroor bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_5",
           "new": false,
           "points": {
             "end": [
@@ -11492,6 +12320,7 @@ const dashboardData = {
         {
           "name": "Onnam palam",
           "type": "bridge",
+          "bridgeId": "TVM3_B_12",
           "new": false,
           "points": {
             "end": [
@@ -11506,6 +12335,7 @@ const dashboardData = {
         {
           "name": "Ottoor bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_39",
           "new": false,
           "points": {
             "end": [
@@ -11520,6 +12350,7 @@ const dashboardData = {
         {
           "name": "Pallithura bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_15",
           "new": false,
           "points": {
             "end": [
@@ -11534,6 +12365,7 @@ const dashboardData = {
         {
           "name": "Pamamkodu bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_2",
           "new": false,
           "points": {
             "end": [
@@ -11548,6 +12380,7 @@ const dashboardData = {
         {
           "name": "Panayara bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_55",
           "new": false,
           "points": {
             "end": [
@@ -11562,6 +12395,7 @@ const dashboardData = {
         {
           "name": "Panayilkkadavu bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_35",
           "new": false,
           "points": {
             "end": [
@@ -11576,6 +12410,7 @@ const dashboardData = {
         {
           "name": "Paruthoor Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_60",
           "new": false,
           "points": {
             "end": [
@@ -11590,6 +12425,7 @@ const dashboardData = {
         {
           "name": "Pazhuvadi Bridge/ Vazham Palam",
           "type": "bridge",
+          "bridgeId": "TVM3_B_43",
           "new": false,
           "points": {
             "end": [
@@ -11604,6 +12440,7 @@ const dashboardData = {
         {
           "name": "Petta -Anayara Railway Over Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_11",
           "new": false,
           "points": {
             "end": [
@@ -11618,6 +12455,7 @@ const dashboardData = {
         {
           "name": "Pettah railway bridge 2",
           "type": "bridge",
+          "bridgeId": "TVM3_B_58",
           "new": false,
           "points": {
             "end": [
@@ -11632,6 +12470,7 @@ const dashboardData = {
         {
           "name": "Ponnara bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_6",
           "new": false,
           "points": {
             "end": [
@@ -11646,6 +12485,7 @@ const dashboardData = {
         {
           "name": "Ponnara perunelli Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_1",
           "new": false,
           "points": {
             "end": [
@@ -11660,6 +12500,7 @@ const dashboardData = {
         {
           "name": "Poundukadavu bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_19",
           "new": false,
           "points": {
             "end": [
@@ -11674,6 +12515,7 @@ const dashboardData = {
         {
           "name": "Pulimootilkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_22",
           "new": false,
           "points": {
             "end": [
@@ -11688,6 +12530,7 @@ const dashboardData = {
         {
           "name": "Puravoor Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_52",
           "new": false,
           "points": {
             "end": [
@@ -11702,6 +12545,7 @@ const dashboardData = {
         {
           "name": "Puthanthoppe Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_26",
           "new": false,
           "points": {
             "end": [
@@ -11716,6 +12560,7 @@ const dashboardData = {
         {
           "name": "Puthukurichy Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_8",
           "new": false,
           "points": {
             "end": [
@@ -11730,6 +12575,7 @@ const dashboardData = {
         {
           "name": "Sarkara Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_13",
           "new": false,
           "points": {
             "end": [
@@ -11744,6 +12590,7 @@ const dashboardData = {
         {
           "name": "SM Lock Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_23",
           "new": false,
           "points": {
             "end": [
@@ -11758,6 +12605,7 @@ const dashboardData = {
         {
           "name": "Thumba bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_50",
           "new": false,
           "points": {
             "end": [
@@ -11772,6 +12620,7 @@ const dashboardData = {
         {
           "name": "Trikkannapuram bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_29",
           "new": false,
           "points": {
             "end": [
@@ -11786,6 +12635,7 @@ const dashboardData = {
         {
           "name": "Valancheri Palam",
           "type": "bridge",
+          "bridgeId": "TVM3_B_44",
           "new": false,
           "points": {
             "end": [
@@ -11800,6 +12650,7 @@ const dashboardData = {
         {
           "name": "Vallakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_54",
           "new": false,
           "points": {
             "end": [
@@ -11814,6 +12665,7 @@ const dashboardData = {
         {
           "name": "Vazhavila bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_24",
           "new": false,
           "points": {
             "end": [
@@ -11828,6 +12680,7 @@ const dashboardData = {
         {
           "name": "veli bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_7",
           "new": false,
           "points": {
             "end": [
@@ -11842,6 +12695,7 @@ const dashboardData = {
         {
           "name": "Velliyazhichakavu bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_36",
           "new": false,
           "points": {
             "end": [
@@ -11856,6 +12710,7 @@ const dashboardData = {
         {
           "name": "Vettikkal Bridge",
           "type": "culvert",
+          "bridgeId": "TVM3_C_2",
           "new": false,
           "points": {
             "central": [
@@ -11867,6 +12722,7 @@ const dashboardData = {
         {
           "name": "Vettoor Bridge",
           "type": "culvert",
+          "bridgeId": "TVM3_C_3",
           "new": false,
           "points": {
             "central": [
@@ -11878,6 +12734,7 @@ const dashboardData = {
         {
           "name": "Villikadavu bridge",
           "type": "bridge",
+          "bridgeId": "TVM3_B_66",
           "new": false,
           "points": {
             "end": [
@@ -11907,6 +12764,7 @@ const dashboardData = {
         {
           "name": "26 th mile bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_24",
           "new": false,
           "points": {
             "end": [
@@ -11921,6 +12779,7 @@ const dashboardData = {
         {
           "name": "7th acre bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_125",
           "new": false,
           "points": {
             "end": [
@@ -11935,6 +12794,7 @@ const dashboardData = {
         {
           "name": "Aarattupuzha Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_115",
           "new": false,
           "points": {
             "end": [
@@ -11949,6 +12809,7 @@ const dashboardData = {
         {
           "name": "AC canal Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_18",
           "new": false,
           "points": {
             "end": [
@@ -11963,6 +12824,7 @@ const dashboardData = {
         {
           "name": "AC canal Bridge 1",
           "type": "bridge",
+          "bridgeId": "CHA2_B_19",
           "new": false,
           "points": {
             "end": [
@@ -11977,6 +12839,7 @@ const dashboardData = {
         {
           "name": "Adamattom Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_52",
           "new": false,
           "points": {
             "end": [
@@ -11991,6 +12854,7 @@ const dashboardData = {
         {
           "name": "Adivaram bridge 1",
           "type": "bridge",
+          "bridgeId": "CHA2_B_68",
           "new": false,
           "points": {
             "end": [
@@ -12005,6 +12869,7 @@ const dashboardData = {
         {
           "name": "Adivaram bridge 2",
           "type": "bridge",
+          "bridgeId": "CHA2_B_67",
           "new": false,
           "points": {
             "end": [
@@ -12019,6 +12884,7 @@ const dashboardData = {
         {
           "name": "Anjilippa bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_26",
           "new": false,
           "points": {
             "end": [
@@ -12033,6 +12899,7 @@ const dashboardData = {
         {
           "name": "Aricathodu bridge (moonilavu bridge)",
           "type": "bridge",
+          "bridgeId": "CHA2_B_113",
           "new": false,
           "points": {
             "end": [
@@ -12049,6 +12916,7 @@ const dashboardData = {
         {
           "name": "Aruvikuzhi bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_75",
           "new": false,
           "points": {
             "end": [
@@ -12063,6 +12931,7 @@ const dashboardData = {
         {
           "name": "Aruvithura new bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_45",
           "new": false,
           "points": {
             "end": [
@@ -12077,6 +12946,7 @@ const dashboardData = {
         {
           "name": "Aruvithura old bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_134",
           "new": false,
           "points": {
             "end": [
@@ -12091,6 +12961,7 @@ const dashboardData = {
         {
           "name": "chalamattom bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_111",
           "new": false,
           "points": {
             "end": [
@@ -12107,6 +12978,7 @@ const dashboardData = {
         {
           "name": "Changala palam bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_47",
           "new": false,
           "points": {
             "end": [
@@ -12121,6 +12993,7 @@ const dashboardData = {
         {
           "name": "Chembithanam bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_39",
           "new": false,
           "points": {
             "end": [
@@ -12135,6 +13008,7 @@ const dashboardData = {
         {
           "name": "Chethipuzha Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_100",
           "new": false,
           "points": {
             "end": [
@@ -12149,6 +13023,7 @@ const dashboardData = {
         {
           "name": "Chittar bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_27",
           "new": false,
           "points": {
             "end": [
@@ -12163,6 +13038,7 @@ const dashboardData = {
         {
           "name": "Chuvannaplavu Bridge(Mattakkara Bridge )",
           "type": "bridge",
+          "bridgeId": "CHA2_B_43",
           "new": false,
           "points": {
             "end": [
@@ -12177,6 +13053,7 @@ const dashboardData = {
         {
           "name": "Edavilanji Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_14",
           "new": false,
           "points": {
             "end": [
@@ -12191,6 +13068,7 @@ const dashboardData = {
         {
           "name": "Edayirikkapuzha Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_10",
           "new": false,
           "points": {
             "end": [
@@ -12205,6 +13083,7 @@ const dashboardData = {
         {
           "name": "Erattupetta Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_46",
           "new": false,
           "points": {
             "end": [
@@ -12219,6 +13098,7 @@ const dashboardData = {
         {
           "name": "Ericadu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_137",
           "new": false,
           "points": {
             "end": [
@@ -12233,6 +13113,7 @@ const dashboardData = {
         {
           "name": "Eruthupuzha bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_76",
           "new": false,
           "points": {
             "end": [
@@ -12247,6 +13128,7 @@ const dashboardData = {
         {
           "name": "Injappara Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_69",
           "new": false,
           "points": {
             "end": [
@@ -12263,6 +13145,7 @@ const dashboardData = {
         {
           "name": "Kadamapuzha bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_84",
           "new": false,
           "points": {
             "end": [
@@ -12277,6 +13160,7 @@ const dashboardData = {
         {
           "name": "kadavanalkadavu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_5",
           "new": false,
           "points": {
             "end": [
@@ -12291,6 +13175,7 @@ const dashboardData = {
         {
           "name": "Kaithayil new bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_38",
           "new": false,
           "points": {
             "end": [
@@ -12305,6 +13190,7 @@ const dashboardData = {
         {
           "name": "Kaithayil old bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_37",
           "new": false,
           "points": {
             "end": [
@@ -12319,6 +13205,7 @@ const dashboardData = {
         {
           "name": "Kakkathodu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_80",
           "new": false,
           "points": {
             "end": [
@@ -12333,6 +13220,7 @@ const dashboardData = {
         {
           "name": "Kalachandha bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_77",
           "new": false,
           "points": {
             "end": [
@@ -12347,6 +13235,7 @@ const dashboardData = {
         {
           "name": "Kalappurakkunnel Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_73",
           "new": false,
           "points": {
             "end": [
@@ -12361,6 +13250,7 @@ const dashboardData = {
         {
           "name": "Kannamperoor bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_96",
           "new": false,
           "points": {
             "end": [
@@ -12375,6 +13265,7 @@ const dashboardData = {
         {
           "name": "Kannukuzhi bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_51",
           "new": false,
           "points": {
             "end": [
@@ -12389,6 +13280,7 @@ const dashboardData = {
         {
           "name": "Karimkallumoozhi Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_56",
           "new": false,
           "points": {
             "end": [
@@ -12403,6 +13295,7 @@ const dashboardData = {
         {
           "name": "Karimpinthodu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_57",
           "new": false,
           "points": {
             "end": [
@@ -12417,6 +13310,7 @@ const dashboardData = {
         {
           "name": "Karinattuvala bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_98",
           "new": false,
           "points": {
             "end": [
@@ -12433,6 +13327,7 @@ const dashboardData = {
         {
           "name": "Karithodu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_53",
           "new": false,
           "points": {
             "end": [
@@ -12447,6 +13342,7 @@ const dashboardData = {
         {
           "name": "Kattarathu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_63",
           "new": false,
           "points": {
             "end": [
@@ -12461,6 +13357,7 @@ const dashboardData = {
         {
           "name": "Kodavurathy cause way bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_66",
           "new": false,
           "points": {
             "end": [
@@ -12475,6 +13372,7 @@ const dashboardData = {
         {
           "name": "Kongandoor Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_42",
           "new": false,
           "points": {
             "end": [
@@ -12489,6 +13387,7 @@ const dashboardData = {
         {
           "name": "Konippadu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_129",
           "new": false,
           "points": {
             "end": [
@@ -12503,6 +13402,7 @@ const dashboardData = {
         {
           "name": "Konippadu Bridge 2",
           "type": "bridge",
+          "bridgeId": "CHA2_B_131",
           "new": false,
           "points": {
             "end": [
@@ -12517,6 +13417,7 @@ const dashboardData = {
         {
           "name": "Koottikkal bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_30",
           "new": false,
           "points": {
             "end": [
@@ -12531,6 +13432,7 @@ const dashboardData = {
         {
           "name": "Koratty Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_1",
           "new": false,
           "points": {
             "end": [
@@ -12545,6 +13447,7 @@ const dashboardData = {
         {
           "name": "Kulathoormoozhi bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_101",
           "new": false,
           "points": {
             "end": [
@@ -12559,6 +13462,7 @@ const dashboardData = {
         {
           "name": "Kulathurkadavu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_120",
           "new": false,
           "points": {
             "end": [
@@ -12573,6 +13477,7 @@ const dashboardData = {
         {
           "name": "Kumaramkary Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_99",
           "new": false,
           "points": {
             "end": [
@@ -12589,6 +13494,7 @@ const dashboardData = {
         {
           "name": "Kunnamkary Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_22",
           "new": false,
           "points": {
             "end": [
@@ -12603,6 +13509,7 @@ const dashboardData = {
         {
           "name": "Kurisinkal Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_85",
           "new": false,
           "points": {
             "end": [
@@ -12617,6 +13524,7 @@ const dashboardData = {
         {
           "name": "kuruvamoozhi bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_4",
           "new": false,
           "points": {
             "end": [
@@ -12631,6 +13539,7 @@ const dashboardData = {
         {
           "name": "Kuttickl Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_13",
           "new": false,
           "points": {
             "end": [
@@ -12647,6 +13556,7 @@ const dashboardData = {
         {
           "name": "Laikadu bridge (new)",
           "type": "bridge",
+          "bridgeId": "CHA2_B_95",
           "new": false,
           "points": {
             "end": [
@@ -12661,6 +13571,7 @@ const dashboardData = {
         {
           "name": "Laikadu bridge (old)",
           "type": "bridge",
+          "bridgeId": "CHA2_B_94",
           "new": false,
           "points": {
             "end": [
@@ -12675,6 +13586,7 @@ const dashboardData = {
         {
           "name": "Madukkakunnu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_70",
           "new": false,
           "points": {
             "end": [
@@ -12689,6 +13601,7 @@ const dashboardData = {
         {
           "name": "Malikakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_34",
           "new": false,
           "points": {
             "end": [
@@ -12703,6 +13616,7 @@ const dashboardData = {
         {
           "name": "Manakattu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_48",
           "new": false,
           "points": {
             "end": [
@@ -12717,6 +13631,7 @@ const dashboardData = {
         {
           "name": "Manalel Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_122",
           "new": false,
           "points": {
             "end": [
@@ -12731,6 +13646,7 @@ const dashboardData = {
         {
           "name": "Manimala Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_7",
           "new": false,
           "points": {
             "end": [
@@ -12745,6 +13661,7 @@ const dashboardData = {
         {
           "name": "Manjalaruvi bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_61",
           "new": false,
           "points": {
             "end": [
@@ -12759,6 +13676,7 @@ const dashboardData = {
         {
           "name": "Mannam Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_59",
           "new": false,
           "points": {
             "end": [
@@ -12773,6 +13691,7 @@ const dashboardData = {
         {
           "name": "Mannamplackal bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_28",
           "new": false,
           "points": {
             "end": [
@@ -12787,6 +13706,7 @@ const dashboardData = {
         {
           "name": "Mannarkayam Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_25",
           "new": false,
           "points": {
             "end": [
@@ -12801,6 +13721,7 @@ const dashboardData = {
         {
           "name": "Mannoopurayidam Bidge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_107",
           "new": false,
           "points": {
             "end": [
@@ -12815,6 +13736,7 @@ const dashboardData = {
         {
           "name": "Marottichuvadu palam",
           "type": "bridge",
+          "bridgeId": "CHA2_B_83",
           "new": false,
           "points": {
             "end": [
@@ -12829,6 +13751,7 @@ const dashboardData = {
         {
           "name": "Mathangel Bridge (Thottumukku)",
           "type": "bridge",
+          "bridgeId": "CHA2_B_112",
           "new": false,
           "points": {
             "end": [
@@ -12843,6 +13766,7 @@ const dashboardData = {
         {
           "name": "Mattappally bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_82",
           "new": false,
           "points": {
             "end": [
@@ -12857,6 +13781,7 @@ const dashboardData = {
         {
           "name": "Mookanpetty cause way",
           "type": "bridge",
+          "bridgeId": "CHA2_B_58",
           "new": false,
           "points": {
             "end": [
@@ -12871,6 +13796,7 @@ const dashboardData = {
         {
           "name": "Mooleplavu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_49",
           "new": false,
           "points": {
             "end": [
@@ -12885,6 +13811,7 @@ const dashboardData = {
         {
           "name": "Moonnilavu Town Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_90",
           "new": false,
           "points": {
             "end": [
@@ -12899,6 +13826,7 @@ const dashboardData = {
         {
           "name": "Mulayamveli bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_12",
           "new": false,
           "points": {
             "end": [
@@ -12913,6 +13841,7 @@ const dashboardData = {
         {
           "name": "Mundakayam Cause way",
           "type": "bridge",
+          "bridgeId": "CHA2_B_23",
           "new": false,
           "points": {
             "end": [
@@ -12927,6 +13856,7 @@ const dashboardData = {
         {
           "name": "Mundathanam",
           "type": "bridge",
+          "bridgeId": "CHA2_B_106",
           "new": false,
           "points": {
             "end": [
@@ -12941,6 +13871,7 @@ const dashboardData = {
         {
           "name": "Mundolikadavu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_9",
           "new": false,
           "points": {
             "end": [
@@ -12955,6 +13886,7 @@ const dashboardData = {
         {
           "name": "Mundupalam bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_93",
           "new": false,
           "points": {
             "end": [
@@ -12969,6 +13901,7 @@ const dashboardData = {
         {
           "name": "Mungani bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_8",
           "new": false,
           "points": {
             "end": [
@@ -12983,6 +13916,7 @@ const dashboardData = {
         {
           "name": "Nadamadathu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_123",
           "new": false,
           "points": {
             "end": [
@@ -12997,6 +13931,7 @@ const dashboardData = {
         {
           "name": "Naduvakkal Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_135",
           "new": false,
           "points": {
             "end": [
@@ -13011,6 +13946,7 @@ const dashboardData = {
         {
           "name": "Naiplavu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_72",
           "new": false,
           "points": {
             "end": [
@@ -13025,6 +13961,7 @@ const dashboardData = {
         {
           "name": "Nallappara",
           "type": "bridge",
+          "bridgeId": "CHA2_B_116",
           "new": false,
           "points": {
             "end": [
@@ -13039,6 +13976,7 @@ const dashboardData = {
         {
           "name": "Nalumnnakkal Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_17",
           "new": false,
           "points": {
             "end": [
@@ -13053,6 +13991,7 @@ const dashboardData = {
         {
           "name": "Narimattom bridge 1 (njedinjal bridge)",
           "type": "bridge",
+          "bridgeId": "CHA2_B_86",
           "new": false,
           "points": {
             "end": [
@@ -13067,6 +14006,7 @@ const dashboardData = {
         {
           "name": "Narimattom bridge 2",
           "type": "bridge",
+          "bridgeId": "CHA2_B_87",
           "new": false,
           "points": {
             "end": [
@@ -13081,6 +14021,7 @@ const dashboardData = {
         {
           "name": "Narimattom bridge 3",
           "type": "bridge",
+          "bridgeId": "CHA2_B_88",
           "new": false,
           "points": {
             "end": [
@@ -13095,6 +14036,7 @@ const dashboardData = {
         {
           "name": "Narimattom bridge 4",
           "type": "bridge",
+          "bridgeId": "CHA2_B_89",
           "new": false,
           "points": {
             "end": [
@@ -13109,6 +14051,7 @@ const dashboardData = {
         {
           "name": "Narthanal bridge(poonjar bridge)",
           "type": "bridge",
+          "bridgeId": "CHA2_B_64",
           "new": false,
           "points": {
             "end": [
@@ -13123,6 +14066,7 @@ const dashboardData = {
         {
           "name": "Nedumanny Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_11",
           "new": false,
           "points": {
             "end": [
@@ -13137,6 +14081,7 @@ const dashboardData = {
         {
           "name": "Neerikkad Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_81",
           "new": false,
           "points": {
             "end": [
@@ -13151,6 +14096,7 @@ const dashboardData = {
         {
           "name": "Nenmeni bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_124",
           "new": false,
           "points": {
             "end": [
@@ -13165,6 +14111,7 @@ const dashboardData = {
         {
           "name": "Njandukallu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_91",
           "new": false,
           "points": {
             "end": [
@@ -13179,6 +14126,7 @@ const dashboardData = {
         {
           "name": "Oorunkal kadavu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_2",
           "new": false,
           "points": {
             "end": [
@@ -13193,6 +14141,7 @@ const dashboardData = {
         {
           "name": "Pakisthan Kavala",
           "type": "bridge",
+          "bridgeId": "CHA2_B_50",
           "new": false,
           "points": {
             "end": [
@@ -13207,6 +14156,7 @@ const dashboardData = {
         {
           "name": "pakkanam bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_92",
           "new": false,
           "points": {
             "end": [
@@ -13221,6 +14171,7 @@ const dashboardData = {
         {
           "name": "Palamattom bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_108",
           "new": false,
           "points": {
             "end": [
@@ -13235,6 +14186,7 @@ const dashboardData = {
         {
           "name": "Palumadakal bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_128",
           "new": false,
           "points": {
             "end": [
@@ -13249,6 +14201,7 @@ const dashboardData = {
         {
           "name": "Panackachira Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_60",
           "new": false,
           "points": {
             "end": [
@@ -13263,6 +14216,7 @@ const dashboardData = {
         {
           "name": "Panakkapalam",
           "type": "bridge",
+          "bridgeId": "CHA2_B_109",
           "new": false,
           "points": {
             "end": [
@@ -13277,6 +14231,7 @@ const dashboardData = {
         {
           "name": "Pannikottu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_36",
           "new": false,
           "points": {
             "end": [
@@ -13291,6 +14246,7 @@ const dashboardData = {
         {
           "name": "Paral palli Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_20",
           "new": false,
           "points": {
             "end": [
@@ -13305,6 +14261,7 @@ const dashboardData = {
         {
           "name": "pathampuzha bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_62",
           "new": false,
           "points": {
             "end": [
@@ -13319,6 +14276,7 @@ const dashboardData = {
         {
           "name": "Pathiyapallykadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_110",
           "new": false,
           "points": {
             "end": [
@@ -13333,6 +14291,7 @@ const dashboardData = {
         {
           "name": "Pathiyapilly kadavu palam",
           "type": "bridge",
+          "bridgeId": "CHA2_B_35",
           "new": false,
           "points": {
             "end": [
@@ -13349,6 +14308,7 @@ const dashboardData = {
         {
           "name": "Pattyalamattom (vattitharamattom) bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_41",
           "new": false,
           "points": {
             "end": [
@@ -13363,6 +14323,7 @@ const dashboardData = {
         {
           "name": "Pazhayidom cause way bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_6",
           "new": false,
           "points": {
             "end": [
@@ -13377,6 +14338,7 @@ const dashboardData = {
         {
           "name": "Peringalam bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_65",
           "new": false,
           "points": {
             "end": [
@@ -13391,6 +14353,7 @@ const dashboardData = {
         {
           "name": "Perumpanachi Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_16",
           "new": false,
           "points": {
             "end": [
@@ -13405,6 +14368,7 @@ const dashboardData = {
         {
           "name": "Ponthenpuzha Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_79",
           "new": false,
           "points": {
             "end": [
@@ -13419,6 +14383,7 @@ const dashboardData = {
         {
           "name": "Poochakallu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_29",
           "new": false,
           "points": {
             "end": [
@@ -13433,6 +14398,7 @@ const dashboardData = {
         {
           "name": "Pulimthanam bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_71",
           "new": false,
           "points": {
             "end": [
@@ -13447,6 +14413,7 @@ const dashboardData = {
         {
           "name": "Puliyamittam bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_133",
           "new": false,
           "points": {
             "end": [
@@ -13461,6 +14428,7 @@ const dashboardData = {
         {
           "name": "Puliyanikara bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_130",
           "new": false,
           "points": {
             "end": [
@@ -13475,6 +14443,7 @@ const dashboardData = {
         {
           "name": "Puthenpalam (mulakkanchira bridge )",
           "type": "bridge",
+          "bridgeId": "CHA2_B_97",
           "new": false,
           "points": {
             "end": [
@@ -13489,6 +14458,7 @@ const dashboardData = {
         {
           "name": "Puthupally Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_40",
           "new": false,
           "points": {
             "end": [
@@ -13503,6 +14473,7 @@ const dashboardData = {
         {
           "name": "TB road bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_55",
           "new": false,
           "points": {
             "end": [
@@ -13517,6 +14488,7 @@ const dashboardData = {
         {
           "name": "TB road raja bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_54",
           "new": false,
           "points": {
             "end": [
@@ -13531,6 +14503,7 @@ const dashboardData = {
         {
           "name": "Teekoi church bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_32",
           "new": false,
           "points": {
             "end": [
@@ -13545,6 +14518,7 @@ const dashboardData = {
         {
           "name": "Thalanadu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_33",
           "new": false,
           "points": {
             "end": [
@@ -13559,6 +14533,7 @@ const dashboardData = {
         {
           "name": "Thalappalam bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_136",
           "new": false,
           "points": {
             "end": [
@@ -13573,6 +14548,7 @@ const dashboardData = {
         {
           "name": "Tharappel kadavu bridge (merigiri bridge)",
           "type": "bridge",
+          "bridgeId": "CHA2_B_105",
           "new": false,
           "points": {
             "end": [
@@ -13587,6 +14563,7 @@ const dashboardData = {
         {
           "name": "Tharayil bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_118",
           "new": false,
           "points": {
             "end": [
@@ -13601,6 +14578,7 @@ const dashboardData = {
         {
           "name": "Thattankadavu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_74",
           "new": false,
           "points": {
             "end": [
@@ -13615,6 +14593,7 @@ const dashboardData = {
         {
           "name": "Thazhengal bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_127",
           "new": false,
           "points": {
             "end": [
@@ -13629,6 +14608,7 @@ const dashboardData = {
         {
           "name": "Thidanadu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_44",
           "new": false,
           "points": {
             "end": [
@@ -13643,6 +14623,7 @@ const dashboardData = {
         {
           "name": "Thottunkal Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_114",
           "new": false,
           "points": {
             "end": [
@@ -13657,6 +14638,7 @@ const dashboardData = {
         {
           "name": "Urumbil Bridge (peroothodu Bridge)",
           "type": "bridge",
+          "bridgeId": "CHA2_B_3",
           "new": false,
           "points": {
             "end": [
@@ -13671,6 +14653,7 @@ const dashboardData = {
         {
           "name": "Vadakkekara Kizhakkekara causeway",
           "type": "bridge",
+          "bridgeId": "CHA2_B_31",
           "new": false,
           "points": {
             "end": [
@@ -13685,6 +14668,7 @@ const dashboardData = {
         {
           "name": "Valiayathu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_132",
           "new": false,
           "points": {
             "end": [
@@ -13699,6 +14683,7 @@ const dashboardData = {
         {
           "name": "Valliathukavala bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_104",
           "new": false,
           "points": {
             "end": [
@@ -13713,6 +14698,7 @@ const dashboardData = {
         {
           "name": "Varikkamakkel bridge (Sasthamkavu bridge )",
           "type": "bridge",
+          "bridgeId": "CHA2_B_121",
           "new": false,
           "points": {
             "end": [
@@ -13727,6 +14713,7 @@ const dashboardData = {
         {
           "name": "Vattolikadavu bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_103",
           "new": false,
           "points": {
             "end": [
@@ -13741,6 +14728,7 @@ const dashboardData = {
         {
           "name": "Vazhikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_119",
           "new": false,
           "points": {
             "end": [
@@ -13755,6 +14743,7 @@ const dashboardData = {
         {
           "name": "Velankanni bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_126",
           "new": false,
           "points": {
             "end": [
@@ -13769,6 +14758,7 @@ const dashboardData = {
         {
           "name": "Veliam bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_15",
           "new": false,
           "points": {
             "end": [
@@ -13783,6 +14773,7 @@ const dashboardData = {
         {
           "name": "Vellavoor bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_78",
           "new": false,
           "points": {
             "end": [
@@ -13797,6 +14788,7 @@ const dashboardData = {
         {
           "name": "Vellikulam Bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_117",
           "new": false,
           "points": {
             "end": [
@@ -13811,6 +14803,7 @@ const dashboardData = {
         {
           "name": "Vevara bridge",
           "type": "bridge",
+          "bridgeId": "CHA2_B_102",
           "new": false,
           "points": {
             "end": [
@@ -13840,6 +14833,7 @@ const dashboardData = {
         {
           "name": "alapuram bridge (small bridge)",
           "type": "bridge",
+          "bridgeId": "KOT2_B_90",
           "new": false,
           "points": {
             "end": [
@@ -13854,6 +14848,7 @@ const dashboardData = {
         {
           "name": "Alummood Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_1",
           "new": false,
           "points": {
             "end": [
@@ -13869,6 +14864,7 @@ const dashboardData = {
         {
           "name": "Anchumana Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_82",
           "new": false,
           "points": {
             "end": [
@@ -13883,6 +14879,7 @@ const dashboardData = {
         {
           "name": "Appanchira Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_34",
           "new": false,
           "points": {
             "end": [
@@ -13897,6 +14894,7 @@ const dashboardData = {
         {
           "name": "Appanchira Railway Over Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_176",
           "new": false,
           "points": {
             "end": [
@@ -13911,6 +14909,7 @@ const dashboardData = {
         {
           "name": "Appuzha bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_128",
           "new": false,
           "points": {
             "end": [
@@ -13925,6 +14924,7 @@ const dashboardData = {
         {
           "name": "Aranjal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_49",
           "new": false,
           "points": {
             "end": [
@@ -13939,6 +14939,7 @@ const dashboardData = {
         {
           "name": "Aruthootty Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_10",
           "new": false,
           "points": {
             "end": [
@@ -13953,6 +14954,7 @@ const dashboardData = {
         {
           "name": "Attakanal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_59",
           "new": false,
           "points": {
             "end": [
@@ -13967,6 +14969,7 @@ const dashboardData = {
         {
           "name": "Attamangalam / Konathattu bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_112",
           "new": false,
           "points": {
             "end": [
@@ -13981,6 +14984,7 @@ const dashboardData = {
         {
           "name": "Attara Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_81",
           "new": false,
           "points": {
             "end": [
@@ -13995,6 +14999,7 @@ const dashboardData = {
         {
           "name": "Boat jetty Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_110",
           "new": false,
           "points": {
             "end": [
@@ -14009,6 +15014,7 @@ const dashboardData = {
         {
           "name": "Bund road bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_106",
           "new": false,
           "points": {
             "end": [
@@ -14023,6 +15029,7 @@ const dashboardData = {
         {
           "name": "Chakkini Palam",
           "type": "bridge",
+          "bridgeId": "KOT2_B_53",
           "new": false,
           "points": {
             "end": [
@@ -14037,6 +15044,7 @@ const dashboardData = {
         {
           "name": "Chandappalam",
           "type": "bridge",
+          "bridgeId": "KOT2_B_91",
           "new": false,
           "points": {
             "end": [
@@ -14051,6 +15059,7 @@ const dashboardData = {
         {
           "name": "Chavuttuvary Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_5",
           "new": false,
           "points": {
             "end": [
@@ -14065,6 +15074,7 @@ const dashboardData = {
         {
           "name": "Cheenkallel Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_66",
           "new": false,
           "points": {
             "end": [
@@ -14079,6 +15089,7 @@ const dashboardData = {
         {
           "name": "Cheepunkal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_24",
           "new": false,
           "points": {
             "end": [
@@ -14094,6 +15105,7 @@ const dashboardData = {
         {
           "name": "Chempakassery Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_166",
           "new": false,
           "points": {
             "end": [
@@ -14108,6 +15120,7 @@ const dashboardData = {
         {
           "name": "Chempilavu bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_133",
           "new": false,
           "points": {
             "end": [
@@ -14122,6 +15135,7 @@ const dashboardData = {
         {
           "name": "Cheriyapalam",
           "type": "bridge",
+          "bridgeId": "KOT2_B_174",
           "new": false,
           "points": {
             "end": [
@@ -14136,6 +15150,7 @@ const dashboardData = {
         {
           "name": "Cherpunkal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_135",
           "new": false,
           "points": {
             "end": [
@@ -14150,6 +15165,7 @@ const dashboardData = {
         {
           "name": "Cherukara bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_93",
           "new": false,
           "points": {
             "end": [
@@ -14164,6 +15180,7 @@ const dashboardData = {
         {
           "name": "Cherumchuvadu bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_84",
           "new": false,
           "points": {
             "end": [
@@ -14178,6 +15195,7 @@ const dashboardData = {
         {
           "name": "Cherumthadom Bridge (Vacaudu Bridge)",
           "type": "bridge",
+          "bridgeId": "KOT2_B_36",
           "new": false,
           "points": {
             "end": [
@@ -14192,6 +15210,7 @@ const dashboardData = {
         {
           "name": "Chettukulam bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_161",
           "new": false,
           "points": {
             "end": [
@@ -14206,6 +15225,7 @@ const dashboardData = {
         {
           "name": "Chirackal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_28",
           "new": false,
           "points": {
             "end": [
@@ -14220,6 +15240,7 @@ const dashboardData = {
         {
           "name": "Chungam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_8",
           "new": false,
           "points": {
             "end": [
@@ -14234,6 +15255,7 @@ const dashboardData = {
         {
           "name": "Edappadi Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_77",
           "new": false,
           "points": {
             "end": [
@@ -14248,6 +15270,7 @@ const dashboardData = {
         {
           "name": "Elanji Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_155",
           "new": false,
           "points": {
             "end": [
@@ -14262,6 +15285,7 @@ const dashboardData = {
         {
           "name": "Eranjal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_18",
           "new": false,
           "points": {
             "end": [
@@ -14276,6 +15300,7 @@ const dashboardData = {
         {
           "name": "Erayilkadav Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_19",
           "new": false,
           "points": {
             "end": [
@@ -14290,6 +15315,7 @@ const dashboardData = {
         {
           "name": "Ezhumanthuruthu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_41",
           "new": false,
           "points": {
             "end": [
@@ -14304,6 +15330,7 @@ const dashboardData = {
         {
           "name": "Gandharikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_40",
           "new": false,
           "points": {
             "end": [
@@ -14318,6 +15345,7 @@ const dashboardData = {
         {
           "name": "Graminchira Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_14",
           "new": false,
           "points": {
             "end": [
@@ -14332,6 +15360,7 @@ const dashboardData = {
         {
           "name": "Illickal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_12",
           "new": false,
           "points": {
             "end": [
@@ -14346,6 +15375,7 @@ const dashboardData = {
         {
           "name": "Illimood ROB",
           "type": "bridge",
+          "bridgeId": "KOT2_B_157",
           "new": false,
           "points": {
             "end": [
@@ -14360,6 +15390,7 @@ const dashboardData = {
         {
           "name": "Ithipuzha Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_94",
           "new": false,
           "points": {
             "end": [
@@ -14374,6 +15405,7 @@ const dashboardData = {
         {
           "name": "Kachira Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_131",
           "new": false,
           "points": {
             "end": [
@@ -14388,6 +15420,7 @@ const dashboardData = {
         {
           "name": "Kadanadu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_65",
           "new": false,
           "points": {
             "end": [
@@ -14402,6 +15435,7 @@ const dashboardData = {
         {
           "name": "Kaduthuruthy valiyapalam",
           "type": "bridge",
+          "bridgeId": "KOT2_B_132",
           "new": false,
           "points": {
             "end": [
@@ -14416,6 +15450,7 @@ const dashboardData = {
         {
           "name": "Kaipuzhamutt Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_23",
           "new": false,
           "points": {
             "end": [
@@ -14430,6 +15465,7 @@ const dashboardData = {
         {
           "name": "kalambukadu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_39",
           "new": false,
           "points": {
             "end": [
@@ -14444,6 +15480,7 @@ const dashboardData = {
         {
           "name": "Kalathilkkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_111",
           "new": false,
           "points": {
             "end": [
@@ -14460,6 +15497,7 @@ const dashboardData = {
         {
           "name": "Kalchira Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_83",
           "new": false,
           "points": {
             "end": [
@@ -14474,6 +15512,7 @@ const dashboardData = {
         {
           "name": "Kallali Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_31",
           "new": false,
           "points": {
             "end": [
@@ -14488,6 +15527,7 @@ const dashboardData = {
         {
           "name": "Kalloochira Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_50",
           "new": false,
           "points": {
             "end": [
@@ -14502,6 +15542,7 @@ const dashboardData = {
         {
           "name": "Kallukuthankadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_181",
           "new": false,
           "points": {
             "end": [
@@ -14516,6 +15557,7 @@ const dashboardData = {
         {
           "name": "Kallumada Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_22",
           "new": false,
           "points": {
             "end": [
@@ -14530,6 +15572,7 @@ const dashboardData = {
         {
           "name": "kallungalkadavu bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_21",
           "new": false,
           "points": {
             "end": [
@@ -14544,6 +15587,7 @@ const dashboardData = {
         {
           "name": "Kallupura bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_138",
           "new": false,
           "points": {
             "end": [
@@ -14558,6 +15602,7 @@ const dashboardData = {
         {
           "name": "Kanakkanchery Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_30",
           "new": false,
           "points": {
             "end": [
@@ -14572,6 +15617,7 @@ const dashboardData = {
         {
           "name": "Kanjiram Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_9",
           "new": false,
           "points": {
             "end": [
@@ -14586,6 +15632,7 @@ const dashboardData = {
         {
           "name": "Kannakkara Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_115",
           "new": false,
           "points": {
             "end": [
@@ -14600,6 +15647,7 @@ const dashboardData = {
         {
           "name": "Karapuzha valiyapalam",
           "type": "bridge",
+          "bridgeId": "KOT2_B_17",
           "new": false,
           "points": {
             "end": [
@@ -14614,6 +15662,7 @@ const dashboardData = {
         {
           "name": "Kattachira Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_127",
           "new": false,
           "points": {
             "end": [
@@ -14628,6 +15677,7 @@ const dashboardData = {
         {
           "name": "Kavalackal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_146",
           "new": false,
           "points": {
             "end": [
@@ -14642,6 +15692,7 @@ const dashboardData = {
         {
           "name": "Kavanar Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_25",
           "new": false,
           "points": {
             "end": [
@@ -14656,6 +15707,7 @@ const dashboardData = {
         {
           "name": "Kidangoor Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_37",
           "new": false,
           "points": {
             "end": [
@@ -14670,6 +15722,7 @@ const dashboardData = {
         {
           "name": "Kochupalam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_148",
           "new": false,
           "points": {
             "end": [
@@ -14684,6 +15737,7 @@ const dashboardData = {
         {
           "name": "Kodikulam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_27",
           "new": false,
           "points": {
             "end": [
@@ -14698,6 +15752,7 @@ const dashboardData = {
         {
           "name": "Kodimatha Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_2",
           "new": false,
           "points": {
             "end": [
@@ -14712,6 +15767,7 @@ const dashboardData = {
         {
           "name": "Koduthuruth Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_32",
           "new": false,
           "points": {
             "end": [
@@ -14726,6 +15782,7 @@ const dashboardData = {
         {
           "name": "Kollappalli Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_56",
           "new": false,
           "points": {
             "end": [
@@ -14740,6 +15797,7 @@ const dashboardData = {
         {
           "name": "Kolothu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_102",
           "new": false,
           "points": {
             "end": [
@@ -14754,6 +15812,7 @@ const dashboardData = {
         {
           "name": "Koodalloor Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_129",
           "new": false,
           "points": {
             "end": [
@@ -14768,6 +15827,7 @@ const dashboardData = {
         {
           "name": "Koonampalam",
           "type": "bridge",
+          "bridgeId": "KOT2_B_163",
           "new": false,
           "points": {
             "end": [
@@ -14782,6 +15842,7 @@ const dashboardData = {
         {
           "name": "Koovakkattil Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_124",
           "new": false,
           "points": {
             "end": [
@@ -14796,6 +15857,7 @@ const dashboardData = {
         {
           "name": "Korickal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_92",
           "new": false,
           "points": {
             "end": [
@@ -14810,6 +15872,7 @@ const dashboardData = {
         {
           "name": "Kozhikomb Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_52",
           "new": false,
           "points": {
             "end": [
@@ -14824,6 +15887,7 @@ const dashboardData = {
         {
           "name": "Kudamaloor Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_7",
           "new": false,
           "points": {
             "end": [
@@ -14838,6 +15902,7 @@ const dashboardData = {
         {
           "name": "Kudayampady Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_139",
           "new": false,
           "points": {
             "end": [
@@ -14852,6 +15917,7 @@ const dashboardData = {
         {
           "name": "Kulappurakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_11",
           "new": false,
           "points": {
             "end": [
@@ -14866,6 +15932,7 @@ const dashboardData = {
         {
           "name": "Kumbrammattom bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_137",
           "new": false,
           "points": {
             "end": [
@@ -14880,6 +15947,7 @@ const dashboardData = {
         {
           "name": "Kumpani Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_64",
           "new": false,
           "points": {
             "end": [
@@ -14894,6 +15962,7 @@ const dashboardData = {
         {
           "name": "Kurianadu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_61",
           "new": false,
           "points": {
             "end": [
@@ -14908,6 +15977,7 @@ const dashboardData = {
         {
           "name": "Kurumithara bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_99",
           "new": false,
           "points": {
             "end": [
@@ -14922,6 +15992,7 @@ const dashboardData = {
         {
           "name": "Kurupputhara Kadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_136",
           "new": false,
           "points": {
             "end": [
@@ -14936,6 +16007,7 @@ const dashboardData = {
         {
           "name": "Kuruvelithazham Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_162",
           "new": false,
           "points": {
             "end": [
@@ -14950,6 +16022,7 @@ const dashboardData = {
         {
           "name": "Kuttoompuram Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_47",
           "new": false,
           "points": {
             "end": [
@@ -14964,6 +16037,7 @@ const dashboardData = {
         {
           "name": "Kuzhikkattil Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_142",
           "new": false,
           "points": {
             "end": [
@@ -14978,6 +16052,7 @@ const dashboardData = {
         {
           "name": "Lalam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_67",
           "new": false,
           "points": {
             "end": [
@@ -14992,6 +16067,7 @@ const dashboardData = {
         {
           "name": "Lalam Bridge (old)",
           "type": "bridge",
+          "bridgeId": "KOT2_B_68",
           "new": false,
           "points": {
             "end": [
@@ -15006,6 +16082,7 @@ const dashboardData = {
         {
           "name": "Madakkakunu bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_173",
           "new": false,
           "points": {
             "end": [
@@ -15020,6 +16097,7 @@ const dashboardData = {
         {
           "name": "Makkil Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_35",
           "new": false,
           "points": {
             "end": [
@@ -15034,6 +16112,7 @@ const dashboardData = {
         {
           "name": "Makkuthara Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_58",
           "new": false,
           "points": {
             "end": [
@@ -15048,6 +16127,7 @@ const dashboardData = {
         {
           "name": "Manakkathazham Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_147",
           "new": false,
           "points": {
             "end": [
@@ -15063,6 +16143,7 @@ const dashboardData = {
         {
           "name": "Manalel Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_54",
           "new": false,
           "points": {
             "end": [
@@ -15077,6 +16158,7 @@ const dashboardData = {
         {
           "name": "Manappuzha Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_122",
           "new": false,
           "points": {
             "end": [
@@ -15091,6 +16173,7 @@ const dashboardData = {
         {
           "name": "Manipuzha Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_20",
           "new": false,
           "points": {
             "end": [
@@ -15105,6 +16188,7 @@ const dashboardData = {
         {
           "name": "Maniyaparambu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_150",
           "new": false,
           "points": {
             "end": [
@@ -15119,6 +16203,7 @@ const dashboardData = {
         {
           "name": "Mannanam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_43",
           "new": false,
           "points": {
             "end": [
@@ -15133,6 +16218,7 @@ const dashboardData = {
         {
           "name": "Maramveedu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_80",
           "new": false,
           "points": {
             "end": [
@@ -15147,6 +16233,7 @@ const dashboardData = {
         {
           "name": "Marangad Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_172",
           "new": false,
           "points": {
             "end": [
@@ -15161,6 +16248,7 @@ const dashboardData = {
         {
           "name": "Marozhika bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_29",
           "new": false,
           "points": {
             "end": [
@@ -15175,6 +16263,7 @@ const dashboardData = {
         {
           "name": "Mattappalli bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_98",
           "new": false,
           "points": {
             "end": [
@@ -15189,6 +16278,7 @@ const dashboardData = {
         {
           "name": "Moolethundi Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_75",
           "new": false,
           "points": {
             "end": [
@@ -15203,6 +16293,7 @@ const dashboardData = {
         {
           "name": "Moothedathukari Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_149",
           "new": false,
           "points": {
             "end": [
@@ -15217,6 +16308,7 @@ const dashboardData = {
         {
           "name": "Mudakkali Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_46",
           "new": false,
           "points": {
             "end": [
@@ -15231,6 +16323,7 @@ const dashboardData = {
         {
           "name": "Mukkada Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_51",
           "new": false,
           "points": {
             "end": [
@@ -15245,6 +16338,7 @@ const dashboardData = {
         {
           "name": "MULAKAMTHURUTHY CANAL BRIDGE",
           "type": "bridge",
+          "bridgeId": "KOT2_B_182",
           "new": false,
           "points": {
             "end": [
@@ -15259,6 +16353,7 @@ const dashboardData = {
         {
           "name": "Mulamkuzha Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_120",
           "new": false,
           "points": {
             "end": [
@@ -15273,6 +16368,7 @@ const dashboardData = {
         {
           "name": "Munniyel Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_144",
           "new": false,
           "points": {
             "end": [
@@ -15287,6 +16383,7 @@ const dashboardData = {
         {
           "name": "Murijara Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_55",
           "new": false,
           "points": {
             "end": [
@@ -15301,6 +16398,7 @@ const dashboardData = {
         {
           "name": "Murinjapuzha Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_96",
           "new": false,
           "points": {
             "end": [
@@ -15315,6 +16413,7 @@ const dashboardData = {
         {
           "name": "Mutholi Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_69",
           "new": false,
           "points": {
             "end": [
@@ -15329,6 +16428,7 @@ const dashboardData = {
         {
           "name": "Muttuchira Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_123",
           "new": false,
           "points": {
             "end": [
@@ -15343,6 +16443,7 @@ const dashboardData = {
         {
           "name": "Muttunkal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_121",
           "new": false,
           "points": {
             "end": [
@@ -15357,6 +16458,7 @@ const dashboardData = {
         {
           "name": "MVIP bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_156",
           "new": false,
           "points": {
             "end": [
@@ -15371,6 +16473,7 @@ const dashboardData = {
         {
           "name": "Naduvile Palam (New)",
           "type": "bridge",
+          "bridgeId": "KOT2_B_86",
           "new": false,
           "points": {
             "end": [
@@ -15385,6 +16488,7 @@ const dashboardData = {
         {
           "name": "Naduvilpalam bridge old",
           "type": "bridge",
+          "bridgeId": "KOT2_B_85",
           "new": false,
           "points": {
             "end": [
@@ -15399,6 +16503,7 @@ const dashboardData = {
         {
           "name": "Nagampadam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_3",
           "new": false,
           "points": {
             "end": [
@@ -15413,6 +16518,7 @@ const dashboardData = {
         {
           "name": "Nandunithara Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_16",
           "new": false,
           "points": {
             "end": [
@@ -15427,6 +16533,7 @@ const dashboardData = {
         {
           "name": "Neelimangalam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_6",
           "new": false,
           "points": {
             "end": [
@@ -15441,6 +16548,7 @@ const dashboardData = {
         {
           "name": "Njeezhoor bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_126",
           "new": false,
           "points": {
             "end": [
@@ -15455,6 +16563,7 @@ const dashboardData = {
         {
           "name": "Oormattomkara Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_76",
           "new": false,
           "points": {
             "end": [
@@ -15469,6 +16578,7 @@ const dashboardData = {
         {
           "name": "Pala bridge new",
           "type": "bridge",
+          "bridgeId": "KOT2_B_70",
           "new": false,
           "points": {
             "end": [
@@ -15483,6 +16593,7 @@ const dashboardData = {
         {
           "name": "Pala bridge old",
           "type": "bridge",
+          "bridgeId": "KOT2_B_71",
           "new": false,
           "points": {
             "end": [
@@ -15497,6 +16608,7 @@ const dashboardData = {
         {
           "name": "PALAMKADAVU BRIDGE",
           "type": "bridge",
+          "bridgeId": "KOT2_B_89",
           "new": false,
           "points": {
             "end": [
@@ -15511,6 +16623,7 @@ const dashboardData = {
         {
           "name": "Panampady Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_141",
           "new": false,
           "points": {
             "end": [
@@ -15525,6 +16638,7 @@ const dashboardData = {
         {
           "name": "Panampalam Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_145",
           "new": false,
           "points": {
             "end": [
@@ -15539,6 +16653,7 @@ const dashboardData = {
         {
           "name": "Panjipalam",
           "type": "bridge",
+          "bridgeId": "KOT2_B_154",
           "new": false,
           "points": {
             "end": [
@@ -15553,6 +16668,7 @@ const dashboardData = {
         {
           "name": "Parachal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_15",
           "new": false,
           "points": {
             "end": [
@@ -15567,6 +16683,7 @@ const dashboardData = {
         {
           "name": "Parackalkadavu Bridge (Valiyapalam)",
           "type": "bridge",
+          "bridgeId": "KOT2_B_114",
           "new": false,
           "points": {
             "end": [
@@ -15583,6 +16700,7 @@ const dashboardData = {
         {
           "name": "Parippu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_42",
           "new": false,
           "points": {
             "end": [
@@ -15597,6 +16715,7 @@ const dashboardData = {
         {
           "name": "Pattarumadom Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_151",
           "new": false,
           "points": {
             "end": [
@@ -15611,6 +16730,7 @@ const dashboardData = {
         {
           "name": "Peruveli Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_175",
           "new": false,
           "points": {
             "end": [
@@ -15625,6 +16745,7 @@ const dashboardData = {
         {
           "name": "Pizhaku Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_57",
           "new": false,
           "points": {
             "end": [
@@ -15639,6 +16760,7 @@ const dashboardData = {
         {
           "name": "PONPALLY (SHORT) BRIDGE 2ND",
           "type": "bridge",
+          "bridgeId": "KOT2_B_119",
           "new": false,
           "points": {
             "end": [
@@ -15653,6 +16775,7 @@ const dashboardData = {
         {
           "name": "PONPALLY BRIDGE",
           "type": "bridge",
+          "bridgeId": "KOT2_B_118",
           "new": false,
           "points": {
             "end": [
@@ -15667,6 +16790,7 @@ const dashboardData = {
         {
           "name": "Poothotta Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_95",
           "new": false,
           "points": {
             "end": [
@@ -15681,6 +16805,7 @@ const dashboardData = {
         {
           "name": "Poovakkodu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_38",
           "new": false,
           "points": {
             "end": [
@@ -15695,6 +16820,7 @@ const dashboardData = {
         {
           "name": "Poovassery Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_134",
           "new": false,
           "points": {
             "end": [
@@ -15709,6 +16835,7 @@ const dashboardData = {
         {
           "name": "Poovathumalikadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_113",
           "new": false,
           "points": {
             "end": [
@@ -15723,6 +16850,7 @@ const dashboardData = {
         {
           "name": "Poovathumood Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_152",
           "new": false,
           "points": {
             "end": [
@@ -15738,6 +16866,7 @@ const dashboardData = {
         {
           "name": "Poovathunkal Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_74",
           "new": false,
           "points": {
             "end": [
@@ -15752,6 +16881,7 @@ const dashboardData = {
         {
           "name": "Pottanchira Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_104",
           "new": false,
           "points": {
             "end": [
@@ -15766,6 +16896,7 @@ const dashboardData = {
         {
           "name": "Pulikuttiserry bridge new",
           "type": "bridge",
+          "bridgeId": "KOT2_B_45",
           "new": false,
           "points": {
             "end": [
@@ -15780,6 +16911,7 @@ const dashboardData = {
         {
           "name": "Pulikuttisery bridge 1",
           "type": "bridge",
+          "bridgeId": "KOT2_B_153",
           "new": false,
           "points": {
             "end": [
@@ -15794,6 +16926,7 @@ const dashboardData = {
         {
           "name": "Puliyannoor Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_60",
           "new": false,
           "points": {
             "end": [
@@ -15808,6 +16941,7 @@ const dashboardData = {
         {
           "name": "Punnathura Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_177",
           "new": false,
           "points": {
             "end": [
@@ -15822,6 +16956,7 @@ const dashboardData = {
         {
           "name": "Puthanpalam",
           "type": "bridge",
+          "bridgeId": "KOT2_B_79",
           "new": false,
           "points": {
             "end": [
@@ -15836,6 +16971,7 @@ const dashboardData = {
         {
           "name": "Puthanthodu Bridge 1",
           "type": "bridge",
+          "bridgeId": "KOT2_B_44",
           "new": false,
           "points": {
             "end": [
@@ -15852,6 +16988,7 @@ const dashboardData = {
         {
           "name": "Puthenangadi Bridge (Thoombil Bridge)",
           "type": "bridge",
+          "bridgeId": "KOT2_B_13",
           "new": false,
           "points": {
             "end": [
@@ -15866,6 +17003,7 @@ const dashboardData = {
         {
           "name": "Puthenthodu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_180",
           "new": false,
           "points": {
             "end": [
@@ -15880,6 +17018,7 @@ const dashboardData = {
         {
           "name": "Puthuvely Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_62",
           "new": false,
           "points": {
             "end": [
@@ -15894,6 +17033,7 @@ const dashboardData = {
         {
           "name": "Pyarattu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_97",
           "new": false,
           "points": {
             "end": [
@@ -15908,6 +17048,7 @@ const dashboardData = {
         {
           "name": "Railway bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_178",
           "new": false,
           "points": {
             "end": [
@@ -15922,6 +17063,7 @@ const dashboardData = {
         {
           "name": "Railway over bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_158",
           "new": false,
           "points": {
             "end": [
@@ -15936,6 +17078,7 @@ const dashboardData = {
         {
           "name": "Railway Over bridge at Pothy",
           "type": "bridge",
+          "bridgeId": "KOT2_B_160",
           "new": false,
           "points": {
             "end": [
@@ -15950,6 +17093,7 @@ const dashboardData = {
         {
           "name": "Railway tunnel",
           "type": "bridge",
+          "bridgeId": "KOT2_B_159",
           "new": false,
           "points": {
             "end": [
@@ -15964,6 +17108,7 @@ const dashboardData = {
         {
           "name": "ROB lakshmipuram",
           "type": "bridge",
+          "bridgeId": "KOT2_B_168",
           "new": false,
           "points": {
             "end": [
@@ -15978,6 +17123,7 @@ const dashboardData = {
         {
           "name": "Thalappally Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_167",
           "new": false,
           "points": {
             "end": [
@@ -15992,6 +17138,7 @@ const dashboardData = {
         {
           "name": "Thalayolaparamb Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_100",
           "new": false,
           "points": {
             "end": [
@@ -16006,6 +17153,7 @@ const dashboardData = {
         {
           "name": "Tharappelkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_72",
           "new": false,
           "points": {
             "end": [
@@ -16020,6 +17168,7 @@ const dashboardData = {
         {
           "name": "Thattavel Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_105",
           "new": false,
           "points": {
             "end": [
@@ -16034,6 +17183,7 @@ const dashboardData = {
         {
           "name": "Thimily Bridge (Changala Palam)",
           "type": "bridge",
+          "bridgeId": "KOT2_B_103",
           "new": false,
           "points": {
             "end": [
@@ -16048,6 +17198,7 @@ const dashboardData = {
         {
           "name": "Thondambral Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_143",
           "new": false,
           "points": {
             "end": [
@@ -16062,6 +17213,7 @@ const dashboardData = {
         {
           "name": "Thottappalli Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_179",
           "new": false,
           "points": {
             "end": [
@@ -16076,6 +17228,7 @@ const dashboardData = {
         {
           "name": "Thottuvakkom bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_87",
           "new": false,
           "points": {
             "end": [
@@ -16090,6 +17243,7 @@ const dashboardData = {
         {
           "name": "Thuruthel Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_109",
           "new": false,
           "points": {
             "end": [
@@ -16104,6 +17258,7 @@ const dashboardData = {
         {
           "name": "Thuruthipally Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_33",
           "new": false,
           "points": {
             "end": [
@@ -16118,6 +17273,7 @@ const dashboardData = {
         {
           "name": "VADAVATHOOR BRIDGE 1",
           "type": "bridge",
+          "bridgeId": "KOT2_B_116",
           "new": false,
           "points": {
             "end": [
@@ -16132,6 +17288,7 @@ const dashboardData = {
         {
           "name": "VADAVATHOOR BRIDGE 2",
           "type": "bridge",
+          "bridgeId": "KOT2_B_26",
           "new": false,
           "points": {
             "end": [
@@ -16148,6 +17305,7 @@ const dashboardData = {
         {
           "name": "VADAVATHOOR BRIDGE 3",
           "type": "bridge",
+          "bridgeId": "KOT2_B_117",
           "new": false,
           "points": {
             "end": [
@@ -16162,6 +17320,7 @@ const dashboardData = {
         {
           "name": "Vadayar Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_107",
           "new": false,
           "points": {
             "end": [
@@ -16176,6 +17335,7 @@ const dashboardData = {
         {
           "name": "Vadayar Puthenpalam",
           "type": "bridge",
+          "bridgeId": "KOT2_B_169",
           "new": false,
           "points": {
             "end": [
@@ -16190,6 +17350,7 @@ const dashboardData = {
         {
           "name": "Vakakkad Causeway",
           "type": "bridge",
+          "bridgeId": "KOT2_B_63",
           "new": false,
           "points": {
             "end": [
@@ -16204,6 +17365,7 @@ const dashboardData = {
         {
           "name": "Valampally bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_88",
           "new": false,
           "points": {
             "end": [
@@ -16218,6 +17380,7 @@ const dashboardData = {
         {
           "name": "Valappil Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_165",
           "new": false,
           "points": {
             "end": [
@@ -16232,6 +17395,7 @@ const dashboardData = {
         {
           "name": "Valiyanapuzha bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_170",
           "new": false,
           "points": {
             "end": [
@@ -16246,6 +17410,7 @@ const dashboardData = {
         {
           "name": "Valiyathodu Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_125",
           "new": false,
           "points": {
             "end": [
@@ -16260,6 +17425,7 @@ const dashboardData = {
         {
           "name": "Vallakom Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_164",
           "new": false,
           "points": {
             "end": [
@@ -16274,6 +17440,7 @@ const dashboardData = {
         {
           "name": "Vallayil Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_108",
           "new": false,
           "points": {
             "end": [
@@ -16288,6 +17455,7 @@ const dashboardData = {
         {
           "name": "Vattamood Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_4",
           "new": false,
           "points": {
             "end": [
@@ -16302,6 +17470,7 @@ const dashboardData = {
         {
           "name": "Vayanasala Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_73",
           "new": false,
           "points": {
             "end": [
@@ -16316,6 +17485,7 @@ const dashboardData = {
         {
           "name": "Vellooparamb Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_48",
           "new": false,
           "points": {
             "end": [
@@ -16330,6 +17500,7 @@ const dashboardData = {
         {
           "name": "Velormangalam bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_171",
           "new": false,
           "points": {
             "end": [
@@ -16346,6 +17517,7 @@ const dashboardData = {
         {
           "name": "Vempally Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_130",
           "new": false,
           "points": {
             "end": [
@@ -16360,6 +17532,7 @@ const dashboardData = {
         {
           "name": "Vettikkattumukk Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_101",
           "new": false,
           "points": {
             "end": [
@@ -16374,6 +17547,7 @@ const dashboardData = {
         {
           "name": "Vilangupara Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_78",
           "new": false,
           "points": {
             "end": [
@@ -16388,6 +17562,7 @@ const dashboardData = {
         {
           "name": "Yenadi Bridge",
           "type": "bridge",
+          "bridgeId": "KOT2_B_140",
           "new": false,
           "points": {
             "end": [
@@ -16417,6 +17592,7 @@ const dashboardData = {
         {
           "name": "Amayar twin bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_24",
           "new": false,
           "points": {
             "end": [
@@ -16431,6 +17607,7 @@ const dashboardData = {
         {
           "name": "Ambazhachal",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1339",
           "new": false,
           "points": {
             "end": [
@@ -16445,6 +17622,7 @@ const dashboardData = {
         {
           "name": "Ambazhachal New Bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1340",
           "new": false,
           "points": {
             "end": [
@@ -16459,6 +17637,7 @@ const dashboardData = {
         {
           "name": "Anakkulam Check Dam bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_35",
           "new": false,
           "points": {
             "end": [
@@ -16473,6 +17652,7 @@ const dashboardData = {
         {
           "name": "Anyartholu",
           "type": "bridge",
+          "bridgeId": "PAI1_B_22",
           "new": false,
           "points": {
             "end": [
@@ -16487,6 +17667,7 @@ const dashboardData = {
         {
           "name": "Arivilamchal",
           "type": "bridge",
+          "bridgeId": "PAI1_B_25",
           "new": false,
           "points": {
             "end": [
@@ -16501,6 +17682,7 @@ const dashboardData = {
         {
           "name": "Channakkadavu",
           "type": "bridge",
+          "bridgeId": "PAI1_B_10",
           "new": false,
           "points": {
             "end": [
@@ -16515,6 +17697,7 @@ const dashboardData = {
         {
           "name": "Chemmannar",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1345",
           "new": false,
           "points": {
             "end": [
@@ -16529,6 +17712,7 @@ const dashboardData = {
         {
           "name": "Combayar",
           "type": "bridge",
+          "bridgeId": "PAI1_B_17",
           "new": false,
           "points": {
             "end": [
@@ -16543,6 +17727,7 @@ const dashboardData = {
         {
           "name": "Deviyar Bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_9",
           "new": false,
           "points": {
             "end": [
@@ -16557,6 +17742,7 @@ const dashboardData = {
         {
           "name": "Eco point bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_46",
           "new": false,
           "points": {
             "end": [
@@ -16571,6 +17757,7 @@ const dashboardData = {
         {
           "name": "Ellackal",
           "type": "bridge",
+          "bridgeId": "PAI1_B_30",
           "new": false,
           "points": {
             "end": [
@@ -16585,6 +17772,7 @@ const dashboardData = {
         {
           "name": "Gudampara",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1350",
           "new": false,
           "points": {
             "end": [
@@ -16599,6 +17787,7 @@ const dashboardData = {
         {
           "name": "Hemakkadavu",
           "type": "bridge",
+          "bridgeId": "PAI1_B_23",
           "new": false,
           "points": {
             "end": [
@@ -16613,6 +17802,7 @@ const dashboardData = {
         {
           "name": "Irumpupalam bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_44",
           "new": false,
           "points": {
             "end": [
@@ -16627,6 +17817,7 @@ const dashboardData = {
         {
           "name": "Kailasom",
           "type": "bridge",
+          "bridgeId": "PAI1_B_42",
           "new": false,
           "points": {
             "end": [
@@ -16641,6 +17832,7 @@ const dashboardData = {
         {
           "name": "Kallar new",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1354",
           "new": false,
           "points": {
             "end": [
@@ -16655,6 +17847,7 @@ const dashboardData = {
         {
           "name": "Kallar Old",
           "type": "bridge",
+          "bridgeId": "PAI1_B_14",
           "new": false,
           "points": {
             "end": [
@@ -16669,6 +17862,7 @@ const dashboardData = {
         {
           "name": "Kallarkutty",
           "type": "bridge",
+          "bridgeId": "PAI1_B_52",
           "new": true,
           "points": {
             "end": [
@@ -16683,6 +17877,7 @@ const dashboardData = {
         {
           "name": "Kanakapuzha",
           "type": "bridge",
+          "bridgeId": "PAI1_B_27",
           "new": false,
           "points": {
             "end": [
@@ -16697,6 +17892,7 @@ const dashboardData = {
         {
           "name": "Kanjiraveli",
           "type": "bridge",
+          "bridgeId": "PAI1_B_43",
           "new": false,
           "points": {
             "end": [
@@ -16711,6 +17907,7 @@ const dashboardData = {
         {
           "name": "Kannimalai 2",
           "type": "bridge",
+          "bridgeId": "PAI1_B_1",
           "new": false,
           "points": {
             "end": [
@@ -16725,6 +17922,7 @@ const dashboardData = {
         {
           "name": "Kannimali1",
           "type": "bridge",
+          "bridgeId": "PAI1_B_2",
           "new": false,
           "points": {
             "end": [
@@ -16739,6 +17937,7 @@ const dashboardData = {
         {
           "name": "Kappi Store Bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_55",
           "new": false,
           "points": {
             "end": [
@@ -16753,6 +17952,7 @@ const dashboardData = {
         {
           "name": "Karimutti 2",
           "type": "bridge",
+          "bridgeId": "PAI1_B_51",
           "new": false,
           "points": {
             "end": [
@@ -16767,6 +17967,7 @@ const dashboardData = {
         {
           "name": "Karimutti Bridge 1",
           "type": "bridge",
+          "bridgeId": "PAI1_B_50",
           "new": false,
           "points": {
             "end": [
@@ -16781,6 +17982,7 @@ const dashboardData = {
         {
           "name": "Keezhanthoor",
           "type": "bridge",
+          "bridgeId": "PAI1_B_54",
           "new": false,
           "points": {
             "end": [
@@ -16795,6 +17997,7 @@ const dashboardData = {
         {
           "name": "Kootar New Bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1364",
           "new": false,
           "points": {
             "end": [
@@ -16809,6 +18012,7 @@ const dashboardData = {
         {
           "name": "Korandakadu",
           "type": "bridge",
+          "bridgeId": "PAI1_B_45",
           "new": false,
           "points": {
             "end": [
@@ -16823,6 +18027,7 @@ const dashboardData = {
         {
           "name": "Kovilkkadavu",
           "type": "bridge",
+          "bridgeId": "PAI1_B_12",
           "new": false,
           "points": {
             "end": [
@@ -16837,6 +18042,7 @@ const dashboardData = {
         {
           "name": "Kovilkkadavu New bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_13",
           "new": false,
           "points": {
             "end": [
@@ -16851,6 +18057,7 @@ const dashboardData = {
         {
           "name": "Kundala bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_47",
           "new": false,
           "points": {
             "end": [
@@ -16865,6 +18072,7 @@ const dashboardData = {
         {
           "name": "Kunjithanny",
           "type": "bridge",
+          "bridgeId": "PAI1_B_29",
           "new": false,
           "points": {
             "end": [
@@ -16879,6 +18087,7 @@ const dashboardData = {
         {
           "name": "Kuthumkal",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1371",
           "new": false,
           "points": {
             "end": [
@@ -16893,6 +18102,7 @@ const dashboardData = {
         {
           "name": "Kuthumkal gap bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_5",
           "new": false,
           "points": {
             "end": [
@@ -16907,6 +18117,7 @@ const dashboardData = {
         {
           "name": "Lakkom",
           "type": "bridge",
+          "bridgeId": "PAI1_B_48",
           "new": true,
           "points": {
             "end": [
@@ -16921,6 +18132,7 @@ const dashboardData = {
         {
           "name": "Makulam bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_33",
           "new": false,
           "points": {
             "end": [
@@ -16935,6 +18147,7 @@ const dashboardData = {
         {
           "name": "Manathodu",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1374",
           "new": false,
           "points": {
             "end": [
@@ -16949,6 +18162,7 @@ const dashboardData = {
         {
           "name": "Manjappady",
           "type": "bridge",
+          "bridgeId": "PAI1_B_32",
           "new": false,
           "points": {
             "end": [
@@ -16963,6 +18177,7 @@ const dashboardData = {
         {
           "name": "Mankadavu",
           "type": "bridge",
+          "bridgeId": "PAI1_B_36",
           "new": false,
           "points": {
             "end": [
@@ -16977,6 +18192,7 @@ const dashboardData = {
         {
           "name": "Mannakudy",
           "type": "bridge",
+          "bridgeId": "PAI1_B_40",
           "new": false,
           "points": {
             "end": [
@@ -16991,6 +18207,7 @@ const dashboardData = {
         {
           "name": "Meladi",
           "type": "bridge",
+          "bridgeId": "PAI1_B_49",
           "new": false,
           "points": {
             "end": [
@@ -17005,6 +18222,7 @@ const dashboardData = {
         {
           "name": "Melechinnar",
           "type": "bridge",
+          "bridgeId": "PAI1_B_38",
           "new": false,
           "points": {
             "end": [
@@ -17019,6 +18237,7 @@ const dashboardData = {
         {
           "name": "Mundiyeruma",
           "type": "bridge",
+          "bridgeId": "PAI1_B_16",
           "new": false,
           "points": {
             "end": [
@@ -17033,6 +18252,7 @@ const dashboardData = {
         {
           "name": "Munnar Headworks Bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_4",
           "new": true,
           "points": {
             "end": [
@@ -17047,6 +18267,7 @@ const dashboardData = {
         {
           "name": "Munnar town bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_3",
           "new": false,
           "points": {
             "end": [
@@ -17061,6 +18282,7 @@ const dashboardData = {
         {
           "name": "Nallathanni",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1382",
           "new": false,
           "points": {
             "end": [
@@ -17075,6 +18297,7 @@ const dashboardData = {
         {
           "name": "Njerippalam",
           "type": "bridge",
+          "bridgeId": "PAI1_B_26",
           "new": false,
           "points": {
             "end": [
@@ -17089,6 +18312,7 @@ const dashboardData = {
         {
           "name": "Nymakadu",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1384",
           "new": false,
           "points": {
             "end": [
@@ -17103,6 +18327,7 @@ const dashboardData = {
         {
           "name": "Pallikkunnu",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1385",
           "new": false,
           "points": {
             "end": [
@@ -17117,6 +18342,7 @@ const dashboardData = {
         {
           "name": "Panniyarkutty",
           "type": "bridge",
+          "bridgeId": "PAI1_B_7",
           "new": false,
           "points": {
             "end": [
@@ -17131,6 +18357,7 @@ const dashboardData = {
         {
           "name": "Parakkadavu",
           "type": "bridge",
+          "bridgeId": "PAI1_B_21",
           "new": false,
           "points": {
             "end": [
@@ -17145,6 +18372,7 @@ const dashboardData = {
         {
           "name": "Parathodu bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1388",
           "new": false,
           "points": {
             "end": [
@@ -17159,6 +18387,7 @@ const dashboardData = {
         {
           "name": "Pazhayakochara",
           "type": "bridge",
+          "bridgeId": "PAI1_B_20",
           "new": false,
           "points": {
             "end": [
@@ -17173,6 +18402,7 @@ const dashboardData = {
         {
           "name": "penstock crossing",
           "type": "bridge",
+          "bridgeId": "PAI1_B_6",
           "new": false,
           "points": {
             "end": [
@@ -17187,6 +18417,7 @@ const dashboardData = {
         {
           "name": "Periavurrai bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1391",
           "new": false,
           "points": {
             "end": [
@@ -17201,6 +18432,7 @@ const dashboardData = {
         {
           "name": "Perinjakutty(old)",
           "type": "bridge",
+          "bridgeId": "PAI1_B_37",
           "new": false,
           "points": {
             "end": [
@@ -17215,6 +18447,7 @@ const dashboardData = {
         {
           "name": "Perumbankuth",
           "type": "bridge",
+          "bridgeId": "PAI1_B_34",
           "new": false,
           "points": {
             "end": [
@@ -17229,6 +18462,7 @@ const dashboardData = {
         {
           "name": "Ponmudi",
           "type": "bridge",
+          "bridgeId": "PAI1_B_28",
           "new": false,
           "points": {
             "end": [
@@ -17243,6 +18477,7 @@ const dashboardData = {
         {
           "name": "Rajamalai",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1395",
           "new": false,
           "points": {
             "end": [
@@ -17257,6 +18492,7 @@ const dashboardData = {
         {
           "name": "Senapathy",
           "type": "bridge",
+          "bridgeId": "PAI1_B_L_1396",
           "new": false,
           "points": {
             "end": [
@@ -17271,6 +18507,7 @@ const dashboardData = {
         {
           "name": "Societymettu",
           "type": "bridge",
+          "bridgeId": "PAI1_B_31",
           "new": false,
           "points": {
             "end": [
@@ -17285,6 +18522,7 @@ const dashboardData = {
         {
           "name": "Thalayar",
           "type": "bridge",
+          "bridgeId": "PAI1_B_11",
           "new": false,
           "points": {
             "end": [
@@ -17299,6 +18537,7 @@ const dashboardData = {
         {
           "name": "Thannimoodu New Bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_15",
           "new": false,
           "points": {
             "end": [
@@ -17313,6 +18552,7 @@ const dashboardData = {
         {
           "name": "Thokkupalam",
           "type": "bridge",
+          "bridgeId": "PAI1_B_19",
           "new": false,
           "points": {
             "end": [
@@ -17327,6 +18567,7 @@ const dashboardData = {
         {
           "name": "Thookupalam old",
           "type": "bridge",
+          "bridgeId": "PAI1_B_18",
           "new": false,
           "points": {
             "end": [
@@ -17341,6 +18582,7 @@ const dashboardData = {
         {
           "name": "Thovala bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_41",
           "new": false,
           "points": {
             "end": [
@@ -17355,6 +18597,7 @@ const dashboardData = {
         {
           "name": "Vellathoval power house bridge",
           "type": "bridge",
+          "bridgeId": "PAI1_B_8",
           "new": false,
           "points": {
             "end": [
@@ -17369,6 +18612,7 @@ const dashboardData = {
         {
           "name": "Vettikkamatom",
           "type": "bridge",
+          "bridgeId": "PAI1_B_39",
           "new": false,
           "points": {
             "end": [
@@ -17383,6 +18627,7 @@ const dashboardData = {
         {
           "name": "Vettukadu",
           "type": "bridge",
+          "bridgeId": "PAI1_B_53",
           "new": false,
           "points": {
             "end": [
@@ -17412,6 +18657,7 @@ const dashboardData = {
         {
           "name": "20 acre bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_14",
           "new": false,
           "points": {
             "end": [
@@ -17426,6 +18672,7 @@ const dashboardData = {
         {
           "name": "8th km Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_17",
           "new": false,
           "points": {
             "end": [
@@ -17440,6 +18687,7 @@ const dashboardData = {
         {
           "name": "Aanakkayam Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_32",
           "new": false,
           "points": {
             "end": [
@@ -17454,6 +18702,7 @@ const dashboardData = {
         {
           "name": "Aanappalam Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_43",
           "new": false,
           "points": {
             "end": [
@@ -17468,6 +18717,7 @@ const dashboardData = {
         {
           "name": "Azhutha Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_40",
           "new": false,
           "points": {
             "end": [
@@ -17482,6 +18732,7 @@ const dashboardData = {
         {
           "name": "Bridge at 4.050",
           "type": "bridge",
+          "bridgeId": "PAI2_B_42",
           "new": false,
           "points": {
             "end": [
@@ -17496,6 +18747,7 @@ const dashboardData = {
         {
           "name": "Bridge at km 0/350",
           "type": "bridge",
+          "bridgeId": "PAI2_B_41",
           "new": false,
           "points": {
             "end": [
@@ -17510,6 +18762,7 @@ const dashboardData = {
         {
           "name": "Challavayal Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_23",
           "new": false,
           "points": {
             "end": [
@@ -17524,6 +18777,7 @@ const dashboardData = {
         {
           "name": "Chelakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_57",
           "new": false,
           "points": {
             "end": [
@@ -17538,6 +18792,7 @@ const dashboardData = {
         {
           "name": "Chenkara Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_21",
           "new": false,
           "points": {
             "end": [
@@ -17552,6 +18807,7 @@ const dashboardData = {
         {
           "name": "Cheruthottinkara Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_65",
           "new": false,
           "points": {
             "end": [
@@ -17566,6 +18822,7 @@ const dashboardData = {
         {
           "name": "Chinnar Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_50",
           "new": false,
           "points": {
             "end": [
@@ -17580,6 +18837,7 @@ const dashboardData = {
         {
           "name": "Edadu Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_7",
           "new": false,
           "points": {
             "end": [
@@ -17594,6 +18852,7 @@ const dashboardData = {
         {
           "name": "ELAMDESAM BRIDGE",
           "type": "bridge",
+          "bridgeId": "PAI2_B_74",
           "new": false,
           "points": {
             "end": [
@@ -17608,6 +18867,7 @@ const dashboardData = {
         {
           "name": "Elamkadu Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_L_1421",
           "new": false,
           "points": {
             "end": [
@@ -17622,6 +18882,7 @@ const dashboardData = {
         {
           "name": "Elappara Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_19",
           "new": false,
           "points": {
             "end": [
@@ -17636,6 +18897,7 @@ const dashboardData = {
         {
           "name": "Erattayar Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_13",
           "new": false,
           "points": {
             "end": [
@@ -17650,6 +18912,7 @@ const dashboardData = {
         {
           "name": "Ettikkanam Kannickal Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_52",
           "new": false,
           "points": {
             "end": [
@@ -17664,6 +18927,7 @@ const dashboardData = {
         {
           "name": "Forthmile Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_L_1425",
           "new": false,
           "points": {
             "end": [
@@ -17678,6 +18942,7 @@ const dashboardData = {
         {
           "name": "Hilly Aqua Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_4",
           "new": false,
           "points": {
             "end": [
@@ -17692,6 +18957,7 @@ const dashboardData = {
         {
           "name": "Irukkumpuzha Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_L_1427",
           "new": false,
           "points": {
             "end": [
@@ -17706,6 +18972,7 @@ const dashboardData = {
         {
           "name": "Jokercity Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_60",
           "new": false,
           "points": {
             "end": [
@@ -17720,6 +18987,7 @@ const dashboardData = {
         {
           "name": "Kaikkulam Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_8",
           "new": false,
           "points": {
             "end": [
@@ -17734,6 +19002,7 @@ const dashboardData = {
         {
           "name": "Kaliyar Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_35",
           "new": false,
           "points": {
             "end": [
@@ -17748,6 +19017,7 @@ const dashboardData = {
         {
           "name": "Kallarkutty Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_10",
           "new": false,
           "points": {
             "end": [
@@ -17762,6 +19032,7 @@ const dashboardData = {
         {
           "name": "Kaniyamuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_64",
           "new": false,
           "points": {
             "end": [
@@ -17776,6 +19047,7 @@ const dashboardData = {
         {
           "name": "Kanjar bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_6",
           "new": false,
           "points": {
             "end": [
@@ -17790,6 +19062,7 @@ const dashboardData = {
         {
           "name": "Karimannoor Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_37",
           "new": false,
           "points": {
             "end": [
@@ -17804,6 +19077,7 @@ const dashboardData = {
         {
           "name": "Karimannoor Pumphouse Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_56",
           "new": false,
           "points": {
             "end": [
@@ -17818,6 +19092,7 @@ const dashboardData = {
         {
           "name": "Karimban Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_9",
           "new": false,
           "points": {
             "end": [
@@ -17832,6 +19107,7 @@ const dashboardData = {
         {
           "name": "Karintharuvi Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_16",
           "new": false,
           "points": {
             "end": [
@@ -17846,6 +19122,7 @@ const dashboardData = {
         {
           "name": "Karintharuvi Chappath",
           "type": "bridge",
+          "bridgeId": "PAI2_B_15",
           "new": false,
           "points": {
             "end": [
@@ -17860,6 +19137,7 @@ const dashboardData = {
         {
           "name": "Karuppupalam",
           "type": "bridge",
+          "bridgeId": "PAI2_B_46",
           "new": false,
           "points": {
             "end": [
@@ -17874,6 +19152,7 @@ const dashboardData = {
         {
           "name": "Kolani Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_27",
           "new": false,
           "points": {
             "end": [
@@ -17888,6 +19167,7 @@ const dashboardData = {
         {
           "name": "Kolani Bypass Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_26",
           "new": false,
           "points": {
             "end": [
@@ -17902,6 +19182,7 @@ const dashboardData = {
         {
           "name": "Kollanparambu Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_75",
           "new": false,
           "points": {
             "end": [
@@ -17916,15 +19197,14 @@ const dashboardData = {
         {
           "name": "Kottappalam",
           "type": "bridge",
+          "bridgeId": "PAI2_B_86",
           "new": false,
           "points": {
             "end": [
-              "3585faef-6c45-4846-8cba-159bffebfa4b",
-              "e83e644d-a16b-4f4e-a0d0-f193525b6c9b"
+              "3585faef-6c45-4846-8cba-159bffebfa4b"
             ],
             "start": [
-              "c78d24b0-ef2e-4312-9305-da69e13e984e",
-              "2fbe3a95-7e63-440d-8df8-41fa8ac01505"
+              "c78d24b0-ef2e-4312-9305-da69e13e984e"
             ]
           },
           "status": "Complete"
@@ -17932,6 +19212,7 @@ const dashboardData = {
         {
           "name": "Kottappalam -2",
           "type": "bridge",
+          "bridgeId": "PAI2_B_79",
           "new": false,
           "points": {
             "end": [
@@ -17946,6 +19227,7 @@ const dashboardData = {
         {
           "name": "Kottappalam -I",
           "type": "bridge",
+          "bridgeId": "PAI2_B_80",
           "new": false,
           "points": {
             "end": [
@@ -17960,6 +19242,7 @@ const dashboardData = {
         {
           "name": "Kumbankallu Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_34",
           "new": false,
           "points": {
             "end": [
@@ -17974,6 +19257,7 @@ const dashboardData = {
         {
           "name": "Kuninji Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_55",
           "new": false,
           "points": {
             "end": [
@@ -17988,6 +19272,7 @@ const dashboardData = {
         {
           "name": "Malankara Canal Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_5",
           "new": false,
           "points": {
             "end": [
@@ -18002,6 +19287,7 @@ const dashboardData = {
         {
           "name": "Manappady Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_29",
           "new": false,
           "points": {
             "end": [
@@ -18016,6 +19302,7 @@ const dashboardData = {
         {
           "name": "Manappady-Kanjar Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_30",
           "new": false,
           "points": {
             "end": [
@@ -18030,6 +19317,7 @@ const dashboardData = {
         {
           "name": "Marika Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_53",
           "new": false,
           "points": {
             "end": [
@@ -18044,6 +19332,7 @@ const dashboardData = {
         {
           "name": "Marika Puthenpalli Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_66",
           "new": false,
           "points": {
             "end": [
@@ -18058,6 +19347,7 @@ const dashboardData = {
         {
           "name": "Mariyil Kalungu Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_3",
           "new": false,
           "points": {
             "end": [
@@ -18072,6 +19362,7 @@ const dashboardData = {
         {
           "name": "MEENMUTTI",
           "type": "bridge",
+          "bridgeId": "PAI2_B_20",
           "new": false,
           "points": {
             "end": [
@@ -18086,6 +19377,7 @@ const dashboardData = {
         {
           "name": "Moolampuzha Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_67",
           "new": false,
           "points": {
             "end": [
@@ -18100,6 +19392,7 @@ const dashboardData = {
         {
           "name": "Moongalar Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_78",
           "new": false,
           "points": {
             "end": [
@@ -18114,6 +19407,7 @@ const dashboardData = {
         {
           "name": "Mulappuram Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_69",
           "new": false,
           "points": {
             "end": [
@@ -18128,6 +19422,7 @@ const dashboardData = {
         {
           "name": "Mundiyadi Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_L_1458",
           "new": false,
           "points": {
             "end": [
@@ -18142,6 +19437,7 @@ const dashboardData = {
         {
           "name": "Mundiyadi Kuninji Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_54",
           "new": false,
           "points": {
             "end": [
@@ -18156,6 +19452,7 @@ const dashboardData = {
         {
           "name": "Muppilkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_1",
           "new": false,
           "points": {
             "end": [
@@ -18170,15 +19467,14 @@ const dashboardData = {
         {
           "name": "Muthaliyarmadom Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_87",
           "new": false,
           "points": {
             "end": [
-              "88fd9355-2dfd-48c9-98cf-d76b7e9eadf2",
-              "570eddab-452a-40ea-b973-6249dbc8be92"
+              "88fd9355-2dfd-48c9-98cf-d76b7e9eadf2"
             ],
             "start": [
-              "4fbc0304-a3d6-4cd4-a38a-5f52814156ee",
-              "926495e5-fb56-4ef0-bd5c-a29b6d6d03f6"
+              "4fbc0304-a3d6-4cd4-a38a-5f52814156ee"
             ]
           },
           "status": "Complete"
@@ -18186,6 +19482,7 @@ const dashboardData = {
         {
           "name": "Muttom Court Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_L_1462",
           "new": false,
           "points": {
             "end": [
@@ -18200,6 +19497,7 @@ const dashboardData = {
         {
           "name": "Nadukandom Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_63",
           "new": false,
           "points": {
             "end": [
@@ -18214,6 +19512,7 @@ const dashboardData = {
         {
           "name": "NJAVALCHUVADU",
           "type": "bridge",
+          "bridgeId": "PAI2_B_L_1464",
           "new": false,
           "points": {
             "end": [
@@ -18228,6 +19527,7 @@ const dashboardData = {
         {
           "name": "Old Karintharuvi",
           "type": "bridge",
+          "bridgeId": "PAI2_B_62",
           "new": false,
           "points": {
             "end": [
@@ -18242,6 +19542,7 @@ const dashboardData = {
         {
           "name": "Oorakkunnu Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_L_1466",
           "new": false,
           "points": {
             "end": [
@@ -18256,6 +19557,7 @@ const dashboardData = {
         {
           "name": "Ottalloor Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_58",
           "new": false,
           "points": {
             "end": [
@@ -18270,6 +19572,7 @@ const dashboardData = {
         {
           "name": "Pachakkanam Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_47",
           "new": false,
           "points": {
             "end": [
@@ -18284,6 +19587,7 @@ const dashboardData = {
         {
           "name": "Paloorkavu Causeway",
           "type": "bridge",
+          "bridgeId": "PAI2_B_39",
           "new": false,
           "points": {
             "end": [
@@ -18298,6 +19602,7 @@ const dashboardData = {
         {
           "name": "Panchavadi Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_71",
           "new": false,
           "points": {
             "end": [
@@ -18312,6 +19617,7 @@ const dashboardData = {
         {
           "name": "Parakkadavu New Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_L_1471",
           "new": false,
           "points": {
             "end": [
@@ -18326,6 +19632,7 @@ const dashboardData = {
         {
           "name": "Parakkadavu Old Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_L_1472",
           "new": false,
           "points": {
             "end": [
@@ -18340,6 +19647,7 @@ const dashboardData = {
         {
           "name": "Pariyaram Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_81",
           "new": false,
           "points": {
             "end": [
@@ -18354,6 +19662,7 @@ const dashboardData = {
         {
           "name": "Pattayam kavala Canal Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_72",
           "new": false,
           "points": {
             "end": [
@@ -18368,15 +19677,14 @@ const dashboardData = {
         {
           "name": "Payyavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_88",
           "new": false,
           "points": {
             "end": [
-              "4ec4f2f3-7d8d-4822-aa55-3a644879cc07",
-              "c05245ed-c396-4b90-ae78-4c1068dd01c4"
+              "4ec4f2f3-7d8d-4822-aa55-3a644879cc07"
             ],
             "start": [
-              "566bcc9c-271d-4dda-b4c3-54612ea71a23",
-              "2964a655-4dab-400a-b284-6f23231e8c74"
+              "566bcc9c-271d-4dda-b4c3-54612ea71a23"
             ]
           },
           "status": "Complete"
@@ -18384,6 +19692,7 @@ const dashboardData = {
         {
           "name": "Perinjankutty Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_49",
           "new": false,
           "points": {
             "end": [
@@ -18398,6 +19707,7 @@ const dashboardData = {
         {
           "name": "Periyar Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_11",
           "new": false,
           "points": {
             "end": [
@@ -18412,6 +19722,7 @@ const dashboardData = {
         {
           "name": "Poonthotta Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_83",
           "new": false,
           "points": {
             "end": [
@@ -18426,6 +19737,7 @@ const dashboardData = {
         {
           "name": "Pothupara Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_45",
           "new": false,
           "points": {
             "end": [
@@ -18440,6 +19752,7 @@ const dashboardData = {
         {
           "name": "Pulickal Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_2",
           "new": false,
           "points": {
             "end": [
@@ -18454,6 +19767,7 @@ const dashboardData = {
         {
           "name": "Puravila Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_24",
           "new": false,
           "points": {
             "end": [
@@ -18468,6 +19782,7 @@ const dashboardData = {
         {
           "name": "Santhigram Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_12",
           "new": false,
           "points": {
             "end": [
@@ -18482,6 +19797,7 @@ const dashboardData = {
         {
           "name": "SEVEN TH NUMBER BRIDGE",
           "type": "bridge",
+          "bridgeId": "PAI2_B_44",
           "new": false,
           "points": {
             "end": [
@@ -18496,6 +19812,7 @@ const dashboardData = {
         {
           "name": "Sumathikkada Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_L_1484",
           "new": false,
           "points": {
             "end": [
@@ -18510,6 +19827,7 @@ const dashboardData = {
         {
           "name": "Thekkinkoottam Kambippalam Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_82",
           "new": false,
           "points": {
             "end": [
@@ -18524,6 +19842,7 @@ const dashboardData = {
         {
           "name": "Thommankuthu Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_77",
           "new": false,
           "points": {
             "end": [
@@ -18538,6 +19857,7 @@ const dashboardData = {
         {
           "name": "Thommankuthu Chappathu",
           "type": "bridge",
+          "bridgeId": "PAI2_B_76",
           "new": false,
           "points": {
             "end": [
@@ -18552,6 +19872,7 @@ const dashboardData = {
         {
           "name": "Thottumkara Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_22",
           "new": false,
           "points": {
             "end": [
@@ -18566,6 +19887,7 @@ const dashboardData = {
         {
           "name": "Udumbanoor Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_73",
           "new": false,
           "points": {
             "end": [
@@ -18580,6 +19902,7 @@ const dashboardData = {
         {
           "name": "Ullas Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_70",
           "new": false,
           "points": {
             "end": [
@@ -18594,6 +19917,7 @@ const dashboardData = {
         {
           "name": "Upputhara Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_18",
           "new": false,
           "points": {
             "end": [
@@ -18608,6 +19932,7 @@ const dashboardData = {
         {
           "name": "Upputhodu Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_48",
           "new": false,
           "points": {
             "end": [
@@ -18622,6 +19947,7 @@ const dashboardData = {
         {
           "name": "Urumbil Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_38",
           "new": false,
           "points": {
             "end": [
@@ -18636,6 +19962,7 @@ const dashboardData = {
         {
           "name": "Valiyakandam Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_68",
           "new": false,
           "points": {
             "end": [
@@ -18650,6 +19977,7 @@ const dashboardData = {
         {
           "name": "VANDAMATTAMCHERUTHODU",
           "type": "bridge",
+          "bridgeId": "PAI2_B_85",
           "new": false,
           "points": {
             "end": [
@@ -18664,6 +19992,7 @@ const dashboardData = {
         {
           "name": "Vandamattom Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_33",
           "new": false,
           "points": {
             "end": [
@@ -18678,6 +20007,7 @@ const dashboardData = {
         {
           "name": "Vattapparambil Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_84",
           "new": false,
           "points": {
             "end": [
@@ -18692,6 +20022,7 @@ const dashboardData = {
         {
           "name": "Vellakkayam - Thalakkod Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_L_1498",
           "new": false,
           "points": {
             "end": [
@@ -18706,6 +20037,7 @@ const dashboardData = {
         {
           "name": "Vellakkayam Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_61",
           "new": false,
           "points": {
             "end": [
@@ -18720,6 +20052,7 @@ const dashboardData = {
         {
           "name": "Vellallu Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_59",
           "new": false,
           "points": {
             "end": [
@@ -18734,6 +20067,7 @@ const dashboardData = {
         {
           "name": "Vellathooval bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_51",
           "new": false,
           "points": {
             "end": [
@@ -18748,6 +20082,7 @@ const dashboardData = {
         {
           "name": "Velliyamattom Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_31",
           "new": false,
           "points": {
             "end": [
@@ -18762,6 +20097,7 @@ const dashboardData = {
         {
           "name": "Vengalloor Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_25",
           "new": false,
           "points": {
             "end": [
@@ -18776,6 +20112,7 @@ const dashboardData = {
         {
           "name": "Venkittappalam",
           "type": "bridge",
+          "bridgeId": "PAI2_B_28",
           "new": false,
           "points": {
             "end": [
@@ -18790,6 +20127,7 @@ const dashboardData = {
         {
           "name": "West Kodikkulam Bridge",
           "type": "bridge",
+          "bridgeId": "PAI2_B_36",
           "new": false,
           "points": {
             "end": [
@@ -18809,16 +20147,17 @@ const dashboardData = {
       "subdivision": "Ernakulam",
       "section": "Aluva",
       "records": 57,
-      "bridges": 64,
-      "completed": 62,
+      "bridges": 61,
+      "completed": 60,
       "culverts": 2,
-      "newBridges": 8,
+      "newBridges": 5,
       "newCulverts": 1,
       "culvertsCompleted": 2,
       "structures": [
         {
           "name": "-Muttar bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_8",
           "new": false,
           "points": {
             "end": [
@@ -18833,6 +20172,7 @@ const dashboardData = {
         {
           "name": "Alungakkadav Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_L_495",
           "new": false,
           "points": {
             "end": [
@@ -18847,6 +20187,7 @@ const dashboardData = {
         {
           "name": "Anachal Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_23",
           "new": false,
           "points": {
             "end": [
@@ -18861,6 +20202,7 @@ const dashboardData = {
         {
           "name": "Anachal Bridge in Vazhikkulangara road",
           "type": "bridge",
+          "bridgeId": "ALU_B_22",
           "new": false,
           "points": {
             "end": [
@@ -18875,6 +20217,7 @@ const dashboardData = {
         {
           "name": "Angadikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_19",
           "new": false,
           "points": {
             "end": [
@@ -18889,6 +20232,7 @@ const dashboardData = {
         {
           "name": "Ayroor Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_30",
           "new": false,
           "points": {
             "end": [
@@ -18903,6 +20247,7 @@ const dashboardData = {
         {
           "name": "Ayyampuzha bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_35",
           "new": false,
           "points": {
             "end": [
@@ -18917,6 +20262,7 @@ const dashboardData = {
         {
           "name": "Chalakka Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_16",
           "new": false,
           "points": {
             "end": [
@@ -18931,6 +20277,7 @@ const dashboardData = {
         {
           "name": "Chalakkal Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_33",
           "new": true,
           "points": {
             "end": [
@@ -18945,6 +20292,7 @@ const dashboardData = {
         {
           "name": "Chembola Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_37",
           "new": false,
           "points": {
             "end": [
@@ -18959,6 +20307,7 @@ const dashboardData = {
         {
           "name": "Chembookadavu Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_38",
           "new": false,
           "points": {
             "end": [
@@ -18973,6 +20322,7 @@ const dashboardData = {
         {
           "name": "Chengal Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_39",
           "new": false,
           "points": {
             "end": [
@@ -18987,6 +20337,7 @@ const dashboardData = {
         {
           "name": "Chirayam Methanam Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_6",
           "new": false,
           "points": {
             "end": [
@@ -19001,6 +20352,7 @@ const dashboardData = {
         {
           "name": "Choondan thuruth Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_28",
           "new": false,
           "points": {
             "end": [
@@ -19015,6 +20367,7 @@ const dashboardData = {
         {
           "name": "Edamula bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_13",
           "new": false,
           "points": {
             "end": [
@@ -19029,6 +20382,7 @@ const dashboardData = {
         {
           "name": "Elavanthy bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_43",
           "new": false,
           "points": {
             "end": [
@@ -19043,6 +20397,7 @@ const dashboardData = {
         {
           "name": "Elookkara -Uliyannor Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_4",
           "new": false,
           "points": {
             "end": [
@@ -19057,6 +20412,7 @@ const dashboardData = {
         {
           "name": "Foot over bridge to Aluva Sivarathri Manappuram",
           "type": "bridge",
+          "bridgeId": "ALU_B_2",
           "new": false,
           "points": {
             "end": [
@@ -19071,6 +20427,7 @@ const dashboardData = {
         {
           "name": "Kakkunnippilly Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_40",
           "new": false,
           "points": {
             "end": [
@@ -19085,6 +20442,7 @@ const dashboardData = {
         {
           "name": "Kanjirakkattu Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_21",
           "new": false,
           "points": {
             "end": [
@@ -19099,6 +20457,7 @@ const dashboardData = {
         {
           "name": "Kannakka Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_25",
           "new": false,
           "points": {
             "end": [
@@ -19113,6 +20472,7 @@ const dashboardData = {
         {
           "name": "Karingamthuruthu (Neericodu Old)Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_L_515",
           "new": false,
           "points": {
             "end": [
@@ -19127,6 +20487,7 @@ const dashboardData = {
         {
           "name": "Karippuzha Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_14",
           "new": false,
           "points": {
             "end": [
@@ -19141,6 +20502,7 @@ const dashboardData = {
         {
           "name": "KorankadavuBridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_17",
           "new": false,
           "points": {
             "end": [
@@ -19155,6 +20517,7 @@ const dashboardData = {
         {
           "name": "Kottamam bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_41",
           "new": false,
           "points": {
             "end": [
@@ -19169,6 +20532,7 @@ const dashboardData = {
         {
           "name": "Kunjunnikkara-Uliyannoor bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_3",
           "new": false,
           "points": {
             "end": [
@@ -19183,6 +20547,7 @@ const dashboardData = {
         {
           "name": "Madurapuram -Mallussery Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_29",
           "new": false,
           "points": {
             "end": [
@@ -19197,6 +20562,7 @@ const dashboardData = {
         {
           "name": "Malayattoor- Kodanadu bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_18",
           "new": false,
           "points": {
             "end": [
@@ -19211,6 +20577,7 @@ const dashboardData = {
         {
           "name": "Malothu Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_42",
           "new": false,
           "points": {
             "end": [
@@ -19225,6 +20592,7 @@ const dashboardData = {
         {
           "name": "Mariappady Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_36",
           "new": false,
           "points": {
             "end": [
@@ -19239,6 +20607,7 @@ const dashboardData = {
         {
           "name": "Marygiri Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_44",
           "new": false,
           "points": {
             "end": [
@@ -19253,6 +20622,7 @@ const dashboardData = {
         {
           "name": "Methanam Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_5",
           "new": false,
           "points": {
             "end": [
@@ -19267,6 +20637,7 @@ const dashboardData = {
         {
           "name": "Mullassery bridge (New)",
           "type": "bridge",
+          "bridgeId": "ALU_B_46",
           "new": false,
           "points": {
             "end": [
@@ -19281,6 +20652,7 @@ const dashboardData = {
         {
           "name": "Mullassery bridge (Old)",
           "type": "bridge",
+          "bridgeId": "ALU_B_45",
           "new": false,
           "points": {
             "end": [
@@ -19295,6 +20667,7 @@ const dashboardData = {
         {
           "name": "Muppathadom Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_11",
           "new": false,
           "points": {
             "end": [
@@ -19309,6 +20682,7 @@ const dashboardData = {
         {
           "name": "Muriakkal Double Box Culvert",
           "type": "culvert",
+          "bridgeId": "ALU_C_2",
           "new": true,
           "points": {
             "central": [
@@ -19320,6 +20694,7 @@ const dashboardData = {
         {
           "name": "Naduthodu bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_34",
           "new": false,
           "points": {
             "end": [
@@ -19334,6 +20709,7 @@ const dashboardData = {
         {
           "name": "Neericodu Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_L_530",
           "new": false,
           "points": {
             "end": [
@@ -19348,6 +20724,7 @@ const dashboardData = {
         {
           "name": "Onjithodu Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_12",
           "new": false,
           "points": {
             "end": [
@@ -19362,6 +20739,7 @@ const dashboardData = {
         {
           "name": "Paithuruth Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_47",
           "new": false,
           "points": {
             "end": [
@@ -19376,17 +20754,23 @@ const dashboardData = {
         {
           "name": "Pallippetta bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_55",
           "new": false,
           "points": {
             "end": [
-              "9b249d9a-46be-4785-9a4f-d2c807125852"
+              "9b249d9a-46be-4785-9a4f-d2c807125852",
+              "17b4d2d2-8c64-44bf-b5f1-435199d950e3"
+            ],
+            "start": [
+              "f031de48-0f89-417a-ac34-9bd8201b91fb"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Panaikkulam bridge 1",
           "type": "bridge",
+          "bridgeId": "ALU_B_58",
           "new": true,
           "points": {
             "start": [
@@ -19398,6 +20782,7 @@ const dashboardData = {
         {
           "name": "Panaikulam Bridge 2",
           "type": "bridge",
+          "bridgeId": "ALU_B_48",
           "new": false,
           "points": {
             "end": [
@@ -19412,6 +20797,7 @@ const dashboardData = {
         {
           "name": "Panaithodu Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_49",
           "new": false,
           "points": {
             "end": [
@@ -19426,6 +20812,7 @@ const dashboardData = {
         {
           "name": "Parakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_59",
           "new": true,
           "points": {
             "end": [
@@ -19440,6 +20827,7 @@ const dashboardData = {
         {
           "name": "Parappuram Vallamkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_57",
           "new": true,
           "points": {
             "end": [
@@ -19454,6 +20842,7 @@ const dashboardData = {
         {
           "name": "Pathalam Kadavu Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_7",
           "new": false,
           "points": {
             "end": [
@@ -19468,6 +20857,7 @@ const dashboardData = {
         {
           "name": "Plakkattampilly Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_52",
           "new": false,
           "points": {
             "end": [
@@ -19482,6 +20872,7 @@ const dashboardData = {
         {
           "name": "Ponthuruthil- Methanam Bridge",
           "type": "culvert",
+          "bridgeId": "ALU_C_1",
           "new": false,
           "points": {
             "central": [
@@ -19493,6 +20884,7 @@ const dashboardData = {
         {
           "name": "Puthiya road Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_15",
           "new": false,
           "points": {
             "end": [
@@ -19507,6 +20899,7 @@ const dashboardData = {
         {
           "name": "ROB Aluva",
           "type": "bridge",
+          "bridgeId": "ALU_B_60",
           "new": true,
           "points": {
             "end": [
@@ -19519,22 +20912,9 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "ROB Aluva Perumbavoor Road",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "end": [
-              "c57d3e9e-6810-44d7-bdf0-ab68747cd8d2"
-            ],
-            "start": [
-              "c464c4c8-534f-4c86-8929-6b03a9945a56"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
           "name": "ROB at HMT Junction",
           "type": "bridge",
+          "bridgeId": "ALU_B_9",
           "new": false,
           "points": {
             "end": [
@@ -19547,22 +20927,9 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "ROB Town limit Road",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "end": [
-              "a198c577-7564-4e7a-987d-6a4eeafcf09b"
-            ],
-            "start": [
-              "6521cf1d-f9d4-435f-bb74-71ee8ac85e73"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
           "name": "S. Kalamassery Flyover",
           "type": "bridge",
+          "bridgeId": "ALU_B_10",
           "new": false,
           "points": {
             "end": [
@@ -19577,6 +20944,7 @@ const dashboardData = {
         {
           "name": "Small bridge (culvert 1) in Aikya Kerala Mattupuram Road",
           "type": "bridge",
+          "bridgeId": "ALU_B_51",
           "new": false,
           "points": {
             "end": [
@@ -19591,6 +20959,7 @@ const dashboardData = {
         {
           "name": "Small bridge (Culvert 2) in Aikya Kerala Mattupuram Road",
           "type": "bridge",
+          "bridgeId": "ALU_B_50",
           "new": false,
           "points": {
             "end": [
@@ -19605,6 +20974,7 @@ const dashboardData = {
         {
           "name": "Sree Sankaracharia bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_1",
           "new": false,
           "points": {
             "end": [
@@ -19619,6 +20989,7 @@ const dashboardData = {
         {
           "name": "Sreemoolanagaram Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_32",
           "new": false,
           "points": {
             "end": [
@@ -19633,6 +21004,7 @@ const dashboardData = {
         {
           "name": "Thadikkakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_20",
           "new": false,
           "points": {
             "end": [
@@ -19647,6 +21019,7 @@ const dashboardData = {
         {
           "name": "Thaliyakkara Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_L_549",
           "new": false,
           "points": {
             "end": [
@@ -19659,22 +21032,9 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Thottumugham Bridge",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "end": [
-              "40483672-95b0-4ebf-8fca-7d71a51b50d8"
-            ],
-            "start": [
-              "93acf00e-f7fe-4154-a394-e788aedc1677"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
           "name": "Thumbathodu Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_53",
           "new": false,
           "points": {
             "end": [
@@ -19689,6 +21049,7 @@ const dashboardData = {
         {
           "name": "Uzhamkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_26",
           "new": false,
           "points": {
             "end": [
@@ -19703,6 +21064,7 @@ const dashboardData = {
         {
           "name": "Vazhikulangara Bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_24",
           "new": false,
           "points": {
             "end": [
@@ -19717,6 +21079,7 @@ const dashboardData = {
         {
           "name": "Vengoor Double bridge",
           "type": "bridge",
+          "bridgeId": "ALU_B_54",
           "new": false,
           "points": {
             "end": [
@@ -19746,6 +21109,7 @@ const dashboardData = {
         {
           "name": "Arakkakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_4",
           "new": false,
           "points": {
             "end": [
@@ -19760,6 +21124,7 @@ const dashboardData = {
         {
           "name": "Athani Mundampalam Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_13",
           "new": false,
           "points": {
             "end": [
@@ -19774,6 +21139,7 @@ const dashboardData = {
         {
           "name": "Ayyanad Bridge (New)",
           "type": "bridge",
+          "bridgeId": "ERN_B_L_556",
           "new": false,
           "points": {
             "end": [
@@ -19788,6 +21154,7 @@ const dashboardData = {
         {
           "name": "Ayyanad Bridge (old)",
           "type": "bridge",
+          "bridgeId": "ERN_B_L_557",
           "new": false,
           "points": {
             "end": [
@@ -19802,6 +21169,7 @@ const dashboardData = {
         {
           "name": "Bridge in Goshree road",
           "type": "bridge",
+          "bridgeId": "ERN_B_19",
           "new": false,
           "points": {
             "end": [
@@ -19816,6 +21184,7 @@ const dashboardData = {
         {
           "name": "Chalakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_35",
           "new": false,
           "points": {
             "end": [
@@ -19830,6 +21199,7 @@ const dashboardData = {
         {
           "name": "Chittoor Kothad Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_L_560",
           "new": false,
           "points": {
             "end": [
@@ -19844,6 +21214,7 @@ const dashboardData = {
         {
           "name": "Chittoor South Bridge (near Aster Medicity)",
           "type": "bridge",
+          "bridgeId": "ERN_B_L_561",
           "new": false,
           "points": {
             "end": [
@@ -19858,6 +21229,7 @@ const dashboardData = {
         {
           "name": "Companippady -Azhippalam Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_28",
           "new": false,
           "points": {
             "end": [
@@ -19872,6 +21244,7 @@ const dashboardData = {
         {
           "name": "Edachira Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_L_563",
           "new": false,
           "points": {
             "end": [
@@ -19886,6 +21259,7 @@ const dashboardData = {
         {
           "name": "Edakochi Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_9",
           "new": false,
           "points": {
             "end": [
@@ -19900,6 +21274,7 @@ const dashboardData = {
         {
           "name": "Edayakunnam Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_L_565",
           "new": false,
           "points": {
             "end": [
@@ -19914,6 +21289,7 @@ const dashboardData = {
         {
           "name": "Elamakkara - Changampuzha Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_21",
           "new": false,
           "points": {
             "end": [
@@ -19928,6 +21304,7 @@ const dashboardData = {
         {
           "name": "Harbour Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_1",
           "new": false,
           "points": {
             "end": [
@@ -19942,6 +21319,7 @@ const dashboardData = {
         {
           "name": "Kaloor - PVS Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_17",
           "new": false,
           "points": {
             "end": [
@@ -19956,6 +21334,7 @@ const dashboardData = {
         {
           "name": "Kandakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_7",
           "new": false,
           "points": {
             "end": [
@@ -19970,6 +21349,7 @@ const dashboardData = {
         {
           "name": "Kanjirakkattunada culvert (Athani Bridge)",
           "type": "bridge",
+          "bridgeId": "ERN_B_12",
           "new": false,
           "points": {
             "end": [
@@ -19984,6 +21364,7 @@ const dashboardData = {
         {
           "name": "Kannangattu Willington Island Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_2",
           "new": false,
           "points": {
             "end": [
@@ -19998,6 +21379,7 @@ const dashboardData = {
         {
           "name": "Kulayathottil bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_11",
           "new": false,
           "points": {
             "end": [
@@ -20012,6 +21394,7 @@ const dashboardData = {
         {
           "name": "Kumbalangi Perumpadappu Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_8",
           "new": false,
           "points": {
             "end": [
@@ -20026,6 +21409,7 @@ const dashboardData = {
         {
           "name": "Manakkakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_L_574",
           "new": false,
           "points": {
             "end": [
@@ -20040,6 +21424,7 @@ const dashboardData = {
         {
           "name": "Menaka Bridge (East side)",
           "type": "bridge",
+          "bridgeId": "ERN_B_15",
           "new": false,
           "points": {
             "end": [
@@ -20054,6 +21439,7 @@ const dashboardData = {
         {
           "name": "Menaka Bridge (west side)",
           "type": "bridge",
+          "bridgeId": "ERN_B_16",
           "new": false,
           "points": {
             "end": [
@@ -20068,6 +21454,7 @@ const dashboardData = {
         {
           "name": "Mullassery Canal Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_14",
           "new": false,
           "points": {
             "end": [
@@ -20082,6 +21469,7 @@ const dashboardData = {
         {
           "name": "Nettoor Kundannoor Parallel Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_6",
           "new": false,
           "points": {
             "end": [
@@ -20096,6 +21484,7 @@ const dashboardData = {
         {
           "name": "New Venduruthy Vikranth Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_3",
           "new": false,
           "points": {
             "end": [
@@ -20110,6 +21499,7 @@ const dashboardData = {
         {
           "name": "North ROB",
           "type": "bridge",
+          "bridgeId": "ERN_B_33",
           "new": true,
           "points": {
             "end": [
@@ -20124,6 +21514,7 @@ const dashboardData = {
         {
           "name": "Old Venduruthy bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_31",
           "new": true,
           "points": {
             "end": [
@@ -20138,6 +21529,7 @@ const dashboardData = {
         {
           "name": "Ottikkali Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_34",
           "new": true,
           "points": {
             "end": [
@@ -20152,6 +21544,7 @@ const dashboardData = {
         {
           "name": "Palachuvadu Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_5",
           "new": false,
           "points": {
             "end": [
@@ -20166,6 +21559,7 @@ const dashboardData = {
         {
           "name": "Paruthely Bridge ( Near Marottichodu Jn.)",
           "type": "bridge",
+          "bridgeId": "ERN_B_20",
           "new": false,
           "points": {
             "end": [
@@ -20180,6 +21574,7 @@ const dashboardData = {
         {
           "name": "Pashnithodu Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_10",
           "new": false,
           "points": {
             "end": [
@@ -20194,6 +21589,7 @@ const dashboardData = {
         {
           "name": "Pulimoottil Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_24",
           "new": false,
           "points": {
             "end": [
@@ -20208,6 +21604,7 @@ const dashboardData = {
         {
           "name": "Pulimoottil Bridge (Old)",
           "type": "bridge",
+          "bridgeId": "ERN_B_23",
           "new": false,
           "points": {
             "end": [
@@ -20222,6 +21619,7 @@ const dashboardData = {
         {
           "name": "Pulleppady ROB",
           "type": "bridge",
+          "bridgeId": "ERN_B_32",
           "new": true,
           "points": {
             "end": [
@@ -20236,6 +21634,7 @@ const dashboardData = {
         {
           "name": "Puthenthodu Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_25",
           "new": false,
           "points": {
             "end": [
@@ -20250,6 +21649,7 @@ const dashboardData = {
         {
           "name": "Rameshwaram Canal Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_27",
           "new": false,
           "points": {
             "end": [
@@ -20264,6 +21664,7 @@ const dashboardData = {
         {
           "name": "Sharadi Palam",
           "type": "bridge",
+          "bridgeId": "ERN_B_L_587",
           "new": false,
           "points": {
             "end": [
@@ -20278,6 +21679,7 @@ const dashboardData = {
         {
           "name": "South Chellanam Society Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_30",
           "new": false,
           "points": {
             "end": [
@@ -20292,6 +21694,7 @@ const dashboardData = {
         {
           "name": "Vaduthala Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_L_590",
           "new": false,
           "points": {
             "end": [
@@ -20306,6 +21709,7 @@ const dashboardData = {
         {
           "name": "Vathuruthy Bridge",
           "type": "bridge",
+          "bridgeId": "ERN_B_22",
           "new": false,
           "points": {
             "end": [
@@ -20324,7 +21728,7 @@ const dashboardData = {
       "division": "Ernakulam",
       "subdivision": "Ernakulam",
       "section": "Muvattupuzha",
-      "records": 119,
+      "records": 118,
       "bridges": 119,
       "completed": 119,
       "culverts": 0,
@@ -20335,6 +21739,7 @@ const dashboardData = {
         {
           "name": "Aayikkadu bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_47",
           "new": false,
           "points": {
             "end": [
@@ -20349,6 +21754,7 @@ const dashboardData = {
         {
           "name": "Adivattu Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_72",
           "new": false,
           "points": {
             "end": [
@@ -20363,6 +21769,7 @@ const dashboardData = {
         {
           "name": "Akanadu bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_13",
           "new": false,
           "points": {
             "end": [
@@ -20377,6 +21784,7 @@ const dashboardData = {
         {
           "name": "Andichira Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_73",
           "new": false,
           "points": {
             "end": [
@@ -20391,6 +21799,7 @@ const dashboardData = {
         {
           "name": "Arakkuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_111",
           "new": false,
           "points": {
             "end": [
@@ -20405,6 +21814,7 @@ const dashboardData = {
         {
           "name": "Ariekkal bridge I",
           "type": "bridge",
+          "bridgeId": "MUV_B_112",
           "new": false,
           "points": {
             "end": [
@@ -20419,6 +21829,7 @@ const dashboardData = {
         {
           "name": "Ariekkal bridge II",
           "type": "bridge",
+          "bridgeId": "MUV_B_113",
           "new": false,
           "points": {
             "end": [
@@ -20433,6 +21844,7 @@ const dashboardData = {
         {
           "name": "Arikkuzha bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_74",
           "new": false,
           "points": {
             "end": [
@@ -20447,6 +21859,7 @@ const dashboardData = {
         {
           "name": "Aroor Canal Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_75",
           "new": false,
           "points": {
             "end": [
@@ -20461,6 +21874,7 @@ const dashboardData = {
         {
           "name": "Asamannoor Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_27",
           "new": true,
           "points": {
             "end": [
@@ -20475,6 +21889,7 @@ const dashboardData = {
         {
           "name": "Chalikkadavu bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_76",
           "new": false,
           "points": {
             "end": [
@@ -20489,6 +21904,7 @@ const dashboardData = {
         {
           "name": "Chelad Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_51",
           "new": false,
           "points": {
             "end": [
@@ -20503,6 +21919,7 @@ const dashboardData = {
         {
           "name": "Cherukunnam Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_30",
           "new": false,
           "points": {
             "end": [
@@ -20517,6 +21934,7 @@ const dashboardData = {
         {
           "name": "Chundakuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_26",
           "new": false,
           "points": {
             "end": [
@@ -20531,6 +21949,7 @@ const dashboardData = {
         {
           "name": "Double canal bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_42",
           "new": false,
           "points": {
             "end": [
@@ -20545,6 +21964,7 @@ const dashboardData = {
         {
           "name": "Edayar(Ramanchira) bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_77",
           "new": false,
           "points": {
             "end": [
@@ -20559,6 +21979,7 @@ const dashboardData = {
         {
           "name": "Enanalloor/madathilthodu Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_114",
           "new": false,
           "points": {
             "end": [
@@ -20573,6 +21994,7 @@ const dashboardData = {
         {
           "name": "Erappungal Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_50",
           "new": false,
           "points": {
             "end": [
@@ -20587,6 +22009,7 @@ const dashboardData = {
         {
           "name": "Erumalappady Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_59",
           "new": false,
           "points": {
             "end": [
@@ -20601,6 +22024,7 @@ const dashboardData = {
         {
           "name": "Inchoor Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_58",
           "new": false,
           "points": {
             "end": [
@@ -20615,6 +22039,7 @@ const dashboardData = {
         {
           "name": "Irapuram canal Bridge I",
           "type": "bridge",
+          "bridgeId": "MUV_B_79",
           "new": false,
           "points": {
             "end": [
@@ -20629,6 +22054,7 @@ const dashboardData = {
         {
           "name": "Irapuram College junction Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_78",
           "new": false,
           "points": {
             "end": [
@@ -20643,6 +22069,7 @@ const dashboardData = {
         {
           "name": "Irumpanam Canal Bridge II",
           "type": "bridge",
+          "bridgeId": "MUV_B_80",
           "new": false,
           "points": {
             "end": [
@@ -20657,6 +22084,7 @@ const dashboardData = {
         {
           "name": "Kadavumgal bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_29",
           "new": false,
           "points": {
             "end": [
@@ -20671,6 +22099,7 @@ const dashboardData = {
         {
           "name": "Kakkadassery bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_81",
           "new": false,
           "points": {
             "end": [
@@ -20685,6 +22114,7 @@ const dashboardData = {
         {
           "name": "Kalamboor Bridge II",
           "type": "bridge",
+          "bridgeId": "MUV_B_70",
           "new": false,
           "points": {
             "end": [
@@ -20699,6 +22129,7 @@ const dashboardData = {
         {
           "name": "Kalamboor I",
           "type": "bridge",
+          "bridgeId": "MUV_B_56",
           "new": false,
           "points": {
             "end": [
@@ -20713,6 +22144,7 @@ const dashboardData = {
         {
           "name": "Kanjiramukku Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_21",
           "new": false,
           "points": {
             "end": [
@@ -20727,6 +22159,7 @@ const dashboardData = {
         {
           "name": "Kappippilli Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_82",
           "new": false,
           "points": {
             "end": [
@@ -20741,6 +22174,7 @@ const dashboardData = {
         {
           "name": "Karimpana thodu bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_115",
           "new": false,
           "points": {
             "end": [
@@ -20755,6 +22189,7 @@ const dashboardData = {
         {
           "name": "Karingalchira Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_67",
           "new": false,
           "points": {
             "end": [
@@ -20769,6 +22204,7 @@ const dashboardData = {
         {
           "name": "Karthavumpady Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_83",
           "new": false,
           "points": {
             "end": [
@@ -20783,6 +22219,7 @@ const dashboardData = {
         {
           "name": "Kattachira Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_84",
           "new": false,
           "points": {
             "end": [
@@ -20797,6 +22234,7 @@ const dashboardData = {
         {
           "name": "Kavana bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_85",
           "new": false,
           "points": {
             "end": [
@@ -20811,6 +22249,7 @@ const dashboardData = {
         {
           "name": "Keezhmurikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_86",
           "new": false,
           "points": {
             "end": [
@@ -20825,6 +22264,7 @@ const dashboardData = {
         {
           "name": "Koothattukulam Town bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_87",
           "new": false,
           "points": {
             "end": [
@@ -20839,6 +22279,7 @@ const dashboardData = {
         {
           "name": "Koottumadom Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_12",
           "new": false,
           "points": {
             "end": [
@@ -20853,6 +22294,7 @@ const dashboardData = {
         {
           "name": "Korankadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_88",
           "new": false,
           "points": {
             "end": [
@@ -20867,6 +22309,7 @@ const dashboardData = {
         {
           "name": "Kottappalam Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_35",
           "new": false,
           "points": {
             "end": [
@@ -20881,6 +22324,7 @@ const dashboardData = {
         {
           "name": "Kozhippilly Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_43",
           "new": false,
           "points": {
             "end": [
@@ -20895,6 +22339,7 @@ const dashboardData = {
         {
           "name": "Kudamunda bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_61",
           "new": false,
           "points": {
             "end": [
@@ -20909,6 +22354,7 @@ const dashboardData = {
         {
           "name": "Kummankuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_124",
           "new": false,
           "points": {
             "end": [
@@ -20923,6 +22369,7 @@ const dashboardData = {
         {
           "name": "Kunnuvazhi Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_118",
           "new": false,
           "points": {
             "end": [
@@ -20937,6 +22384,7 @@ const dashboardData = {
         {
           "name": "Kuroor bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_L_634",
           "new": false,
           "points": {
             "end": [
@@ -20951,6 +22399,7 @@ const dashboardData = {
         {
           "name": "Kuruppampady- Koottichal road Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_39",
           "new": false,
           "points": {
             "end": [
@@ -20965,6 +22414,7 @@ const dashboardData = {
         {
           "name": "Kuthukuzhi bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_46",
           "new": false,
           "points": {
             "end": [
@@ -20979,6 +22429,7 @@ const dashboardData = {
         {
           "name": "Kuthungal bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_89",
           "new": false,
           "points": {
             "end": [
@@ -20993,6 +22444,7 @@ const dashboardData = {
         {
           "name": "Kuttampuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_53",
           "new": false,
           "points": {
             "end": [
@@ -21007,6 +22459,7 @@ const dashboardData = {
         {
           "name": "Kuttampuzha Bridge II",
           "type": "bridge",
+          "bridgeId": "MUV_B_54",
           "new": false,
           "points": {
             "end": [
@@ -21021,6 +22474,7 @@ const dashboardData = {
         {
           "name": "Kuttikkuzhi bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_33",
           "new": false,
           "points": {
             "end": [
@@ -21035,6 +22489,7 @@ const dashboardData = {
         {
           "name": "Kuzhikandam Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_44",
           "new": false,
           "points": {
             "end": [
@@ -21049,6 +22504,7 @@ const dashboardData = {
         {
           "name": "Kuzhoor-Kunnikkurudi bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_90",
           "new": false,
           "points": {
             "end": [
@@ -21063,6 +22519,7 @@ const dashboardData = {
         {
           "name": "M.P Varghese Road bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_91",
           "new": false,
           "points": {
             "end": [
@@ -21077,6 +22534,7 @@ const dashboardData = {
         {
           "name": "Malamuri Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_92",
           "new": false,
           "points": {
             "end": [
@@ -21091,6 +22549,7 @@ const dashboardData = {
         {
           "name": "Manchanadu Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_93",
           "new": false,
           "points": {
             "end": [
@@ -21105,6 +22564,7 @@ const dashboardData = {
         {
           "name": "Mangalathunada Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_94",
           "new": false,
           "points": {
             "end": [
@@ -21119,6 +22579,7 @@ const dashboardData = {
         {
           "name": "Mangattor (Chullakuzhi) Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_95",
           "new": false,
           "points": {
             "end": [
@@ -21133,6 +22594,7 @@ const dashboardData = {
         {
           "name": "Maracherikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_96",
           "new": false,
           "points": {
             "end": [
@@ -21147,6 +22609,7 @@ const dashboardData = {
         {
           "name": "Marampilly Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_8",
           "new": false,
           "points": {
             "end": [
@@ -21161,6 +22624,7 @@ const dashboardData = {
         {
           "name": "Mekkappala bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_97",
           "new": false,
           "points": {
             "end": [
@@ -21175,6 +22639,7 @@ const dashboardData = {
         {
           "name": "Methala Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_31",
           "new": false,
           "points": {
             "end": [
@@ -21189,6 +22654,7 @@ const dashboardData = {
         {
           "name": "Moorikkavu Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_24",
           "new": false,
           "points": {
             "end": [
@@ -21203,6 +22669,7 @@ const dashboardData = {
         {
           "name": "Moozhi bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_98",
           "new": false,
           "points": {
             "end": [
@@ -21217,6 +22684,7 @@ const dashboardData = {
         {
           "name": "Mudakkil bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_64",
           "new": false,
           "points": {
             "end": [
@@ -21231,6 +22699,7 @@ const dashboardData = {
         {
           "name": "Mudakkuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_25",
           "new": false,
           "points": {
             "end": [
@@ -21245,6 +22714,7 @@ const dashboardData = {
         {
           "name": "Murikkallu bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_99",
           "new": false,
           "points": {
             "end": [
@@ -21259,6 +22729,7 @@ const dashboardData = {
         {
           "name": "Muvattupuzha New bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_100",
           "new": false,
           "points": {
             "end": [
@@ -21273,6 +22744,7 @@ const dashboardData = {
         {
           "name": "Muvattupuzha old bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_101",
           "new": false,
           "points": {
             "end": [
@@ -21287,6 +22759,7 @@ const dashboardData = {
         {
           "name": "Naganchery Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_49",
           "new": false,
           "points": {
             "end": [
@@ -21301,6 +22774,7 @@ const dashboardData = {
         {
           "name": "Nechoorkadavu bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_66",
           "new": false,
           "points": {
             "end": [
@@ -21315,6 +22789,7 @@ const dashboardData = {
         {
           "name": "Nedungapra Canal Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_41",
           "new": false,
           "points": {
             "end": [
@@ -21329,6 +22804,7 @@ const dashboardData = {
         {
           "name": "Nellimolam bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_22",
           "new": false,
           "points": {
             "end": [
@@ -21343,6 +22819,7 @@ const dashboardData = {
         {
           "name": "Onakkur Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_69",
           "new": false,
           "points": {
             "end": [
@@ -21357,6 +22834,7 @@ const dashboardData = {
         {
           "name": "Padavetti Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_65",
           "new": false,
           "points": {
             "end": [
@@ -21371,6 +22849,7 @@ const dashboardData = {
         {
           "name": "Palakkattuthazham Bridge New",
           "type": "bridge",
+          "bridgeId": "MUV_B_102",
           "new": false,
           "points": {
             "end": [
@@ -21385,6 +22864,7 @@ const dashboardData = {
         {
           "name": "Palakkattuthazham old Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_119",
           "new": false,
           "points": {
             "end": [
@@ -21399,6 +22879,7 @@ const dashboardData = {
         {
           "name": "Pallikkavala bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_110",
           "new": false,
           "points": {
             "end": [
@@ -21413,6 +22894,7 @@ const dashboardData = {
         {
           "name": "Paneli bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -21420,6 +22902,7 @@ const dashboardData = {
         {
           "name": "Panichayam bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_15",
           "new": false,
           "points": {
             "end": [
@@ -21434,6 +22917,7 @@ const dashboardData = {
         {
           "name": "Panikkarambalam Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_11",
           "new": false,
           "points": {
             "end": [
@@ -21448,6 +22932,7 @@ const dashboardData = {
         {
           "name": "Parakkadavu bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_120",
           "new": false,
           "points": {
             "end": [
@@ -21462,6 +22947,7 @@ const dashboardData = {
         {
           "name": "Parakkadavu Society Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_40",
           "new": true,
           "points": {
             "end": [
@@ -21476,6 +22962,7 @@ const dashboardData = {
         {
           "name": "Parambippeedika bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_14",
           "new": false,
           "points": {
             "end": [
@@ -21490,6 +22977,7 @@ const dashboardData = {
         {
           "name": "Paranakkuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_28",
           "new": false,
           "points": {
             "end": [
@@ -21504,6 +22992,7 @@ const dashboardData = {
         {
           "name": "Parathuvayal bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_18",
           "new": false,
           "points": {
             "end": [
@@ -21518,6 +23007,7 @@ const dashboardData = {
         {
           "name": "Pathalapparambu Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_109",
           "new": false,
           "points": {
             "end": [
@@ -21532,6 +23022,7 @@ const dashboardData = {
         {
           "name": "Pathippalam bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_10",
           "new": false,
           "points": {
             "end": [
@@ -21546,6 +23037,7 @@ const dashboardData = {
         {
           "name": "Pattippara Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_9",
           "new": false,
           "points": {
             "end": [
@@ -21560,6 +23052,7 @@ const dashboardData = {
         {
           "name": "Payyal bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_38",
           "new": false,
           "points": {
             "end": [
@@ -21574,6 +23067,7 @@ const dashboardData = {
         {
           "name": "Peruvamuzhy Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_63",
           "new": false,
           "points": {
             "end": [
@@ -21588,6 +23082,7 @@ const dashboardData = {
         {
           "name": "Pindimana bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_48",
           "new": false,
           "points": {
             "end": [
@@ -21602,6 +23097,7 @@ const dashboardData = {
         {
           "name": "Piravom Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_1",
           "new": false,
           "points": {
             "end": [
@@ -21616,6 +23112,7 @@ const dashboardData = {
         {
           "name": "Plamkudy Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_36",
           "new": false,
           "points": {
             "end": [
@@ -21630,6 +23127,7 @@ const dashboardData = {
         {
           "name": "Ponekkavu Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_121",
           "new": false,
           "points": {
             "end": [
@@ -21644,6 +23142,7 @@ const dashboardData = {
         {
           "name": "Pulinthanam Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_57",
           "new": false,
           "points": {
             "end": [
@@ -21658,6 +23157,7 @@ const dashboardData = {
         {
           "name": "Pulluvazhi Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_23",
           "new": false,
           "points": {
             "end": [
@@ -21672,6 +23172,7 @@ const dashboardData = {
         {
           "name": "Punchakuzhy bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_37",
           "new": false,
           "points": {
             "end": [
@@ -21686,6 +23187,7 @@ const dashboardData = {
         {
           "name": "Ramamangalam bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_62",
           "new": false,
           "points": {
             "end": [
@@ -21700,6 +23202,7 @@ const dashboardData = {
         {
           "name": "Rayonpuram Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_122",
           "new": false,
           "points": {
             "end": [
@@ -21714,6 +23217,7 @@ const dashboardData = {
         {
           "name": "Thaikkarachira new bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_20",
           "new": false,
           "points": {
             "end": [
@@ -21728,6 +23232,7 @@ const dashboardData = {
         {
           "name": "Thaikkarachira old",
           "type": "bridge",
+          "bridgeId": "MUV_B_19",
           "new": false,
           "points": {
             "end": [
@@ -21742,6 +23247,7 @@ const dashboardData = {
         {
           "name": "Thaikkavu canal Bridge (near Irapuram)",
           "type": "bridge",
+          "bridgeId": "MUV_B_108",
           "new": false,
           "points": {
             "end": [
@@ -21756,6 +23262,7 @@ const dashboardData = {
         {
           "name": "Thamarachal Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_107",
           "new": false,
           "points": {
             "end": [
@@ -21770,6 +23277,7 @@ const dashboardData = {
         {
           "name": "Thannikkottu Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_123",
           "new": false,
           "points": {
             "end": [
@@ -21784,6 +23292,7 @@ const dashboardData = {
         {
           "name": "Thattekad Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_52",
           "new": false,
           "points": {
             "end": [
@@ -21798,6 +23307,7 @@ const dashboardData = {
         {
           "name": "Thattupalam Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_32",
           "new": false,
           "points": {
             "end": [
@@ -21812,6 +23322,7 @@ const dashboardData = {
         {
           "name": "Thenkodu Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_126",
           "new": false,
           "points": {
             "end": [
@@ -21826,6 +23337,7 @@ const dashboardData = {
         {
           "name": "Thodupuzha road bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_125",
           "new": false,
           "points": {
             "end": [
@@ -21838,15 +23350,9 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Thodupuzha Road Bridge",
-          "type": "unconfirmed",
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Thondu Kadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_34",
           "new": false,
           "points": {
             "end": [
@@ -21861,6 +23367,7 @@ const dashboardData = {
         {
           "name": "Thottilppalam",
           "type": "bridge",
+          "bridgeId": "MUV_B_116",
           "new": false,
           "points": {
             "end": [
@@ -21875,6 +23382,7 @@ const dashboardData = {
         {
           "name": "Thrikkariyoor Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_105",
           "new": false,
           "points": {
             "end": [
@@ -21891,6 +23399,7 @@ const dashboardData = {
         {
           "name": "Thura Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_104",
           "new": false,
           "points": {
             "end": [
@@ -21905,6 +23414,7 @@ const dashboardData = {
         {
           "name": "Ullappilli bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_117",
           "new": false,
           "points": {
             "end": [
@@ -21919,6 +23429,7 @@ const dashboardData = {
         {
           "name": "Valamboor Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_71",
           "new": false,
           "points": {
             "end": [
@@ -21933,6 +23444,7 @@ const dashboardData = {
         {
           "name": "Valappil Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_68",
           "new": false,
           "points": {
             "end": [
@@ -21947,6 +23459,7 @@ const dashboardData = {
         {
           "name": "Valayanchirangara Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_103",
           "new": false,
           "points": {
             "end": [
@@ -21961,6 +23474,7 @@ const dashboardData = {
         {
           "name": "Vallom bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_16",
           "new": false,
           "points": {
             "end": [
@@ -21975,6 +23489,7 @@ const dashboardData = {
         {
           "name": "Vattakkattupadi bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_17",
           "new": false,
           "points": {
             "end": [
@@ -21989,6 +23504,7 @@ const dashboardData = {
         {
           "name": "Vellaramattom Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_45",
           "new": false,
           "points": {
             "end": [
@@ -22003,6 +23519,7 @@ const dashboardData = {
         {
           "name": "Venduvazhy Bridge",
           "type": "bridge",
+          "bridgeId": "MUV_B_55",
           "new": false,
           "points": {
             "end": [
@@ -22032,6 +23549,7 @@ const dashboardData = {
         {
           "name": "Aniyilthodu Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_13",
           "new": false,
           "points": {
             "end": [
@@ -22046,6 +23564,7 @@ const dashboardData = {
         {
           "name": "Appangad bridge(Perumpilly Bridge)",
           "type": "bridge",
+          "bridgeId": "NOR_B_17",
           "new": false,
           "points": {
             "end": [
@@ -22060,6 +23579,7 @@ const dashboardData = {
         {
           "name": "Appangad Bridge-2",
           "type": "bridge",
+          "bridgeId": "NOR_B_38",
           "new": false,
           "points": {
             "end": [
@@ -22074,6 +23594,7 @@ const dashboardData = {
         {
           "name": "Arattukkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_30",
           "new": false,
           "points": {
             "end": [
@@ -22088,6 +23609,7 @@ const dashboardData = {
         {
           "name": "Arattuvazhi 2 nd bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_36",
           "new": false,
           "points": {
             "end": [
@@ -22102,6 +23624,7 @@ const dashboardData = {
         {
           "name": "Arattuvazhi 3 rd Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_37",
           "new": false,
           "points": {
             "end": [
@@ -22116,6 +23639,7 @@ const dashboardData = {
         {
           "name": "Arattuvazhi Bridge 1",
           "type": "culvert",
+          "bridgeId": "NOR_C_6",
           "new": false,
           "points": {
             "central": [
@@ -22127,6 +23651,7 @@ const dashboardData = {
         {
           "name": "Ayyampilly Bridge (near Govt Hospital)",
           "type": "bridge",
+          "bridgeId": "NOR_B_9",
           "new": false,
           "points": {
             "end": [
@@ -22141,6 +23666,7 @@ const dashboardData = {
         {
           "name": "Ayyampillythodu Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_10",
           "new": false,
           "points": {
             "end": [
@@ -22155,6 +23681,7 @@ const dashboardData = {
         {
           "name": "Belbow Bridge 1",
           "type": "bridge",
+          "bridgeId": "NOR_B_40",
           "new": false,
           "points": {
             "end": [
@@ -22169,6 +23696,7 @@ const dashboardData = {
         {
           "name": "Belbow Bridge 2",
           "type": "bridge",
+          "bridgeId": "NOR_B_41",
           "new": false,
           "points": {
             "end": [
@@ -22183,6 +23711,7 @@ const dashboardData = {
         {
           "name": "Chendamangalam Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_6",
           "new": false,
           "points": {
             "end": [
@@ -22197,6 +23726,7 @@ const dashboardData = {
         {
           "name": "Cherai beach Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_L_724",
           "new": false,
           "points": {
             "end": [
@@ -22211,6 +23741,7 @@ const dashboardData = {
         {
           "name": "Cherai Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_29",
           "new": false,
           "points": {
             "end": [
@@ -22225,6 +23756,7 @@ const dashboardData = {
         {
           "name": "Ettiyodam Bridge",
           "type": "culvert",
+          "bridgeId": "NOR_C_3",
           "new": false,
           "points": {
             "central": [
@@ -22236,6 +23768,7 @@ const dashboardData = {
         {
           "name": "Ezhikkara- Kaitharam Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_L_727",
           "new": false,
           "points": {
             "end": [
@@ -22250,6 +23783,7 @@ const dashboardData = {
         {
           "name": "Gothuruth Bridge(NH)",
           "type": "bridge",
+          "bridgeId": "NOR_B_2",
           "new": false,
           "points": {
             "end": [
@@ -22264,6 +23798,7 @@ const dashboardData = {
         {
           "name": "kadakkara Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_42",
           "new": false,
           "points": {
             "end": [
@@ -22280,6 +23815,7 @@ const dashboardData = {
         {
           "name": "Karippaaikadavu bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_3",
           "new": false,
           "points": {
             "end": [
@@ -22294,6 +23830,7 @@ const dashboardData = {
         {
           "name": "Karuthalathodu Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_19",
           "new": false,
           "points": {
             "end": [
@@ -22308,6 +23845,7 @@ const dashboardData = {
         {
           "name": "Kesavathuruth Bridge (Sluice cum Bridge)",
           "type": "bridge",
+          "bridgeId": "NOR_B_24",
           "new": false,
           "points": {
             "end": [
@@ -22322,6 +23860,7 @@ const dashboardData = {
         {
           "name": "Kundekavu Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_L_733",
           "new": false,
           "points": {
             "end": [
@@ -22336,6 +23875,7 @@ const dashboardData = {
         {
           "name": "Kuriyappilly bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_34",
           "new": false,
           "points": {
             "end": [
@@ -22350,6 +23890,7 @@ const dashboardData = {
         {
           "name": "Kuttichira Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_L_735",
           "new": false,
           "points": {
             "end": [
@@ -22364,6 +23905,7 @@ const dashboardData = {
         {
           "name": "Kuzhippillythodu Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_11",
           "new": false,
           "points": {
             "end": [
@@ -22378,6 +23920,7 @@ const dashboardData = {
         {
           "name": "Maliankara-munambam bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_L_737",
           "new": false,
           "points": {
             "end": [
@@ -22392,6 +23935,7 @@ const dashboardData = {
         {
           "name": "Malipuram Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_18",
           "new": false,
           "points": {
             "end": [
@@ -22406,6 +23950,7 @@ const dashboardData = {
         {
           "name": "Manjali Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_31",
           "new": false,
           "points": {
             "end": [
@@ -22420,6 +23965,7 @@ const dashboardData = {
         {
           "name": "Mattumel thuruthu bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_28",
           "new": false,
           "points": {
             "end": [
@@ -22434,6 +23980,7 @@ const dashboardData = {
         {
           "name": "Nedugad-Nayarambalam(pallilpalam)",
           "type": "bridge",
+          "bridgeId": "NOR_B_21",
           "new": false,
           "points": {
             "end": [
@@ -22448,6 +23995,7 @@ const dashboardData = {
         {
           "name": "Njarakkal Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_16",
           "new": false,
           "points": {
             "end": [
@@ -22462,6 +24010,7 @@ const dashboardData = {
         {
           "name": "Paliyathuruthu Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_25",
           "new": false,
           "points": {
             "end": [
@@ -22476,6 +24025,7 @@ const dashboardData = {
         {
           "name": "Pallithazham Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_1",
           "new": false,
           "points": {
             "end": [
@@ -22490,6 +24040,7 @@ const dashboardData = {
         {
           "name": "Pannakadthuruthu Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_L_745",
           "new": false,
           "points": {
             "end": [
@@ -22504,6 +24055,7 @@ const dashboardData = {
         {
           "name": "Parayad Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_7",
           "new": false,
           "points": {
             "end": [
@@ -22518,6 +24070,7 @@ const dashboardData = {
         {
           "name": "Pashnithodu Bridge",
           "type": "culvert",
+          "bridgeId": "NOR_C_4",
           "new": false,
           "points": {
             "central": [
@@ -22529,6 +24082,7 @@ const dashboardData = {
         {
           "name": "Pazhangaduthodu Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_12",
           "new": false,
           "points": {
             "end": [
@@ -22543,6 +24097,7 @@ const dashboardData = {
         {
           "name": "Peruvaram Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_35",
           "new": false,
           "points": {
             "end": [
@@ -22557,6 +24112,7 @@ const dashboardData = {
         {
           "name": "Poothayil Bridge",
           "type": "culvert",
+          "bridgeId": "NOR_C_1",
           "new": false,
           "points": {
             "central": [
@@ -22568,6 +24124,7 @@ const dashboardData = {
         {
           "name": "Pooyappilly Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_27",
           "new": false,
           "points": {
             "end": [
@@ -22582,6 +24139,7 @@ const dashboardData = {
         {
           "name": "Punchayil thodu",
           "type": "bridge",
+          "bridgeId": "NOR_B_14",
           "new": false,
           "points": {
             "end": [
@@ -22596,6 +24154,7 @@ const dashboardData = {
         {
           "name": "Puthenthodu Bridge (Perumpadanna bridge)",
           "type": "bridge",
+          "bridgeId": "NOR_B_32",
           "new": false,
           "points": {
             "end": [
@@ -22610,6 +24169,7 @@ const dashboardData = {
         {
           "name": "Puthuval Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_33",
           "new": false,
           "points": {
             "end": [
@@ -22624,6 +24184,7 @@ const dashboardData = {
         {
           "name": "Saithu Muhammed bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_39",
           "new": false,
           "points": {
             "end": [
@@ -22638,6 +24199,7 @@ const dashboardData = {
         {
           "name": "Thannipadam -Munduruthy Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_4",
           "new": false,
           "points": {
             "start": [
@@ -22649,6 +24211,7 @@ const dashboardData = {
         {
           "name": "Thathappilly Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_23",
           "new": false,
           "points": {
             "end": [
@@ -22663,6 +24226,7 @@ const dashboardData = {
         {
           "name": "Thattukkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_5",
           "new": false,
           "points": {
             "end": [
@@ -22677,6 +24241,7 @@ const dashboardData = {
         {
           "name": "Thondal Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_8",
           "new": false,
           "points": {
             "end": [
@@ -22691,6 +24256,7 @@ const dashboardData = {
         {
           "name": "Thudathumkadavu-edampadam Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_22",
           "new": false,
           "points": {
             "end": [
@@ -22705,6 +24271,7 @@ const dashboardData = {
         {
           "name": "Thuruthippuram Kottappuram bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_L_761",
           "new": false,
           "points": {
             "end": [
@@ -22719,6 +24286,7 @@ const dashboardData = {
         {
           "name": "Thuruthoor -Poyya bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_L_762",
           "new": false,
           "points": {
             "end": [
@@ -22733,6 +24301,7 @@ const dashboardData = {
         {
           "name": "Vadakkumpuram-Gothuruth Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_L_763",
           "new": false,
           "points": {
             "end": [
@@ -22747,6 +24316,7 @@ const dashboardData = {
         {
           "name": "Vadayilthodu Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_20",
           "new": false,
           "points": {
             "end": [
@@ -22761,6 +24331,7 @@ const dashboardData = {
         {
           "name": "Valluvally-Thathapilly Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_L_765",
           "new": false,
           "points": {
             "end": [
@@ -22775,6 +24346,7 @@ const dashboardData = {
         {
           "name": "Varapuzha Market road Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_L_766",
           "new": false,
           "points": {
             "end": [
@@ -22789,6 +24361,7 @@ const dashboardData = {
         {
           "name": "Vastheri Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_L_767",
           "new": false,
           "points": {
             "end": [
@@ -22803,6 +24376,7 @@ const dashboardData = {
         {
           "name": "Veliyathamparambu box culvert",
           "type": "culvert",
+          "bridgeId": "NOR_C_5",
           "new": false,
           "points": {
             "central": [
@@ -22814,6 +24388,7 @@ const dashboardData = {
         {
           "name": "Veliyathamparambu Bridge",
           "type": "bridge",
+          "bridgeId": "NOR_B_15",
           "new": false,
           "points": {
             "end": [
@@ -22843,6 +24418,7 @@ const dashboardData = {
         {
           "name": "Andhakarathodu Bridge",
           "type": "culvert",
+          "bridgeId": "TRI_C_1",
           "new": false,
           "points": {
             "central": [
@@ -22854,6 +24430,7 @@ const dashboardData = {
         {
           "name": "Anthakarathodu Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_2",
           "new": false,
           "points": {
             "end": [
@@ -22868,6 +24445,7 @@ const dashboardData = {
         {
           "name": "Anthakarthodu Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_L_772",
           "new": false,
           "points": {
             "end": [
@@ -22882,6 +24460,7 @@ const dashboardData = {
         {
           "name": "Brahmapuram Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_L_773",
           "new": false,
           "points": {
             "end": [
@@ -22896,6 +24475,7 @@ const dashboardData = {
         {
           "name": "Champakkara Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_20",
           "new": true,
           "points": {
             "end": [
@@ -22910,6 +24490,7 @@ const dashboardData = {
         {
           "name": "Chithrappuzha Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_9",
           "new": false,
           "points": {
             "end": [
@@ -22924,6 +24505,7 @@ const dashboardData = {
         {
           "name": "Chithrapuzha Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_23",
           "new": true,
           "points": {
             "end": [
@@ -22938,6 +24520,7 @@ const dashboardData = {
         {
           "name": "Eroor Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_3",
           "new": false,
           "points": {
             "end": [
@@ -22952,6 +24535,7 @@ const dashboardData = {
         {
           "name": "Eroor ROB",
           "type": "bridge",
+          "bridgeId": "TRI_B_25",
           "new": true,
           "points": {
             "end": [
@@ -22966,6 +24550,7 @@ const dashboardData = {
         {
           "name": "Eruveli Irrigation Canal Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_7",
           "new": false,
           "points": {
             "end": [
@@ -22980,6 +24565,7 @@ const dashboardData = {
         {
           "name": "Iron Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_1",
           "new": false,
           "points": {
             "end": [
@@ -22994,6 +24580,7 @@ const dashboardData = {
         {
           "name": "Irumpanam Railway Over Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_22",
           "new": true,
           "points": {
             "end": [
@@ -23008,6 +24595,7 @@ const dashboardData = {
         {
           "name": "Kandanad Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_17",
           "new": false,
           "points": {
             "end": [
@@ -23022,6 +24610,7 @@ const dashboardData = {
         {
           "name": "Kaniyampuzha Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_10",
           "new": false,
           "points": {
             "end": [
@@ -23036,6 +24625,7 @@ const dashboardData = {
         {
           "name": "Kaniyavalli Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_18",
           "new": false,
           "points": {
             "end": [
@@ -23050,6 +24640,7 @@ const dashboardData = {
         {
           "name": "Karingachira Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_15",
           "new": false,
           "points": {
             "end": [
@@ -23064,6 +24655,7 @@ const dashboardData = {
         {
           "name": "Kolencherykkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_L_782",
           "new": false,
           "points": {
             "end": [
@@ -23078,6 +24670,7 @@ const dashboardData = {
         {
           "name": "Manjerikuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_L_783",
           "new": false,
           "points": {
             "end": [
@@ -23092,6 +24685,7 @@ const dashboardData = {
         {
           "name": "Mattathankadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_12",
           "new": false,
           "points": {
             "end": [
@@ -23106,6 +24700,7 @@ const dashboardData = {
         {
           "name": "Mulanthuruthi ROB",
           "type": "bridge",
+          "bridgeId": "TRI_B_13",
           "new": false,
           "points": {
             "end": [
@@ -23120,6 +24715,7 @@ const dashboardData = {
         {
           "name": "Nettoor Market Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_5",
           "new": false,
           "points": {
             "end": [
@@ -23134,6 +24730,7 @@ const dashboardData = {
         {
           "name": "Padivattom Sluice cum Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_11",
           "new": false,
           "points": {
             "end": [
@@ -23148,6 +24745,7 @@ const dashboardData = {
         {
           "name": "Panar bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_24",
           "new": false,
           "points": {
             "end": [
@@ -23162,6 +24760,7 @@ const dashboardData = {
         {
           "name": "Peppathippara Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_21",
           "new": false,
           "points": {
             "end": [
@@ -23176,6 +24775,7 @@ const dashboardData = {
         {
           "name": "Puthenkavu Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_14",
           "new": false,
           "points": {
             "end": [
@@ -23190,6 +24790,7 @@ const dashboardData = {
         {
           "name": "Thattappillikkattupuzha Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_4",
           "new": false,
           "points": {
             "end": [
@@ -23204,6 +24805,7 @@ const dashboardData = {
         {
           "name": "Thirumarayoor Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_19",
           "new": false,
           "points": {
             "end": [
@@ -23218,6 +24820,7 @@ const dashboardData = {
         {
           "name": "Thuppumpady Bridge",
           "type": "bridge",
+          "bridgeId": "TRI_B_6",
           "new": false,
           "points": {
             "end": [
@@ -23232,6 +24835,7 @@ const dashboardData = {
         {
           "name": "Tripunithura ROB",
           "type": "bridge",
+          "bridgeId": "TRI_B_16",
           "new": false,
           "points": {
             "end": [
@@ -23246,6 +24850,7 @@ const dashboardData = {
         {
           "name": "Vattukkunnu ROB",
           "type": "bridge",
+          "bridgeId": "TRI_B_8",
           "new": false,
           "points": {
             "end": [
@@ -23264,17 +24869,18 @@ const dashboardData = {
       "division": "Ernakulam",
       "subdivision": "Thrissur",
       "section": "Chalakudy",
-      "records": 96,
-      "bridges": 97,
-      "completed": 92,
+      "records": 95,
+      "bridges": 98,
+      "completed": 97,
       "culverts": 0,
-      "newBridges": 5,
+      "newBridges": 4,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
         {
           "name": "Ala - Gothuruth Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_29",
           "new": false,
           "points": {
             "end": [
@@ -23289,6 +24895,7 @@ const dashboardData = {
         {
           "name": "Aloor Railway Over Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_52",
           "new": false,
           "points": {
             "end": [
@@ -23303,6 +24910,7 @@ const dashboardData = {
         {
           "name": "Amethikuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_799",
           "new": false,
           "points": {
             "end": [
@@ -23317,6 +24925,7 @@ const dashboardData = {
         {
           "name": "Anakayam Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_35",
           "new": false,
           "points": {
             "end": [
@@ -23331,6 +24940,7 @@ const dashboardData = {
         {
           "name": "Anchapalam Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_25",
           "new": false,
           "points": {
             "end": [
@@ -23345,6 +24955,7 @@ const dashboardData = {
         {
           "name": "Areeppalam Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_802",
           "new": false,
           "points": {
             "end": [
@@ -23359,6 +24970,7 @@ const dashboardData = {
         {
           "name": "Azhikode Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_59",
           "new": false,
           "points": {
             "end": [
@@ -23373,6 +24985,7 @@ const dashboardData = {
         {
           "name": "Chalakudy Railway Over Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_5",
           "new": false,
           "points": {
             "end": [
@@ -23387,6 +25000,7 @@ const dashboardData = {
         {
           "name": "Chandapalam bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_26",
           "new": false,
           "points": {
             "end": [
@@ -23401,6 +25015,7 @@ const dashboardData = {
         {
           "name": "Charpa Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_806",
           "new": false,
           "points": {
             "end": [
@@ -23415,6 +25030,7 @@ const dashboardData = {
         {
           "name": "Chelakattukara Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_9",
           "new": false,
           "points": {
             "end": [
@@ -23429,6 +25045,7 @@ const dashboardData = {
         {
           "name": "Chenthuruthy Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_66",
           "new": false,
           "points": {
             "end": [
@@ -23443,6 +25060,7 @@ const dashboardData = {
         {
           "name": "Cheriyapalam",
           "type": "bridge",
+          "bridgeId": "CHA1_B_67",
           "new": false,
           "points": {
             "end": [
@@ -23457,6 +25075,7 @@ const dashboardData = {
         {
           "name": "Cheruvaloor Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_4",
           "new": false,
           "points": {
             "end": [
@@ -23470,14 +25089,23 @@ const dashboardData = {
         },
         {
           "name": "Divine Nagar Railway Over Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
+          "bridgeId": "CHA1_B_60",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "1422b3d3-21f0-4a5b-b890-c859703b1bf1"
+            ],
+            "start": [
+              "843acb01-4f41-4e73-bf11-03d921248baf"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Edakkulam bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_812",
           "new": false,
           "points": {
             "end": [
@@ -23492,6 +25120,7 @@ const dashboardData = {
         {
           "name": "Edathirinji Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_56",
           "new": false,
           "points": {
             "end": [
@@ -23506,6 +25135,7 @@ const dashboardData = {
         {
           "name": "ELICHIRA BRIDGE",
           "type": "bridge",
+          "bridgeId": "CHA1_B_40",
           "new": false,
           "points": {
             "end": [
@@ -23520,6 +25150,7 @@ const dashboardData = {
         {
           "name": "Eravathur Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_815",
           "new": false,
           "points": {
             "end": [
@@ -23534,6 +25165,7 @@ const dashboardData = {
         {
           "name": "Eriyad Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_57",
           "new": false,
           "points": {
             "end": [
@@ -23548,6 +25180,7 @@ const dashboardData = {
         {
           "name": "Kacherikadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_2",
           "new": false,
           "points": {
             "end": [
@@ -23562,6 +25195,7 @@ const dashboardData = {
         {
           "name": "Kaippalam Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_44",
           "new": false,
           "points": {
             "end": [
@@ -23576,6 +25210,7 @@ const dashboardData = {
         {
           "name": "Kakkathuruthy Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_47",
           "new": false,
           "points": {
             "end": [
@@ -23590,6 +25225,7 @@ const dashboardData = {
         {
           "name": "kallemttumkara Railway Over Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_15",
           "new": false,
           "points": {
             "end": [
@@ -23604,6 +25240,7 @@ const dashboardData = {
         {
           "name": "Kalletumkara ROB",
           "type": "bridge",
+          "bridgeId": "CHA1_B_63",
           "new": true,
           "points": {
             "end": [
@@ -23618,6 +25255,7 @@ const dashboardData = {
         {
           "name": "Kanalikkunnu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_821",
           "new": false,
           "points": {
             "end": [
@@ -23632,13 +25270,13 @@ const dashboardData = {
         {
           "name": "Kannamkuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_27",
           "new": false,
           "points": {
             "end": [
               "e53e5f48-d886-4577-b7cd-60fabe5b41a0"
             ],
             "start": [
-              "a365ae1f-67b6-48b9-9c57-a8193ca25d60",
               "6f9530c7-56ac-4e9d-b777-c8d1be52106f"
             ]
           },
@@ -23647,17 +25285,22 @@ const dashboardData = {
         {
           "name": "Kannamkuzhy Bridge Old",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_823",
           "new": false,
           "points": {
             "end": [
               "fc00e2f8-0bb2-437a-a3ba-bb878215012d"
+            ],
+            "start": [
+              "453bb5f0-f290-4b27-9b57-afaf176f9c27"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Kappathode Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_64",
           "new": false,
           "points": {
             "end": [
@@ -23670,19 +25313,9 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Kappathode bridge",
-          "type": "bridge",
-          "new": false,
-          "points": {
-            "end": [
-              "7ec418d1-f14e-407f-a4ae-552a3dfe0c9f"
-            ]
-          },
-          "status": "In progress"
-        },
-        {
           "name": "Karingachira Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_61",
           "new": false,
           "points": {
             "end": [
@@ -23697,6 +25330,7 @@ const dashboardData = {
         {
           "name": "Karupadanna bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_827",
           "new": false,
           "points": {
             "end": [
@@ -23711,6 +25345,7 @@ const dashboardData = {
         {
           "name": "Karuvannur Large Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_37",
           "new": false,
           "points": {
             "end": [
@@ -23725,6 +25360,7 @@ const dashboardData = {
         {
           "name": "Kelithodu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_829",
           "new": false,
           "points": {
             "end": [
@@ -23739,6 +25375,7 @@ const dashboardData = {
         {
           "name": "KLDC Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_830",
           "new": false,
           "points": {
             "end": [
@@ -23753,6 +25390,7 @@ const dashboardData = {
         {
           "name": "Kodakarathode Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_7",
           "new": false,
           "points": {
             "end": [
@@ -23767,6 +25405,7 @@ const dashboardData = {
         {
           "name": "Konthipulam Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_832",
           "new": false,
           "points": {
             "end": [
@@ -23781,6 +25420,7 @@ const dashboardData = {
         {
           "name": "Konthupulam Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_833",
           "new": false,
           "points": {
             "end": [
@@ -23795,6 +25435,7 @@ const dashboardData = {
         {
           "name": "Koratty Railway over Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_834",
           "new": false,
           "points": {
             "end": [
@@ -23809,6 +25450,7 @@ const dashboardData = {
         {
           "name": "Kothara KLDC Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_45",
           "new": false,
           "points": {
             "end": [
@@ -23823,6 +25465,7 @@ const dashboardData = {
         {
           "name": "Kotta Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_41",
           "new": false,
           "points": {
             "end": [
@@ -23837,6 +25480,7 @@ const dashboardData = {
         {
           "name": "Krishnankotta bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_16",
           "new": false,
           "points": {
             "end": [
@@ -23851,17 +25495,22 @@ const dashboardData = {
         {
           "name": "Krishnankotta small bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_17",
           "new": false,
           "points": {
             "end": [
               "5481c5ef-ae52-42f0-bd91-526de238c4cc"
+            ],
+            "start": [
+              "8fc3eef8-16d0-4359-9f30-fbb094d51a66"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Kuttichira Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_39",
           "new": false,
           "points": {
             "end": [
@@ -23876,6 +25525,7 @@ const dashboardData = {
         {
           "name": "Kuzhikkani Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_3",
           "new": false,
           "points": {
             "end": [
@@ -23890,6 +25540,7 @@ const dashboardData = {
         {
           "name": "Mambra Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_841",
           "new": false,
           "points": {
             "end": [
@@ -23904,6 +25555,7 @@ const dashboardData = {
         {
           "name": "Marancode Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_842",
           "new": false,
           "points": {
             "end": [
@@ -23918,6 +25570,7 @@ const dashboardData = {
         {
           "name": "Marancode Bridge I",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_843",
           "new": false,
           "points": {
             "end": [
@@ -23932,6 +25585,7 @@ const dashboardData = {
         {
           "name": "Marancode Bridge II",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_844",
           "new": false,
           "points": {
             "end": [
@@ -23946,6 +25600,7 @@ const dashboardData = {
         {
           "name": "Mathilakam approch bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_24",
           "new": false,
           "points": {
             "end": [
@@ -23960,6 +25615,7 @@ const dashboardData = {
         {
           "name": "Mathilakam bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_23",
           "new": false,
           "points": {
             "end": [
@@ -23974,6 +25630,7 @@ const dashboardData = {
         {
           "name": "Mattathur Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_847",
           "new": false,
           "points": {
             "end": [
@@ -23988,6 +25645,7 @@ const dashboardData = {
         {
           "name": "Mechira Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_31",
           "new": false,
           "points": {
             "end": [
@@ -24002,6 +25660,7 @@ const dashboardData = {
         {
           "name": "Mechira bridge II",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_849",
           "new": false,
           "points": {
             "end": [
@@ -24016,6 +25675,7 @@ const dashboardData = {
         {
           "name": "Mupliyam Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_12",
           "new": false,
           "points": {
             "end": [
@@ -24030,6 +25690,7 @@ const dashboardData = {
         {
           "name": "Muringoor ROB",
           "type": "bridge",
+          "bridgeId": "CHA1_B_30",
           "new": true,
           "points": {
             "start": [
@@ -24041,6 +25702,7 @@ const dashboardData = {
         {
           "name": "Muttikkal Naithakudy Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_18",
           "new": false,
           "points": {
             "end": [
@@ -24055,6 +25717,7 @@ const dashboardData = {
         {
           "name": "Nanamillathodu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_13",
           "new": false,
           "points": {
             "end": [
@@ -24069,6 +25732,7 @@ const dashboardData = {
         {
           "name": "Nandhi Canal Bridge (KLDC Bridge)",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_853",
           "new": false,
           "points": {
             "end": [
@@ -24083,6 +25747,7 @@ const dashboardData = {
         {
           "name": "Njaralakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_854",
           "new": false,
           "points": {
             "end": [
@@ -24097,6 +25762,7 @@ const dashboardData = {
         {
           "name": "Olippookazha bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -24104,6 +25770,7 @@ const dashboardData = {
         {
           "name": "OLIPUKAZHA BRIDGE",
           "type": "bridge",
+          "bridgeId": "CHA1_B_48",
           "new": true,
           "points": {
             "end": [
@@ -24118,6 +25785,7 @@ const dashboardData = {
         {
           "name": "Palakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_6",
           "new": false,
           "points": {
             "end": [
@@ -24132,6 +25800,7 @@ const dashboardData = {
         {
           "name": "Palathuzhy Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_857",
           "new": false,
           "points": {
             "end": [
@@ -24146,6 +25815,7 @@ const dashboardData = {
         {
           "name": "Panoli Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_49",
           "new": false,
           "points": {
             "end": [
@@ -24160,16 +25830,13 @@ const dashboardData = {
         {
           "name": "Parayanthodu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_60",
           "new": false,
           "points": {
             "end": [
-              "4643a01a-c969-4eb1-9a72-d25af150692a",
               "be4b2c60-f782-4c2e-bd0f-7c67cdbdd67f"
             ],
             "start": [
-              "2fd2ee94-ea58-4ea2-9699-0b50305baf36",
-              "c55bf42c-f9c1-4de7-8d6f-c35c23fd3695",
-              "caa4d44a-cc25-4b60-988f-7058ee9c1d15",
               "f69ca07a-deea-4615-80ff-83c97259ee3b"
             ]
           },
@@ -24177,14 +25844,23 @@ const dashboardData = {
         },
         {
           "name": "Pathadipalam Bridge",
-          "type": "unconfirmed",
+          "type": "bridge",
+          "bridgeId": "CHA1_B_61",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "954fc8b1-7b54-4079-96c5-9cb8a2deb3b8"
+            ],
+            "start": [
+              "5ec63e7e-3957-443e-a688-0e45b7a8959c"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Penstock Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_36",
           "new": false,
           "points": {
             "end": [
@@ -24199,6 +25875,7 @@ const dashboardData = {
         {
           "name": "Pillathodu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_50",
           "new": false,
           "points": {
             "end": [
@@ -24213,6 +25890,7 @@ const dashboardData = {
         {
           "name": "Poothuruthy Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_863",
           "new": false,
           "points": {
             "end": [
@@ -24227,6 +25905,7 @@ const dashboardData = {
         {
           "name": "Poovalithodu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_10",
           "new": false,
           "points": {
             "end": [
@@ -24241,6 +25920,7 @@ const dashboardData = {
         {
           "name": "Poovathumkadavu approch bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_54",
           "new": false,
           "points": {
             "end": [
@@ -24255,6 +25935,7 @@ const dashboardData = {
         {
           "name": "Poovathumkadavu bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_43",
           "new": false,
           "points": {
             "end": [
@@ -24269,6 +25950,7 @@ const dashboardData = {
         {
           "name": "Porakkulam Bridge I",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_867",
           "new": false,
           "points": {
             "end": [
@@ -24283,6 +25965,7 @@ const dashboardData = {
         {
           "name": "Porakkulam Bridge II",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_868",
           "new": false,
           "points": {
             "end": [
@@ -24297,6 +25980,7 @@ const dashboardData = {
         {
           "name": "Pukalappara Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_33",
           "new": false,
           "points": {
             "end": [
@@ -24311,14 +25995,13 @@ const dashboardData = {
         {
           "name": "Pulikkakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_65",
           "new": false,
           "points": {
             "end": [
-              "9f78c21b-0371-45ec-ab96-c2a0d5a06171",
               "0b0f3a4c-07a9-4f79-af3e-941f8e80bb0f"
             ],
             "start": [
-              "e3889f2a-f324-40be-b91e-9d30937108c5",
               "3b2f36f4-6944-4cdb-a1ee-dd3d50f03d7f"
             ]
           },
@@ -24327,6 +26010,7 @@ const dashboardData = {
         {
           "name": "Pullathara Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_871",
           "new": false,
           "points": {
             "end": [
@@ -24341,6 +26025,7 @@ const dashboardData = {
         {
           "name": "Pullut Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_28",
           "new": false,
           "points": {
             "end": [
@@ -24355,6 +26040,7 @@ const dashboardData = {
         {
           "name": "Puthanchira Ferona Palli Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_8",
           "new": false,
           "points": {
             "end": [
@@ -24369,6 +26055,7 @@ const dashboardData = {
         {
           "name": "Puthanpally Munakkal Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_53",
           "new": false,
           "points": {
             "end": [
@@ -24383,6 +26070,7 @@ const dashboardData = {
         {
           "name": "Puthanthodu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_38",
           "new": false,
           "points": {
             "end": [
@@ -24397,6 +26085,7 @@ const dashboardData = {
         {
           "name": "Thachappilly bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_55",
           "new": false,
           "points": {
             "end": [
@@ -24410,14 +26099,24 @@ const dashboardData = {
         },
         {
           "name": "Thanissery Bridge ( KLDC )",
-          "type": "unconfirmed",
+          "type": "bridge",
+          "bridgeId": "CHA1_B_62",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "03f1d631-159b-4771-881f-300374e57e4a",
+              "45b66543-fa54-4f0f-a8bf-68e3194a1fa3"
+            ],
+            "start": [
+              "e4d0fbf2-0727-45e6-9afa-0f1b127b8189"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thanissery KLDC palam",
           "type": "bridge",
+          "bridgeId": "CHA1_B_46",
           "new": true,
           "points": {
             "end": [
@@ -24432,6 +26131,7 @@ const dashboardData = {
         {
           "name": "Thoombumury Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_878",
           "new": false,
           "points": {
             "end": [
@@ -24446,6 +26146,7 @@ const dashboardData = {
         {
           "name": "Thottumugham Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_22",
           "new": false,
           "points": {
             "end": [
@@ -24460,6 +26161,7 @@ const dashboardData = {
         {
           "name": "Undekkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_42",
           "new": false,
           "points": {
             "end": [
@@ -24474,6 +26176,7 @@ const dashboardData = {
         {
           "name": "Uzhinjalpadam Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_11",
           "new": false,
           "points": {
             "end": [
@@ -24488,6 +26191,7 @@ const dashboardData = {
         {
           "name": "Vachumaram bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_34",
           "new": false,
           "points": {
             "end": [
@@ -24502,6 +26206,7 @@ const dashboardData = {
         {
           "name": "Vadachira Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_51",
           "new": false,
           "points": {
             "end": [
@@ -24516,6 +26221,7 @@ const dashboardData = {
         {
           "name": "Valiyakulam Bridge-1",
           "type": "bridge",
+          "bridgeId": "CHA1_B_21",
           "new": false,
           "points": {
             "end": [
@@ -24530,6 +26236,7 @@ const dashboardData = {
         {
           "name": "Valiyakulam Bridge-2",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_885",
           "new": false,
           "points": {
             "end": [
@@ -24544,6 +26251,7 @@ const dashboardData = {
         {
           "name": "Vasupuram Bridge I",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_886",
           "new": false,
           "points": {
             "end": [
@@ -24558,6 +26266,7 @@ const dashboardData = {
         {
           "name": "Vasupuram Bridge II",
           "type": "bridge",
+          "bridgeId": "CHA1_B_58",
           "new": false,
           "points": {
             "end": [
@@ -24572,6 +26281,7 @@ const dashboardData = {
         {
           "name": "Vazhachal Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_32",
           "new": false,
           "points": {
             "end": [
@@ -24586,6 +26296,7 @@ const dashboardData = {
         {
           "name": "Vellur - Narayanamangalam Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_889",
           "new": false,
           "points": {
             "end": [
@@ -24598,26 +26309,15 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "vettilapara bridge 2",
-          "type": "bridge",
-          "new": true,
-          "points": {
-            "end": [
-              "03f1d631-159b-4771-881f-300374e57e4a"
-            ]
-          },
-          "status": "In progress"
-        },
-        {
           "name": "Vettilappara Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_890",
           "new": false,
           "points": {
             "end": [
               "f243d5c7-34e5-4a5d-8b6d-190cbeb34c21"
             ],
             "start": [
-              "dbea976b-d3ad-49d6-8e87-ddeff81e9510",
               "0fa728a9-b78b-4e27-8c66-7100777c5259"
             ]
           },
@@ -24626,6 +26326,7 @@ const dashboardData = {
         {
           "name": "Vettukadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_1",
           "new": false,
           "points": {
             "end": [
@@ -24640,6 +26341,7 @@ const dashboardData = {
         {
           "name": "Vynthode Bridge",
           "type": "bridge",
+          "bridgeId": "CHA1_B_L_892",
           "new": false,
           "points": {
             "end": [
@@ -24669,6 +26371,7 @@ const dashboardData = {
         {
           "name": "Anjilakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_24",
           "new": false,
           "points": {
             "end": [
@@ -24683,6 +26386,7 @@ const dashboardData = {
         {
           "name": "Arappathodu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_25",
           "new": false,
           "points": {
             "end": [
@@ -24697,6 +26401,7 @@ const dashboardData = {
         {
           "name": "Chowallurpadi bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_26",
           "new": false,
           "points": {
             "end": [
@@ -24711,6 +26416,7 @@ const dashboardData = {
         {
           "name": "Eriyad Fisheries Centre Bridge 1",
           "type": "bridge",
+          "bridgeId": "CHA3_B_34",
           "new": true,
           "points": {
             "end": [
@@ -24725,6 +26431,7 @@ const dashboardData = {
         {
           "name": "Kadanthodu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_14",
           "new": false,
           "points": {
             "end": [
@@ -24739,6 +26446,7 @@ const dashboardData = {
         {
           "name": "Kadavallur Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_30",
           "new": false,
           "points": {
             "end": [
@@ -24753,6 +26461,7 @@ const dashboardData = {
         {
           "name": "Kalanji Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_11",
           "new": false,
           "points": {
             "end": [
@@ -24767,6 +26476,7 @@ const dashboardData = {
         {
           "name": "Kandanissery Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_27",
           "new": false,
           "points": {
             "end": [
@@ -24781,6 +26491,7 @@ const dashboardData = {
         {
           "name": "Kandassankadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_1",
           "new": false,
           "points": {
             "end": [
@@ -24795,6 +26506,7 @@ const dashboardData = {
         {
           "name": "Kara Kothaparambu bridge Bridge Near Edavilangu Service Bank",
           "type": "bridge",
+          "bridgeId": "CHA3_B_32",
           "new": true,
           "points": {
             "end": [
@@ -24809,6 +26521,7 @@ const dashboardData = {
         {
           "name": "Karukamadu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_5",
           "new": false,
           "points": {
             "end": [
@@ -24823,6 +26536,7 @@ const dashboardData = {
         {
           "name": "Koompully Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_13",
           "new": false,
           "points": {
             "end": [
@@ -24837,6 +26551,7 @@ const dashboardData = {
         {
           "name": "Kunduvakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_12",
           "new": false,
           "points": {
             "end": [
@@ -24851,6 +26566,7 @@ const dashboardData = {
         {
           "name": "MANCHIRA BRIDGE",
           "type": "bridge",
+          "bridgeId": "CHA3_B_18",
           "new": false,
           "points": {
             "end": [
@@ -24865,6 +26581,7 @@ const dashboardData = {
         {
           "name": "Mannalamkunnu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_23",
           "new": false,
           "points": {
             "end": [
@@ -24879,6 +26596,7 @@ const dashboardData = {
         {
           "name": "Moonamkallu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_4",
           "new": false,
           "points": {
             "end": [
@@ -24893,6 +26611,7 @@ const dashboardData = {
         {
           "name": "MOSCO Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_29",
           "new": false,
           "points": {
             "end": [
@@ -24907,6 +26626,7 @@ const dashboardData = {
         {
           "name": "MURIYANTHODE BRIDGE",
           "type": "bridge",
+          "bridgeId": "CHA3_B_10",
           "new": false,
           "points": {
             "end": [
@@ -24921,6 +26641,7 @@ const dashboardData = {
         {
           "name": "Muthuvattor Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_28",
           "new": false,
           "points": {
             "end": [
@@ -24935,6 +26656,7 @@ const dashboardData = {
         {
           "name": "Muttichoorkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_7",
           "new": false,
           "points": {
             "end": [
@@ -24949,6 +26671,7 @@ const dashboardData = {
         {
           "name": "Parappuzha Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_15",
           "new": false,
           "points": {
             "end": [
@@ -24963,6 +26686,7 @@ const dashboardData = {
         {
           "name": "Perumpuzha Bridge - II",
           "type": "bridge",
+          "bridgeId": "CHA3_B_19",
           "new": false,
           "points": {
             "end": [
@@ -24977,6 +26701,7 @@ const dashboardData = {
         {
           "name": "Perumpuzha Bridge-I",
           "type": "bridge",
+          "bridgeId": "CHA3_B_3",
           "new": false,
           "points": {
             "end": [
@@ -24991,6 +26716,7 @@ const dashboardData = {
         {
           "name": "Peruvallur Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_20",
           "new": false,
           "points": {
             "end": [
@@ -25005,6 +26731,7 @@ const dashboardData = {
         {
           "name": "Pokkulangara Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_6",
           "new": false,
           "points": {
             "end": [
@@ -25019,6 +26746,7 @@ const dashboardData = {
         {
           "name": "Pottakadavu bridge Edathiruthy Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_9",
           "new": false,
           "points": {
             "end": [
@@ -25033,6 +26761,7 @@ const dashboardData = {
         {
           "name": "Pulikkakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_2",
           "new": false,
           "points": {
             "end": [
@@ -25047,6 +26776,7 @@ const dashboardData = {
         {
           "name": "Pullu Manakkody Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_16",
           "new": false,
           "points": {
             "end": [
@@ -25061,6 +26791,7 @@ const dashboardData = {
         {
           "name": "Shasthamkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_17",
           "new": false,
           "points": {
             "end": [
@@ -25075,6 +26806,7 @@ const dashboardData = {
         {
           "name": "Thriprayar Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_8",
           "new": false,
           "points": {
             "end": [
@@ -25089,6 +26821,7 @@ const dashboardData = {
         {
           "name": "Uppungal kadavu Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_21",
           "new": false,
           "points": {
             "end": [
@@ -25103,6 +26836,7 @@ const dashboardData = {
         {
           "name": "Valayanthode Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_22",
           "new": false,
           "points": {
             "end": [
@@ -25117,6 +26851,7 @@ const dashboardData = {
         {
           "name": "Vanchippura Bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_31",
           "new": false,
           "points": {
             "end": [
@@ -25131,6 +26866,7 @@ const dashboardData = {
         {
           "name": "Vanchippura centre Arappa bridge",
           "type": "bridge",
+          "bridgeId": "CHA3_B_33",
           "new": true,
           "points": {
             "end": [
@@ -25151,7 +26887,7 @@ const dashboardData = {
       "section": "Thrissur",
       "records": 86,
       "bridges": 80,
-      "completed": 79,
+      "completed": 80,
       "culverts": 6,
       "newBridges": 0,
       "newCulverts": 0,
@@ -25160,6 +26896,7 @@ const dashboardData = {
         {
           "name": "Akamala Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_57",
           "new": false,
           "points": {
             "end": [
@@ -25174,6 +26911,7 @@ const dashboardData = {
         {
           "name": "Akamala ROB",
           "type": "bridge",
+          "bridgeId": "THR_B_L_924",
           "new": false,
           "points": {
             "end": [
@@ -25188,6 +26926,7 @@ const dashboardData = {
         {
           "name": "Aloor Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_46",
           "new": false,
           "points": {
             "end": [
@@ -25202,6 +26941,7 @@ const dashboardData = {
         {
           "name": "Alppara Kannara New Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_41",
           "new": false,
           "points": {
             "end": [
@@ -25216,6 +26956,7 @@ const dashboardData = {
         {
           "name": "Alppara Kannara Old Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_40",
           "new": false,
           "points": {
             "end": [
@@ -25230,6 +26971,7 @@ const dashboardData = {
         {
           "name": "Alukkalbridge",
           "type": "bridge",
+          "bridgeId": "THR_B_48",
           "new": false,
           "points": {
             "end": [
@@ -25244,6 +26986,7 @@ const dashboardData = {
         {
           "name": "Amala ROB",
           "type": "bridge",
+          "bridgeId": "THR_B_28",
           "new": false,
           "points": {
             "end": [
@@ -25258,6 +27001,7 @@ const dashboardData = {
         {
           "name": "Anjove Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_931",
           "new": false,
           "points": {
             "end": [
@@ -25272,6 +27016,7 @@ const dashboardData = {
         {
           "name": "Aryampadam Bridge",
           "type": "culvert",
+          "bridgeId": "THR_C_2",
           "new": false,
           "points": {
             "central": [
@@ -25283,6 +27028,7 @@ const dashboardData = {
         {
           "name": "Athani ROB",
           "type": "bridge",
+          "bridgeId": "THR_B_56",
           "new": false,
           "points": {
             "end": [
@@ -25297,6 +27043,7 @@ const dashboardData = {
         {
           "name": "Bridgeatchennammullakkararoad",
           "type": "bridge",
+          "bridgeId": "THR_B_29",
           "new": false,
           "points": {
             "end": [
@@ -25311,6 +27058,7 @@ const dashboardData = {
         {
           "name": "Chamakad Bridge - III",
           "type": "culvert",
+          "bridgeId": "THR_C_3",
           "new": false,
           "points": {
             "central": [
@@ -25322,6 +27070,7 @@ const dashboardData = {
         {
           "name": "Chamakdd Bridge - II",
           "type": "bridge",
+          "bridgeId": "THR_B_31",
           "new": false,
           "points": {
             "end": [
@@ -25336,6 +27085,7 @@ const dashboardData = {
         {
           "name": "Chamakkad Bridge -III",
           "type": "culvert",
+          "bridgeId": "THR_C_4",
           "new": false,
           "points": {
             "central": [
@@ -25347,6 +27097,7 @@ const dashboardData = {
         {
           "name": "Cheerakuzhy Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_60",
           "new": false,
           "points": {
             "end": [
@@ -25361,6 +27112,7 @@ const dashboardData = {
         {
           "name": "Chembissery ROB",
           "type": "bridge",
+          "bridgeId": "THR_B_27",
           "new": false,
           "points": {
             "end": [
@@ -25375,6 +27127,7 @@ const dashboardData = {
         {
           "name": "Chenammullakkararoadbridge",
           "type": "bridge",
+          "bridgeId": "THR_B_24",
           "new": false,
           "points": {
             "end": [
@@ -25389,6 +27142,7 @@ const dashboardData = {
         {
           "name": "Cheruthuruthy ROB",
           "type": "bridge",
+          "bridgeId": "THR_B_34",
           "new": false,
           "points": {
             "end": [
@@ -25403,6 +27157,7 @@ const dashboardData = {
         {
           "name": "Cheruvallikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_942",
           "new": false,
           "points": {
             "end": [
@@ -25417,6 +27172,7 @@ const dashboardData = {
         {
           "name": "Chettupuzha Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_42",
           "new": false,
           "points": {
             "end": [
@@ -25431,6 +27187,7 @@ const dashboardData = {
         {
           "name": "Chirakkal Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_7",
           "new": false,
           "points": {
             "end": [
@@ -25445,6 +27202,7 @@ const dashboardData = {
         {
           "name": "Choondal bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_45",
           "new": false,
           "points": {
             "end": [
@@ -25459,6 +27217,7 @@ const dashboardData = {
         {
           "name": "ChoondalparaBridge",
           "type": "bridge",
+          "bridgeId": "THR_B_44",
           "new": false,
           "points": {
             "end": [
@@ -25473,6 +27232,7 @@ const dashboardData = {
         {
           "name": "Choorakkattukara ROB",
           "type": "bridge",
+          "bridgeId": "THR_B_53",
           "new": false,
           "points": {
             "end": [
@@ -25487,6 +27247,7 @@ const dashboardData = {
         {
           "name": "HB Canal Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_5",
           "new": false,
           "points": {
             "end": [
@@ -25501,6 +27262,7 @@ const dashboardData = {
         {
           "name": "Kadarpallam Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_36",
           "new": false,
           "points": {
             "end": [
@@ -25515,6 +27277,7 @@ const dashboardData = {
         {
           "name": "Kallepadam Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_59",
           "new": false,
           "points": {
             "end": [
@@ -25529,6 +27292,7 @@ const dashboardData = {
         {
           "name": "Kanimangalam Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_951",
           "new": false,
           "points": {
             "end": [
@@ -25543,6 +27307,7 @@ const dashboardData = {
         {
           "name": "Kanimangalam ROB",
           "type": "bridge",
+          "bridgeId": "THR_B_47",
           "new": false,
           "points": {
             "end": [
@@ -25557,6 +27322,7 @@ const dashboardData = {
         {
           "name": "Karanchira Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_953",
           "new": false,
           "points": {
             "end": [
@@ -25571,6 +27337,7 @@ const dashboardData = {
         {
           "name": "Karanchira valiyapalam",
           "type": "bridge",
+          "bridgeId": "THR_B_10",
           "new": false,
           "points": {
             "end": [
@@ -25585,6 +27352,7 @@ const dashboardData = {
         {
           "name": "Karuvannurcheriyapalam",
           "type": "bridge",
+          "bridgeId": "THR_B_11",
           "new": false,
           "points": {
             "end": [
@@ -25599,6 +27367,7 @@ const dashboardData = {
         {
           "name": "Kattachira Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_51",
           "new": false,
           "points": {
             "end": [
@@ -25613,6 +27382,7 @@ const dashboardData = {
         {
           "name": "Kechery Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_43",
           "new": false,
           "points": {
             "end": [
@@ -25627,6 +27397,7 @@ const dashboardData = {
         {
           "name": "Killimangalam Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_50",
           "new": false,
           "points": {
             "end": [
@@ -25641,17 +27412,22 @@ const dashboardData = {
         {
           "name": "KLDC Bridge - II",
           "type": "bridge",
+          "bridgeId": "THR_B_39",
           "new": false,
           "points": {
             "end": [
               "df951d40-9117-4c66-a502-663ba21f6d0c"
+            ],
+            "start": [
+              "dfbc42cc-5b94-4c77-89f6-a1aa08733886"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "KLDC Bridge II",
           "type": "bridge",
+          "bridgeId": "THR_B_61",
           "new": false,
           "points": {
             "end": [
@@ -25666,6 +27442,7 @@ const dashboardData = {
         {
           "name": "Kolangattukara Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_14",
           "new": false,
           "points": {
             "end": [
@@ -25680,6 +27457,7 @@ const dashboardData = {
         {
           "name": "Kondayur- Cheerakuzhy Canal Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_37",
           "new": false,
           "points": {
             "end": [
@@ -25694,6 +27472,7 @@ const dashboardData = {
         {
           "name": "Koompuzha Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_963",
           "new": false,
           "points": {
             "end": [
@@ -25708,6 +27487,7 @@ const dashboardData = {
         {
           "name": "Koopa Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_15",
           "new": false,
           "points": {
             "end": [
@@ -25722,6 +27502,7 @@ const dashboardData = {
         {
           "name": "Kottappuram Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_23",
           "new": false,
           "points": {
             "end": [
@@ -25736,6 +27517,7 @@ const dashboardData = {
         {
           "name": "Kumarappanal Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_33",
           "new": false,
           "points": {
             "end": [
@@ -25750,6 +27532,7 @@ const dashboardData = {
         {
           "name": "Kuranchery ROB",
           "type": "bridge",
+          "bridgeId": "THR_B_4",
           "new": false,
           "points": {
             "end": [
@@ -25764,6 +27547,7 @@ const dashboardData = {
         {
           "name": "Kuttur Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_16",
           "new": false,
           "points": {
             "end": [
@@ -25778,6 +27562,7 @@ const dashboardData = {
         {
           "name": "Madakkathra bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_54",
           "new": false,
           "points": {
             "end": [
@@ -25792,6 +27577,7 @@ const dashboardData = {
         {
           "name": "Manappadi Manaladi bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_970",
           "new": false,
           "points": {
             "end": [
@@ -25806,6 +27592,7 @@ const dashboardData = {
         {
           "name": "Manithara Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_19",
           "new": false,
           "points": {
             "end": [
@@ -25820,6 +27607,7 @@ const dashboardData = {
         {
           "name": "Mulloor kayal Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_22",
           "new": false,
           "points": {
             "end": [
@@ -25834,6 +27622,7 @@ const dashboardData = {
         {
           "name": "Nelluvai Bridge",
           "type": "culvert",
+          "bridgeId": "THR_C_6",
           "new": false,
           "points": {
             "central": [
@@ -25845,6 +27634,7 @@ const dashboardData = {
         {
           "name": "New Kochi Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_8",
           "new": false,
           "points": {
             "end": [
@@ -25859,6 +27649,7 @@ const dashboardData = {
         {
           "name": "Painkulam Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_38",
           "new": false,
           "points": {
             "end": [
@@ -25873,6 +27664,7 @@ const dashboardData = {
         {
           "name": "Pallam Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_35",
           "new": false,
           "points": {
             "end": [
@@ -25887,6 +27679,7 @@ const dashboardData = {
         {
           "name": "Panambilly Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_55",
           "new": false,
           "points": {
             "end": [
@@ -25901,6 +27694,7 @@ const dashboardData = {
         {
           "name": "Panchikkal Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_979",
           "new": false,
           "points": {
             "end": [
@@ -25915,6 +27709,7 @@ const dashboardData = {
         {
           "name": "Pathramangalam Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_980",
           "new": false,
           "points": {
             "end": [
@@ -25929,6 +27724,7 @@ const dashboardData = {
         {
           "name": "PattilumkuzhiMylattumparaBridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_981",
           "new": false,
           "points": {
             "end": [
@@ -25943,6 +27739,7 @@ const dashboardData = {
         {
           "name": "Pazhampalakkodu Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_9",
           "new": false,
           "points": {
             "end": [
@@ -25957,6 +27754,7 @@ const dashboardData = {
         {
           "name": "Pazhuvil bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_983",
           "new": false,
           "points": {
             "end": [
@@ -25971,6 +27769,7 @@ const dashboardData = {
         {
           "name": "Pazhuvil Bridge - New",
           "type": "bridge",
+          "bridgeId": "THR_B_L_984",
           "new": false,
           "points": {
             "end": [
@@ -25985,6 +27784,7 @@ const dashboardData = {
         {
           "name": "Peringavu Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_32",
           "new": false,
           "points": {
             "end": [
@@ -25999,6 +27799,7 @@ const dashboardData = {
         {
           "name": "Poonkunnam ROB",
           "type": "bridge",
+          "bridgeId": "THR_B_58",
           "new": false,
           "points": {
             "end": [
@@ -26013,6 +27814,7 @@ const dashboardData = {
         {
           "name": "Pootharakkalbridge",
           "type": "bridge",
+          "bridgeId": "THR_B_13",
           "new": false,
           "points": {
             "end": [
@@ -26027,6 +27829,7 @@ const dashboardData = {
         {
           "name": "Puthenthodu Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_12",
           "new": false,
           "points": {
             "end": [
@@ -26041,6 +27844,7 @@ const dashboardData = {
         {
           "name": "Puthuppalam Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_989",
           "new": false,
           "points": {
             "end": [
@@ -26055,6 +27859,7 @@ const dashboardData = {
         {
           "name": "Puthur Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_990",
           "new": false,
           "points": {
             "end": [
@@ -26069,6 +27874,7 @@ const dashboardData = {
         {
           "name": "Puzhakkal - I Foot Bridge( New)",
           "type": "bridge",
+          "bridgeId": "THR_B_L_992",
           "new": false,
           "points": {
             "end": [
@@ -26083,6 +27889,7 @@ const dashboardData = {
         {
           "name": "Puzhakkal - II Bridge ( New)",
           "type": "bridge",
+          "bridgeId": "THR_B_L_991",
           "new": false,
           "points": {
             "end": [
@@ -26097,6 +27904,7 @@ const dashboardData = {
         {
           "name": "Puzhakkal Bridge - I",
           "type": "bridge",
+          "bridgeId": "THR_B_L_993",
           "new": false,
           "points": {
             "end": [
@@ -26111,6 +27919,7 @@ const dashboardData = {
         {
           "name": "Puzhakkal Bridge - II",
           "type": "bridge",
+          "bridgeId": "THR_B_L_994",
           "new": false,
           "points": {
             "end": [
@@ -26125,6 +27934,7 @@ const dashboardData = {
         {
           "name": "Puzhakkal MLA Road Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_49",
           "new": false,
           "points": {
             "end": [
@@ -26139,6 +27949,7 @@ const dashboardData = {
         {
           "name": "Puzhappalam Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_6",
           "new": false,
           "points": {
             "end": [
@@ -26153,6 +27964,7 @@ const dashboardData = {
         {
           "name": "Raja Center Bridge",
           "type": "culvert",
+          "bridgeId": "THR_C_5",
           "new": false,
           "points": {
             "central": [
@@ -26164,6 +27976,7 @@ const dashboardData = {
         {
           "name": "Sasthamkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_998",
           "new": false,
           "points": {
             "end": [
@@ -26178,6 +27991,7 @@ const dashboardData = {
         {
           "name": "Thanathara Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_52",
           "new": false,
           "points": {
             "end": [
@@ -26192,6 +28006,7 @@ const dashboardData = {
         {
           "name": "Thanokudam Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_62",
           "new": false,
           "points": {
             "end": [
@@ -26206,6 +28021,7 @@ const dashboardData = {
         {
           "name": "Tholoor Bridge",
           "type": "culvert",
+          "bridgeId": "THR_C_1",
           "new": false,
           "points": {
             "central": [
@@ -26217,6 +28033,7 @@ const dashboardData = {
         {
           "name": "Thrikkur Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_2",
           "new": false,
           "points": {
             "end": [
@@ -26231,6 +28048,7 @@ const dashboardData = {
         {
           "name": "Valakkave Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_1003",
           "new": false,
           "points": {
             "end": [
@@ -26245,6 +28063,7 @@ const dashboardData = {
         {
           "name": "Vazhani Bridge - II",
           "type": "bridge",
+          "bridgeId": "THR_B_21",
           "new": false,
           "points": {
             "end": [
@@ -26259,6 +28078,7 @@ const dashboardData = {
         {
           "name": "Vazhani Bridge I",
           "type": "bridge",
+          "bridgeId": "THR_B_20",
           "new": false,
           "points": {
             "end": [
@@ -26273,6 +28093,7 @@ const dashboardData = {
         {
           "name": "Velappaya ROB",
           "type": "bridge",
+          "bridgeId": "THR_B_3",
           "new": false,
           "points": {
             "end": [
@@ -26287,6 +28108,7 @@ const dashboardData = {
         {
           "name": "Vettikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_L_1007",
           "new": false,
           "points": {
             "end": [
@@ -26301,6 +28123,7 @@ const dashboardData = {
         {
           "name": "Viyyur Bridge",
           "type": "bridge",
+          "bridgeId": "THR_B_25",
           "new": false,
           "points": {
             "end": [
@@ -26315,6 +28138,7 @@ const dashboardData = {
         {
           "name": "Viyyur Bridge - II",
           "type": "bridge",
+          "bridgeId": "THR_B_26",
           "new": false,
           "points": {
             "end": [
@@ -26329,6 +28153,7 @@ const dashboardData = {
         {
           "name": "Wadakkanchery ROB",
           "type": "bridge",
+          "bridgeId": "THR_B_17",
           "new": false,
           "points": {
             "end": [
@@ -26341,7 +28166,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-22T18:11:06.222000+05:30"
     },
     {
       "division": "Palakkad",
@@ -26358,6 +28183,7 @@ const dashboardData = {
         {
           "name": "Amarambalam Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_77",
           "new": false,
           "points": {
             "end": [
@@ -26372,6 +28198,7 @@ const dashboardData = {
         {
           "name": "Ambalakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_87",
           "new": false,
           "points": {
             "end": [
@@ -26386,6 +28213,7 @@ const dashboardData = {
         {
           "name": "Anakkayam Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_2",
           "new": false,
           "points": {
             "end": [
@@ -26400,6 +28228,7 @@ const dashboardData = {
         {
           "name": "Arakkuparamba Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_60",
           "new": false,
           "points": {
             "end": [
@@ -26414,6 +28243,7 @@ const dashboardData = {
         {
           "name": "Areekode bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_41",
           "new": false,
           "points": {
             "end": [
@@ -26428,6 +28258,7 @@ const dashboardData = {
         {
           "name": "Arimanal Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_18",
           "new": false,
           "points": {
             "end": [
@@ -26442,6 +28273,7 @@ const dashboardData = {
         {
           "name": "Bidathi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_26",
           "new": false,
           "points": {
             "end": [
@@ -26456,6 +28288,7 @@ const dashboardData = {
         {
           "name": "Channayil Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_67",
           "new": false,
           "points": {
             "end": [
@@ -26470,6 +28303,7 @@ const dashboardData = {
         {
           "name": "Chellithodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_34",
           "new": false,
           "points": {
             "end": [
@@ -26484,6 +28318,7 @@ const dashboardData = {
         {
           "name": "Chembra-Palliyalil Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_51",
           "new": false,
           "points": {
             "end": [
@@ -26498,6 +28333,7 @@ const dashboardData = {
         {
           "name": "Chendi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_12",
           "new": false,
           "points": {
             "end": [
@@ -26512,6 +28348,7 @@ const dashboardData = {
         {
           "name": "Chengode Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_37",
           "new": false,
           "points": {
             "end": [
@@ -26526,6 +28363,7 @@ const dashboardData = {
         {
           "name": "Cheralathode Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_20",
           "new": false,
           "points": {
             "end": [
@@ -26540,6 +28378,7 @@ const dashboardData = {
         {
           "name": "Cherukulam Thodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_96",
           "new": false,
           "points": {
             "end": [
@@ -26554,6 +28393,7 @@ const dashboardData = {
         {
           "name": "Cherupuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_92",
           "new": false,
           "points": {
             "end": [
@@ -26568,6 +28408,7 @@ const dashboardData = {
         {
           "name": "Chethukadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_38",
           "new": false,
           "points": {
             "end": [
@@ -26582,6 +28423,7 @@ const dashboardData = {
         {
           "name": "Chirappalam Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_97",
           "new": false,
           "points": {
             "end": [
@@ -26596,6 +28438,7 @@ const dashboardData = {
         {
           "name": "Chittathupara Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_48",
           "new": false,
           "points": {
             "end": [
@@ -26610,6 +28453,7 @@ const dashboardData = {
         {
           "name": "Edakkara Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_L_2129",
           "new": false,
           "points": {
             "end": [
@@ -26624,6 +28468,7 @@ const dashboardData = {
         {
           "name": "Edasserikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_L_2130",
           "new": false,
           "points": {
             "end": [
@@ -26638,6 +28483,7 @@ const dashboardData = {
         {
           "name": "Edavanna small Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_69",
           "new": false,
           "points": {
             "end": [
@@ -26652,6 +28498,7 @@ const dashboardData = {
         {
           "name": "Edavannakkadavu (Seethi Haji) Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_73",
           "new": false,
           "points": {
             "end": [
@@ -26666,6 +28513,7 @@ const dashboardData = {
         {
           "name": "Edavannapara Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_44",
           "new": false,
           "points": {
             "end": [
@@ -26680,6 +28528,7 @@ const dashboardData = {
         {
           "name": "Edavazhikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_54",
           "new": false,
           "points": {
             "end": [
@@ -26694,6 +28543,7 @@ const dashboardData = {
         {
           "name": "Eranthodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_17",
           "new": false,
           "points": {
             "end": [
@@ -26708,6 +28558,7 @@ const dashboardData = {
         {
           "name": "Hajiyarpalli Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_56",
           "new": false,
           "points": {
             "end": [
@@ -26722,6 +28573,7 @@ const dashboardData = {
         {
           "name": "Iringattiri Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_L_2137",
           "new": false,
           "points": {
             "end": [
@@ -26736,6 +28588,7 @@ const dashboardData = {
         {
           "name": "Kadungallur Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_88",
           "new": false,
           "points": {
             "end": [
@@ -26750,6 +28603,7 @@ const dashboardData = {
         {
           "name": "Kadungallur small Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_5",
           "new": false,
           "points": {
             "end": [
@@ -26765,6 +28619,7 @@ const dashboardData = {
         {
           "name": "Kaippinikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_49",
           "new": false,
           "points": {
             "end": [
@@ -26779,6 +28634,7 @@ const dashboardData = {
         {
           "name": "Kakkathodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_90",
           "new": false,
           "points": {
             "end": [
@@ -26793,6 +28649,7 @@ const dashboardData = {
         {
           "name": "Kalikavu - Puttamanna Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_98",
           "new": false,
           "points": {
             "end": [
@@ -26807,6 +28664,7 @@ const dashboardData = {
         {
           "name": "Kalikavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_89",
           "new": false,
           "points": {
             "end": [
@@ -26821,6 +28679,7 @@ const dashboardData = {
         {
           "name": "Kallamoola Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_4",
           "new": false,
           "points": {
             "end": [
@@ -26837,6 +28696,7 @@ const dashboardData = {
         {
           "name": "Kallamoola Small Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_99",
           "new": false,
           "points": {
             "end": [
@@ -26851,6 +28711,7 @@ const dashboardData = {
         {
           "name": "Kambipalam Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_L_2146",
           "new": false,
           "points": {
             "end": [
@@ -26865,6 +28726,7 @@ const dashboardData = {
         {
           "name": "Karakkodan Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_55",
           "new": false,
           "points": {
             "end": [
@@ -26879,6 +28741,7 @@ const dashboardData = {
         {
           "name": "Karimpuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_95",
           "new": false,
           "points": {
             "end": [
@@ -26893,6 +28756,7 @@ const dashboardData = {
         {
           "name": "Kariyamthodu Bridge (Marutha Kettungal Bridge)",
           "type": "bridge",
+          "bridgeId": "MAN1_B_15",
           "new": false,
           "points": {
             "end": [
@@ -26907,6 +28771,7 @@ const dashboardData = {
         {
           "name": "Karkkidakam Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_39",
           "new": false,
           "points": {
             "end": [
@@ -26921,6 +28786,7 @@ const dashboardData = {
         {
           "name": "Karulai (Karimpuzha) Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_L_2151",
           "new": false,
           "points": {
             "end": [
@@ -26935,6 +28801,7 @@ const dashboardData = {
         {
           "name": "Karuvarakkundu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_L_2152",
           "new": false,
           "points": {
             "end": [
@@ -26949,6 +28816,7 @@ const dashboardData = {
         {
           "name": "Kattadikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_52",
           "new": false,
           "points": {
             "end": [
@@ -26963,6 +28831,7 @@ const dashboardData = {
         {
           "name": "Keerankundu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_35",
           "new": false,
           "points": {
             "end": [
@@ -26977,6 +28846,7 @@ const dashboardData = {
         {
           "name": "Kolathur thodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_100",
           "new": false,
           "points": {
             "end": [
@@ -26991,6 +28861,7 @@ const dashboardData = {
         {
           "name": "Koonulmad Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_14",
           "new": false,
           "points": {
             "end": [
@@ -27005,6 +28876,7 @@ const dashboardData = {
         {
           "name": "Koottappadi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_101",
           "new": false,
           "points": {
             "end": [
@@ -27019,6 +28891,7 @@ const dashboardData = {
         {
           "name": "Kosadippara Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_43",
           "new": false,
           "points": {
             "end": [
@@ -27033,6 +28906,7 @@ const dashboardData = {
         {
           "name": "Kottala Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_24",
           "new": false,
           "points": {
             "end": [
@@ -27047,6 +28921,7 @@ const dashboardData = {
         {
           "name": "Kottappadi Byepass Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_40",
           "new": false,
           "points": {
             "end": [
@@ -27061,6 +28936,7 @@ const dashboardData = {
         {
           "name": "Kottappuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_32",
           "new": false,
           "points": {
             "end": [
@@ -27075,6 +28951,7 @@ const dashboardData = {
         {
           "name": "Kulathur Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_64",
           "new": false,
           "points": {
             "end": [
@@ -27089,6 +28966,7 @@ const dashboardData = {
         {
           "name": "Kunduthodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_70",
           "new": false,
           "points": {
             "end": [
@@ -27103,6 +28981,7 @@ const dashboardData = {
         {
           "name": "Kunnappalli Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_68",
           "new": false,
           "points": {
             "end": [
@@ -27117,6 +28996,7 @@ const dashboardData = {
         {
           "name": "Kurudithodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_10",
           "new": false,
           "points": {
             "end": [
@@ -27131,6 +29011,7 @@ const dashboardData = {
         {
           "name": "Kuthirappuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_61",
           "new": false,
           "points": {
             "end": [
@@ -27145,6 +29026,7 @@ const dashboardData = {
         {
           "name": "Kuttikkad Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_23",
           "new": false,
           "points": {
             "end": [
@@ -27159,6 +29041,7 @@ const dashboardData = {
         {
           "name": "Madakkathodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_65",
           "new": false,
           "points": {
             "end": [
@@ -27173,6 +29056,7 @@ const dashboardData = {
         {
           "name": "Mampuram Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_72",
           "new": false,
           "points": {
             "end": [
@@ -27187,6 +29071,7 @@ const dashboardData = {
         {
           "name": "Manathumangalam Byepass Bridge-1",
           "type": "bridge",
+          "bridgeId": "MAN1_B_27",
           "new": false,
           "points": {
             "end": [
@@ -27201,6 +29086,7 @@ const dashboardData = {
         {
           "name": "Manathumangalam Byepass Bridge-2",
           "type": "bridge",
+          "bridgeId": "MAN1_B_28",
           "new": false,
           "points": {
             "end": [
@@ -27215,6 +29101,7 @@ const dashboardData = {
         {
           "name": "Manimooly Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_25",
           "new": false,
           "points": {
             "end": [
@@ -27229,6 +29116,7 @@ const dashboardData = {
         {
           "name": "Maniyaneerikadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_75",
           "new": false,
           "points": {
             "end": [
@@ -27243,6 +29131,7 @@ const dashboardData = {
         {
           "name": "Mankada Thodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_33",
           "new": false,
           "points": {
             "end": [
@@ -27257,6 +29146,7 @@ const dashboardData = {
         {
           "name": "Mannathikadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_93",
           "new": false,
           "points": {
             "end": [
@@ -27271,6 +29161,7 @@ const dashboardData = {
         {
           "name": "Mekkad Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_53",
           "new": false,
           "points": {
             "end": [
@@ -27285,6 +29176,7 @@ const dashboardData = {
         {
           "name": "Melattur-Chemmaniyode Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_81",
           "new": false,
           "points": {
             "end": [
@@ -27299,6 +29191,7 @@ const dashboardData = {
         {
           "name": "Melmuri Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_36",
           "new": false,
           "points": {
             "end": [
@@ -27313,6 +29206,7 @@ const dashboardData = {
         {
           "name": "Mooleppadam Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_86",
           "new": false,
           "points": {
             "end": [
@@ -27327,6 +29221,7 @@ const dashboardData = {
         {
           "name": "Mudikkode Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_57",
           "new": false,
           "points": {
             "end": [
@@ -27341,6 +29236,7 @@ const dashboardData = {
         {
           "name": "Myladi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_91",
           "new": false,
           "points": {
             "end": [
@@ -27355,6 +29251,7 @@ const dashboardData = {
         {
           "name": "Mythrakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_78",
           "new": false,
           "points": {
             "end": [
@@ -27369,6 +29266,7 @@ const dashboardData = {
         {
           "name": "Narokkavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_13",
           "new": false,
           "points": {
             "end": [
@@ -27383,6 +29281,7 @@ const dashboardData = {
         {
           "name": "Nellikkuth Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_3",
           "new": false,
           "points": {
             "end": [
@@ -27397,6 +29296,7 @@ const dashboardData = {
         {
           "name": "Nooradi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_50",
           "new": false,
           "points": {
             "end": [
@@ -27411,6 +29311,7 @@ const dashboardData = {
         {
           "name": "Olippuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_L_2186",
           "new": false,
           "points": {
             "end": [
@@ -27425,6 +29326,7 @@ const dashboardData = {
         {
           "name": "Oravampuram Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_83",
           "new": false,
           "points": {
             "end": [
@@ -27439,6 +29341,7 @@ const dashboardData = {
         {
           "name": "Palaparam Pathayam Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_63",
           "new": false,
           "points": {
             "end": [
@@ -27453,6 +29356,7 @@ const dashboardData = {
         {
           "name": "Palemad Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_21",
           "new": false,
           "points": {
             "end": [
@@ -27467,6 +29371,7 @@ const dashboardData = {
         {
           "name": "Panakkad Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_47",
           "new": false,
           "points": {
             "end": [
@@ -27482,6 +29387,7 @@ const dashboardData = {
         {
           "name": "Panambattakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_74",
           "new": false,
           "points": {
             "end": [
@@ -27496,6 +29402,7 @@ const dashboardData = {
         {
           "name": "Panamkayam Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_L_2192",
           "new": false,
           "points": {
             "end": [
@@ -27510,6 +29417,7 @@ const dashboardData = {
         {
           "name": "Panangangara Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_16",
           "new": false,
           "points": {
             "end": [
@@ -27524,6 +29432,7 @@ const dashboardData = {
         {
           "name": "Panayi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_19",
           "new": false,
           "points": {
             "end": [
@@ -27538,6 +29447,7 @@ const dashboardData = {
         {
           "name": "Pandippuzha Bridge-1",
           "type": "bridge",
+          "bridgeId": "MAN1_B_7",
           "new": false,
           "points": {
             "end": [
@@ -27552,6 +29462,7 @@ const dashboardData = {
         {
           "name": "Pandippuzha Bridge-2",
           "type": "bridge",
+          "bridgeId": "MAN1_B_8",
           "new": false,
           "points": {
             "end": [
@@ -27566,6 +29477,7 @@ const dashboardData = {
         {
           "name": "Pathikkuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_85",
           "new": false,
           "points": {
             "end": [
@@ -27581,6 +29493,7 @@ const dashboardData = {
         {
           "name": "Perakamanna Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_1",
           "new": false,
           "points": {
             "end": [
@@ -27596,6 +29509,7 @@ const dashboardData = {
         {
           "name": "Perumkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_79",
           "new": false,
           "points": {
             "end": [
@@ -27610,6 +29524,7 @@ const dashboardData = {
         {
           "name": "Poonkudi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_94",
           "new": false,
           "points": {
             "end": [
@@ -27624,6 +29539,7 @@ const dashboardData = {
         {
           "name": "Puliyamthodu Bridge -1",
           "type": "bridge",
+          "bridgeId": "MAN1_B_29",
           "new": false,
           "points": {
             "end": [
@@ -27638,6 +29554,7 @@ const dashboardData = {
         {
           "name": "Puliyamthodu Bridge -2",
           "type": "bridge",
+          "bridgeId": "MAN1_B_30",
           "new": false,
           "points": {
             "end": [
@@ -27652,6 +29569,7 @@ const dashboardData = {
         {
           "name": "Puthur Bridge (New)",
           "type": "bridge",
+          "bridgeId": "MAN1_B_62",
           "new": false,
           "points": {
             "end": [
@@ -27666,6 +29584,7 @@ const dashboardData = {
         {
           "name": "Puttamanna Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_22",
           "new": false,
           "points": {
             "end": [
@@ -27680,6 +29599,7 @@ const dashboardData = {
         {
           "name": "Puzhakkattiri Bridge( Kuthirappalam)",
           "type": "bridge",
+          "bridgeId": "MAN1_B_9",
           "new": false,
           "points": {
             "end": [
@@ -27694,6 +29614,7 @@ const dashboardData = {
         {
           "name": "Thalappukadavu-Asarippady Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_66",
           "new": false,
           "points": {
             "end": [
@@ -27708,6 +29629,7 @@ const dashboardData = {
         {
           "name": "Thaliyamkund Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_45",
           "new": false,
           "points": {
             "end": [
@@ -27722,6 +29644,7 @@ const dashboardData = {
         {
           "name": "Thannikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_11",
           "new": false,
           "points": {
             "end": [
@@ -27736,6 +29659,7 @@ const dashboardData = {
         {
           "name": "Thavulli Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_L_2209",
           "new": false,
           "points": {
             "end": [
@@ -27750,6 +29674,7 @@ const dashboardData = {
         {
           "name": "Thayyil Kadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_46",
           "new": false,
           "points": {
             "end": [
@@ -27764,6 +29689,7 @@ const dashboardData = {
         {
           "name": "Thelakkad Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_6",
           "new": false,
           "points": {
             "end": [
@@ -27778,6 +29704,7 @@ const dashboardData = {
         {
           "name": "Thootha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_L_2212",
           "new": false,
           "points": {
             "end": [
@@ -27793,6 +29720,7 @@ const dashboardData = {
         {
           "name": "Thottinkara Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_31",
           "new": false,
           "points": {
             "end": [
@@ -27807,6 +29735,7 @@ const dashboardData = {
         {
           "name": "Ucharakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_71",
           "new": false,
           "points": {
             "end": [
@@ -27821,6 +29750,7 @@ const dashboardData = {
         {
           "name": "Ummathur-Anakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_58",
           "new": false,
           "points": {
             "end": [
@@ -27835,6 +29765,7 @@ const dashboardData = {
         {
           "name": "Umminikadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_42",
           "new": false,
           "points": {
             "end": [
@@ -27849,6 +29780,7 @@ const dashboardData = {
         {
           "name": "Vadapuram Brigde",
           "type": "bridge",
+          "bridgeId": "MAN1_B_84",
           "new": false,
           "points": {
             "end": [
@@ -27863,6 +29795,7 @@ const dashboardData = {
         {
           "name": "Valani-Vattathipara Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_80",
           "new": false,
           "points": {
             "end": [
@@ -27877,6 +29810,7 @@ const dashboardData = {
         {
           "name": "Vallippadam-Alungalkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_76",
           "new": false,
           "points": {
             "end": [
@@ -27891,6 +29825,7 @@ const dashboardData = {
         {
           "name": "Varambankallu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_82",
           "new": false,
           "points": {
             "end": [
@@ -27905,6 +29840,7 @@ const dashboardData = {
         {
           "name": "Vettilappara Bridge",
           "type": "bridge",
+          "bridgeId": "MAN1_B_59",
           "new": false,
           "points": {
             "end": [
@@ -27934,6 +29870,7 @@ const dashboardData = {
         {
           "name": "Aalam bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_57",
           "new": false,
           "points": {
             "end": [
@@ -27948,6 +29885,7 @@ const dashboardData = {
         {
           "name": "Arikkanchira bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_61",
           "new": false,
           "points": {
             "end": [
@@ -27962,6 +29900,7 @@ const dashboardData = {
         {
           "name": "Aynichira Bridge 1",
           "type": "bridge",
+          "bridgeId": "TIR_B_49",
           "new": false,
           "points": {
             "end": [
@@ -27976,6 +29915,7 @@ const dashboardData = {
         {
           "name": "Aynichira Bridge 2",
           "type": "bridge",
+          "bridgeId": "TIR_B_50",
           "new": false,
           "points": {
             "end": [
@@ -27990,6 +29930,7 @@ const dashboardData = {
         {
           "name": "Balathiruthi Foot Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_7",
           "new": false,
           "points": {
             "end": [
@@ -28004,6 +29945,7 @@ const dashboardData = {
         {
           "name": "Cheerpungal Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_34",
           "new": false,
           "points": {
             "end": [
@@ -28018,6 +29960,7 @@ const dashboardData = {
         {
           "name": "Cheriya Palam bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_51",
           "new": false,
           "points": {
             "end": [
@@ -28032,6 +29975,7 @@ const dashboardData = {
         {
           "name": "Chirakkal Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_43",
           "new": false,
           "points": {
             "end": [
@@ -28046,6 +29990,7 @@ const dashboardData = {
         {
           "name": "Chuzhali Foot Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_37",
           "new": false,
           "points": {
             "end": [
@@ -28060,6 +30005,7 @@ const dashboardData = {
         {
           "name": "Edakkulam Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_42",
           "new": false,
           "points": {
             "end": [
@@ -28074,6 +30020,7 @@ const dashboardData = {
         {
           "name": "Ettirikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_44",
           "new": false,
           "points": {
             "end": [
@@ -28088,6 +30035,7 @@ const dashboardData = {
         {
           "name": "Ezhur Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_39",
           "new": false,
           "points": {
             "end": [
@@ -28102,6 +30050,7 @@ const dashboardData = {
         {
           "name": "Irumbothingal Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_4",
           "new": false,
           "points": {
             "end": [
@@ -28116,6 +30065,7 @@ const dashboardData = {
         {
           "name": "Kadalundikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_3",
           "new": false,
           "points": {
             "end": [
@@ -28130,6 +30080,7 @@ const dashboardData = {
         {
           "name": "Kalanthiruthi Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_35",
           "new": false,
           "points": {
             "end": [
@@ -28144,6 +30095,7 @@ const dashboardData = {
         {
           "name": "Karyattukadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_9",
           "new": false,
           "points": {
             "end": [
@@ -28158,6 +30110,7 @@ const dashboardData = {
         {
           "name": "Kavathukulam bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_20",
           "new": false,
           "points": {
             "end": [
@@ -28172,6 +30125,7 @@ const dashboardData = {
         {
           "name": "Kavilmumbil Kadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_13",
           "new": false,
           "points": {
             "end": [
@@ -28186,6 +30140,7 @@ const dashboardData = {
         {
           "name": "Kolkalam Bridge (Kottapuram bridge)",
           "type": "bridge",
+          "bridgeId": "TIR_B_23",
           "new": false,
           "points": {
             "end": [
@@ -28200,6 +30155,7 @@ const dashboardData = {
         {
           "name": "Kolupalam Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_41",
           "new": false,
           "points": {
             "end": [
@@ -28214,6 +30170,7 @@ const dashboardData = {
         {
           "name": "Koomankallu kadavu bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_17",
           "new": false,
           "points": {
             "end": [
@@ -28228,6 +30185,7 @@ const dashboardData = {
         {
           "name": "Koomanthodi- bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_11",
           "new": false,
           "points": {
             "end": [
@@ -28242,6 +30200,7 @@ const dashboardData = {
         {
           "name": "Kooryad Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_22",
           "new": false,
           "points": {
             "end": [
@@ -28256,6 +30215,7 @@ const dashboardData = {
         {
           "name": "Kundanathu kadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_38",
           "new": false,
           "points": {
             "end": [
@@ -28270,6 +30230,7 @@ const dashboardData = {
         {
           "name": "Kundankadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_60",
           "new": false,
           "points": {
             "end": [
@@ -28284,6 +30245,7 @@ const dashboardData = {
         {
           "name": "Kunduchira Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_47",
           "new": false,
           "points": {
             "end": [
@@ -28298,6 +30260,7 @@ const dashboardData = {
         {
           "name": "Kundukadavu bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_63",
           "new": false,
           "points": {
             "end": [
@@ -28312,6 +30275,7 @@ const dashboardData = {
         {
           "name": "Kunjulikadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_46",
           "new": false,
           "points": {
             "end": [
@@ -28326,6 +30290,7 @@ const dashboardData = {
         {
           "name": "Kunnathppalam Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_12",
           "new": false,
           "points": {
             "end": [
@@ -28340,6 +30305,7 @@ const dashboardData = {
         {
           "name": "Kuzhippuram bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_14",
           "new": false,
           "points": {
             "end": [
@@ -28354,6 +30320,7 @@ const dashboardData = {
         {
           "name": "Mampuram foot bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_16",
           "new": false,
           "points": {
             "end": [
@@ -28368,6 +30335,7 @@ const dashboardData = {
         {
           "name": "Mangattiri Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_45",
           "new": false,
           "points": {
             "end": [
@@ -28382,6 +30350,7 @@ const dashboardData = {
         {
           "name": "Manikapalam Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_26",
           "new": false,
           "points": {
             "end": [
@@ -28396,6 +30365,7 @@ const dashboardData = {
         {
           "name": "Manjammad bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_15",
           "new": false,
           "points": {
             "end": [
@@ -28410,6 +30380,7 @@ const dashboardData = {
         {
           "name": "Mathapuzha bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_5",
           "new": false,
           "points": {
             "end": [
@@ -28424,6 +30395,7 @@ const dashboardData = {
         {
           "name": "Naranipuzha bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_53",
           "new": false,
           "points": {
             "end": [
@@ -28438,6 +30410,7 @@ const dashboardData = {
         {
           "name": "Nayarthodu Bridge 1",
           "type": "bridge",
+          "bridgeId": "TIR_B_25",
           "new": false,
           "points": {
             "end": [
@@ -28452,6 +30425,7 @@ const dashboardData = {
         {
           "name": "Neelakkathodu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_33",
           "new": false,
           "points": {
             "end": [
@@ -28466,6 +30440,7 @@ const dashboardData = {
         {
           "name": "Neerolppalam Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_8",
           "new": false,
           "points": {
             "end": [
@@ -28480,6 +30455,7 @@ const dashboardData = {
         {
           "name": "Olipram Kadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_6",
           "new": false,
           "points": {
             "end": [
@@ -28494,6 +30470,7 @@ const dashboardData = {
         {
           "name": "Palathingal Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_59",
           "new": false,
           "points": {
             "end": [
@@ -28508,6 +30485,7 @@ const dashboardData = {
         {
           "name": "Pallapram Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_48",
           "new": false,
           "points": {
             "end": [
@@ -28522,6 +30500,7 @@ const dashboardData = {
         {
           "name": "Panampuzhakadavu Bidge",
           "type": "bridge",
+          "bridgeId": "TIR_B_36",
           "new": false,
           "points": {
             "end": [
@@ -28536,6 +30515,7 @@ const dashboardData = {
         {
           "name": "Panthavoor Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_24",
           "new": false,
           "points": {
             "end": [
@@ -28550,6 +30530,7 @@ const dashboardData = {
         {
           "name": "Parakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_32",
           "new": false,
           "points": {
             "end": [
@@ -28564,6 +30545,7 @@ const dashboardData = {
         {
           "name": "Paravanna Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_62",
           "new": false,
           "points": {
             "end": [
@@ -28578,6 +30560,7 @@ const dashboardData = {
         {
           "name": "Poorappuzha bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_29",
           "new": false,
           "points": {
             "end": [
@@ -28592,6 +30575,7 @@ const dashboardData = {
         {
           "name": "Pullikadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_10",
           "new": false,
           "points": {
             "end": [
@@ -28606,6 +30590,7 @@ const dashboardData = {
         {
           "name": "Puthur Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_19",
           "new": false,
           "points": {
             "end": [
@@ -28620,6 +30605,7 @@ const dashboardData = {
         {
           "name": "ROB Moochikkal bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_30",
           "new": false,
           "points": {
             "end": [
@@ -28634,6 +30620,7 @@ const dashboardData = {
         {
           "name": "Srayikadavu Twin Box Culvert",
           "type": "bridge",
+          "bridgeId": "TIR_B_55",
           "new": false,
           "points": {
             "end": [
@@ -28648,6 +30635,7 @@ const dashboardData = {
         {
           "name": "Srayilkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_54",
           "new": false,
           "points": {
             "end": [
@@ -28662,6 +30650,7 @@ const dashboardData = {
         {
           "name": "Tanur Angadipalam Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_27",
           "new": false,
           "points": {
             "end": [
@@ -28676,6 +30665,7 @@ const dashboardData = {
         {
           "name": "Tanur Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_28",
           "new": false,
           "points": {
             "end": [
@@ -28690,6 +30680,7 @@ const dashboardData = {
         {
           "name": "Thalakkadathur bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_L_2278",
           "new": false,
           "points": {
             "end": [
@@ -28704,6 +30695,7 @@ const dashboardData = {
         {
           "name": "Thayyilakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_2",
           "new": false,
           "points": {
             "end": [
@@ -28718,6 +30710,7 @@ const dashboardData = {
         {
           "name": "Thazhepalam Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_1",
           "new": false,
           "points": {
             "end": [
@@ -28732,6 +30725,7 @@ const dashboardData = {
         {
           "name": "Therkkayam Foot Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_18",
           "new": false,
           "points": {
             "end": [
@@ -28746,6 +30740,7 @@ const dashboardData = {
         {
           "name": "Thiruvegappura Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_21",
           "new": false,
           "points": {
             "end": [
@@ -28760,6 +30755,7 @@ const dashboardData = {
         {
           "name": "Threkkakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_56",
           "new": false,
           "points": {
             "end": [
@@ -28774,6 +30770,7 @@ const dashboardData = {
         {
           "name": "Tirur Town ROB",
           "type": "bridge",
+          "bridgeId": "TIR_B_40",
           "new": false,
           "points": {
             "end": [
@@ -28788,6 +30785,7 @@ const dashboardData = {
         {
           "name": "Unniyal bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_31",
           "new": false,
           "points": {
             "end": [
@@ -28802,6 +30800,7 @@ const dashboardData = {
         {
           "name": "Valiya Palam Bridge",
           "type": "bridge",
+          "bridgeId": "TIR_B_52",
           "new": false,
           "points": {
             "end": [
@@ -28831,6 +30830,7 @@ const dashboardData = {
         {
           "name": "Alamaram Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_37",
           "new": false,
           "points": {
             "end": [
@@ -28845,6 +30845,7 @@ const dashboardData = {
         {
           "name": "Anakkatty Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_33",
           "new": false,
           "points": {
             "end": [
@@ -28859,6 +30860,7 @@ const dashboardData = {
         {
           "name": "ANIMADAM KADAKUKAMKUNNAM ROB",
           "type": "bridge",
+          "bridgeId": "MAN3_B_17",
           "new": false,
           "points": {
             "end": [
@@ -28873,6 +30875,7 @@ const dashboardData = {
         {
           "name": "Ariyoor thodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_47",
           "new": false,
           "points": {
             "end": [
@@ -28887,6 +30890,7 @@ const dashboardData = {
         {
           "name": "Azhiyannur Canal Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_55",
           "new": false,
           "points": {
             "end": [
@@ -28901,6 +30905,7 @@ const dashboardData = {
         {
           "name": "Canal Bridge (Kadamkod)",
           "type": "bridge",
+          "bridgeId": "MAN3_B_7",
           "new": false,
           "points": {
             "end": [
@@ -28915,6 +30920,7 @@ const dashboardData = {
         {
           "name": "Canalpirivu Causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_51",
           "new": true,
           "points": {
             "end": [
@@ -28929,6 +30935,7 @@ const dashboardData = {
         {
           "name": "Changaleeri Causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_62",
           "new": false,
           "points": {
             "end": [
@@ -28943,6 +30950,7 @@ const dashboardData = {
         {
           "name": "Chathikkazhayi Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_56",
           "new": false,
           "points": {
             "end": [
@@ -28957,6 +30965,7 @@ const dashboardData = {
         {
           "name": "Chavadiyoor Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_59",
           "new": false,
           "points": {
             "end": [
@@ -28971,6 +30980,7 @@ const dashboardData = {
         {
           "name": "Chavali Thodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_65",
           "new": false,
           "points": {
             "end": [
@@ -28985,6 +30995,7 @@ const dashboardData = {
         {
           "name": "Cherupuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_26",
           "new": false,
           "points": {
             "end": [
@@ -28999,6 +31010,7 @@ const dashboardData = {
         {
           "name": "Chullimada causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_11",
           "new": false,
           "points": {
             "end": [
@@ -29013,6 +31025,7 @@ const dashboardData = {
         {
           "name": "Eduppukulam causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_12",
           "new": false,
           "points": {
             "end": [
@@ -29027,6 +31040,7 @@ const dashboardData = {
         {
           "name": "Ezhakkad Velikkad Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_29",
           "new": false,
           "points": {
             "end": [
@@ -29041,6 +31055,7 @@ const dashboardData = {
         {
           "name": "Kalikavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_1",
           "new": false,
           "points": {
             "end": [
@@ -29055,6 +31070,7 @@ const dashboardData = {
         {
           "name": "Kallampuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_25",
           "new": false,
           "points": {
             "end": [
@@ -29069,6 +31085,7 @@ const dashboardData = {
         {
           "name": "Kallingal Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_6",
           "new": false,
           "points": {
             "end": [
@@ -29083,6 +31100,7 @@ const dashboardData = {
         {
           "name": "Kanjikkode causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_9",
           "new": false,
           "points": {
             "end": [
@@ -29097,6 +31115,7 @@ const dashboardData = {
         {
           "name": "Kannamkundu causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_40",
           "new": false,
           "points": {
             "end": [
@@ -29111,6 +31130,7 @@ const dashboardData = {
         {
           "name": "Kara Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_18",
           "new": false,
           "points": {
             "end": [
@@ -29125,6 +31145,7 @@ const dashboardData = {
         {
           "name": "Kochu thodu",
           "type": "bridge",
+          "bridgeId": "MAN3_B_28",
           "new": false,
           "points": {
             "end": [
@@ -29139,6 +31160,7 @@ const dashboardData = {
         {
           "name": "Kodumbu Causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_4",
           "new": false,
           "points": {
             "end": [
@@ -29153,6 +31175,7 @@ const dashboardData = {
         {
           "name": "Kombankallu bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_50",
           "new": false,
           "points": {
             "end": [
@@ -29167,6 +31190,7 @@ const dashboardData = {
         {
           "name": "Kooduthara Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_34",
           "new": false,
           "points": {
             "end": [
@@ -29181,6 +31205,7 @@ const dashboardData = {
         {
           "name": "Koombara causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_61",
           "new": false,
           "points": {
             "end": [
@@ -29195,6 +31220,7 @@ const dashboardData = {
         {
           "name": "Kootilakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_52",
           "new": false,
           "points": {
             "end": [
@@ -29209,6 +31235,7 @@ const dashboardData = {
         {
           "name": "Kottathara Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_35",
           "new": false,
           "points": {
             "end": [
@@ -29223,6 +31250,7 @@ const dashboardData = {
         {
           "name": "Kottekkad canal Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_72",
           "new": false,
           "points": {
             "end": [
@@ -29237,6 +31265,7 @@ const dashboardData = {
         {
           "name": "Koyamarakkadu thodu bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_10",
           "new": false,
           "points": {
             "end": [
@@ -29251,6 +31280,7 @@ const dashboardData = {
         {
           "name": "KPIP canal bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_67",
           "new": false,
           "points": {
             "end": [
@@ -29265,6 +31295,7 @@ const dashboardData = {
         {
           "name": "KPIP Canal Bridge New",
           "type": "bridge",
+          "bridgeId": "MAN3_B_69",
           "new": true,
           "points": {
             "end": [
@@ -29279,6 +31310,7 @@ const dashboardData = {
         {
           "name": "Kulappadam Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_60",
           "new": false,
           "points": {
             "end": [
@@ -29293,6 +31325,7 @@ const dashboardData = {
         {
           "name": "Kuniyankad Thodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_74",
           "new": false,
           "points": {
             "end": [
@@ -29307,6 +31340,7 @@ const dashboardData = {
         {
           "name": "Madathilkundu causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_58",
           "new": false,
           "points": {
             "end": [
@@ -29321,6 +31355,7 @@ const dashboardData = {
         {
           "name": "Malampuzha LBC Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_23",
           "new": false,
           "points": {
             "end": [
@@ -29335,6 +31370,7 @@ const dashboardData = {
         {
           "name": "Malampuzha RBC Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_21",
           "new": false,
           "points": {
             "end": [
@@ -29349,6 +31385,7 @@ const dashboardData = {
         {
           "name": "Mampuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_31",
           "new": false,
           "points": {
             "end": [
@@ -29363,6 +31400,7 @@ const dashboardData = {
         {
           "name": "Manakkampadam thottupalam",
           "type": "bridge",
+          "bridgeId": "MAN3_B_32",
           "new": false,
           "points": {
             "end": [
@@ -29377,6 +31415,7 @@ const dashboardData = {
         {
           "name": "Manikkassery Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_30",
           "new": false,
           "points": {
             "end": [
@@ -29391,6 +31430,7 @@ const dashboardData = {
         {
           "name": "Manthampotti causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_70",
           "new": false,
           "points": {
             "end": [
@@ -29405,6 +31445,7 @@ const dashboardData = {
         {
           "name": "Mayiladipuzha bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_27",
           "new": false,
           "points": {
             "end": [
@@ -29419,6 +31460,7 @@ const dashboardData = {
         {
           "name": "Mucheeri Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_63",
           "new": false,
           "points": {
             "end": [
@@ -29433,6 +31475,7 @@ const dashboardData = {
         {
           "name": "Mukkannam",
           "type": "bridge",
+          "bridgeId": "MAN3_B_54",
           "new": false,
           "points": {
             "end": [
@@ -29447,6 +31490,7 @@ const dashboardData = {
         {
           "name": "Mukkayi Causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_16",
           "new": false,
           "points": {
             "end": [
@@ -29461,6 +31505,7 @@ const dashboardData = {
         {
           "name": "Mundakkanny Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_39",
           "new": false,
           "points": {
             "end": [
@@ -29475,6 +31520,7 @@ const dashboardData = {
         {
           "name": "Muriyamkanni Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_68",
           "new": false,
           "points": {
             "end": [
@@ -29489,6 +31535,7 @@ const dashboardData = {
         {
           "name": "Nethrampuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_53",
           "new": false,
           "points": {
             "end": [
@@ -29503,6 +31550,7 @@ const dashboardData = {
         {
           "name": "Olassery Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_5",
           "new": false,
           "points": {
             "end": [
@@ -29517,6 +31565,7 @@ const dashboardData = {
         {
           "name": "Onnampuzha Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_24",
           "new": false,
           "points": {
             "end": [
@@ -29531,6 +31580,7 @@ const dashboardData = {
         {
           "name": "Palakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_49",
           "new": false,
           "points": {
             "end": [
@@ -29545,6 +31595,7 @@ const dashboardData = {
         {
           "name": "Palapotta thodu bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_66",
           "new": false,
           "points": {
             "end": [
@@ -29559,6 +31610,7 @@ const dashboardData = {
         {
           "name": "Parali Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_2",
           "new": false,
           "points": {
             "end": [
@@ -29573,6 +31625,7 @@ const dashboardData = {
         {
           "name": "Parali Bridge II(near thenur)",
           "type": "bridge",
+          "bridgeId": "MAN3_B_46",
           "new": false,
           "points": {
             "end": [
@@ -29587,6 +31640,7 @@ const dashboardData = {
         {
           "name": "Parali Causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_3",
           "new": false,
           "points": {
             "end": [
@@ -29601,6 +31655,7 @@ const dashboardData = {
         {
           "name": "Pilachola causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_41",
           "new": false,
           "points": {
             "end": [
@@ -29615,6 +31670,7 @@ const dashboardData = {
         {
           "name": "Pulappatta thodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_45",
           "new": false,
           "points": {
             "end": [
@@ -29629,6 +31685,7 @@ const dashboardData = {
         {
           "name": "Rayathiruthi Causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_64",
           "new": false,
           "points": {
             "end": [
@@ -29643,6 +31700,7 @@ const dashboardData = {
         {
           "name": "RB canal bridge( near Fisheries)",
           "type": "bridge",
+          "bridgeId": "MAN3_B_22",
           "new": false,
           "points": {
             "end": [
@@ -29657,6 +31715,7 @@ const dashboardData = {
         {
           "name": "Sambarakkodu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_48",
           "new": false,
           "points": {
             "end": [
@@ -29671,6 +31730,7 @@ const dashboardData = {
         {
           "name": "Sathramkavu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_19",
           "new": false,
           "points": {
             "end": [
@@ -29685,6 +31745,7 @@ const dashboardData = {
         {
           "name": "Sathrapady causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_8",
           "new": false,
           "points": {
             "end": [
@@ -29699,6 +31760,7 @@ const dashboardData = {
         {
           "name": "Thathengalam Thottupalam",
           "type": "bridge",
+          "bridgeId": "MAN3_B_75",
           "new": false,
           "points": {
             "end": [
@@ -29713,6 +31775,7 @@ const dashboardData = {
         {
           "name": "Thavalam causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_36",
           "new": false,
           "points": {
             "end": [
@@ -29727,6 +31790,7 @@ const dashboardData = {
         {
           "name": "Thavalam II Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_71",
           "new": false,
           "points": {
             "end": [
@@ -29741,6 +31805,7 @@ const dashboardData = {
         {
           "name": "Thekkekunnam Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_73",
           "new": false,
           "points": {
             "end": [
@@ -29755,6 +31820,7 @@ const dashboardData = {
         {
           "name": "Thenari-Cochin frontier road",
           "type": "bridge",
+          "bridgeId": "MAN3_B_15",
           "new": false,
           "points": {
             "end": [
@@ -29769,6 +31835,7 @@ const dashboardData = {
         {
           "name": "Thiruvizhamkunnu Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_43",
           "new": false,
           "points": {
             "end": [
@@ -29783,6 +31850,7 @@ const dashboardData = {
         {
           "name": "Thottupalam Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_44",
           "new": false,
           "points": {
             "end": [
@@ -29797,6 +31865,7 @@ const dashboardData = {
         {
           "name": "Thulakkallu causeway",
           "type": "bridge",
+          "bridgeId": "MAN3_B_42",
           "new": false,
           "points": {
             "end": [
@@ -29811,6 +31880,7 @@ const dashboardData = {
         {
           "name": "Tuppanad Bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_57",
           "new": false,
           "points": {
             "end": [
@@ -29825,6 +31895,7 @@ const dashboardData = {
         {
           "name": "Vanditodu bridge (Kunnachi)",
           "type": "bridge",
+          "bridgeId": "MAN3_B_20",
           "new": false,
           "points": {
             "end": [
@@ -29839,6 +31910,7 @@ const dashboardData = {
         {
           "name": "Vazhakkal Pottithode bridge",
           "type": "bridge",
+          "bridgeId": "MAN3_B_38",
           "new": false,
           "points": {
             "end": [
@@ -29868,6 +31940,7 @@ const dashboardData = {
         {
           "name": "Anamari Causeway",
           "type": "bridge",
+          "bridgeId": "PAL_B_47",
           "new": false,
           "points": {
             "end": [
@@ -29882,6 +31955,7 @@ const dashboardData = {
         {
           "name": "Anapady thodu bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2361",
           "new": false,
           "points": {
             "end": [
@@ -29896,6 +31970,7 @@ const dashboardData = {
         {
           "name": "Athipotta Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_5",
           "new": false,
           "points": {
             "end": [
@@ -29910,6 +31985,7 @@ const dashboardData = {
         {
           "name": "Ayilur Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2363",
           "new": false,
           "points": {
             "end": [
@@ -29924,6 +32000,7 @@ const dashboardData = {
         {
           "name": "Ayyankulam Thottupalam (Small Bridge Kottay Road)",
           "type": "bridge",
+          "bridgeId": "PAL_B_15",
           "new": false,
           "points": {
             "end": [
@@ -29938,6 +32015,7 @@ const dashboardData = {
         {
           "name": "Bandithodu Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_90",
           "new": false,
           "points": {
             "end": [
@@ -29952,6 +32030,7 @@ const dashboardData = {
         {
           "name": "Canal Bridge (Mangalam dam centre)",
           "type": "bridge",
+          "bridgeId": "PAL_B_33",
           "new": false,
           "points": {
             "end": [
@@ -29966,6 +32045,7 @@ const dashboardData = {
         {
           "name": "Canal Bridge (Near Pathikal Jn )",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2367",
           "new": false,
           "points": {
             "end": [
@@ -29980,6 +32060,7 @@ const dashboardData = {
         {
           "name": "Canal Bridge (Pathikkal)",
           "type": "bridge",
+          "bridgeId": "PAL_B_70",
           "new": false,
           "points": {
             "end": [
@@ -29994,6 +32075,7 @@ const dashboardData = {
         {
           "name": "Canal Bridge -(Parassey Canal Bridge)",
           "type": "bridge",
+          "bridgeId": "PAL_B_34",
           "new": false,
           "points": {
             "end": [
@@ -30008,6 +32090,7 @@ const dashboardData = {
         {
           "name": "Chemmanampathy Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2370",
           "new": false,
           "points": {
             "end": [
@@ -30022,6 +32105,7 @@ const dashboardData = {
         {
           "name": "Chemmanthode Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2371",
           "new": false,
           "points": {
             "end": [
@@ -30036,6 +32120,7 @@ const dashboardData = {
         {
           "name": "Chennaly Thottu palam",
           "type": "bridge",
+          "bridgeId": "PAL_B_18",
           "new": false,
           "points": {
             "end": [
@@ -30050,6 +32135,7 @@ const dashboardData = {
         {
           "name": "Cheramangalam Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_39",
           "new": false,
           "points": {
             "end": [
@@ -30064,6 +32150,7 @@ const dashboardData = {
         {
           "name": "Chingamchira Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_85",
           "new": false,
           "points": {
             "end": [
@@ -30078,6 +32165,7 @@ const dashboardData = {
         {
           "name": "Chittadi Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_27",
           "new": false,
           "points": {
             "end": [
@@ -30092,6 +32180,7 @@ const dashboardData = {
         {
           "name": "Chittadi Canal Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_30",
           "new": false,
           "points": {
             "end": [
@@ -30106,6 +32195,7 @@ const dashboardData = {
         {
           "name": "Chittadi Canal Bridge 1",
           "type": "bridge",
+          "bridgeId": "PAL_B_31",
           "new": false,
           "points": {
             "end": [
@@ -30120,6 +32210,7 @@ const dashboardData = {
         {
           "name": "Chittadi Canal Bridge 2",
           "type": "bridge",
+          "bridgeId": "PAL_B_29",
           "new": false,
           "points": {
             "end": [
@@ -30134,6 +32225,7 @@ const dashboardData = {
         {
           "name": "Chittadi Canal Bridge 3",
           "type": "bridge",
+          "bridgeId": "PAL_B_28",
           "new": false,
           "points": {
             "end": [
@@ -30148,6 +32240,7 @@ const dashboardData = {
         {
           "name": "Chittur Puzha Bridge(Thathamangalam Bridge)",
           "type": "bridge",
+          "bridgeId": "PAL_B_1",
           "new": false,
           "points": {
             "end": [
@@ -30162,6 +32255,7 @@ const dashboardData = {
         {
           "name": "Chulliyar Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_86",
           "new": false,
           "points": {
             "end": [
@@ -30176,6 +32270,7 @@ const dashboardData = {
         {
           "name": "Chulliyar Bridge 2",
           "type": "bridge",
+          "bridgeId": "PAL_B_75",
           "new": false,
           "points": {
             "end": [
@@ -30190,6 +32285,7 @@ const dashboardData = {
         {
           "name": "Chuzhiyan thodu Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2383",
           "new": false,
           "points": {
             "end": [
@@ -30204,6 +32300,7 @@ const dashboardData = {
         {
           "name": "Ethannur Canal Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_20",
           "new": false,
           "points": {
             "end": [
@@ -30218,6 +32315,7 @@ const dashboardData = {
         {
           "name": "Ezhukanni Thodu Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_74",
           "new": false,
           "points": {
             "end": [
@@ -30232,6 +32330,7 @@ const dashboardData = {
         {
           "name": "Gayathri Bridge (Kannanur kadavu)",
           "type": "bridge",
+          "bridgeId": "PAL_B_84",
           "new": false,
           "points": {
             "end": [
@@ -30246,6 +32345,7 @@ const dashboardData = {
         {
           "name": "Govindapuram Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2387",
           "new": false,
           "points": {
             "end": [
@@ -30260,6 +32360,7 @@ const dashboardData = {
         {
           "name": "Herbert Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_53",
           "new": false,
           "points": {
             "end": [
@@ -30274,6 +32375,7 @@ const dashboardData = {
         {
           "name": "IrumpuPalam",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2389",
           "new": false,
           "points": {
             "end": [
@@ -30288,6 +32390,7 @@ const dashboardData = {
         {
           "name": "K-M Road ( Mannam) Canal Palam 3",
           "type": "bridge",
+          "bridgeId": "PAL_B_82",
           "new": false,
           "points": {
             "end": [
@@ -30302,6 +32405,7 @@ const dashboardData = {
         {
           "name": "K-M Road Canal Bridge 2",
           "type": "bridge",
+          "bridgeId": "PAL_B_81",
           "new": false,
           "points": {
             "end": [
@@ -30316,6 +32420,7 @@ const dashboardData = {
         {
           "name": "K-M Road Canal Bridge 4",
           "type": "bridge",
+          "bridgeId": "PAL_B_83",
           "new": false,
           "points": {
             "end": [
@@ -30330,6 +32435,7 @@ const dashboardData = {
         {
           "name": "K-M- Road Canal Bridge I",
           "type": "bridge",
+          "bridgeId": "PAL_B_80",
           "new": false,
           "points": {
             "end": [
@@ -30344,6 +32450,7 @@ const dashboardData = {
         {
           "name": "Kakkayur Malampuzha Canal Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_42",
           "new": false,
           "points": {
             "end": [
@@ -30358,6 +32465,7 @@ const dashboardData = {
         {
           "name": "Kakkyoor Thottupalam",
           "type": "bridge",
+          "bridgeId": "PAL_B_41",
           "new": false,
           "points": {
             "end": [
@@ -30372,6 +32480,7 @@ const dashboardData = {
         {
           "name": "Kalpathy Thodu Bridge (Old)",
           "type": "bridge",
+          "bridgeId": "PAL_B_65",
           "new": false,
           "points": {
             "end": [
@@ -30386,6 +32495,7 @@ const dashboardData = {
         {
           "name": "KalpathyThodu Bridge (New)",
           "type": "bridge",
+          "bridgeId": "PAL_B_66",
           "new": false,
           "points": {
             "end": [
@@ -30400,6 +32510,7 @@ const dashboardData = {
         {
           "name": "Kambrathuchalla nilampathy palam",
           "type": "bridge",
+          "bridgeId": "PAL_B_73",
           "new": false,
           "points": {
             "end": [
@@ -30414,6 +32525,7 @@ const dashboardData = {
         {
           "name": "Kannambra Thodu Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_11",
           "new": false,
           "points": {
             "end": [
@@ -30428,6 +32540,7 @@ const dashboardData = {
         {
           "name": "Kannambra thottupalam",
           "type": "bridge",
+          "bridgeId": "PAL_B_12",
           "new": false,
           "points": {
             "end": [
@@ -30442,6 +32555,7 @@ const dashboardData = {
         {
           "name": "Kannanur Canal Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_71",
           "new": false,
           "points": {
             "end": [
@@ -30456,6 +32570,7 @@ const dashboardData = {
         {
           "name": "Kappilakkadu Thodu Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_63",
           "new": false,
           "points": {
             "end": [
@@ -30470,6 +32585,7 @@ const dashboardData = {
         {
           "name": "Karapadam Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_43",
           "new": false,
           "points": {
             "end": [
@@ -30484,6 +32600,7 @@ const dashboardData = {
         {
           "name": "Karuvappara Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_52",
           "new": false,
           "points": {
             "end": [
@@ -30498,6 +32615,7 @@ const dashboardData = {
         {
           "name": "Kayaramkulam Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_24",
           "new": false,
           "points": {
             "end": [
@@ -30512,6 +32630,7 @@ const dashboardData = {
         {
           "name": "Kazhchaparambu Thodu Palam",
           "type": "bridge",
+          "bridgeId": "PAL_B_69",
           "new": false,
           "points": {
             "end": [
@@ -30526,6 +32645,7 @@ const dashboardData = {
         {
           "name": "Kinassery Canal Bridge 1",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2407",
           "new": false,
           "points": {
             "end": [
@@ -30540,6 +32660,7 @@ const dashboardData = {
         {
           "name": "Kinassery Canal Bridge 2",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2408",
           "new": false,
           "points": {
             "end": [
@@ -30554,6 +32675,7 @@ const dashboardData = {
         {
           "name": "Kodunthirapully Canal bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_61",
           "new": false,
           "points": {
             "end": [
@@ -30568,6 +32690,7 @@ const dashboardData = {
         {
           "name": "Kooliyatukadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_17",
           "new": false,
           "points": {
             "end": [
@@ -30582,6 +32705,7 @@ const dashboardData = {
         {
           "name": "Koottakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2411",
           "new": false,
           "points": {
             "end": [
@@ -30596,6 +32720,7 @@ const dashboardData = {
         {
           "name": "Kottekkulam Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_45",
           "new": false,
           "points": {
             "end": [
@@ -30610,6 +32735,7 @@ const dashboardData = {
         {
           "name": "Kumbalakkode Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_91",
           "new": false,
           "points": {
             "end": [
@@ -30624,6 +32750,7 @@ const dashboardData = {
         {
           "name": "Kundarachola Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2414",
           "new": false,
           "points": {
             "end": [
@@ -30638,6 +32765,7 @@ const dashboardData = {
         {
           "name": "L N Puram Thodu Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_64",
           "new": false,
           "points": {
             "end": [
@@ -30652,6 +32780,7 @@ const dashboardData = {
         {
           "name": "Malampuzha Canal Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_79",
           "new": false,
           "points": {
             "end": [
@@ -30666,6 +32795,7 @@ const dashboardData = {
         {
           "name": "Mangalam Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_10",
           "new": false,
           "points": {
             "end": [
@@ -30680,6 +32810,7 @@ const dashboardData = {
         {
           "name": "Mangalam Dam Chappath Palam",
           "type": "bridge",
+          "bridgeId": "PAL_B_32",
           "new": false,
           "points": {
             "end": [
@@ -30694,6 +32825,7 @@ const dashboardData = {
         {
           "name": "Maniyanpara Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_13",
           "new": false,
           "points": {
             "end": [
@@ -30708,6 +32840,7 @@ const dashboardData = {
         {
           "name": "Manjpra Kolaikadu Thottupalam",
           "type": "bridge",
+          "bridgeId": "PAL_B_8",
           "new": false,
           "points": {
             "end": [
@@ -30722,6 +32855,7 @@ const dashboardData = {
         {
           "name": "Marappalam",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2421",
           "new": false,
           "points": {
             "end": [
@@ -30736,6 +32870,7 @@ const dashboardData = {
         {
           "name": "Menonpara Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_49",
           "new": false,
           "points": {
             "end": [
@@ -30750,6 +32885,7 @@ const dashboardData = {
         {
           "name": "Moolathara Canal Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_78",
           "new": false,
           "points": {
             "end": [
@@ -30764,6 +32900,7 @@ const dashboardData = {
         {
           "name": "Moolathara Causeway",
           "type": "bridge",
+          "bridgeId": "PAL_B_54",
           "new": false,
           "points": {
             "end": [
@@ -30778,6 +32915,7 @@ const dashboardData = {
         {
           "name": "Narany Cause Way",
           "type": "bridge",
+          "bridgeId": "PAL_B_76",
           "new": false,
           "points": {
             "end": [
@@ -30792,6 +32930,7 @@ const dashboardData = {
         {
           "name": "Neethipuram Bridge (Anakuzhipalam)",
           "type": "bridge",
+          "bridgeId": "PAL_B_35",
           "new": false,
           "points": {
             "end": [
@@ -30806,6 +32945,7 @@ const dashboardData = {
         {
           "name": "Nooradi Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2427",
           "new": false,
           "points": {
             "end": [
@@ -30820,6 +32960,7 @@ const dashboardData = {
         {
           "name": "Oottara Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_56",
           "new": false,
           "points": {
             "end": [
@@ -30834,6 +32975,7 @@ const dashboardData = {
         {
           "name": "Padamcode canal palam",
           "type": "bridge",
+          "bridgeId": "PAL_B_19",
           "new": false,
           "points": {
             "end": [
@@ -30848,6 +32990,7 @@ const dashboardData = {
         {
           "name": "Panayinchira Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_23",
           "new": false,
           "points": {
             "end": [
@@ -30862,6 +33005,7 @@ const dashboardData = {
         {
           "name": "Pathanapuram Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_4",
           "new": false,
           "points": {
             "end": [
@@ -30876,6 +33020,7 @@ const dashboardData = {
         {
           "name": "Pattola Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_7",
           "new": false,
           "points": {
             "end": [
@@ -30890,6 +33035,7 @@ const dashboardData = {
         {
           "name": "Periyapalam",
           "type": "bridge",
+          "bridgeId": "PAL_B_22",
           "new": false,
           "points": {
             "end": [
@@ -30904,6 +33050,7 @@ const dashboardData = {
         {
           "name": "Pezhumkara Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_62",
           "new": false,
           "points": {
             "end": [
@@ -30918,6 +33065,7 @@ const dashboardData = {
         {
           "name": "Plazhi Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_3",
           "new": false,
           "points": {
             "end": [
@@ -30932,6 +33080,7 @@ const dashboardData = {
         {
           "name": "Pokkalam Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_44",
           "new": false,
           "points": {
             "end": [
@@ -30946,6 +33095,7 @@ const dashboardData = {
         {
           "name": "Pudunagaram Kinassery Canal Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_57",
           "new": false,
           "points": {
             "end": [
@@ -30960,6 +33110,7 @@ const dashboardData = {
         {
           "name": "Pudur Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_60",
           "new": false,
           "points": {
             "end": [
@@ -30974,6 +33125,7 @@ const dashboardData = {
         {
           "name": "Puliyanparambu Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_87",
           "new": false,
           "points": {
             "end": [
@@ -30988,6 +33140,7 @@ const dashboardData = {
         {
           "name": "Punnapadam Mampad Causeway",
           "type": "bridge",
+          "bridgeId": "PAL_B_21",
           "new": false,
           "points": {
             "end": [
@@ -31002,6 +33155,7 @@ const dashboardData = {
         {
           "name": "Puthiyapalam Bridge (Kalpathy Bridge)",
           "type": "bridge",
+          "bridgeId": "PAL_B_2",
           "new": false,
           "points": {
             "end": [
@@ -31016,6 +33170,7 @@ const dashboardData = {
         {
           "name": "Shanmugham Causeway",
           "type": "bridge",
+          "bridgeId": "PAL_B_46",
           "new": false,
           "points": {
             "end": [
@@ -31030,6 +33185,7 @@ const dashboardData = {
         {
           "name": "Thenghumpadam Small Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_72",
           "new": false,
           "points": {
             "end": [
@@ -31044,6 +33200,7 @@ const dashboardData = {
         {
           "name": "Thennilapuram Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_9",
           "new": false,
           "points": {
             "end": [
@@ -31058,6 +33215,7 @@ const dashboardData = {
         {
           "name": "Thirunellaya Causeway",
           "type": "bridge",
+          "bridgeId": "PAL_B_59",
           "new": false,
           "points": {
             "end": [
@@ -31072,6 +33230,7 @@ const dashboardData = {
         {
           "name": "Thirunellaya Thodu Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_58",
           "new": false,
           "points": {
             "end": [
@@ -31086,6 +33245,7 @@ const dashboardData = {
         {
           "name": "Thiruvazhiyode Bridge(Poovathankadavu Bridge)",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2447",
           "new": false,
           "points": {
             "end": [
@@ -31100,6 +33260,7 @@ const dashboardData = {
         {
           "name": "Thodu bridge near Palana Hospital",
           "type": "bridge",
+          "bridgeId": "PAL_B_68",
           "new": false,
           "points": {
             "end": [
@@ -31114,6 +33275,7 @@ const dashboardData = {
         {
           "name": "Thodu Palam",
           "type": "bridge",
+          "bridgeId": "PAL_B_16",
           "new": false,
           "points": {
             "end": [
@@ -31128,6 +33290,7 @@ const dashboardData = {
         {
           "name": "Thodupalam (Ettady palam)",
           "type": "bridge",
+          "bridgeId": "PAL_B_92",
           "new": false,
           "points": {
             "end": [
@@ -31142,6 +33305,7 @@ const dashboardData = {
         {
           "name": "Thonikadavu Bridge (Padur causeway)",
           "type": "bridge",
+          "bridgeId": "PAL_B_6",
           "new": false,
           "points": {
             "end": [
@@ -31156,6 +33320,7 @@ const dashboardData = {
         {
           "name": "Thoonakadavu canal Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2452",
           "new": false,
           "points": {
             "end": [
@@ -31170,6 +33335,7 @@ const dashboardData = {
         {
           "name": "Thottupalam(PP Road)",
           "type": "bridge",
+          "bridgeId": "PAL_B_14",
           "new": false,
           "points": {
             "end": [
@@ -31184,6 +33350,7 @@ const dashboardData = {
         {
           "name": "Thrippaloor Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_25",
           "new": false,
           "points": {
             "end": [
@@ -31198,6 +33365,7 @@ const dashboardData = {
         {
           "name": "Thunakadavu Canal Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2455",
           "new": false,
           "points": {
             "end": [
@@ -31212,6 +33380,7 @@ const dashboardData = {
         {
           "name": "Thunakadavu Mini Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_L_2456",
           "new": false,
           "points": {
             "end": [
@@ -31226,6 +33395,7 @@ const dashboardData = {
         {
           "name": "Vakkala Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_36",
           "new": false,
           "points": {
             "end": [
@@ -31240,6 +33410,7 @@ const dashboardData = {
         {
           "name": "Vakkini Challa Canal Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_77",
           "new": false,
           "points": {
             "end": [
@@ -31254,6 +33425,7 @@ const dashboardData = {
         {
           "name": "Valara Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_89",
           "new": false,
           "points": {
             "end": [
@@ -31268,6 +33440,7 @@ const dashboardData = {
         {
           "name": "Vandazhi Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_26",
           "new": false,
           "points": {
             "end": [
@@ -31282,6 +33455,7 @@ const dashboardData = {
         {
           "name": "Varattar causeway (Pazhaniyur palayam)",
           "type": "bridge",
+          "bridgeId": "PAL_B_51",
           "new": false,
           "points": {
             "end": [
@@ -31296,6 +33470,7 @@ const dashboardData = {
         {
           "name": "Velampuzha (Kanimangalam) Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_37",
           "new": false,
           "points": {
             "end": [
@@ -31310,6 +33485,7 @@ const dashboardData = {
         {
           "name": "Velanthavalam Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_50",
           "new": false,
           "points": {
             "end": [
@@ -31324,6 +33500,7 @@ const dashboardData = {
         {
           "name": "Vemballur Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_38",
           "new": false,
           "points": {
             "end": [
@@ -31338,6 +33515,7 @@ const dashboardData = {
         {
           "name": "Venganniyur Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_40",
           "new": false,
           "points": {
             "end": [
@@ -31352,6 +33530,7 @@ const dashboardData = {
         {
           "name": "Yakkara Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_67",
           "new": false,
           "points": {
             "end": [
@@ -31366,6 +33545,7 @@ const dashboardData = {
         {
           "name": "Yakkara Thankam Thirunellai Bridge",
           "type": "bridge",
+          "bridgeId": "PAL_B_88",
           "new": false,
           "points": {
             "end": [
@@ -31395,6 +33575,7 @@ const dashboardData = {
         {
           "name": "Aloor bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_17",
           "new": false,
           "points": {
             "end": [
@@ -31409,6 +33590,7 @@ const dashboardData = {
         {
           "name": "Amayoor",
           "type": "bridge",
+          "bridgeId": "SHO_B_22",
           "new": false,
           "points": {
             "end": [
@@ -31423,6 +33605,7 @@ const dashboardData = {
         {
           "name": "Amethikara Bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_16",
           "new": false,
           "points": {
             "end": [
@@ -31437,6 +33620,7 @@ const dashboardData = {
         {
           "name": "Chembra Bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_21",
           "new": false,
           "points": {
             "end": [
@@ -31451,6 +33635,7 @@ const dashboardData = {
         {
           "name": "Cherumpadam bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_43",
           "new": false,
           "points": {
             "end": [
@@ -31465,6 +33650,7 @@ const dashboardData = {
         {
           "name": "chittapuram bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_18",
           "new": false,
           "points": {
             "end": [
@@ -31479,6 +33665,7 @@ const dashboardData = {
         {
           "name": "East Ottapalam Bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_9",
           "new": false,
           "points": {
             "end": [
@@ -31493,6 +33680,7 @@ const dashboardData = {
         {
           "name": "East Ottapalam parallel bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_48",
           "new": true,
           "points": {
             "end": [
@@ -31507,6 +33695,7 @@ const dashboardData = {
         {
           "name": "Irukuttur Thache Palam 1",
           "type": "bridge",
+          "bridgeId": "SHO_B_2",
           "new": false,
           "points": {
             "end": [
@@ -31521,6 +33710,7 @@ const dashboardData = {
         {
           "name": "Irukuttur Thache Palam 2",
           "type": "bridge",
+          "bridgeId": "SHO_B_3",
           "new": false,
           "points": {
             "end": [
@@ -31535,6 +33725,7 @@ const dashboardData = {
         {
           "name": "Irukuttur Thache Palam 3",
           "type": "bridge",
+          "bridgeId": "SHO_B_4",
           "new": false,
           "points": {
             "end": [
@@ -31549,6 +33740,7 @@ const dashboardData = {
         {
           "name": "Ittakkadavu bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_12",
           "new": false,
           "points": {
             "end": [
@@ -31563,6 +33755,7 @@ const dashboardData = {
         {
           "name": "K.P.IP CANAL BRIDGE 2",
           "type": "bridge",
+          "bridgeId": "SHO_B_40",
           "new": false,
           "points": {
             "end": [
@@ -31577,6 +33770,7 @@ const dashboardData = {
         {
           "name": "kakkathodu",
           "type": "bridge",
+          "bridgeId": "SHO_B_47",
           "new": false,
           "points": {
             "end": [
@@ -31591,6 +33785,7 @@ const dashboardData = {
         {
           "name": "Kalluvazhi Bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_30",
           "new": false,
           "points": {
             "end": [
@@ -31605,6 +33800,7 @@ const dashboardData = {
         {
           "name": "Kanjirakkadavu",
           "type": "bridge",
+          "bridgeId": "SHO_B_27",
           "new": false,
           "points": {
             "end": [
@@ -31619,6 +33815,7 @@ const dashboardData = {
         {
           "name": "Kannamangalam",
           "type": "bridge",
+          "bridgeId": "SHO_B_36",
           "new": false,
           "points": {
             "end": [
@@ -31633,6 +33830,7 @@ const dashboardData = {
         {
           "name": "Kannamangalam(mannur) bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_31",
           "new": false,
           "points": {
             "end": [
@@ -31647,6 +33845,7 @@ const dashboardData = {
         {
           "name": "Kanniyampuram Bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_7",
           "new": false,
           "points": {
             "end": [
@@ -31661,6 +33860,7 @@ const dashboardData = {
         {
           "name": "Kanniyampuram bridge 2",
           "type": "bridge",
+          "bridgeId": "SHO_B_8",
           "new": true,
           "points": {
             "end": [
@@ -31675,6 +33875,7 @@ const dashboardData = {
         {
           "name": "Karimpuzha Bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_14",
           "new": false,
           "points": {
             "end": [
@@ -31689,6 +33890,7 @@ const dashboardData = {
         {
           "name": "Kavukkode bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_15",
           "new": false,
           "points": {
             "end": [
@@ -31703,6 +33905,7 @@ const dashboardData = {
         {
           "name": "kizhoor bridge 1",
           "type": "bridge",
+          "bridgeId": "SHO_B_33",
           "new": false,
           "points": {
             "end": [
@@ -31717,6 +33920,7 @@ const dashboardData = {
         {
           "name": "Kizhoor Bridge 2",
           "type": "bridge",
+          "bridgeId": "SHO_B_34",
           "new": false,
           "points": {
             "end": [
@@ -31731,6 +33935,7 @@ const dashboardData = {
         {
           "name": "Koomanthodu bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_19",
           "new": false,
           "points": {
             "end": [
@@ -31745,6 +33950,7 @@ const dashboardData = {
         {
           "name": "Kozhikkatiri bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_5",
           "new": false,
           "points": {
             "end": [
@@ -31759,6 +33965,7 @@ const dashboardData = {
         {
           "name": "KPIP Canal bridge 3",
           "type": "bridge",
+          "bridgeId": "SHO_B_41",
           "new": true,
           "points": {
             "end": [
@@ -31773,6 +33980,7 @@ const dashboardData = {
         {
           "name": "KPIP canal bridge I",
           "type": "bridge",
+          "bridgeId": "SHO_B_39",
           "new": false,
           "points": {
             "end": [
@@ -31787,6 +33995,7 @@ const dashboardData = {
         {
           "name": "KPIP canal bridge IV",
           "type": "bridge",
+          "bridgeId": "SHO_B_42",
           "new": false,
           "points": {
             "end": [
@@ -31801,6 +34010,7 @@ const dashboardData = {
         {
           "name": "Kumbidi bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_20",
           "new": false,
           "points": {
             "end": [
@@ -31815,6 +34025,7 @@ const dashboardData = {
         {
           "name": "Lakkidi Bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_37",
           "new": false,
           "points": {
             "end": [
@@ -31829,6 +34040,7 @@ const dashboardData = {
         {
           "name": "LOCAL bridge Thirumittacode",
           "type": "bridge",
+          "bridgeId": "SHO_B_6",
           "new": false,
           "points": {
             "end": [
@@ -31843,6 +34055,7 @@ const dashboardData = {
         {
           "name": "Maruthur bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_23",
           "new": false,
           "points": {
             "end": [
@@ -31857,6 +34070,7 @@ const dashboardData = {
         {
           "name": "Mavundirikadavu bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_13",
           "new": false,
           "points": {
             "end": [
@@ -31871,6 +34085,7 @@ const dashboardData = {
         {
           "name": "Mayannur Bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_1",
           "new": false,
           "points": {
             "end": [
@@ -31885,6 +34100,7 @@ const dashboardData = {
         {
           "name": "Mini bridge(Nellaya )",
           "type": "bridge",
+          "bridgeId": "SHO_B_25",
           "new": false,
           "points": {
             "end": [
@@ -31899,6 +34115,7 @@ const dashboardData = {
         {
           "name": "mulanjoor",
           "type": "bridge",
+          "bridgeId": "SHO_B_38",
           "new": false,
           "points": {
             "end": [
@@ -31913,6 +34130,7 @@ const dashboardData = {
         {
           "name": "mulayankavu bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_26",
           "new": false,
           "points": {
             "end": [
@@ -31927,6 +34145,7 @@ const dashboardData = {
         {
           "name": "Palolikkundu Bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_46",
           "new": false,
           "points": {
             "end": [
@@ -31941,6 +34160,7 @@ const dashboardData = {
         {
           "name": "Pathamkulam Bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_35",
           "new": false,
           "points": {
             "end": [
@@ -31955,6 +34175,7 @@ const dashboardData = {
         {
           "name": "pattambi causeway",
           "type": "bridge",
+          "bridgeId": "SHO_B_45",
           "new": false,
           "points": {
             "end": [
@@ -31969,6 +34190,7 @@ const dashboardData = {
         {
           "name": "Pookootukavu",
           "type": "bridge",
+          "bridgeId": "SHO_B_29",
           "new": false,
           "points": {
             "end": [
@@ -31983,6 +34205,7 @@ const dashboardData = {
         {
           "name": "Pottachira bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_24",
           "new": false,
           "points": {
             "end": [
@@ -31997,6 +34220,7 @@ const dashboardData = {
         {
           "name": "Pulamanthole bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_11",
           "new": false,
           "points": {
             "end": [
@@ -32011,6 +34235,7 @@ const dashboardData = {
         {
           "name": "Puthuppalam bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_44",
           "new": false,
           "points": {
             "end": [
@@ -32025,6 +34250,7 @@ const dashboardData = {
         {
           "name": "Thirundi bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_28",
           "new": false,
           "points": {
             "end": [
@@ -32039,6 +34265,7 @@ const dashboardData = {
         {
           "name": "Vadanamkurissy",
           "type": "bridge",
+          "bridgeId": "SHO_B_10",
           "new": false,
           "points": {
             "end": [
@@ -32053,6 +34280,7 @@ const dashboardData = {
         {
           "name": "Vengassery bridge",
           "type": "bridge",
+          "bridgeId": "SHO_B_32",
           "new": false,
           "points": {
             "end": [
@@ -32082,6 +34310,7 @@ const dashboardData = {
         {
           "name": "12th Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_28",
           "new": false,
           "points": {
             "end": [
@@ -32096,6 +34325,7 @@ const dashboardData = {
         {
           "name": "41th Mile Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_27",
           "new": false,
           "points": {
             "end": [
@@ -32110,6 +34340,7 @@ const dashboardData = {
         {
           "name": "Achoor Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_43",
           "new": false,
           "points": {
             "end": [
@@ -32124,6 +34355,7 @@ const dashboardData = {
         {
           "name": "Ambalakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_81",
           "new": false,
           "points": {
             "end": [
@@ -32138,6 +34370,7 @@ const dashboardData = {
         {
           "name": "Anappara Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_26",
           "new": false,
           "points": {
             "end": [
@@ -32152,6 +34385,7 @@ const dashboardData = {
         {
           "name": "Anoth Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_25",
           "new": false,
           "points": {
             "end": [
@@ -32166,6 +34400,7 @@ const dashboardData = {
         {
           "name": "Arimula Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_24",
           "new": false,
           "points": {
             "end": [
@@ -32181,6 +34416,7 @@ const dashboardData = {
         {
           "name": "Audathode Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_23",
           "new": false,
           "points": {
             "end": [
@@ -32195,6 +34431,7 @@ const dashboardData = {
         {
           "name": "Bavali Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_22",
           "new": false,
           "points": {
             "end": [
@@ -32209,6 +34446,7 @@ const dashboardData = {
         {
           "name": "Begur Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_21",
           "new": false,
           "points": {
             "end": [
@@ -32223,6 +34461,7 @@ const dashboardData = {
         {
           "name": "Bridge at Vellamunda Thondarnad boarder",
           "type": "bridge",
+          "bridgeId": "PAD_B_79",
           "new": false,
           "points": {
             "end": [
@@ -32241,6 +34480,7 @@ const dashboardData = {
         {
           "name": "Chandanathode Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_20",
           "new": false,
           "points": {
             "end": [
@@ -32255,6 +34495,7 @@ const dashboardData = {
         {
           "name": "Cheekkallur Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_17",
           "new": false,
           "points": {
             "end": [
@@ -32269,6 +34510,7 @@ const dashboardData = {
         {
           "name": "Chekady Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_18",
           "new": false,
           "points": {
             "end": [
@@ -32283,6 +34525,7 @@ const dashboardData = {
         {
           "name": "Cheriyamkolly Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_16",
           "new": false,
           "points": {
             "end": [
@@ -32297,6 +34540,7 @@ const dashboardData = {
         {
           "name": "Cherupuzha Bridge (Mananthavady)",
           "type": "bridge",
+          "bridgeId": "PAD_B_15",
           "new": false,
           "points": {
             "end": [
@@ -32311,6 +34555,7 @@ const dashboardData = {
         {
           "name": "Cherupuzha palam (Panamaram)",
           "type": "bridge",
+          "bridgeId": "PAD_B_80",
           "new": false,
           "points": {
             "end": [
@@ -32325,6 +34570,7 @@ const dashboardData = {
         {
           "name": "Chettappalam",
           "type": "bridge",
+          "bridgeId": "PAD_B_14",
           "new": false,
           "points": {
             "end": [
@@ -32339,6 +34585,7 @@ const dashboardData = {
         {
           "name": "Cholady Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_13",
           "new": false,
           "points": {
             "end": [
@@ -32353,6 +34600,7 @@ const dashboardData = {
         {
           "name": "Chooralmala Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_73",
           "new": false,
           "points": {
             "end": [
@@ -32367,6 +34615,7 @@ const dashboardData = {
         {
           "name": "Edatharakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_11",
           "new": false,
           "points": {
             "end": [
@@ -32381,6 +34630,7 @@ const dashboardData = {
         {
           "name": "Icy Kadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_10",
           "new": false,
           "points": {
             "end": [
@@ -32395,6 +34645,7 @@ const dashboardData = {
         {
           "name": "Idiyamvayal Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_9",
           "new": false,
           "points": {
             "end": [
@@ -32409,6 +34660,7 @@ const dashboardData = {
         {
           "name": "Irumbupalam (1st mile bridge)",
           "type": "bridge",
+          "bridgeId": "PAD_B_74",
           "new": false,
           "points": {
             "end": [
@@ -32423,6 +34675,7 @@ const dashboardData = {
         {
           "name": "Kallady Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_7",
           "new": false,
           "points": {
             "end": [
@@ -32437,6 +34690,7 @@ const dashboardData = {
         {
           "name": "Kallanchira Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_8",
           "new": false,
           "points": {
             "end": [
@@ -32451,6 +34705,7 @@ const dashboardData = {
         {
           "name": "Kanachery-Pokkanpadi Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_6",
           "new": false,
           "points": {
             "end": [
@@ -32465,6 +34720,7 @@ const dashboardData = {
         {
           "name": "Kaniyaram Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_75",
           "new": false,
           "points": {
             "end": [
@@ -32479,6 +34735,7 @@ const dashboardData = {
         {
           "name": "Karinthirikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_4",
           "new": false,
           "points": {
             "end": [
@@ -32493,6 +34750,7 @@ const dashboardData = {
         {
           "name": "Kavumannam Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_3",
           "new": false,
           "points": {
             "end": [
@@ -32507,6 +34765,7 @@ const dashboardData = {
         {
           "name": "Kazhukkalody Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_1",
           "new": false,
           "points": {
             "end": [
@@ -32521,6 +34780,7 @@ const dashboardData = {
         {
           "name": "Koilery Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_38",
           "new": false,
           "points": {
             "end": [
@@ -32537,6 +34797,7 @@ const dashboardData = {
         {
           "name": "Koilery Bridge (Kammana road)",
           "type": "bridge",
+          "bridgeId": "PAD_B_82",
           "new": false,
           "points": {
             "end": [
@@ -32552,6 +34813,7 @@ const dashboardData = {
         {
           "name": "Kolavayal Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_5",
           "new": false,
           "points": {
             "end": [
@@ -32566,6 +34828,7 @@ const dashboardData = {
         {
           "name": "Kolempetta Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_2",
           "new": false,
           "points": {
             "end": [
@@ -32580,6 +34843,7 @@ const dashboardData = {
         {
           "name": "Koliyadi Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_76",
           "new": false,
           "points": {
             "end": [
@@ -32594,6 +34858,7 @@ const dashboardData = {
         {
           "name": "Koodalkkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_41",
           "new": false,
           "points": {
             "end": [
@@ -32610,6 +34875,7 @@ const dashboardData = {
         {
           "name": "Kottathara Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_40",
           "new": false,
           "points": {
             "end": [
@@ -32624,6 +34890,7 @@ const dashboardData = {
         {
           "name": "Kottoor Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_39",
           "new": false,
           "points": {
             "end": [
@@ -32638,6 +34905,7 @@ const dashboardData = {
         {
           "name": "Kunnambetta Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_37",
           "new": false,
           "points": {
             "end": [
@@ -32652,6 +34920,7 @@ const dashboardData = {
         {
           "name": "Kuppamudy Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_36",
           "new": false,
           "points": {
             "end": [
@@ -32666,6 +34935,7 @@ const dashboardData = {
         {
           "name": "Kuthirapandy Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_35",
           "new": false,
           "points": {
             "end": [
@@ -32680,6 +34950,7 @@ const dashboardData = {
         {
           "name": "Makkiyad Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_34",
           "new": false,
           "points": {
             "end": [
@@ -32694,6 +34965,7 @@ const dashboardData = {
         {
           "name": "Malakkad Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_33",
           "new": false,
           "points": {
             "end": [
@@ -32708,6 +34980,7 @@ const dashboardData = {
         {
           "name": "Malavayal Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_32",
           "new": false,
           "points": {
             "end": [
@@ -32722,6 +34995,7 @@ const dashboardData = {
         {
           "name": "Mambillichikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_31",
           "new": false,
           "points": {
             "end": [
@@ -32736,6 +35010,7 @@ const dashboardData = {
         {
           "name": "Manakathy Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_30",
           "new": false,
           "points": {
             "end": [
@@ -32750,6 +35025,7 @@ const dashboardData = {
         {
           "name": "Mananthavady HS Bridge (Changadakkadavu)",
           "type": "bridge",
+          "bridgeId": "PAD_B_19",
           "new": false,
           "points": {
             "end": [
@@ -32764,6 +35040,7 @@ const dashboardData = {
         {
           "name": "Meenakshi Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_29",
           "new": false,
           "points": {
             "end": [
@@ -32778,6 +35055,7 @@ const dashboardData = {
         {
           "name": "Moolithode Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_66",
           "new": false,
           "points": {
             "end": [
@@ -32792,6 +35070,7 @@ const dashboardData = {
         {
           "name": "Mullal Bridge.",
           "type": "bridge",
+          "bridgeId": "PAD_B_67",
           "new": false,
           "points": {
             "end": [
@@ -32806,6 +35085,7 @@ const dashboardData = {
         {
           "name": "Naiketty Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_65",
           "new": false,
           "points": {
             "end": [
@@ -32820,6 +35100,7 @@ const dashboardData = {
         {
           "name": "Naikuppa Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_64",
           "new": false,
           "points": {
             "end": [
@@ -32834,6 +35115,7 @@ const dashboardData = {
         {
           "name": "Nambikolly Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_63",
           "new": false,
           "points": {
             "end": [
@@ -32848,6 +35130,7 @@ const dashboardData = {
         {
           "name": "Nellimunda Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_62",
           "new": false,
           "points": {
             "end": [
@@ -32862,6 +35145,7 @@ const dashboardData = {
         {
           "name": "Niravilppuzha Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_61",
           "new": false,
           "points": {
             "end": [
@@ -32876,6 +35160,7 @@ const dashboardData = {
         {
           "name": "Noolpuzha Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_60",
           "new": false,
           "points": {
             "end": [
@@ -32890,6 +35175,7 @@ const dashboardData = {
         {
           "name": "Palapeedika Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_59",
           "new": false,
           "points": {
             "end": [
@@ -32904,6 +35190,7 @@ const dashboardData = {
         {
           "name": "Panamaram Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_58",
           "new": false,
           "points": {
             "end": [
@@ -32918,6 +35205,7 @@ const dashboardData = {
         {
           "name": "Pananthara Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_57",
           "new": false,
           "points": {
             "end": [
@@ -32932,6 +35220,7 @@ const dashboardData = {
         {
           "name": "Pandikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_56",
           "new": false,
           "points": {
             "end": [
@@ -32946,6 +35235,7 @@ const dashboardData = {
         {
           "name": "Pannimunda Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_55",
           "new": false,
           "points": {
             "end": [
@@ -32960,6 +35250,7 @@ const dashboardData = {
         {
           "name": "Pathikkalkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_54",
           "new": false,
           "points": {
             "end": [
@@ -32974,6 +35265,7 @@ const dashboardData = {
         {
           "name": "Pollanpara Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_52",
           "new": false,
           "points": {
             "end": [
@@ -32988,6 +35280,7 @@ const dashboardData = {
         {
           "name": "Pothummoola Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_53",
           "new": false,
           "points": {
             "end": [
@@ -33002,6 +35295,7 @@ const dashboardData = {
         {
           "name": "Pozhuthana Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_50",
           "new": false,
           "points": {
             "end": [
@@ -33016,6 +35310,7 @@ const dashboardData = {
         {
           "name": "Puzhamudi Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_51",
           "new": false,
           "points": {
             "end": [
@@ -33030,6 +35325,7 @@ const dashboardData = {
         {
           "name": "Thalappuzha Chungham Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_12",
           "new": false,
           "points": {
             "end": [
@@ -33044,6 +35340,7 @@ const dashboardData = {
         {
           "name": "Thalappuzha Kambippalam",
           "type": "bridge",
+          "bridgeId": "PAD_B_49",
           "new": false,
           "points": {
             "end": [
@@ -33058,6 +35355,7 @@ const dashboardData = {
         {
           "name": "Thalipparakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_48",
           "new": false,
           "points": {
             "end": [
@@ -33072,6 +35370,7 @@ const dashboardData = {
         {
           "name": "Thaloor Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_47",
           "new": false,
           "points": {
             "end": [
@@ -33086,6 +35385,7 @@ const dashboardData = {
         {
           "name": "Thoduvatty Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_46",
           "new": false,
           "points": {
             "end": [
@@ -33100,6 +35400,7 @@ const dashboardData = {
         {
           "name": "Thonichal Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_45",
           "new": false,
           "points": {
             "end": [
@@ -33114,6 +35415,7 @@ const dashboardData = {
         {
           "name": "Thurkky Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_44",
           "new": false,
           "points": {
             "end": [
@@ -33128,6 +35430,7 @@ const dashboardData = {
         {
           "name": "Vaalavayal Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_71",
           "new": false,
           "points": {
             "end": [
@@ -33142,6 +35445,7 @@ const dashboardData = {
         {
           "name": "Vakeri-Thazhethangadi Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_42",
           "new": false,
           "points": {
             "end": [
@@ -33156,6 +35460,7 @@ const dashboardData = {
         {
           "name": "Valad Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_72",
           "new": false,
           "points": {
             "end": [
@@ -33170,6 +35475,7 @@ const dashboardData = {
         {
           "name": "Valad Junction Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_77",
           "new": false,
           "points": {
             "end": [
@@ -33184,6 +35490,7 @@ const dashboardData = {
         {
           "name": "Varadoor Major Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_70",
           "new": false,
           "points": {
             "end": [
@@ -33198,6 +35505,7 @@ const dashboardData = {
         {
           "name": "Varadoor Mini Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_69",
           "new": false,
           "points": {
             "end": [
@@ -33212,6 +35520,7 @@ const dashboardData = {
         {
           "name": "Varambetta Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_68",
           "new": false,
           "points": {
             "end": [
@@ -33226,6 +35535,7 @@ const dashboardData = {
         {
           "name": "Varummalkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "PAD_B_78",
           "new": false,
           "points": {
             "end": [
@@ -33255,6 +35565,7 @@ const dashboardData = {
         {
           "name": "A K G Flyover",
           "type": "bridge",
+          "bridgeId": "KOZ_B_10",
           "new": false,
           "points": {
             "end": [
@@ -33269,6 +35580,7 @@ const dashboardData = {
         {
           "name": "Anelakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_42",
           "new": false,
           "points": {
             "end": [
@@ -33283,6 +35595,7 @@ const dashboardData = {
         {
           "name": "Annasseri Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_26",
           "new": false,
           "points": {
             "end": [
@@ -33297,6 +35610,7 @@ const dashboardData = {
         {
           "name": "Arayidathupalam flyover",
           "type": "bridge",
+          "bridgeId": "KOZ_B_19",
           "new": false,
           "points": {
             "end": [
@@ -33311,6 +35625,7 @@ const dashboardData = {
         {
           "name": "Areyadath palam",
           "type": "bridge",
+          "bridgeId": "KOZ_B_13",
           "new": false,
           "points": {
             "end": [
@@ -33325,6 +35640,7 @@ const dashboardData = {
         {
           "name": "Attakundu Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_40",
           "new": false,
           "points": {
             "end": [
@@ -33339,6 +35655,7 @@ const dashboardData = {
         {
           "name": "Avi Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_20",
           "new": false,
           "points": {
             "end": [
@@ -33353,6 +35670,7 @@ const dashboardData = {
         {
           "name": "Balussery mukku Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_50",
           "new": false,
           "points": {
             "end": [
@@ -33367,6 +35685,7 @@ const dashboardData = {
         {
           "name": "Bridge connecting Kakkayam",
           "type": "bridge",
+          "bridgeId": "KOZ_B_64",
           "new": true,
           "points": {
             "end": [
@@ -33381,6 +35700,7 @@ const dashboardData = {
         {
           "name": "C.H Mohammed Koya Over Bridge (C.H Flyover)",
           "type": "bridge",
+          "bridgeId": "KOZ_B_24",
           "new": false,
           "points": {
             "end": [
@@ -33395,6 +35715,7 @@ const dashboardData = {
         {
           "name": "Chembeythode Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_6",
           "new": false,
           "points": {
             "end": [
@@ -33409,6 +35730,7 @@ const dashboardData = {
         {
           "name": "Chembra Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_22",
           "new": false,
           "points": {
             "end": [
@@ -33425,6 +35747,7 @@ const dashboardData = {
         {
           "name": "Cherol Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_49",
           "new": false,
           "points": {
             "end": [
@@ -33439,6 +35762,7 @@ const dashboardData = {
         {
           "name": "Cherukulam Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_27",
           "new": false,
           "points": {
             "end": [
@@ -33453,6 +35777,7 @@ const dashboardData = {
         {
           "name": "Cheruvattakadavu",
           "type": "bridge",
+          "bridgeId": "KOZ_B_28",
           "new": false,
           "points": {
             "end": [
@@ -33467,6 +35792,7 @@ const dashboardData = {
         {
           "name": "Eranjhikkal New Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_34",
           "new": false,
           "points": {
             "end": [
@@ -33481,6 +35807,7 @@ const dashboardData = {
         {
           "name": "Eranjikkal old Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_35",
           "new": false,
           "points": {
             "end": [
@@ -33495,6 +35822,7 @@ const dashboardData = {
         {
           "name": "Feroke Old Bridge (Steel Bridge)",
           "type": "bridge",
+          "bridgeId": "KOZ_B_1",
           "new": false,
           "points": {
             "end": [
@@ -33509,6 +35837,7 @@ const dashboardData = {
         {
           "name": "Kaithakkolly Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_55",
           "new": false,
           "points": {
             "end": [
@@ -33523,6 +35852,7 @@ const dashboardData = {
         {
           "name": "Kakkayam bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_58",
           "new": false,
           "points": {
             "end": [
@@ -33537,6 +35867,7 @@ const dashboardData = {
         {
           "name": "KAKKODI BRIDGE",
           "type": "bridge",
+          "bridgeId": "KOZ_B_29",
           "new": false,
           "points": {
             "end": [
@@ -33551,6 +35882,7 @@ const dashboardData = {
         {
           "name": "Kakkur",
           "type": "bridge",
+          "bridgeId": "KOZ_B_25",
           "new": false,
           "points": {
             "end": [
@@ -33565,6 +35897,7 @@ const dashboardData = {
         {
           "name": "Kallanparamba Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_2",
           "new": false,
           "points": {
             "end": [
@@ -33579,6 +35912,7 @@ const dashboardData = {
         {
           "name": "Kalluthankadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_14",
           "new": false,
           "points": {
             "end": [
@@ -33593,6 +35927,7 @@ const dashboardData = {
         {
           "name": "Kanayankode Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_41",
           "new": false,
           "points": {
             "end": [
@@ -33607,6 +35942,7 @@ const dashboardData = {
         {
           "name": "Kannanchinnan palam",
           "type": "bridge",
+          "bridgeId": "KOZ_B_12",
           "new": false,
           "points": {
             "end": [
@@ -33621,6 +35957,7 @@ const dashboardData = {
         {
           "name": "Kannankadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_36",
           "new": false,
           "points": {
             "end": [
@@ -33635,6 +35972,7 @@ const dashboardData = {
         {
           "name": "Kariyathumppara bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_57",
           "new": true,
           "points": {
             "end": [
@@ -33649,6 +35987,7 @@ const dashboardData = {
         {
           "name": "Karuvanthiruthy Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_3",
           "new": false,
           "points": {
             "end": [
@@ -33663,6 +36002,7 @@ const dashboardData = {
         {
           "name": "Kattottil bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_63",
           "new": true,
           "points": {
             "end": [
@@ -33677,6 +36017,7 @@ const dashboardData = {
         {
           "name": "Kolathara Chungam Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_5",
           "new": false,
           "points": {
             "end": [
@@ -33691,6 +36032,7 @@ const dashboardData = {
         {
           "name": "Koorachund Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_52",
           "new": true,
           "points": {
             "end": [
@@ -33705,6 +36047,7 @@ const dashboardData = {
         {
           "name": "Kothi Pallikkandy Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_18",
           "new": false,
           "points": {
             "end": [
@@ -33719,6 +36062,7 @@ const dashboardData = {
         {
           "name": "Kottakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_7",
           "new": false,
           "points": {
             "end": [
@@ -33733,6 +36077,7 @@ const dashboardData = {
         {
           "name": "Kottanada Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_59",
           "new": false,
           "points": {
             "end": [
@@ -33747,6 +36092,7 @@ const dashboardData = {
         {
           "name": "Kovilakam thaazham bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_61",
           "new": true,
           "points": {
             "end": [
@@ -33761,6 +36107,7 @@ const dashboardData = {
         {
           "name": "Kunduparamaba Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_21",
           "new": false,
           "points": {
             "end": [
@@ -33775,6 +36122,7 @@ const dashboardData = {
         {
           "name": "Kuniyilkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_39",
           "new": false,
           "points": {
             "end": [
@@ -33789,6 +36137,7 @@ const dashboardData = {
         {
           "name": "Kunnathupalam",
           "type": "bridge",
+          "bridgeId": "KOZ_B_15",
           "new": false,
           "points": {
             "end": [
@@ -33803,6 +36152,7 @@ const dashboardData = {
         {
           "name": "Manjakkalthode Bridge Near LuLu Mall Kozhikode",
           "type": "bridge",
+          "bridgeId": "KOZ_B_45",
           "new": false,
           "points": {
             "end": [
@@ -33817,6 +36167,7 @@ const dashboardData = {
         {
           "name": "Manjapalam bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_54",
           "new": true,
           "points": {
             "end": [
@@ -33831,6 +36182,7 @@ const dashboardData = {
         {
           "name": "Mankavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_11",
           "new": false,
           "points": {
             "end": [
@@ -33845,6 +36197,7 @@ const dashboardData = {
         {
           "name": "Marappalam Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_62",
           "new": false,
           "points": {
             "end": [
@@ -33859,6 +36212,7 @@ const dashboardData = {
         {
           "name": "Mattummal thodu Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_4",
           "new": false,
           "points": {
             "end": [
@@ -33873,6 +36227,7 @@ const dashboardData = {
         {
           "name": "Mavilikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_23",
           "new": false,
           "points": {
             "end": [
@@ -33887,6 +36242,7 @@ const dashboardData = {
         {
           "name": "Mooriadu Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_16",
           "new": false,
           "points": {
             "end": [
@@ -33901,6 +36257,7 @@ const dashboardData = {
         {
           "name": "Mukkani Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_8",
           "new": false,
           "points": {
             "end": [
@@ -33915,6 +36272,7 @@ const dashboardData = {
         {
           "name": "Muthambi Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_38",
           "new": false,
           "points": {
             "end": [
@@ -33929,6 +36287,7 @@ const dashboardData = {
         {
           "name": "Nelladi Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_37",
           "new": false,
           "points": {
             "end": [
@@ -33943,6 +36302,7 @@ const dashboardData = {
         {
           "name": "Odumbra Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_46",
           "new": false,
           "points": {
             "end": [
@@ -33957,6 +36317,7 @@ const dashboardData = {
         {
           "name": "Palarukandithazham Mini Bridge (Double cell box culvert)",
           "type": "bridge",
+          "bridgeId": "KOZ_B_65",
           "new": false,
           "points": {
             "end": [
@@ -33971,6 +36332,7 @@ const dashboardData = {
         {
           "name": "Panniyankara ROB",
           "type": "bridge",
+          "bridgeId": "KOZ_B_17",
           "new": false,
           "points": {
             "end": [
@@ -33986,6 +36348,7 @@ const dashboardData = {
         {
           "name": "Parambilkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_33",
           "new": false,
           "points": {
             "end": [
@@ -34000,6 +36363,7 @@ const dashboardData = {
         {
           "name": "Patterpalam",
           "type": "bridge",
+          "bridgeId": "KOZ_B_31",
           "new": false,
           "points": {
             "end": [
@@ -34014,6 +36378,7 @@ const dashboardData = {
         {
           "name": "Pavayil bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_30",
           "new": false,
           "points": {
             "end": [
@@ -34028,6 +36393,7 @@ const dashboardData = {
         {
           "name": "Poolakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_9",
           "new": false,
           "points": {
             "end": [
@@ -34042,6 +36408,7 @@ const dashboardData = {
         {
           "name": "Purakkattiri Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_32",
           "new": false,
           "points": {
             "end": [
@@ -34056,6 +36423,7 @@ const dashboardData = {
         {
           "name": "ROB ( BC Road)",
           "type": "bridge",
+          "bridgeId": "KOZ_B_44",
           "new": false,
           "points": {
             "end": [
@@ -34070,6 +36438,7 @@ const dashboardData = {
         {
           "name": "Thalayad bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_56",
           "new": false,
           "points": {
             "end": [
@@ -34084,6 +36453,7 @@ const dashboardData = {
         {
           "name": "Thechi bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_60",
           "new": false,
           "points": {
             "end": [
@@ -34098,6 +36468,7 @@ const dashboardData = {
         {
           "name": "Thrikkuttissery bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_53",
           "new": true,
           "points": {
             "end": [
@@ -34112,6 +36483,7 @@ const dashboardData = {
         {
           "name": "Thurassery kadavu bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_43",
           "new": false,
           "points": {
             "end": [
@@ -34126,6 +36498,7 @@ const dashboardData = {
         {
           "name": "Ulloorkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KOZ_B_48",
           "new": false,
           "points": {
             "end": [
@@ -34140,6 +36513,7 @@ const dashboardData = {
         {
           "name": "Vellayil ROB",
           "type": "bridge",
+          "bridgeId": "KOZ_B_47",
           "new": false,
           "points": {
             "end": [
@@ -34169,6 +36543,7 @@ const dashboardData = {
         {
           "name": "Aryamkulam Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_21",
           "new": false,
           "points": {
             "end": [
@@ -34183,6 +36558,7 @@ const dashboardData = {
         {
           "name": "Augastyamuzhi 1 Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_27",
           "new": false,
           "points": {
             "end": [
@@ -34197,6 +36573,7 @@ const dashboardData = {
         {
           "name": "Augastyamuzhi Bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -34204,6 +36581,7 @@ const dashboardData = {
         {
           "name": "Chakkikkavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_63",
           "new": false,
           "points": {
             "end": [
@@ -34218,6 +36596,7 @@ const dashboardData = {
         {
           "name": "Cheeppankuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_54",
           "new": false,
           "points": {
             "end": [
@@ -34232,6 +36611,7 @@ const dashboardData = {
         {
           "name": "Chembukadav Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_29",
           "new": false,
           "points": {
             "end": [
@@ -34246,6 +36626,7 @@ const dashboardData = {
         {
           "name": "Chethukadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_18",
           "new": false,
           "points": {
             "end": [
@@ -34260,6 +36641,7 @@ const dashboardData = {
         {
           "name": "Chettakkadav Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_41",
           "new": false,
           "points": {
             "end": [
@@ -34274,6 +36656,7 @@ const dashboardData = {
         {
           "name": "Chettikadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_14",
           "new": false,
           "points": {
             "end": [
@@ -34288,6 +36671,7 @@ const dashboardData = {
         {
           "name": "Choyimadam Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_13",
           "new": false,
           "points": {
             "end": [
@@ -34304,6 +36688,7 @@ const dashboardData = {
         {
           "name": "Cylonkkadavu",
           "type": "bridge",
+          "bridgeId": "THI2_B_50",
           "new": false,
           "points": {
             "end": [
@@ -34318,6 +36703,7 @@ const dashboardData = {
         {
           "name": "Edathara Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_30",
           "new": false,
           "points": {
             "end": [
@@ -34332,6 +36718,7 @@ const dashboardData = {
         {
           "name": "Edavazhikadavu",
           "type": "bridge",
+          "bridgeId": "THI2_B_37",
           "new": false,
           "points": {
             "end": [
@@ -34346,6 +36733,7 @@ const dashboardData = {
         {
           "name": "Elanthukadavu bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_22",
           "new": false,
           "points": {
             "end": [
@@ -34360,6 +36748,7 @@ const dashboardData = {
         {
           "name": "Irumpakam bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_31",
           "new": false,
           "points": {
             "end": [
@@ -34374,6 +36763,7 @@ const dashboardData = {
         {
           "name": "Kakkeri Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_15",
           "new": false,
           "points": {
             "end": [
@@ -34388,6 +36778,7 @@ const dashboardData = {
         {
           "name": "kaliyampuzha bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_33",
           "new": false,
           "points": {
             "end": [
@@ -34402,6 +36793,7 @@ const dashboardData = {
         {
           "name": "Kalleri Chettikkadav Bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -34409,6 +36801,7 @@ const dashboardData = {
         {
           "name": "Kalppally Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_38",
           "new": false,
           "points": {
             "end": [
@@ -34423,6 +36816,7 @@ const dashboardData = {
         {
           "name": "Kandappanchal Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_19",
           "new": false,
           "points": {
             "end": [
@@ -34437,6 +36831,7 @@ const dashboardData = {
         {
           "name": "Katharammalkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_6",
           "new": false,
           "points": {
             "end": [
@@ -34451,6 +36846,7 @@ const dashboardData = {
         {
           "name": "Keezhedaththazham Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_12",
           "new": false,
           "points": {
             "end": [
@@ -34465,6 +36861,7 @@ const dashboardData = {
         {
           "name": "Koduvallykadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_4",
           "new": false,
           "points": {
             "end": [
@@ -34479,6 +36876,7 @@ const dashboardData = {
         {
           "name": "Koodathai Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_10",
           "new": false,
           "points": {
             "end": [
@@ -34493,6 +36891,7 @@ const dashboardData = {
         {
           "name": "Koottakkara Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_26",
           "new": false,
           "points": {
             "end": [
@@ -34507,6 +36906,7 @@ const dashboardData = {
         {
           "name": "Kottamuzhi bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_42",
           "new": false,
           "points": {
             "end": [
@@ -34521,6 +36921,7 @@ const dashboardData = {
         {
           "name": "Kovilakath kadav Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_43",
           "new": false,
           "points": {
             "end": [
@@ -34535,6 +36936,7 @@ const dashboardData = {
         {
           "name": "Kuliranthiri Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_11",
           "new": false,
           "points": {
             "end": [
@@ -34549,6 +36951,7 @@ const dashboardData = {
         {
           "name": "Kuppayakkode Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_25",
           "new": false,
           "points": {
             "end": [
@@ -34563,6 +36966,7 @@ const dashboardData = {
         {
           "name": "Kurinjodath paalam",
           "type": "bridge",
+          "bridgeId": "THI2_B_39",
           "new": false,
           "points": {
             "end": [
@@ -34577,6 +36981,7 @@ const dashboardData = {
         {
           "name": "kurungottakadavu bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_40",
           "new": false,
           "points": {
             "end": [
@@ -34591,6 +36996,7 @@ const dashboardData = {
         {
           "name": "Mandankadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_65",
           "new": false,
           "points": {
             "end": [
@@ -34605,6 +37011,7 @@ const dashboardData = {
         {
           "name": "Manipuram Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_5",
           "new": false,
           "points": {
             "end": [
@@ -34619,6 +37026,7 @@ const dashboardData = {
         {
           "name": "Manjappoyil Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_51",
           "new": false,
           "points": {
             "end": [
@@ -34633,6 +37041,7 @@ const dashboardData = {
         {
           "name": "Mankayam Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_60",
           "new": false,
           "points": {
             "end": [
@@ -34647,6 +37056,7 @@ const dashboardData = {
         {
           "name": "Matholathkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_7",
           "new": false,
           "points": {
             "end": [
@@ -34661,6 +37071,7 @@ const dashboardData = {
         {
           "name": "Moyottakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_1",
           "new": false,
           "points": {
             "end": [
@@ -34675,6 +37086,7 @@ const dashboardData = {
         {
           "name": "Mukkam Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_24",
           "new": false,
           "points": {
             "end": [
@@ -34689,6 +37101,7 @@ const dashboardData = {
         {
           "name": "Mukkamkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_58",
           "new": false,
           "points": {
             "end": [
@@ -34704,6 +37117,7 @@ const dashboardData = {
         {
           "name": "Mulamkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_59",
           "new": false,
           "points": {
             "end": [
@@ -34718,6 +37132,7 @@ const dashboardData = {
         {
           "name": "Muzhapalam Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_56",
           "new": false,
           "points": {
             "end": [
@@ -34732,6 +37147,7 @@ const dashboardData = {
         {
           "name": "Muzhappalam Bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -34739,6 +37155,7 @@ const dashboardData = {
         {
           "name": "Muzhappalam Thalappanakkunnu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_57",
           "new": false,
           "points": {
             "end": [
@@ -34753,6 +37170,7 @@ const dashboardData = {
         {
           "name": "Nellamkandy Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_8",
           "new": false,
           "points": {
             "end": [
@@ -34767,6 +37185,7 @@ const dashboardData = {
         {
           "name": "Padanilam Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_3",
           "new": false,
           "points": {
             "end": [
@@ -34781,6 +37200,7 @@ const dashboardData = {
         {
           "name": "Paimbalussery Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_2",
           "new": false,
           "points": {
             "end": [
@@ -34795,6 +37215,7 @@ const dashboardData = {
         {
           "name": "Pandarapparamba",
           "type": "bridge",
+          "bridgeId": "THI2_B_66",
           "new": false,
           "points": {
             "end": [
@@ -34809,6 +37230,7 @@ const dashboardData = {
         {
           "name": "Parakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_17",
           "new": false,
           "points": {
             "start": [
@@ -34821,6 +37243,7 @@ const dashboardData = {
         {
           "name": "Peruvazhikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_16",
           "new": false,
           "points": {
             "end": [
@@ -34835,6 +37258,7 @@ const dashboardData = {
         {
           "name": "poonoor Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_9",
           "new": false,
           "points": {
             "end": [
@@ -34849,6 +37273,7 @@ const dashboardData = {
         {
           "name": "Poovaramthodu Pallippalam Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_53",
           "new": false,
           "points": {
             "end": [
@@ -34863,6 +37288,7 @@ const dashboardData = {
         {
           "name": "Pothundi Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_28",
           "new": false,
           "points": {
             "end": [
@@ -34877,6 +37303,7 @@ const dashboardData = {
         {
           "name": "Pulikkayam BRIDGE",
           "type": "bridge",
+          "bridgeId": "THI2_B_52",
           "new": false,
           "points": {
             "start": [
@@ -34889,6 +37316,7 @@ const dashboardData = {
         {
           "name": "Pulloorampara - Pallipadi bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_44",
           "new": false,
           "points": {
             "end": [
@@ -34903,6 +37331,7 @@ const dashboardData = {
         {
           "name": "Puthankkandathil Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_45",
           "new": false,
           "points": {
             "end": [
@@ -34917,6 +37346,7 @@ const dashboardData = {
         {
           "name": "Sulaiman Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_34",
           "new": false,
           "points": {
             "end": [
@@ -34931,6 +37361,7 @@ const dashboardData = {
         {
           "name": "Thambalamanna Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_48",
           "new": false,
           "points": {
             "end": [
@@ -34945,6 +37376,7 @@ const dashboardData = {
         {
           "name": "Tharappayilthodu Bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -34952,6 +37384,7 @@ const dashboardData = {
         {
           "name": "Thengilakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_55",
           "new": false,
           "points": {
             "end": [
@@ -34966,6 +37399,7 @@ const dashboardData = {
         {
           "name": "Theyyappara Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_49",
           "new": false,
           "points": {
             "end": [
@@ -34980,6 +37414,7 @@ const dashboardData = {
         {
           "name": "Theyyathumkadavu bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_47",
           "new": false,
           "points": {
             "end": [
@@ -34994,6 +37429,7 @@ const dashboardData = {
         {
           "name": "Thoovakadavu (Kattippara) Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_64",
           "new": false,
           "points": {
             "end": [
@@ -35008,6 +37444,7 @@ const dashboardData = {
         {
           "name": "Thottathinkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_46",
           "new": false,
           "points": {
             "end": [
@@ -35022,6 +37459,7 @@ const dashboardData = {
         {
           "name": "Thottumukkam Kuzhinakkippara Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_23",
           "new": false,
           "points": {
             "end": [
@@ -35036,6 +37474,7 @@ const dashboardData = {
         {
           "name": "Thusharagiri",
           "type": "bridge",
+          "bridgeId": "THI2_B_20",
           "new": false,
           "points": {
             "end": [
@@ -35050,6 +37489,7 @@ const dashboardData = {
         {
           "name": "Urumi Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_61",
           "new": false,
           "points": {
             "end": [
@@ -35064,6 +37504,7 @@ const dashboardData = {
         {
           "name": "Vazhikadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_62",
           "new": false,
           "points": {
             "end": [
@@ -35078,6 +37519,7 @@ const dashboardData = {
         {
           "name": "Vazhikkadav Bridge",
           "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
           "points": {},
           "status": "Not started"
@@ -35085,6 +37527,7 @@ const dashboardData = {
         {
           "name": "Vazhikkadav Kuliramutty",
           "type": "bridge",
+          "bridgeId": "THI2_B_35",
           "new": false,
           "points": {
             "end": [
@@ -35099,6 +37542,7 @@ const dashboardData = {
         {
           "name": "veettippara bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_32",
           "new": false,
           "points": {
             "end": [
@@ -35113,6 +37557,7 @@ const dashboardData = {
         {
           "name": "Vencheri (Kaithappoyil ) Bridge",
           "type": "bridge",
+          "bridgeId": "THI2_B_36",
           "new": false,
           "points": {
             "end": [
@@ -35142,6 +37587,7 @@ const dashboardData = {
         {
           "name": "Aklothnada bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_1",
           "new": false,
           "points": {
             "end": [
@@ -35156,6 +37602,7 @@ const dashboardData = {
         {
           "name": "Aswasi Bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_2",
           "new": false,
           "points": {
             "end": [
@@ -35170,6 +37617,7 @@ const dashboardData = {
         {
           "name": "Chalod bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_3",
           "new": false,
           "points": {
             "end": [
@@ -35184,6 +37632,7 @@ const dashboardData = {
         {
           "name": "Chaniyamkadavu bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_4",
           "new": false,
           "points": {
             "end": [
@@ -35198,6 +37647,7 @@ const dashboardData = {
         {
           "name": "Chappanthottam bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_61",
           "new": false,
           "points": {
             "end": [
@@ -35212,6 +37662,7 @@ const dashboardData = {
         {
           "name": "Cheerathodu bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_60",
           "new": false,
           "points": {
             "end": [
@@ -35226,6 +37677,7 @@ const dashboardData = {
         {
           "name": "Chembanoda bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_5",
           "new": false,
           "points": {
             "end": [
@@ -35240,6 +37692,7 @@ const dashboardData = {
         {
           "name": "Chembra bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_6",
           "new": false,
           "points": {
             "end": [
@@ -35254,6 +37707,7 @@ const dashboardData = {
         {
           "name": "choithodu",
           "type": "bridge",
+          "bridgeId": "VAT_B_7",
           "new": false,
           "points": {
             "end": [
@@ -35268,6 +37722,7 @@ const dashboardData = {
         {
           "name": "Devarkovil bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_8",
           "new": false,
           "points": {
             "end": [
@@ -35282,6 +37737,7 @@ const dashboardData = {
         {
           "name": "Gulikapuzha bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_9",
           "new": false,
           "points": {
             "end": [
@@ -35296,6 +37752,7 @@ const dashboardData = {
         {
           "name": "illathapalam bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_10",
           "new": false,
           "points": {
             "end": [
@@ -35310,6 +37767,7 @@ const dashboardData = {
         {
           "name": "Kadiyangad new bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_11",
           "new": false,
           "points": {
             "end": [
@@ -35324,6 +37782,7 @@ const dashboardData = {
         {
           "name": "Kadiyangad old Bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_62",
           "new": false,
           "points": {
             "end": [
@@ -35338,6 +37797,7 @@ const dashboardData = {
         {
           "name": "Kainatty ROB",
           "type": "bridge",
+          "bridgeId": "VAT_B_12",
           "new": false,
           "points": {
             "end": [
@@ -35352,6 +37812,7 @@ const dashboardData = {
         {
           "name": "Kaliyamvally bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_13",
           "new": false,
           "points": {
             "end": [
@@ -35366,6 +37827,7 @@ const dashboardData = {
         {
           "name": "Kalleri bridge (old)",
           "type": "bridge",
+          "bridgeId": "VAT_B_14",
           "new": false,
           "points": {
             "end": [
@@ -35381,6 +37843,7 @@ const dashboardData = {
         {
           "name": "kanninada bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_15",
           "new": false,
           "points": {
             "end": [
@@ -35397,6 +37860,7 @@ const dashboardData = {
         {
           "name": "karimunda bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_63",
           "new": false,
           "points": {
             "end": [
@@ -35411,6 +37875,7 @@ const dashboardData = {
         {
           "name": "Karuvannur bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_17",
           "new": false,
           "points": {
             "end": [
@@ -35427,6 +37892,7 @@ const dashboardData = {
         {
           "name": "Kizhakkotukadavu Bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_66",
           "new": false,
           "points": {
             "end": [
@@ -35441,6 +37907,7 @@ const dashboardData = {
         {
           "name": "Koderichal bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_18",
           "new": false,
           "points": {
             "end": [
@@ -35455,6 +37922,7 @@ const dashboardData = {
         {
           "name": "Kottappally bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_19",
           "new": false,
           "points": {
             "end": [
@@ -35469,6 +37937,7 @@ const dashboardData = {
         {
           "name": "Kuningad Bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_16",
           "new": false,
           "points": {
             "end": [
@@ -35485,6 +37954,7 @@ const dashboardData = {
         {
           "name": "kunnumchira bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_21",
           "new": false,
           "points": {
             "end": [
@@ -35499,6 +37969,7 @@ const dashboardData = {
         {
           "name": "Kuttiady-1",
           "type": "bridge",
+          "bridgeId": "VAT_B_23",
           "new": false,
           "points": {
             "end": [
@@ -35513,6 +37984,7 @@ const dashboardData = {
         {
           "name": "kuttooli bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_20",
           "new": false,
           "points": {
             "end": [
@@ -35527,6 +37999,7 @@ const dashboardData = {
         {
           "name": "Kutttiady bridge II",
           "type": "bridge",
+          "bridgeId": "VAT_B_22",
           "new": false,
           "points": {
             "end": [
@@ -35541,6 +38014,7 @@ const dashboardData = {
         {
           "name": "Kuzhumbil bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_24",
           "new": false,
           "points": {
             "end": [
@@ -35555,6 +38029,7 @@ const dashboardData = {
         {
           "name": "Manikkoth bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_25",
           "new": false,
           "points": {
             "end": [
@@ -35569,6 +38044,7 @@ const dashboardData = {
         {
           "name": "Melekurudankadavu bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_26",
           "new": false,
           "points": {
             "end": [
@@ -35583,6 +38059,7 @@ const dashboardData = {
         {
           "name": "Moonnamkai bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_27",
           "new": false,
           "points": {
             "end": [
@@ -35597,6 +38074,7 @@ const dashboardData = {
         {
           "name": "Mudikkal bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_28",
           "new": false,
           "points": {
             "end": [
@@ -35611,6 +38089,7 @@ const dashboardData = {
         {
           "name": "Mullankunnu bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_29",
           "new": false,
           "points": {
             "end": [
@@ -35625,6 +38104,7 @@ const dashboardData = {
         {
           "name": "Mundakkutty bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_64",
           "new": false,
           "points": {
             "end": [
@@ -35639,6 +38119,7 @@ const dashboardData = {
         {
           "name": "Murinadakkal bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_30",
           "new": false,
           "points": {
             "end": [
@@ -35653,6 +38134,7 @@ const dashboardData = {
         {
           "name": "Nadakkal bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_31",
           "new": false,
           "points": {
             "end": [
@@ -35667,6 +38149,7 @@ const dashboardData = {
         {
           "name": "Nadapuram bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_32",
           "new": false,
           "points": {
             "end": [
@@ -35681,6 +38164,7 @@ const dashboardData = {
         {
           "name": "Naduthodu bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_33",
           "new": false,
           "points": {
             "end": [
@@ -35695,6 +38179,7 @@ const dashboardData = {
         {
           "name": "nambithankundu bridge-II",
           "type": "bridge",
+          "bridgeId": "VAT_B_67",
           "new": false,
           "points": {
             "end": [
@@ -35709,6 +38194,7 @@ const dashboardData = {
         {
           "name": "Nambithankundu I",
           "type": "culvert",
+          "bridgeId": "VAT_C_1",
           "new": false,
           "points": {
             "central": [
@@ -35720,6 +38206,7 @@ const dashboardData = {
         {
           "name": "Narangoli bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_34",
           "new": false,
           "points": {
             "end": [
@@ -35734,6 +38221,7 @@ const dashboardData = {
         {
           "name": "Neduvayal Bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_35",
           "new": false,
           "points": {
             "end": [
@@ -35748,6 +38236,7 @@ const dashboardData = {
         {
           "name": "Othiyot bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_36",
           "new": false,
           "points": {
             "end": [
@@ -35762,6 +38251,7 @@ const dashboardData = {
         {
           "name": "palayad bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_37",
           "new": false,
           "points": {
             "end": [
@@ -35776,6 +38266,7 @@ const dashboardData = {
         {
           "name": "Pannikkottur bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_38",
           "new": false,
           "points": {
             "end": [
@@ -35790,6 +38281,7 @@ const dashboardData = {
         {
           "name": "Parakkadavath bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_39",
           "new": false,
           "points": {
             "end": [
@@ -35804,6 +38296,7 @@ const dashboardData = {
         {
           "name": "Parakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_40",
           "new": false,
           "points": {
             "end": [
@@ -35818,6 +38311,7 @@ const dashboardData = {
         {
           "name": "Parakkadavu bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_L_2005",
           "new": false,
           "points": {
             "end": [
@@ -35832,6 +38326,7 @@ const dashboardData = {
         {
           "name": "Pattiyad",
           "type": "bridge",
+          "bridgeId": "VAT_B_41",
           "new": false,
           "points": {
             "end": [
@@ -35846,6 +38341,7 @@ const dashboardData = {
         {
           "name": "Peruvayal bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_42",
           "new": false,
           "points": {
             "end": [
@@ -35860,6 +38356,7 @@ const dashboardData = {
         {
           "name": "ROB Vadakara",
           "type": "bridge",
+          "bridgeId": "VAT_B_43",
           "new": false,
           "points": {
             "end": [
@@ -35874,6 +38371,7 @@ const dashboardData = {
         {
           "name": "Thaleekkara bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_44",
           "new": false,
           "points": {
             "end": [
@@ -35888,6 +38386,7 @@ const dashboardData = {
         {
           "name": "Thannikandy bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_45",
           "new": false,
           "points": {
             "end": [
@@ -35902,6 +38401,7 @@ const dashboardData = {
         {
           "name": "Thekkedathkadavu",
           "type": "bridge",
+          "bridgeId": "VAT_B_46",
           "new": false,
           "points": {
             "end": [
@@ -35916,6 +38416,7 @@ const dashboardData = {
         {
           "name": "Theruvathukadavu bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_47",
           "new": false,
           "points": {
             "end": [
@@ -35930,6 +38431,7 @@ const dashboardData = {
         {
           "name": "Thonithalakkal bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_48",
           "new": false,
           "points": {
             "end": [
@@ -35944,6 +38446,7 @@ const dashboardData = {
         {
           "name": "Thottathankandy bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_49",
           "new": false,
           "points": {
             "end": [
@@ -35958,6 +38461,7 @@ const dashboardData = {
         {
           "name": "Thottilpalam Bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_50",
           "new": false,
           "points": {
             "end": [
@@ -35972,6 +38476,7 @@ const dashboardData = {
         {
           "name": "Thulattunada I",
           "type": "bridge",
+          "bridgeId": "VAT_B_51",
           "new": false,
           "points": {
             "end": [
@@ -35986,6 +38491,7 @@ const dashboardData = {
         {
           "name": "Thulattunada-II",
           "type": "bridge",
+          "bridgeId": "VAT_B_52",
           "new": false,
           "points": {
             "end": [
@@ -36000,6 +38506,7 @@ const dashboardData = {
         {
           "name": "Urutty Bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_53",
           "new": false,
           "points": {
             "end": [
@@ -36014,6 +38521,7 @@ const dashboardData = {
         {
           "name": "valamthodu bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_54",
           "new": false,
           "points": {
             "end": [
@@ -36028,6 +38536,7 @@ const dashboardData = {
         {
           "name": "Valook Bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_65",
           "new": false,
           "points": {
             "end": [
@@ -36042,6 +38551,7 @@ const dashboardData = {
         {
           "name": "Vanimel bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_55",
           "new": false,
           "points": {
             "end": [
@@ -36056,6 +38566,7 @@ const dashboardData = {
         {
           "name": "Vaniyoor Bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_56",
           "new": false,
           "points": {
             "end": [
@@ -36070,6 +38581,7 @@ const dashboardData = {
         {
           "name": "Vayalpeedika Bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_57",
           "new": false,
           "points": {
             "end": [
@@ -36084,6 +38596,7 @@ const dashboardData = {
         {
           "name": "Vilangad Bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_58",
           "new": false,
           "points": {
             "end": [
@@ -36098,6 +38611,7 @@ const dashboardData = {
         {
           "name": "Vishnumangalam bridge",
           "type": "bridge",
+          "bridgeId": "VAT_B_59",
           "new": false,
           "points": {
             "end": [
@@ -36127,6 +38641,7 @@ const dashboardData = {
         {
           "name": "Aravanchal bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_9",
           "new": false,
           "points": {
             "end": [
@@ -36141,6 +38656,7 @@ const dashboardData = {
         {
           "name": "chemballikundu bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_23",
           "new": false,
           "points": {
             "end": [
@@ -36155,6 +38671,7 @@ const dashboardData = {
         {
           "name": "Cherupuzha bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_2",
           "new": false,
           "points": {
             "end": [
@@ -36169,6 +38686,7 @@ const dashboardData = {
         {
           "name": "Cheruvicheri bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_31",
           "new": false,
           "points": {
             "end": [
@@ -36183,6 +38701,7 @@ const dashboardData = {
         {
           "name": "Eriam bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_14",
           "new": false,
           "points": {
             "end": [
@@ -36197,6 +38716,7 @@ const dashboardData = {
         {
           "name": "Irinav Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_25",
           "new": false,
           "points": {
             "end": [
@@ -36211,6 +38731,7 @@ const dashboardData = {
         {
           "name": "Karinkuzhi Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_6",
           "new": false,
           "points": {
             "end": [
@@ -36225,6 +38746,7 @@ const dashboardData = {
         {
           "name": "Kavvayi bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_19",
           "new": false,
           "points": {
             "end": [
@@ -36239,6 +38761,7 @@ const dashboardData = {
         {
           "name": "Kokkanisseri bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_32",
           "new": false,
           "points": {
             "end": [
@@ -36253,6 +38776,7 @@ const dashboardData = {
         {
           "name": "Kokkottuvayal Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_42",
           "new": true,
           "points": {
             "end": [
@@ -36267,6 +38791,7 @@ const dashboardData = {
         {
           "name": "Kozhibazar Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_26",
           "new": false,
           "points": {
             "end": [
@@ -36281,6 +38806,7 @@ const dashboardData = {
         {
           "name": "Kozhichal Meenthulli Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_44",
           "new": true,
           "points": {
             "end": [
@@ -36295,6 +38821,7 @@ const dashboardData = {
         {
           "name": "Kozhummal vayal bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_34",
           "new": false,
           "points": {
             "end": [
@@ -36309,6 +38836,7 @@ const dashboardData = {
         {
           "name": "Kundora bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_7",
           "new": false,
           "points": {
             "end": [
@@ -36323,6 +38851,7 @@ const dashboardData = {
         {
           "name": "Kunhithottam Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_41",
           "new": true,
           "points": {
             "end": [
@@ -36337,6 +38866,7 @@ const dashboardData = {
         {
           "name": "Kuniyan Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_15",
           "new": false,
           "points": {
             "end": [
@@ -36351,6 +38881,7 @@ const dashboardData = {
         {
           "name": "Kuppipalam Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_16",
           "new": false,
           "points": {
             "end": [
@@ -36365,6 +38896,7 @@ const dashboardData = {
         {
           "name": "Kuttiyol bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_17",
           "new": false,
           "points": {
             "end": [
@@ -36379,6 +38911,7 @@ const dashboardData = {
         {
           "name": "Kuttoor bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_13",
           "new": false,
           "points": {
             "end": [
@@ -36393,6 +38926,7 @@ const dashboardData = {
         {
           "name": "Manikkal Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_28",
           "new": false,
           "points": {
             "end": [
@@ -36407,6 +38941,7 @@ const dashboardData = {
         {
           "name": "Mathuvayal bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_11",
           "new": false,
           "points": {
             "end": [
@@ -36421,6 +38956,7 @@ const dashboardData = {
         {
           "name": "Mattool madakkara",
           "type": "bridge",
+          "bridgeId": "PAY1_B_24",
           "new": false,
           "points": {
             "end": [
@@ -36435,6 +38971,7 @@ const dashboardData = {
         {
           "name": "Muttam palakkode bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_21",
           "new": false,
           "points": {
             "end": [
@@ -36449,6 +38986,7 @@ const dashboardData = {
         {
           "name": "Olavara Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_1",
           "new": false,
           "points": {
             "end": [
@@ -36463,6 +39001,7 @@ const dashboardData = {
         {
           "name": "Panapuzha bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_12",
           "new": false,
           "points": {
             "end": [
@@ -36477,6 +39016,7 @@ const dashboardData = {
         {
           "name": "Pazhayangadi Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_27",
           "new": false,
           "points": {
             "end": [
@@ -36491,6 +39031,7 @@ const dashboardData = {
         {
           "name": "Perul bridge-2",
           "type": "bridge",
+          "bridgeId": "PAY1_B_10",
           "new": false,
           "points": {
             "end": [
@@ -36505,6 +39046,7 @@ const dashboardData = {
         {
           "name": "Perul-1 bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_36",
           "new": false,
           "points": {
             "end": [
@@ -36519,6 +39061,7 @@ const dashboardData = {
         {
           "name": "Perumbadavu bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_29",
           "new": false,
           "points": {
             "end": [
@@ -36533,6 +39076,7 @@ const dashboardData = {
         {
           "name": "Ponpuzha bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_4",
           "new": false,
           "points": {
             "end": [
@@ -36547,6 +39091,7 @@ const dashboardData = {
         {
           "name": "Pulingome Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_3",
           "new": false,
           "points": {
             "end": [
@@ -36561,6 +39106,7 @@ const dashboardData = {
         {
           "name": "Punnakadavu bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_20",
           "new": false,
           "points": {
             "end": [
@@ -36575,6 +39121,7 @@ const dashboardData = {
         {
           "name": "Puthiyapuzhakkara bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_22",
           "new": false,
           "points": {
             "end": [
@@ -36589,6 +39136,7 @@ const dashboardData = {
         {
           "name": "Rajagiri Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_5",
           "new": false,
           "points": {
             "end": [
@@ -36603,6 +39151,7 @@ const dashboardData = {
         {
           "name": "Ramapuram bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_37",
           "new": false,
           "points": {
             "end": [
@@ -36617,6 +39166,7 @@ const dashboardData = {
         {
           "name": "Thalichalam bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_18",
           "new": false,
           "points": {
             "end": [
@@ -36631,6 +39181,7 @@ const dashboardData = {
         {
           "name": "Thanicheri bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_33",
           "new": false,
           "points": {
             "end": [
@@ -36645,6 +39196,7 @@ const dashboardData = {
         {
           "name": "Thauvara Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_35",
           "new": false,
           "points": {
             "end": [
@@ -36659,6 +39211,7 @@ const dashboardData = {
         {
           "name": "Thottamkadavu bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_30",
           "new": false,
           "points": {
             "end": [
@@ -36673,6 +39226,7 @@ const dashboardData = {
         {
           "name": "Vadavanthoor Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_8",
           "new": false,
           "points": {
             "end": [
@@ -36687,6 +39241,7 @@ const dashboardData = {
         {
           "name": "Vadavanthoor New Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_40",
           "new": true,
           "points": {
             "end": [
@@ -36701,6 +39256,7 @@ const dashboardData = {
         {
           "name": "Vannathikkadavu New Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_39",
           "new": true,
           "points": {
             "end": [
@@ -36715,6 +39271,7 @@ const dashboardData = {
         {
           "name": "Vannathikkadavu Old Bridge",
           "type": "bridge",
+          "bridgeId": "PAY1_B_38",
           "new": true,
           "points": {
             "end": [
@@ -36744,6 +39301,7 @@ const dashboardData = {
         {
           "name": "Alakkode Bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_48",
           "new": false,
           "points": {
             "end": [
@@ -36758,6 +39316,7 @@ const dashboardData = {
         {
           "name": "Alex Nagar",
           "type": "bridge",
+          "bridgeId": "PAY2_B_49",
           "new": false,
           "points": {
             "end": [
@@ -36772,6 +39331,7 @@ const dashboardData = {
         {
           "name": "chandhanakkampara",
           "type": "bridge",
+          "bridgeId": "PAY2_B_30",
           "new": false,
           "points": {
             "end": [
@@ -36786,6 +39346,7 @@ const dashboardData = {
         {
           "name": "Channokund new",
           "type": "bridge",
+          "bridgeId": "PAY2_B_50",
           "new": false,
           "points": {
             "end": [
@@ -36800,6 +39361,7 @@ const dashboardData = {
         {
           "name": "Chappakkadavu",
           "type": "bridge",
+          "bridgeId": "PAY2_B_29",
           "new": false,
           "points": {
             "end": [
@@ -36814,6 +39376,7 @@ const dashboardData = {
         {
           "name": "chapparappadavu bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_10",
           "new": false,
           "points": {
             "end": [
@@ -36828,6 +39391,7 @@ const dashboardData = {
         {
           "name": "chekkikadavu",
           "type": "bridge",
+          "bridgeId": "PAY2_B_44",
           "new": false,
           "points": {
             "end": [
@@ -36842,6 +39406,7 @@ const dashboardData = {
         {
           "name": "chembathotty bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_20",
           "new": false,
           "points": {
             "end": [
@@ -36856,6 +39421,7 @@ const dashboardData = {
         {
           "name": "chemberi bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_18",
           "new": false,
           "points": {
             "end": [
@@ -36870,6 +39436,7 @@ const dashboardData = {
         {
           "name": "eruvatty bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_11",
           "new": false,
           "points": {
             "end": [
@@ -36884,6 +39451,7 @@ const dashboardData = {
         {
           "name": "Eruvessy bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_23",
           "new": false,
           "points": {
             "end": [
@@ -36898,6 +39466,7 @@ const dashboardData = {
         {
           "name": "irikoor bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_14",
           "new": false,
           "points": {
             "end": [
@@ -36912,6 +39481,7 @@ const dashboardData = {
         {
           "name": "kadathumkadavu bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_26",
           "new": false,
           "points": {
             "end": [
@@ -36926,6 +39496,7 @@ const dashboardData = {
         {
           "name": "kallepalam bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_24",
           "new": false,
           "points": {
             "end": [
@@ -36940,6 +39511,7 @@ const dashboardData = {
         {
           "name": "karthikapuram bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_3",
           "new": false,
           "points": {
             "end": [
@@ -36954,6 +39526,7 @@ const dashboardData = {
         {
           "name": "kokkaipalam bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_19",
           "new": false,
           "points": {
             "end": [
@@ -36968,6 +39541,7 @@ const dashboardData = {
         {
           "name": "kootumugham bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_40",
           "new": false,
           "points": {
             "end": [
@@ -36982,6 +39556,7 @@ const dashboardData = {
         {
           "name": "koovodu bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_36",
           "new": false,
           "points": {
             "end": [
@@ -36996,6 +39571,7 @@ const dashboardData = {
         {
           "name": "kottakkeel-pattuvamkadavu",
           "type": "bridge",
+          "bridgeId": "PAY2_B_45",
           "new": false,
           "points": {
             "end": [
@@ -37010,6 +39586,7 @@ const dashboardData = {
         {
           "name": "kottoor bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_15",
           "new": false,
           "points": {
             "end": [
@@ -37024,6 +39601,7 @@ const dashboardData = {
         {
           "name": "kuttipuzha bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_8",
           "new": false,
           "points": {
             "end": [
@@ -37038,6 +39616,7 @@ const dashboardData = {
         {
           "name": "kuttyerikkadavu",
           "type": "bridge",
+          "bridgeId": "PAY2_B_42",
           "new": false,
           "points": {
             "end": [
@@ -37052,6 +39631,7 @@ const dashboardData = {
         {
           "name": "manakkadavu bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_2",
           "new": false,
           "points": {
             "end": [
@@ -37066,6 +39646,7 @@ const dashboardData = {
         {
           "name": "manikkal",
           "type": "bridge",
+          "bridgeId": "PAY2_B_51",
           "new": false,
           "points": {
             "end": [
@@ -37080,6 +39661,7 @@ const dashboardData = {
         {
           "name": "maniyankolly bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_6",
           "new": false,
           "points": {
             "end": [
@@ -37094,6 +39676,7 @@ const dashboardData = {
         {
           "name": "mannamkundu",
           "type": "bridge",
+          "bridgeId": "PAY2_B_21",
           "new": false,
           "points": {
             "end": [
@@ -37108,6 +39691,7 @@ const dashboardData = {
         {
           "name": "moonamthodu bridge (VCB)",
           "type": "bridge",
+          "bridgeId": "PAY2_B_13",
           "new": false,
           "points": {
             "end": [
@@ -37122,6 +39706,7 @@ const dashboardData = {
         {
           "name": "munambukadavu bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_37",
           "new": false,
           "points": {
             "end": [
@@ -37136,6 +39721,7 @@ const dashboardData = {
         {
           "name": "Nadayile peedika",
           "type": "bridge",
+          "bridgeId": "PAY2_B_47",
           "new": false,
           "points": {
             "end": [
@@ -37150,6 +39736,7 @@ const dashboardData = {
         {
           "name": "nanicherikkadavu bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_43",
           "new": false,
           "points": {
             "end": [
@@ -37164,6 +39751,7 @@ const dashboardData = {
         {
           "name": "Nillikutty bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_22",
           "new": false,
           "points": {
             "end": [
@@ -37178,6 +39766,7 @@ const dashboardData = {
         {
           "name": "nuchiyad ( thermala) bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_27",
           "new": false,
           "points": {
             "end": [
@@ -37192,6 +39781,7 @@ const dashboardData = {
         {
           "name": "odethupalam bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_39",
           "new": false,
           "points": {
             "end": [
@@ -37206,6 +39796,7 @@ const dashboardData = {
         {
           "name": "padappengad bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_32",
           "new": false,
           "points": {
             "end": [
@@ -37220,6 +39811,7 @@ const dashboardData = {
         {
           "name": "parakkadavu bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_41",
           "new": false,
           "points": {
             "end": [
@@ -37234,6 +39826,7 @@ const dashboardData = {
         {
           "name": "pavanoorkadavu bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_38",
           "new": false,
           "points": {
             "end": [
@@ -37248,6 +39841,7 @@ const dashboardData = {
         {
           "name": "poomangalam bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_34",
           "new": false,
           "points": {
             "end": [
@@ -37262,6 +39856,7 @@ const dashboardData = {
         {
           "name": "rayarom bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_5",
           "new": false,
           "points": {
             "end": [
@@ -37276,6 +39871,7 @@ const dashboardData = {
         {
           "name": "thadikkadavu bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_7",
           "new": false,
           "points": {
             "end": [
@@ -37292,6 +39888,7 @@ const dashboardData = {
         {
           "name": "Thanthodu bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_25",
           "new": false,
           "points": {
             "end": [
@@ -37306,6 +39903,7 @@ const dashboardData = {
         {
           "name": "Therlai bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_35",
           "new": false,
           "points": {
             "end": [
@@ -37320,6 +39918,7 @@ const dashboardData = {
         {
           "name": "udhayagiri bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_4",
           "new": false,
           "points": {
             "end": [
@@ -37334,6 +39933,7 @@ const dashboardData = {
         {
           "name": "valakkai bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_16",
           "new": false,
           "points": {
             "end": [
@@ -37348,6 +39948,7 @@ const dashboardData = {
         {
           "name": "varadool bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_31",
           "new": false,
           "points": {
             "end": [
@@ -37362,6 +39963,7 @@ const dashboardData = {
         {
           "name": "vattyamthodu",
           "type": "bridge",
+          "bridgeId": "PAY2_B_28",
           "new": false,
           "points": {
             "end": [
@@ -37376,6 +39978,7 @@ const dashboardData = {
         {
           "name": "velladu bridge",
           "type": "bridge",
+          "bridgeId": "PAY2_B_12",
           "new": false,
           "points": {
             "end": [
@@ -37390,6 +39993,7 @@ const dashboardData = {
         {
           "name": "vellikeel bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_46",
           "new": false,
           "points": {
             "end": [
@@ -37404,6 +40008,7 @@ const dashboardData = {
         {
           "name": "vellilotu bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_33",
           "new": false,
           "points": {
             "end": [
@@ -37418,6 +40023,7 @@ const dashboardData = {
         {
           "name": "vembuva bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_17",
           "new": false,
           "points": {
             "end": [
@@ -37432,6 +40038,7 @@ const dashboardData = {
         {
           "name": "venkunnu bridge,",
           "type": "bridge",
+          "bridgeId": "PAY2_B_9",
           "new": false,
           "points": {
             "end": [
@@ -37461,6 +40068,7 @@ const dashboardData = {
         {
           "name": "Ambalapuram",
           "type": "bridge",
+          "bridgeId": "KAN2_B_17",
           "new": false,
           "points": {
             "end": [
@@ -37475,6 +40083,7 @@ const dashboardData = {
         {
           "name": "Ayiramthengu",
           "type": "bridge",
+          "bridgeId": "KAN2_B_16",
           "new": false,
           "points": {
             "end": [
@@ -37489,6 +40098,7 @@ const dashboardData = {
         {
           "name": "Bund palam",
           "type": "bridge",
+          "bridgeId": "KAN2_B_40",
           "new": true,
           "points": {
             "end": [
@@ -37503,6 +40113,7 @@ const dashboardData = {
         {
           "name": "Chala",
           "type": "bridge",
+          "bridgeId": "KAN2_B_10",
           "new": false,
           "points": {
             "end": [
@@ -37517,6 +40128,7 @@ const dashboardData = {
         {
           "name": "Chekkikund bridge",
           "type": "bridge",
+          "bridgeId": "KAN2_B_20",
           "new": false,
           "points": {
             "end": [
@@ -37531,6 +40143,7 @@ const dashboardData = {
         {
           "name": "Kakkom",
           "type": "bridge",
+          "bridgeId": "KAN2_B_21",
           "new": false,
           "points": {
             "end": [
@@ -37545,6 +40158,7 @@ const dashboardData = {
         {
           "name": "Kanjirode 1",
           "type": "bridge",
+          "bridgeId": "KAN2_B_29",
           "new": false,
           "points": {
             "end": [
@@ -37559,6 +40173,7 @@ const dashboardData = {
         {
           "name": "Kanjirode 2",
           "type": "bridge",
+          "bridgeId": "KAN2_B_30",
           "new": false,
           "points": {
             "end": [
@@ -37573,6 +40188,7 @@ const dashboardData = {
         {
           "name": "Kannapuram Bridge",
           "type": "bridge",
+          "bridgeId": "KAN2_B_19",
           "new": false,
           "points": {
             "end": [
@@ -37587,6 +40203,7 @@ const dashboardData = {
         {
           "name": "Keezhathur Bridge",
           "type": "bridge",
+          "bridgeId": "KAN2_B_38",
           "new": true,
           "points": {
             "end": [
@@ -37601,6 +40218,7 @@ const dashboardData = {
         {
           "name": "Kolad Bridge",
           "type": "bridge",
+          "bridgeId": "KAN2_B_39",
           "new": true,
           "points": {
             "end": [
@@ -37615,6 +40233,7 @@ const dashboardData = {
         {
           "name": "Koralayi",
           "type": "bridge",
+          "bridgeId": "KAN2_B_26",
           "new": false,
           "points": {
             "end": [
@@ -37629,6 +40248,7 @@ const dashboardData = {
         {
           "name": "Koyyott palam",
           "type": "bridge",
+          "bridgeId": "KAN2_B_31",
           "new": false,
           "points": {
             "end": [
@@ -37643,6 +40263,7 @@ const dashboardData = {
         {
           "name": "Kuruva",
           "type": "bridge",
+          "bridgeId": "KAN2_B_12",
           "new": false,
           "points": {
             "end": [
@@ -37657,6 +40278,7 @@ const dashboardData = {
         {
           "name": "Mambaram old bridge",
           "type": "bridge",
+          "bridgeId": "KAN2_B_27",
           "new": false,
           "points": {
             "end": [
@@ -37671,6 +40293,7 @@ const dashboardData = {
         {
           "name": "Mambarambridge New",
           "type": "bridge",
+          "bridgeId": "KAN2_B_8",
           "new": false,
           "points": {
             "end": [
@@ -37685,6 +40308,7 @@ const dashboardData = {
         {
           "name": "Mammakkunnu Bridge",
           "type": "bridge",
+          "bridgeId": "KAN2_B_6",
           "new": false,
           "points": {
             "end": [
@@ -37699,6 +40323,7 @@ const dashboardData = {
         {
           "name": "Melurkadavu bridge",
           "type": "bridge",
+          "bridgeId": "KAN2_B_7",
           "new": false,
           "points": {
             "end": [
@@ -37713,6 +40338,7 @@ const dashboardData = {
         {
           "name": "Moonampalam 2",
           "type": "bridge",
+          "bridgeId": "KAN2_B_5",
           "new": false,
           "points": {
             "end": [
@@ -37727,6 +40353,7 @@ const dashboardData = {
         {
           "name": "Moonampalam1",
           "type": "bridge",
+          "bridgeId": "KAN2_B_4",
           "new": false,
           "points": {
             "end": [
@@ -37741,6 +40368,7 @@ const dashboardData = {
         {
           "name": "Munderikkadavu",
           "type": "bridge",
+          "bridgeId": "KAN2_B_28",
           "new": false,
           "points": {
             "end": [
@@ -37755,6 +40383,7 @@ const dashboardData = {
         {
           "name": "Mungam",
           "type": "bridge",
+          "bridgeId": "KAN2_B_18",
           "new": false,
           "points": {
             "end": [
@@ -37769,6 +40398,7 @@ const dashboardData = {
         {
           "name": "Murudukki",
           "type": "bridge",
+          "bridgeId": "KAN2_B_35",
           "new": false,
           "points": {
             "end": [
@@ -37783,6 +40413,7 @@ const dashboardData = {
         {
           "name": "Naranath Bridge",
           "type": "bridge",
+          "bridgeId": "KAN2_B_37",
           "new": false,
           "points": {
             "end": [
@@ -37797,6 +40428,7 @@ const dashboardData = {
         {
           "name": "Neduvot",
           "type": "bridge",
+          "bridgeId": "KAN2_B_23",
           "new": false,
           "points": {
             "end": [
@@ -37811,6 +40443,7 @@ const dashboardData = {
         {
           "name": "Neerkkadavu",
           "type": "bridge",
+          "bridgeId": "KAN2_B_22",
           "new": false,
           "points": {
             "end": [
@@ -37825,6 +40458,7 @@ const dashboardData = {
         {
           "name": "Nellikkapalam",
           "type": "bridge",
+          "bridgeId": "KAN2_B_14",
           "new": false,
           "points": {
             "end": [
@@ -37839,6 +40473,7 @@ const dashboardData = {
         {
           "name": "Nirath palam",
           "type": "bridge",
+          "bridgeId": "KAN2_B_32",
           "new": false,
           "points": {
             "end": [
@@ -37853,6 +40488,7 @@ const dashboardData = {
         {
           "name": "Odakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KAN2_B_9",
           "new": false,
           "points": {
             "end": [
@@ -37867,6 +40503,7 @@ const dashboardData = {
         {
           "name": "Palliparambu",
           "type": "bridge",
+          "bridgeId": "KAN2_B_34",
           "new": false,
           "points": {
             "end": [
@@ -37881,6 +40518,7 @@ const dashboardData = {
         {
           "name": "Pampuruthy Bridge",
           "type": "bridge",
+          "bridgeId": "KAN2_B_1",
           "new": false,
           "points": {
             "end": [
@@ -37895,6 +40533,7 @@ const dashboardData = {
         {
           "name": "Panchavadi",
           "type": "bridge",
+          "bridgeId": "KAN2_B_36",
           "new": false,
           "points": {
             "end": [
@@ -37909,6 +40548,7 @@ const dashboardData = {
         {
           "name": "Parakkadavu bridge",
           "type": "bridge",
+          "bridgeId": "KAN2_B_15",
           "new": false,
           "points": {
             "end": [
@@ -37923,6 +40563,7 @@ const dashboardData = {
         {
           "name": "Payyambalam Bridge",
           "type": "bridge",
+          "bridgeId": "KAN2_B_11",
           "new": false,
           "points": {
             "end": [
@@ -37937,6 +40578,7 @@ const dashboardData = {
         {
           "name": "Poochedukkal",
           "type": "bridge",
+          "bridgeId": "KAN2_B_41",
           "new": false,
           "points": {
             "end": [
@@ -37951,6 +40593,7 @@ const dashboardData = {
         {
           "name": "pullooopikkadavu 2",
           "type": "bridge",
+          "bridgeId": "KAN2_B_25",
           "new": false,
           "points": {
             "end": [
@@ -37965,6 +40608,7 @@ const dashboardData = {
         {
           "name": "Pulloopikkadavu 1",
           "type": "bridge",
+          "bridgeId": "KAN2_B_24",
           "new": false,
           "points": {
             "end": [
@@ -37979,6 +40623,7 @@ const dashboardData = {
         {
           "name": "Puravoor1",
           "type": "bridge",
+          "bridgeId": "KAN2_B_33",
           "new": false,
           "points": {
             "end": [
@@ -37993,6 +40638,7 @@ const dashboardData = {
         {
           "name": "Puravoor2",
           "type": "culvert",
+          "bridgeId": "KAN2_C_1",
           "new": false,
           "points": {
             "central": [
@@ -38004,6 +40650,7 @@ const dashboardData = {
         {
           "name": "Thattari",
           "type": "bridge",
+          "bridgeId": "KAN2_B_3",
           "new": false,
           "points": {
             "end": [
@@ -38018,6 +40665,7 @@ const dashboardData = {
         {
           "name": "Varamkadavu bridge",
           "type": "bridge",
+          "bridgeId": "KAN2_B_2",
           "new": false,
           "points": {
             "end": [
@@ -38047,6 +40695,7 @@ const dashboardData = {
         {
           "name": "Aaralam bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_41",
           "new": false,
           "points": {
             "end": [
@@ -38061,6 +40710,7 @@ const dashboardData = {
         {
           "name": "Ambalappuzha",
           "type": "bridge",
+          "bridgeId": "THA2_B_19",
           "new": false,
           "points": {
             "end": [
@@ -38075,6 +40725,7 @@ const dashboardData = {
         {
           "name": "Andallur Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_15",
           "new": false,
           "points": {
             "end": [
@@ -38089,6 +40740,7 @@ const dashboardData = {
         {
           "name": "Anjarakkandy Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_17",
           "new": false,
           "points": {
             "end": [
@@ -38103,6 +40755,7 @@ const dashboardData = {
         {
           "name": "Arengad Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_8",
           "new": false,
           "points": {
             "end": [
@@ -38117,6 +40770,7 @@ const dashboardData = {
         {
           "name": "Ayithara",
           "type": "bridge",
+          "bridgeId": "THA2_B_5",
           "new": false,
           "points": {
             "end": [
@@ -38131,6 +40785,7 @@ const dashboardData = {
         {
           "name": "Ayyppanthode Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_10",
           "new": false,
           "points": {
             "end": [
@@ -38145,6 +40800,7 @@ const dashboardData = {
         {
           "name": "Chadalappuzha Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_31",
           "new": false,
           "points": {
             "end": [
@@ -38159,6 +40815,7 @@ const dashboardData = {
         {
           "name": "Cheenkanni bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_68",
           "new": false,
           "points": {
             "end": [
@@ -38173,6 +40830,7 @@ const dashboardData = {
         {
           "name": "Chekkikkuni",
           "type": "bridge",
+          "bridgeId": "THA2_B_16",
           "new": false,
           "points": {
             "end": [
@@ -38187,6 +40845,7 @@ const dashboardData = {
         {
           "name": "Cheruvanchery Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_44",
           "new": false,
           "points": {
             "end": [
@@ -38201,6 +40860,7 @@ const dashboardData = {
         {
           "name": "Chettakkandy",
           "type": "bridge",
+          "bridgeId": "THA2_B_22",
           "new": false,
           "points": {
             "end": [
@@ -38215,6 +40875,7 @@ const dashboardData = {
         {
           "name": "Chittarithodu",
           "type": "bridge",
+          "bridgeId": "THA2_B_33",
           "new": false,
           "points": {
             "end": [
@@ -38229,6 +40890,7 @@ const dashboardData = {
         {
           "name": "Chungakkunnu bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_53",
           "new": false,
           "points": {
             "end": [
@@ -38243,6 +40905,7 @@ const dashboardData = {
         {
           "name": "Elithodu",
           "type": "bridge",
+          "bridgeId": "THA2_B_26",
           "new": false,
           "points": {
             "end": [
@@ -38257,6 +40920,7 @@ const dashboardData = {
         {
           "name": "Eranholi bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_75",
           "new": false,
           "points": {
             "end": [
@@ -38271,6 +40935,7 @@ const dashboardData = {
         {
           "name": "Erattathodu(1)",
           "type": "bridge",
+          "bridgeId": "THA2_B_52",
           "new": false,
           "points": {
             "end": [
@@ -38285,6 +40950,7 @@ const dashboardData = {
         {
           "name": "Erattathodu(2)",
           "type": "bridge",
+          "bridgeId": "THA2_B_51",
           "new": false,
           "points": {
             "end": [
@@ -38299,6 +40965,7 @@ const dashboardData = {
         {
           "name": "Idumba Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_7",
           "new": false,
           "points": {
             "end": [
@@ -38313,6 +40980,7 @@ const dashboardData = {
         {
           "name": "Iritty bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_61",
           "new": false,
           "points": {
             "end": [
@@ -38327,6 +40995,7 @@ const dashboardData = {
         {
           "name": "Irrippukadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_11",
           "new": false,
           "points": {
             "end": [
@@ -38341,6 +41010,7 @@ const dashboardData = {
         {
           "name": "Jabbarkkadavu",
           "type": "bridge",
+          "bridgeId": "THA2_B_35",
           "new": false,
           "points": {
             "end": [
@@ -38355,6 +41025,7 @@ const dashboardData = {
         {
           "name": "Kacherikkadavu",
           "type": "bridge",
+          "bridgeId": "THA2_B_38",
           "new": false,
           "points": {
             "end": [
@@ -38369,6 +41040,7 @@ const dashboardData = {
         {
           "name": "Kakkuva",
           "type": "bridge",
+          "bridgeId": "THA2_B_40",
           "new": false,
           "points": {
             "end": [
@@ -38383,6 +41055,7 @@ const dashboardData = {
         {
           "name": "Kalarode bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_77",
           "new": false,
           "points": {
             "end": [
@@ -38397,6 +41070,7 @@ const dashboardData = {
         {
           "name": "Kalikeyam",
           "type": "bridge",
+          "bridgeId": "THA2_B_47",
           "new": false,
           "points": {
             "end": [
@@ -38411,6 +41085,7 @@ const dashboardData = {
         {
           "name": "Kallikkandy Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_21",
           "new": false,
           "points": {
             "end": [
@@ -38425,6 +41100,7 @@ const dashboardData = {
         {
           "name": "Kanichar (2)",
           "type": "bridge",
+          "bridgeId": "THA2_B_56",
           "new": false,
           "points": {
             "end": [
@@ -38439,6 +41115,7 @@ const dashboardData = {
         {
           "name": "Kanichar 1",
           "type": "bridge",
+          "bridgeId": "THA2_B_49",
           "new": true,
           "points": {
             "end": [
@@ -38453,6 +41130,7 @@ const dashboardData = {
         {
           "name": "Kanjirakkadavu",
           "type": "bridge",
+          "bridgeId": "THA2_B_27",
           "new": false,
           "points": {
             "end": [
@@ -38467,6 +41145,7 @@ const dashboardData = {
         {
           "name": "Kanjirappuzha (2)",
           "type": "bridge",
+          "bridgeId": "THA2_B_58",
           "new": false,
           "points": {
             "end": [
@@ -38481,6 +41160,7 @@ const dashboardData = {
         {
           "name": "Kanjirapuzha Bridge (1)",
           "type": "bridge",
+          "bridgeId": "THA2_B_46",
           "new": false,
           "points": {
             "end": [
@@ -38495,6 +41175,7 @@ const dashboardData = {
         {
           "name": "Kannavam Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_1",
           "new": false,
           "points": {
             "end": [
@@ -38509,6 +41190,7 @@ const dashboardData = {
         {
           "name": "karetta bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_78",
           "new": false,
           "points": {
             "end": [
@@ -38523,6 +41205,7 @@ const dashboardData = {
         {
           "name": "Kelakam",
           "type": "bridge",
+          "bridgeId": "THA2_B_50",
           "new": false,
           "points": {
             "end": [
@@ -38537,6 +41220,7 @@ const dashboardData = {
         {
           "name": "Kollakkal Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_25",
           "new": false,
           "points": {
             "end": [
@@ -38551,6 +41235,7 @@ const dashboardData = {
         {
           "name": "Koolikkadavu",
           "type": "bridge",
+          "bridgeId": "THA2_B_36",
           "new": false,
           "points": {
             "end": [
@@ -38565,6 +41250,7 @@ const dashboardData = {
         {
           "name": "Koolikkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_72",
           "new": false,
           "points": {
             "end": [
@@ -38579,6 +41265,7 @@ const dashboardData = {
         {
           "name": "koottupuzha bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_63",
           "new": false,
           "points": {
             "end": [
@@ -38593,6 +41280,7 @@ const dashboardData = {
         {
           "name": "Kunderi",
           "type": "bridge",
+          "bridgeId": "THA2_B_48",
           "new": false,
           "points": {
             "end": [
@@ -38607,6 +41295,7 @@ const dashboardData = {
         {
           "name": "Kunderipoyil Kottayil Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_73",
           "new": false,
           "points": {
             "end": [
@@ -38621,6 +41310,7 @@ const dashboardData = {
         {
           "name": "Kuyyali Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_13",
           "new": false,
           "points": {
             "end": [
@@ -38635,6 +41325,7 @@ const dashboardData = {
         {
           "name": "Madapurachal Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_43",
           "new": false,
           "points": {
             "end": [
@@ -38649,6 +41340,7 @@ const dashboardData = {
         {
           "name": "Manakkayi kadavu",
           "type": "bridge",
+          "bridgeId": "THA2_B_12",
           "new": false,
           "points": {
             "end": [
@@ -38663,6 +41355,7 @@ const dashboardData = {
         {
           "name": "Mandamchery bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_54",
           "new": false,
           "points": {
             "end": [
@@ -38677,6 +41370,7 @@ const dashboardData = {
         {
           "name": "Mannurkkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_3",
           "new": false,
           "points": {
             "end": [
@@ -38691,6 +41385,7 @@ const dashboardData = {
         {
           "name": "Maruthayi",
           "type": "bridge",
+          "bridgeId": "THA2_B_4",
           "new": false,
           "points": {
             "end": [
@@ -38705,6 +41400,7 @@ const dashboardData = {
         {
           "name": "Meruvambayi bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_70",
           "new": false,
           "points": {
             "end": [
@@ -38719,6 +41415,7 @@ const dashboardData = {
         {
           "name": "Monthal Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_29",
           "new": false,
           "points": {
             "end": [
@@ -38733,6 +41430,7 @@ const dashboardData = {
         {
           "name": "Mudapathur",
           "type": "bridge",
+          "bridgeId": "THA2_B_6",
           "new": false,
           "points": {
             "end": [
@@ -38747,6 +41445,7 @@ const dashboardData = {
         {
           "name": "Mulliyanthodu",
           "type": "bridge",
+          "bridgeId": "THA2_B_20",
           "new": false,
           "points": {
             "end": [
@@ -38761,6 +41460,7 @@ const dashboardData = {
         {
           "name": "Mundathode Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_23",
           "new": false,
           "points": {
             "end": [
@@ -38775,6 +41475,7 @@ const dashboardData = {
         {
           "name": "Neendunokki Kottiyoor temple bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_59",
           "new": false,
           "points": {
             "end": [
@@ -38789,6 +41490,7 @@ const dashboardData = {
         {
           "name": "New Eranholi Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_74",
           "new": false,
           "points": {
             "end": [
@@ -38803,6 +41505,7 @@ const dashboardData = {
         {
           "name": "New Iritty Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_60",
           "new": false,
           "points": {
             "end": [
@@ -38817,6 +41520,7 @@ const dashboardData = {
         {
           "name": "New Kalarode Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_64",
           "new": false,
           "points": {
             "end": [
@@ -38831,6 +41535,7 @@ const dashboardData = {
         {
           "name": "New karetta Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_71",
           "new": false,
           "points": {
             "end": [
@@ -38845,6 +41550,7 @@ const dashboardData = {
         {
           "name": "New Koottupuzha bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_62",
           "new": false,
           "points": {
             "end": [
@@ -38859,6 +41565,7 @@ const dashboardData = {
         {
           "name": "New Meruvambai Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_69",
           "new": false,
           "points": {
             "end": [
@@ -38873,6 +41580,7 @@ const dashboardData = {
         {
           "name": "New Uliyil Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_65",
           "new": false,
           "points": {
             "end": [
@@ -38887,6 +41595,7 @@ const dashboardData = {
         {
           "name": "Odappuzha",
           "type": "bridge",
+          "bridgeId": "THA2_B_57",
           "new": false,
           "points": {
             "end": [
@@ -38901,6 +41610,7 @@ const dashboardData = {
         {
           "name": "Odenthodu Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_67",
           "new": false,
           "points": {
             "end": [
@@ -38915,6 +41625,7 @@ const dashboardData = {
         {
           "name": "Palappuzha",
           "type": "bridge",
+          "bridgeId": "THA2_B_42",
           "new": false,
           "points": {
             "end": [
@@ -38929,6 +41640,7 @@ const dashboardData = {
         {
           "name": "Pallippalam",
           "type": "bridge",
+          "bridgeId": "THA2_B_9",
           "new": false,
           "points": {
             "end": [
@@ -38943,6 +41655,7 @@ const dashboardData = {
         {
           "name": "Pamparappan",
           "type": "bridge",
+          "bridgeId": "THA2_B_55",
           "new": false,
           "points": {
             "end": [
@@ -38957,6 +41670,7 @@ const dashboardData = {
         {
           "name": "Parappram",
           "type": "bridge",
+          "bridgeId": "THA2_B_18",
           "new": false,
           "points": {
             "end": [
@@ -38971,6 +41685,7 @@ const dashboardData = {
         {
           "name": "Pathayakallu Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_34",
           "new": false,
           "points": {
             "end": [
@@ -38985,6 +41700,7 @@ const dashboardData = {
         {
           "name": "Pathippalam",
           "type": "bridge",
+          "bridgeId": "THA2_B_30",
           "new": false,
           "points": {
             "end": [
@@ -38999,6 +41715,7 @@ const dashboardData = {
         {
           "name": "Peratta",
           "type": "bridge",
+          "bridgeId": "THA2_B_37",
           "new": false,
           "points": {
             "end": [
@@ -39013,6 +41730,7 @@ const dashboardData = {
         {
           "name": "Peringathur",
           "type": "bridge",
+          "bridgeId": "THA2_B_28",
           "new": false,
           "points": {
             "end": [
@@ -39027,6 +41745,7 @@ const dashboardData = {
         {
           "name": "Peruva Kadalkandam",
           "type": "bridge",
+          "bridgeId": "THA2_B_76",
           "new": false,
           "points": {
             "end": [
@@ -39041,6 +41760,7 @@ const dashboardData = {
         {
           "name": "Ponniam Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_32",
           "new": false,
           "points": {
             "end": [
@@ -39055,6 +41775,7 @@ const dashboardData = {
         {
           "name": "Punnappalam",
           "type": "bridge",
+          "bridgeId": "THA2_B_2",
           "new": false,
           "points": {
             "end": [
@@ -39069,6 +41790,7 @@ const dashboardData = {
         {
           "name": "Puthur Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_24",
           "new": false,
           "points": {
             "end": [
@@ -39083,6 +41805,7 @@ const dashboardData = {
         {
           "name": "Thondiyil",
           "type": "bridge",
+          "bridgeId": "THA2_B_45",
           "new": false,
           "points": {
             "end": [
@@ -39097,6 +41820,7 @@ const dashboardData = {
         {
           "name": "ulliyil bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_66",
           "new": false,
           "points": {
             "end": [
@@ -39111,6 +41835,7 @@ const dashboardData = {
         {
           "name": "Ummenchira Bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_14",
           "new": false,
           "points": {
             "end": [
@@ -39125,6 +41850,7 @@ const dashboardData = {
         {
           "name": "Vallithodu bridge",
           "type": "bridge",
+          "bridgeId": "THA2_B_39",
           "new": false,
           "points": {
             "end": [
@@ -39154,6 +41880,7 @@ const dashboardData = {
         {
           "name": "Aramanganam",
           "type": "bridge",
+          "bridgeId": "KAN1_B_40",
           "new": false,
           "points": {
             "end": [
@@ -39168,6 +41895,7 @@ const dashboardData = {
         {
           "name": "ARAYAKKADVE BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_4",
           "new": false,
           "points": {
             "end": [
@@ -39182,6 +41910,7 @@ const dashboardData = {
         {
           "name": "ARAYI BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_9",
           "new": false,
           "points": {
             "end": [
@@ -39196,6 +41925,7 @@ const dashboardData = {
         {
           "name": "BEEMANADY BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_32",
           "new": false,
           "points": {
             "end": [
@@ -39210,6 +41940,7 @@ const dashboardData = {
         {
           "name": "Bekal Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_39",
           "new": false,
           "points": {
             "end": [
@@ -39224,6 +41955,7 @@ const dashboardData = {
         {
           "name": "Chalakkadave Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_8",
           "new": false,
           "points": {
             "end": [
@@ -39238,6 +41970,7 @@ const dashboardData = {
         {
           "name": "CHEMBERY BRIDGE (PANATHUR)",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1227",
           "new": false,
           "points": {
             "end": [
@@ -39252,6 +41985,7 @@ const dashboardData = {
         {
           "name": "Cherlakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_48",
           "new": false,
           "points": {
             "end": [
@@ -39266,6 +42000,7 @@ const dashboardData = {
         {
           "name": "CHERUPUZHA BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_24",
           "new": false,
           "points": {
             "end": [
@@ -39280,6 +42015,7 @@ const dashboardData = {
         {
           "name": "Chirappuram Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_16",
           "new": false,
           "points": {
             "end": [
@@ -39294,6 +42030,7 @@ const dashboardData = {
         {
           "name": "CHITTRI BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1231",
           "new": false,
           "points": {
             "end": [
@@ -39308,6 +42045,7 @@ const dashboardData = {
         {
           "name": "Chullikkara Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_27",
           "new": false,
           "points": {
             "end": [
@@ -39322,6 +42060,7 @@ const dashboardData = {
         {
           "name": "EDACHAKAI BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_17",
           "new": false,
           "points": {
             "end": [
@@ -39336,6 +42075,7 @@ const dashboardData = {
         {
           "name": "Enichal Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_25",
           "new": false,
           "points": {
             "end": [
@@ -39350,6 +42090,7 @@ const dashboardData = {
         {
           "name": "Erinhikeel bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_19",
           "new": false,
           "points": {
             "end": [
@@ -39364,6 +42105,7 @@ const dashboardData = {
         {
           "name": "Eriya Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_47",
           "new": false,
           "points": {
             "end": [
@@ -39378,6 +42120,7 @@ const dashboardData = {
         {
           "name": "KAKKADAVE BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_21",
           "new": false,
           "points": {
             "end": [
@@ -39392,6 +42135,7 @@ const dashboardData = {
         {
           "name": "Kallar Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_28",
           "new": false,
           "points": {
             "end": [
@@ -39406,6 +42150,7 @@ const dashboardData = {
         {
           "name": "Kanichira bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1239",
           "new": false,
           "points": {
             "end": [
@@ -39420,6 +42165,7 @@ const dashboardData = {
         {
           "name": "Kanjirathadi Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_50",
           "new": false,
           "points": {
             "end": [
@@ -39434,6 +42180,7 @@ const dashboardData = {
         {
           "name": "Kannamkai Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_46",
           "new": false,
           "points": {
             "end": [
@@ -39448,6 +42195,7 @@ const dashboardData = {
         {
           "name": "Kolichal Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_29",
           "new": false,
           "points": {
             "end": [
@@ -39462,6 +42210,7 @@ const dashboardData = {
         {
           "name": "KOLLADA BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_23",
           "new": false,
           "points": {
             "end": [
@@ -39476,6 +42225,7 @@ const dashboardData = {
         {
           "name": "Kolungal Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1244",
           "new": false,
           "points": {
             "end": [
@@ -39490,6 +42240,7 @@ const dashboardData = {
         {
           "name": "koovathi bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_5",
           "new": false,
           "points": {
             "end": [
@@ -39504,6 +42255,7 @@ const dashboardData = {
         {
           "name": "Kottappuram Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_1",
           "new": false,
           "points": {
             "end": [
@@ -39518,6 +42270,7 @@ const dashboardData = {
         {
           "name": "KOTTODI BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_12",
           "new": false,
           "points": {
             "end": [
@@ -39532,6 +42285,7 @@ const dashboardData = {
         {
           "name": "Kottodi- Thonikkadavu",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1248",
           "new": false,
           "points": {
             "end": [
@@ -39546,6 +42300,7 @@ const dashboardData = {
         {
           "name": "KUDUMBUR BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_15",
           "new": false,
           "points": {
             "end": [
@@ -39560,6 +42315,7 @@ const dashboardData = {
         {
           "name": "KUNNUMKAI BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_33",
           "new": false,
           "points": {
             "end": [
@@ -39574,6 +42330,7 @@ const dashboardData = {
         {
           "name": "MADAKKARA BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_2",
           "new": false,
           "points": {
             "end": [
@@ -39588,6 +42345,7 @@ const dashboardData = {
         {
           "name": "Malomchal Konnakkadu Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_31",
           "new": false,
           "points": {
             "end": [
@@ -39602,6 +42360,7 @@ const dashboardData = {
         {
           "name": "MANGOD BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_13",
           "new": false,
           "points": {
             "end": [
@@ -39616,6 +42375,7 @@ const dashboardData = {
         {
           "name": "Manoorichal",
           "type": "bridge",
+          "bridgeId": "KAN1_B_34",
           "new": false,
           "points": {
             "end": [
@@ -39630,6 +42390,7 @@ const dashboardData = {
         {
           "name": "Mayyanganam bridge.",
           "type": "bridge",
+          "bridgeId": "KAN1_B_6",
           "new": false,
           "points": {
             "end": [
@@ -39644,6 +42405,7 @@ const dashboardData = {
         {
           "name": "MEENGOTH BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_38",
           "new": false,
           "points": {
             "end": [
@@ -39658,6 +42420,7 @@ const dashboardData = {
         {
           "name": "MOONNAM KADAVU BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_43",
           "new": false,
           "points": {
             "end": [
@@ -39672,6 +42435,7 @@ const dashboardData = {
         {
           "name": "MUKKADA BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1258",
           "new": false,
           "points": {
             "end": [
@@ -39686,6 +42450,7 @@ const dashboardData = {
         {
           "name": "Mullachery Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_45",
           "new": false,
           "points": {
             "end": [
@@ -39700,6 +42465,7 @@ const dashboardData = {
         {
           "name": "Mundot Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_7",
           "new": false,
           "points": {
             "end": [
@@ -39714,6 +42480,7 @@ const dashboardData = {
         {
           "name": "MUNDOTTU BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1261",
           "new": false,
           "points": {
             "end": [
@@ -39728,6 +42495,7 @@ const dashboardData = {
         {
           "name": "MUTHIYAKKAL BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_42",
           "new": false,
           "points": {
             "end": [
@@ -39742,6 +42510,7 @@ const dashboardData = {
         {
           "name": "Nappachal",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1263",
           "new": false,
           "points": {
             "end": [
@@ -39756,6 +42525,7 @@ const dashboardData = {
         {
           "name": "NEDUMKALLU BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_22",
           "new": false,
           "points": {
             "end": [
@@ -39770,6 +42540,7 @@ const dashboardData = {
         {
           "name": "ODAYAMCHAL BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_14",
           "new": false,
           "points": {
             "end": [
@@ -39784,6 +42555,7 @@ const dashboardData = {
         {
           "name": "Orcha bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_3",
           "new": false,
           "points": {
             "end": [
@@ -39798,6 +42570,7 @@ const dashboardData = {
         {
           "name": "Orikkadave Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_35",
           "new": false,
           "points": {
             "end": [
@@ -39812,6 +42585,7 @@ const dashboardData = {
         {
           "name": "Padamkotte Bridge.",
           "type": "bridge",
+          "bridgeId": "KAN1_B_41",
           "new": false,
           "points": {
             "end": [
@@ -39826,6 +42600,7 @@ const dashboardData = {
         {
           "name": "painikkara",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1269",
           "new": false,
           "points": {
             "end": [
@@ -39840,6 +42615,7 @@ const dashboardData = {
         {
           "name": "Panathur Bridges",
           "type": "bridge",
+          "bridgeId": "KAN1_B_30",
           "new": false,
           "points": {
             "end": [
@@ -39854,6 +42630,7 @@ const dashboardData = {
         {
           "name": "Parakkadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1271",
           "new": false,
           "points": {
             "end": [
@@ -39868,6 +42645,7 @@ const dashboardData = {
         {
           "name": "Parappachal Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1273",
           "new": false,
           "points": {
             "end": [
@@ -39882,6 +42660,7 @@ const dashboardData = {
         {
           "name": "PARAPPACHAL BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1272",
           "new": false,
           "points": {
             "end": [
@@ -39896,6 +42675,7 @@ const dashboardData = {
         {
           "name": "PAYYACHERY BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1274",
           "new": false,
           "points": {
             "end": [
@@ -39910,6 +42690,7 @@ const dashboardData = {
         {
           "name": "Perlam Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1275",
           "new": false,
           "points": {
             "end": [
@@ -39924,6 +42705,7 @@ const dashboardData = {
         {
           "name": "Perumbatta Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_20",
           "new": false,
           "points": {
             "end": [
@@ -39938,6 +42720,7 @@ const dashboardData = {
         {
           "name": "PONGANCHAL BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_26",
           "new": false,
           "points": {
             "end": [
@@ -39952,6 +42735,7 @@ const dashboardData = {
         {
           "name": "POOCHAKKAD BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_44",
           "new": false,
           "points": {
             "end": [
@@ -39966,6 +42750,7 @@ const dashboardData = {
         {
           "name": "POONUR BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_10",
           "new": false,
           "points": {
             "end": [
@@ -39980,6 +42765,7 @@ const dashboardData = {
         {
           "name": "THANNIYADI",
           "type": "bridge",
+          "bridgeId": "KAN1_B_11",
           "new": false,
           "points": {
             "end": [
@@ -39994,6 +42780,7 @@ const dashboardData = {
         {
           "name": "THATTARAKKADAVE BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_37",
           "new": false,
           "points": {
             "end": [
@@ -40008,6 +42795,7 @@ const dashboardData = {
         {
           "name": "Thottukara Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_18",
           "new": false,
           "points": {
             "end": [
@@ -40022,6 +42810,7 @@ const dashboardData = {
         {
           "name": "VALLIKKADAVE BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1283",
           "new": false,
           "points": {
             "end": [
@@ -40036,6 +42825,7 @@ const dashboardData = {
         {
           "name": "Vanhangad Bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1284",
           "new": false,
           "points": {
             "end": [
@@ -40050,6 +42840,7 @@ const dashboardData = {
         {
           "name": "vannathikkadave bridge",
           "type": "bridge",
+          "bridgeId": "KAN1_B_49",
           "new": false,
           "points": {
             "end": [
@@ -40064,6 +42855,7 @@ const dashboardData = {
         {
           "name": "VELLAPPU BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_36",
           "new": false,
           "points": {
             "end": [
@@ -40078,6 +42870,7 @@ const dashboardData = {
         {
           "name": "VELLARIKUNDU BRIDGE",
           "type": "bridge",
+          "bridgeId": "KAN1_B_L_1287",
           "new": false,
           "points": {
             "end": [
@@ -40107,6 +42900,7 @@ const dashboardData = {
         {
           "name": "Adhur",
           "type": "bridge",
+          "bridgeId": "KAS_B_22",
           "new": false,
           "points": {
             "end": [
@@ -40121,6 +42915,7 @@ const dashboardData = {
         {
           "name": "Adkastala bridge 1",
           "type": "bridge",
+          "bridgeId": "KAS_B_10",
           "new": false,
           "points": {
             "end": [
@@ -40135,6 +42930,7 @@ const dashboardData = {
         {
           "name": "Adkastala bridge 2",
           "type": "bridge",
+          "bridgeId": "KAS_B_50",
           "new": false,
           "points": {
             "end": [
@@ -40149,6 +42945,7 @@ const dashboardData = {
         {
           "name": "Alampady Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_30",
           "new": false,
           "points": {
             "end": [
@@ -40163,6 +42960,7 @@ const dashboardData = {
         {
           "name": "Anakkallu bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_34",
           "new": false,
           "points": {
             "end": [
@@ -40177,6 +42975,7 @@ const dashboardData = {
         {
           "name": "Angadimogar bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_13",
           "new": false,
           "points": {
             "end": [
@@ -40191,6 +42990,7 @@ const dashboardData = {
         {
           "name": "Athanadi bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_25",
           "new": false,
           "points": {
             "end": [
@@ -40205,6 +43005,7 @@ const dashboardData = {
         {
           "name": "Ayamkadavu bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_1",
           "new": false,
           "points": {
             "end": [
@@ -40219,6 +43020,7 @@ const dashboardData = {
         {
           "name": "Bangara Manjeswar Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_39",
           "new": false,
           "points": {
             "end": [
@@ -40233,6 +43035,7 @@ const dashboardData = {
         {
           "name": "Beejanthadka Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_26",
           "new": false,
           "points": {
             "end": [
@@ -40247,6 +43050,7 @@ const dashboardData = {
         {
           "name": "Bevinje bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_36",
           "new": false,
           "points": {
             "end": [
@@ -40261,6 +43065,7 @@ const dashboardData = {
         {
           "name": "Chalakkara minor bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_46",
           "new": false,
           "points": {
             "end": [
@@ -40275,6 +43080,7 @@ const dashboardData = {
         {
           "name": "Chaliyangod viaduct",
           "type": "bridge",
+          "bridgeId": "KAS_B_6",
           "new": false,
           "points": {
             "end": [
@@ -40289,6 +43095,7 @@ const dashboardData = {
         {
           "name": "Chandragiri bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_4",
           "new": false,
           "points": {
             "end": [
@@ -40303,6 +43110,7 @@ const dashboardData = {
         {
           "name": "Edneer Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_7",
           "new": false,
           "points": {
             "end": [
@@ -40317,6 +43125,7 @@ const dashboardData = {
         {
           "name": "Elkana Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_40",
           "new": false,
           "points": {
             "end": [
@@ -40331,6 +43140,7 @@ const dashboardData = {
         {
           "name": "Erinhilamkod Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_47",
           "new": false,
           "points": {
             "end": [
@@ -40345,6 +43155,7 @@ const dashboardData = {
         {
           "name": "Erinhippuzha bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_15",
           "new": false,
           "points": {
             "end": [
@@ -40359,6 +43170,7 @@ const dashboardData = {
         {
           "name": "Eruthumkadavu bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_29",
           "new": false,
           "points": {
             "end": [
@@ -40373,6 +43185,7 @@ const dashboardData = {
         {
           "name": "Honybagalu Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_42",
           "new": false,
           "points": {
             "end": [
@@ -40387,6 +43200,7 @@ const dashboardData = {
         {
           "name": "Kalanadu bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_5",
           "new": false,
           "points": {
             "end": [
@@ -40401,6 +43215,7 @@ const dashboardData = {
         {
           "name": "Kallige bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_33",
           "new": false,
           "points": {
             "end": [
@@ -40415,6 +43230,7 @@ const dashboardData = {
         {
           "name": "Karicheri Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_2",
           "new": false,
           "points": {
             "end": [
@@ -40429,6 +43245,7 @@ const dashboardData = {
         {
           "name": "Karimbila Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_9",
           "new": false,
           "points": {
             "end": [
@@ -40443,6 +43260,7 @@ const dashboardData = {
         {
           "name": "Kattathemane",
           "type": "bridge",
+          "bridgeId": "KAS_B_32",
           "new": false,
           "points": {
             "end": [
@@ -40457,6 +43275,7 @@ const dashboardData = {
         {
           "name": "Korathikkund Bridge(Kottekkanni)",
           "type": "bridge",
+          "bridgeId": "KAS_B_16",
           "new": false,
           "points": {
             "end": [
@@ -40471,6 +43290,7 @@ const dashboardData = {
         {
           "name": "Kottyadi Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_23",
           "new": false,
           "points": {
             "end": [
@@ -40485,6 +43305,7 @@ const dashboardData = {
         {
           "name": "Kuttelu bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_28",
           "new": false,
           "points": {
             "end": [
@@ -40499,6 +43320,7 @@ const dashboardData = {
         {
           "name": "Madhur Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_17",
           "new": false,
           "points": {
             "end": [
@@ -40513,6 +43335,7 @@ const dashboardData = {
         {
           "name": "Maippady Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_31",
           "new": false,
           "points": {
             "end": [
@@ -40527,6 +43350,7 @@ const dashboardData = {
         {
           "name": "Mallam bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_45",
           "new": false,
           "points": {
             "end": [
@@ -40541,6 +43365,7 @@ const dashboardData = {
         {
           "name": "Moodambail bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_35",
           "new": false,
           "points": {
             "end": [
@@ -40555,6 +43380,7 @@ const dashboardData = {
         {
           "name": "Muliyar Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_18",
           "new": false,
           "points": {
             "end": [
@@ -40569,6 +43395,7 @@ const dashboardData = {
         {
           "name": "Nekraje Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_8",
           "new": false,
           "points": {
             "end": [
@@ -40583,6 +43410,7 @@ const dashboardData = {
         {
           "name": "Nellikkunnu bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_38",
           "new": false,
           "points": {
             "end": [
@@ -40597,6 +43425,7 @@ const dashboardData = {
         {
           "name": "Nerampady bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_27",
           "new": false,
           "points": {
             "end": [
@@ -40611,6 +43440,7 @@ const dashboardData = {
         {
           "name": "Palathera bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_49",
           "new": false,
           "points": {
             "end": [
@@ -40625,6 +43455,7 @@ const dashboardData = {
         {
           "name": "Pallamkode bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_21",
           "new": false,
           "points": {
             "end": [
@@ -40639,6 +43470,7 @@ const dashboardData = {
         {
           "name": "Pallathadka Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_11",
           "new": false,
           "points": {
             "end": [
@@ -40653,6 +43485,7 @@ const dashboardData = {
         {
           "name": "Pallathur bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_24",
           "new": false,
           "points": {
             "end": [
@@ -40667,6 +43500,7 @@ const dashboardData = {
         {
           "name": "Pathwadi Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_41",
           "new": false,
           "points": {
             "end": [
@@ -40681,6 +43515,7 @@ const dashboardData = {
         {
           "name": "Patla Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_37",
           "new": false,
           "points": {
             "end": [
@@ -40695,6 +43530,7 @@ const dashboardData = {
         {
           "name": "Perdala Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_14",
           "new": false,
           "points": {
             "end": [
@@ -40709,6 +43545,7 @@ const dashboardData = {
         {
           "name": "Perumbalakadavu bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_3",
           "new": false,
           "points": {
             "end": [
@@ -40723,6 +43560,7 @@ const dashboardData = {
         {
           "name": "Puthige Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_12",
           "new": false,
           "points": {
             "end": [
@@ -40737,6 +43575,7 @@ const dashboardData = {
         {
           "name": "Sanjakadavu Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_44",
           "new": false,
           "points": {
             "end": [
@@ -40751,6 +43590,7 @@ const dashboardData = {
         {
           "name": "Saralimoola Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_20",
           "new": false,
           "points": {
             "end": [
@@ -40765,6 +43605,7 @@ const dashboardData = {
         {
           "name": "Thadiyanvalappu bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_48",
           "new": false,
           "points": {
             "end": [
@@ -40779,6 +43620,7 @@ const dashboardData = {
         {
           "name": "Vavadukkam Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_43",
           "new": false,
           "points": {
             "end": [
@@ -40793,6 +43635,7 @@ const dashboardData = {
         {
           "name": "Vidyagiri Bridge",
           "type": "bridge",
+          "bridgeId": "KAS_B_19",
           "new": false,
           "points": {
             "end": [
@@ -40808,7 +43651,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-21T17:18:48+05:30",
+  "snapshotAt": "2026-12-22T16:19:07+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
@@ -40821,6 +43664,11 @@ const dashboardData = {
         "Bharanipparambu bridge",
         "Bharaniparambu bridge"
       ]
+    ],
+    "Chalakudy": [
+      {
+        "exactName": "Kappathode bridge"
+      }
     ],
     "Ernakulam": [
       [
@@ -40930,6 +43778,9 @@ const dashboardData = {
     "Muvattupuzha": [
       {
         "exactName": "Moozhi Bridge"
+      },
+      {
+        "exactName": "Thodupuzha Road Bridge"
       }
     ],
     "Shornur": [

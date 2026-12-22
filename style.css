@@ -266,6 +266,8 @@ table { font-size: .85rem; }
 .duplication-section th:focus { outline: 2px solid #08776a; outline-offset: -2px; }
 .duplication-section span { display: block; font-size: .85rem; font-weight: 400; }
 #outside-print-filters { display: none; }
+#same-name-table table { min-width: 68rem; }
+#same-name-table .survey-coordinate { white-space: nowrap; font-variant-numeric: tabular-nums; }
 #deleted-view table { min-width: 0; }
 th, td { padding: .65rem .55rem; border-color: var(--line); }
 thead th { background: #edf3f8; font-weight: 650; }
@@ -355,7 +357,11 @@ tbody tr:hover, tbody tr:focus-within { background: #edf7f5; }
   #outside-table table, #duplication-table table, #duplication-summary table { min-width: 0; }
   th, td { padding: .25rem; }
   .structure-entry { break-inside: avoid; }
-  .print-progress, .print-outside, .print-duplication { page: landscape-progress; }
+  .print-progress, .print-outside, .print-duplication, .print-same-name { page: landscape-progress; }
+  .print-same-name #same-name-table table { min-width: 0; font-size: 8pt; }
+  .print-same-name #same-name-table thead { display: table-header-group; }
+  .print-same-name #same-name-table tr { break-inside: avoid; }
+  .print-same-name footer { display: none; }
   .print-outside #outside-print-filters { display: block; margin-block: .25rem .75rem; }
   .print-outside #outside-table thead, .print-duplication #duplication-table thead { display: table-header-group; }
   .print-outside #outside-table tr, .print-duplication #duplication-table tr { break-inside: avoid; }
