@@ -24870,10 +24870,10 @@ const dashboardData = {
       "subdivision": "Thrissur",
       "section": "Chalakudy",
       "records": 95,
-      "bridges": 98,
+      "bridges": 97,
       "completed": 97,
       "culverts": 0,
-      "newBridges": 4,
+      "newBridges": 3,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -25686,18 +25686,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Muringoor ROB",
-          "type": "bridge",
-          "bridgeId": "CHA1_B_30",
-          "new": true,
-          "points": {
-            "start": [
-              "86b23984-9c10-4c6a-8c3c-adb0ab25e7b9"
-            ]
-          },
-          "status": "In progress"
         },
         {
           "name": "Muttikkal Naithakudy Bridge",
@@ -43651,7 +43639,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-22T16:19:07+05:30",
+  "snapshotAt": "2026-12-22T16:29:03+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
