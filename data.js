@@ -10868,7 +10868,7 @@ const dashboardData = {
         {
           "name": "Chittar Bridge- Vithura",
           "type": "bridge",
-          "bridgeId": "TVM2_B_N_354d908b37f8206cf33394f32cc744b9670c3bdbf3c8aad169cea6fb71b6b932",
+          "bridgeId": "TVM2_B_74",
           "new": true,
           "points": {
             "end": [
@@ -11153,7 +11153,7 @@ const dashboardData = {
         {
           "name": "Mulavana Kambipalam Bridge",
           "type": "bridge",
-          "bridgeId": "TVM2_B_N_eed58934a35510e2329b27375a949f88fa1eff1d5ce25baf054e98c5daf18b89",
+          "bridgeId": "TVM2_B_76",
           "new": true,
           "points": {
             "end": [
@@ -11303,7 +11303,7 @@ const dashboardData = {
         {
           "name": "Panavoor - Attinpuram Bridge",
           "type": "bridge",
-          "bridgeId": "TVM2_B_N_d5d5f3eb9db2f23d3e74a7b0c5a83dbfca5a43bb8e5ae81fa3703ef92e327a58",
+          "bridgeId": "TVM2_B_75",
           "new": true,
           "points": {
             "end": [
@@ -43681,7 +43681,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-23T13:44:15+05:30",
+  "snapshotAt": "2026-12-23T14:02:38+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
