@@ -9599,10 +9599,10 @@ const dashboardData = {
       "subdivision": "Thiruvananthapuram",
       "section": "I Thiruvananthapuram",
       "records": 57,
-      "bridges": 67,
+      "bridges": 69,
       "completed": 67,
       "culverts": 1,
-      "newBridges": 10,
+      "newBridges": 12,
       "newCulverts": 1,
       "culvertsCompleted": 1,
       "structures": [
@@ -9710,6 +9710,30 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
+        },
+        {
+          "name": "Aruvikkara Bridge (Kattackada)",
+          "type": "bridge",
+          "bridgeId": "TVM1_B_67",
+          "new": true,
+          "points": {
+            "end": [
+              "5570fb74-5d7f-4df1-b798-5bda3634c70e"
+            ]
+          },
+          "status": "In progress"
+        },
+        {
+          "name": "Aruvikkara bridge(Kattackada)",
+          "type": "bridge",
+          "bridgeId": "TVM1_B_66",
+          "new": true,
+          "points": {
+            "start": [
+              "5c3b7588-9d07-45df-b8f8-2ffaee6b4ada"
+            ]
+          },
+          "status": "In progress"
         },
         {
           "name": "Aryamkodu bridge",
@@ -10626,17 +10650,17 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-22T22:27:32.904000+05:30"
+      "completedAt": null
     },
     {
       "division": "Thiruvananthapuram",
       "subdivision": "Thiruvananthapuram",
       "section": "II Thiruvananthapuram",
       "records": 63,
-      "bridges": 65,
-      "completed": 65,
+      "bridges": 70,
+      "completed": 70,
       "culverts": 0,
-      "newBridges": 2,
+      "newBridges": 7,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -10716,6 +10740,21 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "Aruvikkara Dam Bridge",
+          "type": "bridge",
+          "bridgeId": "TVM2_B_N_4971a4cf35df44f9c0f63266f9cc4e6d679e0687372e9269b2b0006b24877922",
+          "new": true,
+          "points": {
+            "end": [
+              "f2cd7034-9e83-4af9-b1ad-2cb317acf01d"
+            ],
+            "start": [
+              "9a10bfd7-e418-405d-927e-4fbddc718644"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
           "name": "Aruvippuram Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_48",
@@ -10776,6 +10815,21 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "Chappath Bridge- Kuttichal",
+          "type": "bridge",
+          "bridgeId": "TVM2_B_N_4af4a099ff8d359820edb1b70501ed55fd169ae07dfc315bb39da9905ed8c76f",
+          "new": true,
+          "points": {
+            "end": [
+              "7ddfbacb-0fc8-4fbe-9ff9-0d23e468ef35"
+            ],
+            "start": [
+              "b9ba0b6f-54a3-4389-b296-d06a9a5fe503"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
           "name": "Chellangi Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_55",
@@ -10816,6 +10870,21 @@ const dashboardData = {
             ],
             "start": [
               "49be7e06-266e-4589-ab09-288bacc97338"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Chittar Bridge- Vithura",
+          "type": "bridge",
+          "bridgeId": "TVM2_B_N_354d908b37f8206cf33394f32cc744b9670c3bdbf3c8aad169cea6fb71b6b932",
+          "new": true,
+          "points": {
+            "end": [
+              "efa0b72e-80e8-43c0-8b46-901128d676c5"
+            ],
+            "start": [
+              "318f0224-3119-4c90-b34c-27ade00d3e3a"
             ]
           },
           "status": "Complete"
@@ -11091,6 +11160,21 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "Mulavana Kambipalam Bridge",
+          "type": "bridge",
+          "bridgeId": "TVM2_B_N_eed58934a35510e2329b27375a949f88fa1eff1d5ce25baf054e98c5daf18b89",
+          "new": true,
+          "points": {
+            "end": [
+              "ea501cd3-662f-4913-b73d-bd7816d7e80c"
+            ],
+            "start": [
+              "1a8bc15d-153f-4a37-b79d-665ec08938d8"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
           "name": "Mullassery Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_1",
@@ -11221,6 +11305,21 @@ const dashboardData = {
             ],
             "start": [
               "d5169274-0e70-4f5f-957f-ae47e04fdb33"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Panavoor - Attinpuram Bridge",
+          "type": "bridge",
+          "bridgeId": "TVM2_B_N_d5d5f3eb9db2f23d3e74a7b0c5a83dbfca5a43bb8e5ae81fa3703ef92e327a58",
+          "new": true,
+          "points": {
+            "end": [
+              "8e0e1532-4604-42dd-9bcd-e973860cd483"
+            ],
+            "start": [
+              "f9e86aeb-00ca-468b-95ae-7dc3354fc0df"
             ]
           },
           "status": "Complete"
@@ -11616,7 +11715,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-17T05:23:45.011000+05:30"
+      "completedAt": "2026-12-23T18:27:08.639000+05:30"
     },
     {
       "division": "Thiruvananthapuram",
@@ -43591,7 +43690,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-23T12:55:30+05:30",
+  "snapshotAt": "2026-12-23T13:15:04+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
