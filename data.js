@@ -1,5 +1,5 @@
 const dashboardData = {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "sections": [
     {
       "division": "Alappuzha",
@@ -4302,8 +4302,8 @@ const dashboardData = {
       "subdivision": "Pathanamthitta",
       "section": "Pathanamthitta",
       "records": 99,
-      "bridges": 90,
-      "completed": 90,
+      "bridges": 92,
+      "completed": 92,
       "culverts": 1,
       "newBridges": 0,
       "newCulverts": 0,
@@ -4950,11 +4950,18 @@ const dashboardData = {
         },
         {
           "name": "Kuzhimannil bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
+          "type": "bridge",
+          "bridgeId": "PAT_B_75",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "854c7bde-50d5-4df3-b0d5-17cd4b903fec"
+            ],
+            "start": [
+              "8146225c-8518-434b-8eac-77c561f00890"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Mamomood bridge",
@@ -5049,11 +5056,18 @@ const dashboardData = {
         },
         {
           "name": "Meenmuttickal bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
+          "type": "bridge",
+          "bridgeId": "PAT_B_76",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "5b12cec7-26a7-42aa-aea8-a600437221a9"
+            ],
+            "start": [
+              "a5ac637b-c35b-4b5e-8001-ae6780d41c5a"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Mundamoozhy bridge",
@@ -9571,10 +9585,10 @@ const dashboardData = {
       "subdivision": "Thiruvananthapuram",
       "section": "I Thiruvananthapuram",
       "records": 57,
-      "bridges": 66,
+      "bridges": 68,
       "completed": 66,
       "culverts": 1,
-      "newBridges": 9,
+      "newBridges": 11,
       "newCulverts": 1,
       "culvertsCompleted": 1,
       "structures": [
@@ -10178,6 +10192,30 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "Marappalam Bridge (NTA)",
+          "type": "bridge",
+          "bridgeId": "TVM1_B_64",
+          "new": true,
+          "points": {
+            "start": [
+              "00015ce4-e767-4f26-89cb-6efc9a80e7ee"
+            ]
+          },
+          "status": "In progress"
+        },
+        {
+          "name": "Marappalam Bridge(NTA)",
+          "type": "bridge",
+          "bridgeId": "TVM1_B_65",
+          "new": true,
+          "points": {
+            "end": [
+              "d73e8e64-1687-462f-ba5f-a3f200e20521"
+            ]
+          },
+          "status": "In progress"
+        },
+        {
           "name": "Mavilakadavu Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_15",
@@ -10584,7 +10622,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-21T21:04:37.522000+05:30"
+      "completedAt": null
     },
     {
       "division": "Thiruvananthapuram",
@@ -43639,7 +43677,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-22T16:29:03+05:30",
+  "snapshotAt": "2026-12-23T11:25:52+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
