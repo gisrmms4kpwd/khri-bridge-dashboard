@@ -9599,10 +9599,10 @@ const dashboardData = {
       "subdivision": "Thiruvananthapuram",
       "section": "I Thiruvananthapuram",
       "records": 57,
-      "bridges": 68,
-      "completed": 68,
+      "bridges": 67,
+      "completed": 67,
       "culverts": 1,
-      "newBridges": 11,
+      "newBridges": 10,
       "newCulverts": 1,
       "culvertsCompleted": 1,
       "structures": [
@@ -9692,21 +9692,6 @@ const dashboardData = {
             ],
             "start": [
               "b175a326-1205-4fc0-8708-6aa991f078a7"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
-          "name": "Aruvikkara Bridge",
-          "type": "bridge",
-          "bridgeId": "TVM1_B_48",
-          "new": true,
-          "points": {
-            "end": [
-              "dc32b7c8-437f-4f2c-a409-213f9956c216"
-            ],
-            "start": [
-              "5759ade8-128e-41dd-955c-6bf4bbd2a22a"
             ]
           },
           "status": "Complete"
@@ -39321,10 +39306,10 @@ const dashboardData = {
       "subdivision": "Kannur",
       "section": "II Payyannur",
       "records": 50,
-      "bridges": 50,
-      "completed": 50,
+      "bridges": 55,
+      "completed": 55,
       "culverts": 0,
-      "newBridges": 0,
+      "newBridges": 5,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -39339,6 +39324,21 @@ const dashboardData = {
             ],
             "start": [
               "4d226359-f349-4cf2-911f-14ec950e2400"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Alakkode old Bridge",
+          "type": "bridge",
+          "bridgeId": "PAY2_B_55",
+          "new": true,
+          "points": {
+            "end": [
+              "8c9a7815-1f33-4f38-8999-b40c928b495c"
+            ],
+            "start": [
+              "1dab5b96-638b-4e0c-9747-e66c35b13717"
             ]
           },
           "status": "Complete"
@@ -39539,6 +39539,21 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "Karimbam Bridge",
+          "type": "bridge",
+          "bridgeId": "PAY2_B_57",
+          "new": true,
+          "points": {
+            "end": [
+              "c2da76fa-2dba-4326-a654-016b3c568b83"
+            ],
+            "start": [
+              "3eff1b34-d217-45f7-89f9-3e15cfd3628b"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
           "name": "karthikapuram bridge,",
           "type": "bridge",
           "bridgeId": "PAY2_B_3",
@@ -39549,6 +39564,36 @@ const dashboardData = {
             ],
             "start": [
               "a4cf0936-4b6e-4b5f-a4ad-2a032e9f6ae3"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Karuvanchal new Bridge",
+          "type": "bridge",
+          "bridgeId": "PAY2_B_54",
+          "new": true,
+          "points": {
+            "end": [
+              "1b4c9b3d-b227-4186-a6c3-44d7ed8f6885"
+            ],
+            "start": [
+              "8ea61ef0-b70d-47a7-9432-9021a818e853"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Karuvanchal old Bridge",
+          "type": "bridge",
+          "bridgeId": "PAY2_B_56",
+          "new": true,
+          "points": {
+            "end": [
+              "52cc1785-ffdb-4296-926c-8696d0ae6358"
+            ],
+            "start": [
+              "81b7268c-b0c4-4e3f-b1f8-8e4faa8e8606"
             ]
           },
           "status": "Complete"
@@ -39680,10 +39725,12 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "ec105972-9860-40f1-9d32-d8fde7199299"
+              "ec105972-9860-40f1-9d32-d8fde7199299",
+              "83327a61-e557-4e8f-aae2-70e1d97c8a26"
             ],
             "start": [
-              "1ef5051b-3a83-4231-b3a9-6ce4ea90b15a"
+              "1ef5051b-3a83-4231-b3a9-6ce4ea90b15a",
+              "eb06cf2c-4bd9-4751-b869-b04613d2dc2c"
             ]
           },
           "status": "Complete"
@@ -39879,6 +39926,21 @@ const dashboardData = {
             ],
             "start": [
               "b134bef7-713e-48c7-b3a7-517488c183f8"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Poomangalam kodileri Bridge",
+          "type": "bridge",
+          "bridgeId": "PAY2_B_53",
+          "new": true,
+          "points": {
+            "end": [
+              "5c23fd27-cb7a-4519-8574-c51ee80d8742"
+            ],
+            "start": [
+              "96da0c55-248f-46f3-b004-8b5f568d4c17"
             ]
           },
           "status": "Complete"
@@ -40081,7 +40143,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-15T16:45:14.203000+05:30"
+      "completedAt": "2026-12-22T10:55:36.920000+05:30"
     },
     {
       "division": "Kannur",
@@ -43681,7 +43743,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-23T14:05:43+05:30",
+  "snapshotAt": "2026-12-23T14:13:49+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
