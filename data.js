@@ -10632,7 +10632,7 @@ const dashboardData = {
       "division": "Thiruvananthapuram",
       "subdivision": "Thiruvananthapuram",
       "section": "II Thiruvananthapuram",
-      "records": 69,
+      "records": 63,
       "bridges": 65,
       "completed": 65,
       "culverts": 0,
@@ -10716,14 +10716,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Aruvikkara Bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Aruvippuram Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_48",
@@ -10754,14 +10746,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Attinpuram Bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Chalakuzhi Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_61",
@@ -10790,14 +10774,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Chappath Bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Chellangi Bridge",
@@ -10845,14 +10821,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Chittar Bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "EMS Park Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_71",
@@ -10883,14 +10851,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Kambipalam Bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Kandukuzhi Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_2",
@@ -10904,14 +10864,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Kaniyapuram Bridge (Singappoormukku Bridge)",
-          "type": "unconfirmed",
-          "bridgeId": null,
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Kannanmoola Bridge",
@@ -11664,7 +11616,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-17T05:23:45.011000+05:30"
     },
     {
       "division": "Thiruvananthapuram",
@@ -43639,7 +43591,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-23T12:30:45+05:30",
+  "snapshotAt": "2026-12-23T12:55:30+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
@@ -43722,6 +43674,26 @@ const dashboardData = {
       ],
       [
         "Punnavoor Bridge"
+      ]
+    ],
+    "II Thiruvananthapuram": [
+      [
+        "Kaniyapuram Bridge (Singappoormukku Bridge)"
+      ],
+      [
+        "Attinpuram Bridge"
+      ],
+      [
+        "Kambipalam Bridge"
+      ],
+      [
+        "Aruvikkara Bridge"
+      ],
+      [
+        "Chittar Bridge"
+      ],
+      [
+        "Chappath Bridge"
       ]
     ],
     "III Thiruvananthapuram": [
