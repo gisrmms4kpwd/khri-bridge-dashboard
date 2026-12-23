@@ -4302,8 +4302,8 @@ const dashboardData = {
       "subdivision": "Pathanamthitta",
       "section": "Pathanamthitta",
       "records": 99,
-      "bridges": 92,
-      "completed": 92,
+      "bridges": 94,
+      "completed": 94,
       "culverts": 1,
       "newBridges": 0,
       "newCulverts": 0,
@@ -4747,11 +4747,18 @@ const dashboardData = {
         },
         {
           "name": "Karakkakuzhy bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
+          "type": "bridge",
+          "bridgeId": "PAT_B_78",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "2969d4ec-8e56-4eae-817a-d3d9442c7e55"
+            ],
+            "start": [
+              "cf30b775-965c-432f-94f5-b2f1d6047394"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Karimanthodu bridge",
@@ -5018,11 +5025,18 @@ const dashboardData = {
         },
         {
           "name": "Mancod bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
+          "type": "bridge",
+          "bridgeId": "PAT_B_77",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "00384714-ee61-4cea-a179-4c1f745244a3"
+            ],
+            "start": [
+              "383d7c21-2880-49b3-b951-679928fc1c4f"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Mandiram bridge",
@@ -10619,8 +10633,8 @@ const dashboardData = {
       "subdivision": "Thiruvananthapuram",
       "section": "II Thiruvananthapuram",
       "records": 69,
-      "bridges": 71,
-      "completed": 71,
+      "bridges": 65,
+      "completed": 65,
       "culverts": 0,
       "newBridges": 2,
       "newCulverts": 0,
@@ -10703,18 +10717,11 @@ const dashboardData = {
         },
         {
           "name": "Aruvikkara Bridge",
-          "type": "bridge",
-          "bridgeId": "TVM2_B_34",
+          "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
-          "points": {
-            "end": [
-              "0b78dfee-4c53-4a07-9117-03612f0ebd22"
-            ],
-            "start": [
-              "7fd77957-9428-4519-823e-c08c43540507"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Aruvippuram Bridge",
@@ -10748,18 +10755,11 @@ const dashboardData = {
         },
         {
           "name": "Attinpuram Bridge",
-          "type": "bridge",
-          "bridgeId": "TVM2_B_46",
+          "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
-          "points": {
-            "end": [
-              "4c62204a-6f6b-4661-96c1-629fd6a56635"
-            ],
-            "start": [
-              "060db491-3c23-4266-bc5b-6e98d29952f2"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Chalakuzhi Bridge",
@@ -10793,18 +10793,11 @@ const dashboardData = {
         },
         {
           "name": "Chappath Bridge",
-          "type": "bridge",
-          "bridgeId": "TVM2_B_20",
+          "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
-          "points": {
-            "end": [
-              "8b229576-1d94-4189-9fcb-bee976d4e6e8"
-            ],
-            "start": [
-              "f92ead64-6d4b-4abc-a008-85b702512dd4"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Chellangi Bridge",
@@ -10853,18 +10846,11 @@ const dashboardData = {
         },
         {
           "name": "Chittar Bridge",
-          "type": "bridge",
-          "bridgeId": "TVM2_B_35",
+          "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
-          "points": {
-            "end": [
-              "2eafb08e-41fa-49a2-8eee-a5ff21da3626"
-            ],
-            "start": [
-              "e7321455-7aa4-446a-8eaf-56e8b8dc9ca8"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "EMS Park Bridge",
@@ -10898,18 +10884,11 @@ const dashboardData = {
         },
         {
           "name": "Kambipalam Bridge",
-          "type": "bridge",
-          "bridgeId": "TVM2_B_62",
+          "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
-          "points": {
-            "end": [
-              "08701e9e-03a9-48d5-ad42-36175f904956"
-            ],
-            "start": [
-              "f5799861-5b42-4d9f-b47b-cc062e5a0660"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Kandukuzhi Bridge",
@@ -10928,18 +10907,11 @@ const dashboardData = {
         },
         {
           "name": "Kaniyapuram Bridge (Singappoormukku Bridge)",
-          "type": "bridge",
-          "bridgeId": "TVM2_B_50",
+          "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
-          "points": {
-            "end": [
-              "3c1afa9d-d75f-481c-a13a-6ce6ee8c8731"
-            ],
-            "start": [
-              "9a74f972-be3e-4639-b0ad-d0a1dc0f3080"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Kannanmoola Bridge",
@@ -11692,7 +11664,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-17T05:23:45.011000+05:30"
+      "completedAt": null
     },
     {
       "division": "Thiruvananthapuram",
@@ -43667,7 +43639,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-23T11:36:05+05:30",
+  "snapshotAt": "2026-12-23T11:52:39+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
