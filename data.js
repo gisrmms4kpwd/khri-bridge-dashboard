@@ -9585,10 +9585,10 @@ const dashboardData = {
       "subdivision": "Thiruvananthapuram",
       "section": "I Thiruvananthapuram",
       "records": 57,
-      "bridges": 68,
-      "completed": 66,
+      "bridges": 67,
+      "completed": 67,
       "culverts": 1,
-      "newBridges": 11,
+      "newBridges": 10,
       "newCulverts": 1,
       "culvertsCompleted": 1,
       "structures": [
@@ -10197,23 +10197,14 @@ const dashboardData = {
           "bridgeId": "TVM1_B_64",
           "new": true,
           "points": {
+            "end": [
+              "d73e8e64-1687-462f-ba5f-a3f200e20521"
+            ],
             "start": [
               "00015ce4-e767-4f26-89cb-6efc9a80e7ee"
             ]
           },
-          "status": "In progress"
-        },
-        {
-          "name": "Marappalam Bridge(NTA)",
-          "type": "bridge",
-          "bridgeId": "TVM1_B_65",
-          "new": true,
-          "points": {
-            "end": [
-              "d73e8e64-1687-462f-ba5f-a3f200e20521"
-            ]
-          },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Mavilakadavu Bridge",
@@ -10600,8 +10591,7 @@ const dashboardData = {
               "301a5feb-94e1-46e8-bcc9-d7934f9b47fd"
             ],
             "start": [
-              "064a74e3-8d7b-4655-9fca-2c7412ed823e",
-              "7fc85c11-184d-4188-9074-ccb45a60195f"
+              "064a74e3-8d7b-4655-9fca-2c7412ed823e"
             ]
           },
           "status": "Complete"
@@ -10622,7 +10612,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-22T22:27:32.904000+05:30"
     },
     {
       "division": "Thiruvananthapuram",
@@ -43677,7 +43667,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-23T11:25:52+05:30",
+  "snapshotAt": "2026-12-23T11:36:05+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
