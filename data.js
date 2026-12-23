@@ -9599,10 +9599,10 @@ const dashboardData = {
       "subdivision": "Thiruvananthapuram",
       "section": "I Thiruvananthapuram",
       "records": 57,
-      "bridges": 69,
-      "completed": 67,
+      "bridges": 68,
+      "completed": 68,
       "culverts": 1,
-      "newBridges": 12,
+      "newBridges": 11,
       "newCulverts": 1,
       "culvertsCompleted": 1,
       "structures": [
@@ -9719,21 +9719,12 @@ const dashboardData = {
           "points": {
             "end": [
               "5570fb74-5d7f-4df1-b798-5bda3634c70e"
-            ]
-          },
-          "status": "In progress"
-        },
-        {
-          "name": "Aruvikkara bridge(Kattackada)",
-          "type": "bridge",
-          "bridgeId": "TVM1_B_66",
-          "new": true,
-          "points": {
+            ],
             "start": [
               "5c3b7588-9d07-45df-b8f8-2ffaee6b4ada"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Aryamkodu bridge",
@@ -10650,7 +10641,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-23T18:31:55.262000+05:30"
     },
     {
       "division": "Thiruvananthapuram",
@@ -10742,7 +10733,7 @@ const dashboardData = {
         {
           "name": "Aruvikkara Dam Bridge",
           "type": "bridge",
-          "bridgeId": "TVM2_B_N_4971a4cf35df44f9c0f63266f9cc4e6d679e0687372e9269b2b0006b24877922",
+          "bridgeId": "TVM2_B_72",
           "new": true,
           "points": {
             "end": [
@@ -10817,7 +10808,7 @@ const dashboardData = {
         {
           "name": "Chappath Bridge- Kuttichal",
           "type": "bridge",
-          "bridgeId": "TVM2_B_N_4af4a099ff8d359820edb1b70501ed55fd169ae07dfc315bb39da9905ed8c76f",
+          "bridgeId": "TVM2_B_73",
           "new": true,
           "points": {
             "end": [
@@ -43690,7 +43681,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-23T13:15:04+05:30",
+  "snapshotAt": "2026-12-23T13:44:15+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
