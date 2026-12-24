@@ -1,5 +1,5 @@
 const dashboardData = {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "sections": [
     {
       "division": "Alappuzha",
@@ -20783,7 +20783,8 @@ const dashboardData = {
           "points": {
             "end": [
               "9b249d9a-46be-4785-9a4f-d2c807125852",
-              "17b4d2d2-8c64-44bf-b5f1-435199d950e3"
+              "17b4d2d2-8c64-44bf-b5f1-435199d950e3",
+              "1150925e-02b4-4981-8f31-95ebfe2ec66e"
             ],
             "start": [
               "f031de48-0f89-417a-ac34-9bd8201b91fb"
@@ -43740,7 +43741,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-23T14:49:37+05:30",
+  "snapshotAt": "2026-12-24T11:21:24+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
