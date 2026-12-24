@@ -39723,12 +39723,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "ec105972-9860-40f1-9d32-d8fde7199299",
-              "83327a61-e557-4e8f-aae2-70e1d97c8a26"
+              "ec105972-9860-40f1-9d32-d8fde7199299"
             ],
             "start": [
-              "1ef5051b-3a83-4231-b3a9-6ce4ea90b15a",
-              "eb06cf2c-4bd9-4751-b869-b04613d2dc2c"
+              "1ef5051b-3a83-4231-b3a9-6ce4ea90b15a"
             ]
           },
           "status": "Complete"
@@ -39965,12 +39963,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "7ad935aa-a96b-4f89-8bb6-8726c16835e1",
-              "b4a5cf51-a8ee-4ebd-8fec-10923438ab76"
+              "7ad935aa-a96b-4f89-8bb6-8726c16835e1"
             ],
             "start": [
-              "151e6d2a-37b1-43a3-b8fc-6c2797a08462",
-              "ccd0f472-b3f3-4774-8be0-9cca3d10f722"
+              "151e6d2a-37b1-43a3-b8fc-6c2797a08462"
             ]
           },
           "status": "Complete"
@@ -43741,7 +43737,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-24T11:21:24+05:30",
+  "snapshotAt": "2026-12-24T11:31:31+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
