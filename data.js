@@ -23825,12 +23825,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "0d8f0941-2a03-49dd-9f83-3a0098e4e18d",
-              "ec59145c-c2c5-4746-9158-1909781de77b"
+              "0d8f0941-2a03-49dd-9f83-3a0098e4e18d"
             ],
             "start": [
-              "88cea457-349a-4a58-a17b-ead7d0433075",
-              "c7176cdb-2d07-4c70-b2cf-6e382ff1dcdd"
+              "88cea457-349a-4a58-a17b-ead7d0433075"
             ]
           },
           "status": "Complete"
@@ -43738,7 +43736,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-26T11:40:42+05:30",
+  "snapshotAt": "2026-12-26T12:05:38+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
