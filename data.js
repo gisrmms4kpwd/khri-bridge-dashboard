@@ -1,5 +1,5 @@
 const dashboardData = {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "sections": [
     {
       "division": "Alappuzha",
@@ -43735,7 +43735,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-25T11:27:26+05:30",
+  "snapshotAt": "2026-12-26T10:43:10+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
