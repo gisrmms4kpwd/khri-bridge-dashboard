@@ -23563,7 +23563,7 @@ const dashboardData = {
       "section": "North Paravur",
       "records": 58,
       "bridges": 53,
-      "completed": 52,
+      "completed": 53,
       "culverts": 5,
       "newBridges": 0,
       "newCulverts": 0,
@@ -24225,11 +24225,14 @@ const dashboardData = {
           "bridgeId": "NOR_B_4",
           "new": false,
           "points": {
+            "end": [
+              "b14bd811-5eb5-4f97-a25a-c39087dcf0d4"
+            ],
             "start": [
               "548a76a5-37cc-48b2-86f3-e63cbab9e29b"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Thathappilly Bridge",
@@ -24424,7 +24427,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-26T17:02:42.185000+05:30"
     },
     {
       "division": "Ernakulam",
@@ -43735,7 +43738,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-26T10:43:10+05:30",
+  "snapshotAt": "2026-12-26T11:40:42+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
