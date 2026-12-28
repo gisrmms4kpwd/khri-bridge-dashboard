@@ -12938,11 +12938,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "5d52d78a-5219-415b-93dc-791ef1daf298",
               "33d5e3b5-751e-4dfd-9702-1f796a575e1e"
             ],
             "start": [
-              "f7a0ab78-750d-4a20-ac18-72b760ad7bbb",
               "4fec342a-7a9d-47a2-ada4-8b698af3eb8e"
             ]
           },
@@ -13000,11 +12998,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "7d0f98d2-8216-4983-8ea8-22dbea4afdd7",
               "13e491a4-5e04-4303-b1b1-97544e26cc4e"
             ],
             "start": [
-              "4b619e5e-400b-4706-92d8-2dfbcbd3bd13",
               "eb46d111-ea8d-43c6-9eff-4c9dacb73d08"
             ]
           },
@@ -13167,12 +13163,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "548f47ca-829f-4896-8b02-28c6ab8282d2",
-              "214d5635-858b-4784-94ce-9432634f9bbe"
+              "548f47ca-829f-4896-8b02-28c6ab8282d2"
             ],
             "start": [
-              "9cca69f5-522c-4fb4-aec5-1992e572e80a",
-              "222f1d7a-6cf7-42fe-aedd-bb19ac7fb44e"
+              "9cca69f5-522c-4fb4-aec5-1992e572e80a"
             ]
           },
           "status": "Complete"
@@ -13349,12 +13343,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "7d33cd33-99c5-4484-b6e0-893b5dcee56f",
-              "bce20285-282c-4501-9b89-4c0cdf0386bc"
+              "7d33cd33-99c5-4484-b6e0-893b5dcee56f"
             ],
             "start": [
-              "849a5aec-8924-4d86-8d79-3e4ad7ad9765",
-              "7652e4ad-ddfc-48bf-8b0a-a9c0381b8f3b"
+              "849a5aec-8924-4d86-8d79-3e4ad7ad9765"
             ]
           },
           "status": "Complete"
@@ -13516,12 +13508,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "05f5cfc1-0627-4af4-87f7-b83a2168355e",
-              "3be9b109-a806-4800-acb3-7f97ca06b628"
+              "05f5cfc1-0627-4af4-87f7-b83a2168355e"
             ],
             "start": [
-              "c39de4ef-d020-43ae-b5ba-c761930a4b79",
-              "ea26ff67-c16d-4f7d-ac62-5d9af8df18ef"
+              "c39de4ef-d020-43ae-b5ba-c761930a4b79"
             ]
           },
           "status": "Complete"
@@ -13578,11 +13568,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "952df1b3-b27f-4e7b-8948-b6294cc82f1c",
               "66105b02-5912-48d1-a8df-60749b59fc00"
             ],
             "start": [
-              "c9de97cd-3234-4609-a5da-a3ca4121e541",
               "4118aec0-4506-4290-a90e-db1c7dbdc6f2"
             ]
           },
@@ -14330,11 +14318,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "d3dcd400-3142-4236-9fa0-af5ee09f971b",
               "b32f971c-aee6-4406-a813-1ee1a30e83cb"
             ],
             "start": [
-              "0ac95257-eb07-41b7-a1ad-2fd892c015c1",
               "5afef748-7e76-4078-920b-d0512e67ae7d"
             ]
           },
@@ -14852,120 +14838,7 @@ const dashboardData = {
         }
       ],
       "completedAt": "2026-12-18T22:28:15.237000+05:30",
-      "duplicateStructures": [
-        {
-          "name": "Kuttickl Bridge",
-          "type": "bridge",
-          "catalogId": 1557,
-          "bridgeId": "CHA2_B_13",
-          "points": {
-            "start": [
-              "c9de97cd-3234-4609-a5da-a3ca4121e541",
-              "4118aec0-4506-4290-a90e-db1c7dbdc6f2"
-            ],
-            "end": [
-              "952df1b3-b27f-4e7b-8948-b6294cc82f1c",
-              "66105b02-5912-48d1-a8df-60749b59fc00"
-            ]
-          }
-        },
-        {
-          "name": "Pathiyapilly kadavu palam",
-          "type": "bridge",
-          "catalogId": 1607,
-          "bridgeId": "CHA2_B_35",
-          "points": {
-            "start": [
-              "0ac95257-eb07-41b7-a1ad-2fd892c015c1",
-              "5afef748-7e76-4078-920b-d0512e67ae7d"
-            ],
-            "end": [
-              "d3dcd400-3142-4236-9fa0-af5ee09f971b",
-              "b32f971c-aee6-4406-a813-1ee1a30e83cb"
-            ]
-          }
-        },
-        {
-          "name": "Injappara Bridge",
-          "type": "bridge",
-          "catalogId": 1530,
-          "bridgeId": "CHA2_B_69",
-          "points": {
-            "start": [
-              "9cca69f5-522c-4fb4-aec5-1992e572e80a",
-              "222f1d7a-6cf7-42fe-aedd-bb19ac7fb44e"
-            ],
-            "end": [
-              "548f47ca-829f-4896-8b02-28c6ab8282d2",
-              "214d5635-858b-4784-94ce-9432634f9bbe"
-            ]
-          }
-        },
-        {
-          "name": "Karinattuvala bridge",
-          "type": "bridge",
-          "catalogId": 1542,
-          "bridgeId": "CHA2_B_98",
-          "points": {
-            "start": [
-              "849a5aec-8924-4d86-8d79-3e4ad7ad9765",
-              "7652e4ad-ddfc-48bf-8b0a-a9c0381b8f3b"
-            ],
-            "end": [
-              "7d33cd33-99c5-4484-b6e0-893b5dcee56f",
-              "bce20285-282c-4501-9b89-4c0cdf0386bc"
-            ]
-          }
-        },
-        {
-          "name": "Kumaramkary Bridge",
-          "type": "bridge",
-          "catalogId": 1553,
-          "bridgeId": "CHA2_B_99",
-          "points": {
-            "start": [
-              "c39de4ef-d020-43ae-b5ba-c761930a4b79",
-              "ea26ff67-c16d-4f7d-ac62-5d9af8df18ef"
-            ],
-            "end": [
-              "05f5cfc1-0627-4af4-87f7-b83a2168355e",
-              "3be9b109-a806-4800-acb3-7f97ca06b628"
-            ]
-          }
-        },
-        {
-          "name": "chalamattom bridge",
-          "type": "bridge",
-          "catalogId": 1519,
-          "bridgeId": "CHA2_B_111",
-          "points": {
-            "start": [
-              "4b619e5e-400b-4706-92d8-2dfbcbd3bd13",
-              "eb46d111-ea8d-43c6-9eff-4c9dacb73d08"
-            ],
-            "end": [
-              "7d0f98d2-8216-4983-8ea8-22dbea4afdd7",
-              "13e491a4-5e04-4303-b1b1-97544e26cc4e"
-            ]
-          }
-        },
-        {
-          "name": "Aricathodu bridge (moonilavu bridge)",
-          "type": "bridge",
-          "catalogId": 1515,
-          "bridgeId": "CHA2_B_113",
-          "points": {
-            "start": [
-              "f7a0ab78-750d-4a20-ac18-72b760ad7bbb",
-              "4fec342a-7a9d-47a2-ada4-8b698af3eb8e"
-            ],
-            "end": [
-              "5d52d78a-5219-415b-93dc-791ef1daf298",
-              "33d5e3b5-751e-4dfd-9702-1f796a575e1e"
-            ]
-          }
-        }
-      ]
+      "duplicateStructures": []
     },
     {
       "division": "Kottayam",
@@ -38163,8 +38036,7 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "d39b5768-faa4-439a-9f4f-2566286c9c05",
-              "065fc0d6-f415-4349-86bd-ae3a430484f2"
+              "d39b5768-faa4-439a-9f4f-2566286c9c05"
             ],
             "start": [
               "f2611b99-a166-4639-9fe6-4707f342edfb"
@@ -38179,12 +38051,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "4f14b0d0-d894-4479-80cc-ab5f5bfeb361",
-              "c60b7177-df3d-409d-a866-bfd22fc2d6ad"
+              "4f14b0d0-d894-4479-80cc-ab5f5bfeb361"
             ],
             "start": [
-              "a2a708fb-2745-4a04-93d4-02d485b32045",
-              "262543b7-f5d4-4f06-a955-b5d78e33f06c"
+              "a2a708fb-2745-4a04-93d4-02d485b32045"
             ]
           },
           "status": "Complete"
@@ -38211,12 +38081,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "ab2e6ca9-09e0-401b-8109-52182d4eec55",
-              "a280c303-6828-4b55-8e7e-2cdcda457b65"
+              "ab2e6ca9-09e0-401b-8109-52182d4eec55"
             ],
             "start": [
-              "cfa409c7-2265-4979-97a2-c91cd7d41cf0",
-              "e1075f0e-00ab-4fc9-9b29-72c3eb2f1613"
+              "cfa409c7-2265-4979-97a2-c91cd7d41cf0"
             ]
           },
           "status": "Complete"
@@ -38273,12 +38141,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "03033156-337a-4f0e-9959-d641fd124fa2",
-              "1f3ec7b3-33e1-4ceb-a867-4832f37131bd"
+              "03033156-337a-4f0e-9959-d641fd124fa2"
             ],
             "start": [
-              "e1edee65-ebdb-409f-bb07-3b547257a384",
-              "56a8b633-082d-4c0c-92d3-31f9c576b0f7"
+              "e1edee65-ebdb-409f-bb07-3b547257a384"
             ]
           },
           "status": "Complete"
@@ -38957,71 +38823,7 @@ const dashboardData = {
         }
       ],
       "completedAt": "2026-12-16T22:00:08.285000+05:30",
-      "duplicateStructures": [
-        {
-          "name": "Kalleri bridge (old)",
-          "type": "bridge",
-          "catalogId": 1967,
-          "bridgeId": "VAT_B_14",
-          "points": {
-            "start": [
-              "f2611b99-a166-4639-9fe6-4707f342edfb"
-            ],
-            "end": [
-              "d39b5768-faa4-439a-9f4f-2566286c9c05",
-              "065fc0d6-f415-4349-86bd-ae3a430484f2"
-            ]
-          }
-        },
-        {
-          "name": "kanninada bridge",
-          "type": "bridge",
-          "catalogId": 1968,
-          "bridgeId": "VAT_B_15",
-          "points": {
-            "start": [
-              "a2a708fb-2745-4a04-93d4-02d485b32045",
-              "262543b7-f5d4-4f06-a955-b5d78e33f06c"
-            ],
-            "end": [
-              "4f14b0d0-d894-4479-80cc-ab5f5bfeb361",
-              "c60b7177-df3d-409d-a866-bfd22fc2d6ad"
-            ]
-          }
-        },
-        {
-          "name": "Kuningad Bridge",
-          "type": "bridge",
-          "catalogId": 1978,
-          "bridgeId": "VAT_B_16",
-          "points": {
-            "start": [
-              "e1edee65-ebdb-409f-bb07-3b547257a384",
-              "56a8b633-082d-4c0c-92d3-31f9c576b0f7"
-            ],
-            "end": [
-              "03033156-337a-4f0e-9959-d641fd124fa2",
-              "1f3ec7b3-33e1-4ceb-a867-4832f37131bd"
-            ]
-          }
-        },
-        {
-          "name": "Karuvannur bridge",
-          "type": "bridge",
-          "catalogId": 1971,
-          "bridgeId": "VAT_B_17",
-          "points": {
-            "start": [
-              "cfa409c7-2265-4979-97a2-c91cd7d41cf0",
-              "e1075f0e-00ab-4fc9-9b29-72c3eb2f1613"
-            ],
-            "end": [
-              "ab2e6ca9-09e0-401b-8109-52182d4eec55",
-              "a280c303-6828-4b55-8e7e-2cdcda457b65"
-            ]
-          }
-        }
-      ]
+      "duplicateStructures": []
     },
     {
       "division": "Kannur",
@@ -44127,7 +43929,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-28T22:28:04+05:30",
+  "snapshotAt": "2026-12-28T22:38:07+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
