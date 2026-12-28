@@ -17641,11 +17641,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "01322971-8460-44b9-8816-0da15d26d41e",
               "7d9663d2-2601-440a-8217-0b0e39109a62"
             ],
             "start": [
-              "11a11702-b5cb-4d68-9cb6-75b86a403545",
               "2e53b168-9b06-4160-b50c-ab88f990fe0e"
             ]
           },
@@ -17713,24 +17711,7 @@ const dashboardData = {
         }
       ],
       "completedAt": "2026-12-18T21:49:13.314000+05:30",
-      "duplicateStructures": [
-        {
-          "name": "Velormangalam bridge",
-          "type": "bridge",
-          "catalogId": 1819,
-          "bridgeId": "KOT2_B_171",
-          "points": {
-            "start": [
-              "11a11702-b5cb-4d68-9cb6-75b86a403545",
-              "2e53b168-9b06-4160-b50c-ab88f990fe0e"
-            ],
-            "end": [
-              "01322971-8460-44b9-8816-0da15d26d41e",
-              "7d9663d2-2601-440a-8217-0b0e39109a62"
-            ]
-          }
-        }
-      ]
+      "duplicateStructures": []
     },
     {
       "division": "Kottayam",
@@ -44153,7 +44134,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-28T14:01:36+05:30",
+  "snapshotAt": "2026-12-28T14:22:57+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
