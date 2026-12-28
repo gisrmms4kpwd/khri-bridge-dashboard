@@ -34878,14 +34878,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "aac0745d-1eec-4652-beb1-9209743e7c1a",
-              "1236651a-ab45-4b9c-8269-5c02080076cf",
-              "eda66747-49fb-4d03-b123-47b8591b19c9",
-              "ec3c17dc-728e-4513-9a2e-e3d1b8bf1018"
+              "1236651a-ab45-4b9c-8269-5c02080076cf"
             ],
             "start": [
-              "f8402f6d-f9f0-4dbd-a28a-e35ccfb305fa",
-              "3007aec1-ff19-4834-a45e-e9e4bdd929c4"
+              "f8402f6d-f9f0-4dbd-a28a-e35ccfb305fa"
             ]
           },
           "status": "Complete"
@@ -35197,11 +35193,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "72bba840-fbf4-4630-ba33-520b29d6a4a2",
               "857501b5-a8cd-47a7-b8de-eb9e076a6dc5"
             ],
             "start": [
-              "fedc459a-ef9e-474a-88e7-faac748aa2b7",
               "7833798c-417c-4b05-8606-a4d5a4c22144"
             ]
           },
@@ -35979,22 +35973,6 @@ const dashboardData = {
           }
         },
         {
-          "name": "Koilery Bridge",
-          "type": "bridge",
-          "catalogId": 2060,
-          "bridgeId": "PAD_B_38",
-          "points": {
-            "start": [
-              "fedc459a-ef9e-474a-88e7-faac748aa2b7",
-              "7833798c-417c-4b05-8606-a4d5a4c22144"
-            ],
-            "end": [
-              "72bba840-fbf4-4630-ba33-520b29d6a4a2",
-              "857501b5-a8cd-47a7-b8de-eb9e076a6dc5"
-            ]
-          }
-        },
-        {
           "name": "Koodalkkadavu Bridge",
           "type": "bridge",
           "catalogId": 2065,
@@ -36007,24 +35985,6 @@ const dashboardData = {
             "start": [
               "9180ac9b-3c76-462c-bac6-4bcae09a7b29",
               "2ce98a81-3210-43cc-aba1-961af986540c"
-            ]
-          }
-        },
-        {
-          "name": "Bridge at Vellamunda Thondarnad boarder",
-          "type": "bridge",
-          "catalogId": 2039,
-          "bridgeId": "PAD_B_79",
-          "points": {
-            "end": [
-              "aac0745d-1eec-4652-beb1-9209743e7c1a",
-              "1236651a-ab45-4b9c-8269-5c02080076cf",
-              "eda66747-49fb-4d03-b123-47b8591b19c9",
-              "ec3c17dc-728e-4513-9a2e-e3d1b8bf1018"
-            ],
-            "start": [
-              "f8402f6d-f9f0-4dbd-a28a-e35ccfb305fa",
-              "3007aec1-ff19-4834-a45e-e9e4bdd929c4"
             ]
           }
         },
@@ -44380,7 +44340,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-28T12:32:57+05:30",
+  "snapshotAt": "2026-12-28T13:13:47+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
