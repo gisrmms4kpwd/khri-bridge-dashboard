@@ -21066,9 +21066,7 @@ const dashboardData = {
           "new": true,
           "points": {
             "end": [
-              "17b4d2d2-8c64-44bf-b5f1-435199d950e3",
-              "1150925e-02b4-4981-8f31-95ebfe2ec66e",
-              "b2faa89f-70ae-4868-92de-903c5d126be8"
+              "1150925e-02b4-4981-8f31-95ebfe2ec66e"
             ],
             "start": [
               "3fded2d4-ad33-4115-8265-66e438a4fed3"
@@ -21389,21 +21387,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-22T17:29:28.904000+05:30",
-      "duplicateStructures": [
-        {
-          "name": "Panaikkulam bridge 1",
-          "type": "bridge",
-          "catalogId": null,
-          "bridgeId": "ALU_B_58",
-          "points": {
-            "end": [
-              "17b4d2d2-8c64-44bf-b5f1-435199d950e3",
-              "1150925e-02b4-4981-8f31-95ebfe2ec66e"
-            ]
-          }
-        }
-      ]
+      "completedAt": "2026-12-23T20:34:15.574000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Ernakulam",
@@ -44340,7 +44325,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-28T13:13:47+05:30",
+  "snapshotAt": "2026-12-28T13:16:51+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
