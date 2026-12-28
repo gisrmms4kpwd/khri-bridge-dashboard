@@ -26440,12 +26440,9 @@ const dashboardData = {
           "points": {
             "end": [
               "03f1d631-159b-4771-881f-300374e57e4a"
-            ],
-            "start": [
-              "0fa728a9-b78b-4e27-8c66-7100777c5259"
             ]
           },
-          "status": "Complete"
+          "status": "In progress"
         },
         {
           "name": "Vettilappara Bridge",
@@ -26455,9 +26452,12 @@ const dashboardData = {
           "points": {
             "end": [
               "f243d5c7-34e5-4a5d-8b6d-190cbeb34c21"
+            ],
+            "start": [
+              "0fa728a9-b78b-4e27-8c66-7100777c5259"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Vettukadavu Bridge",
@@ -44127,7 +44127,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-28T22:21:35+05:30",
+  "snapshotAt": "2026-12-28T22:28:04+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
