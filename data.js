@@ -15004,7 +15004,6 @@ const dashboardData = {
               "2c23090b-f457-40af-ab51-da7a68872899"
             ],
             "start": [
-              "e9747193-554b-4fc7-b2ed-7e80c42de4f4",
               "2f33a2de-383f-4440-8dd3-581c4d96996a"
             ]
           },
@@ -15245,8 +15244,7 @@ const dashboardData = {
               "f0bb79a6-68ac-473f-9ced-764ce024b008"
             ],
             "start": [
-              "bdd5ea26-e470-4890-b978-844017b5cfd8",
-              "d6ee082c-4850-499c-8f0d-152c5b167804"
+              "bdd5ea26-e470-4890-b978-844017b5cfd8"
             ]
           },
           "status": "Complete"
@@ -16278,8 +16276,7 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "5e9be72f-7397-4664-9750-752c6adb2be9",
-              "7aec7f21-77a1-478c-9d6d-62ca54fc72a1"
+              "5e9be72f-7397-4664-9750-752c6adb2be9"
             ],
             "start": [
               "b562c3e9-88bb-4bdc-be9d-394533f4fbf6"
@@ -17718,51 +17715,6 @@ const dashboardData = {
       ],
       "completedAt": "2026-12-18T21:49:13.314000+05:30",
       "duplicateStructures": [
-        {
-          "name": "Alummood Bridge",
-          "type": "bridge",
-          "catalogId": 1643,
-          "bridgeId": "KOT2_B_1",
-          "points": {
-            "start": [
-              "e9747193-554b-4fc7-b2ed-7e80c42de4f4",
-              "2f33a2de-383f-4440-8dd3-581c4d96996a"
-            ],
-            "end": [
-              "2c23090b-f457-40af-ab51-da7a68872899"
-            ]
-          }
-        },
-        {
-          "name": "Cheepunkal Bridge",
-          "type": "bridge",
-          "catalogId": 1659,
-          "bridgeId": "KOT2_B_24",
-          "points": {
-            "start": [
-              "bdd5ea26-e470-4890-b978-844017b5cfd8",
-              "d6ee082c-4850-499c-8f0d-152c5b167804"
-            ],
-            "end": [
-              "f0bb79a6-68ac-473f-9ced-764ce024b008"
-            ]
-          }
-        },
-        {
-          "name": "Manakkathazham Bridge",
-          "type": "bridge",
-          "catalogId": 1728,
-          "bridgeId": "KOT2_B_147",
-          "points": {
-            "start": [
-              "b562c3e9-88bb-4bdc-be9d-394533f4fbf6"
-            ],
-            "end": [
-              "5e9be72f-7397-4664-9750-752c6adb2be9",
-              "7aec7f21-77a1-478c-9d6d-62ca54fc72a1"
-            ]
-          }
-        },
         {
           "name": "Poovathumood Bridge",
           "type": "bridge",
@@ -35124,7 +35076,6 @@ const dashboardData = {
               "c10deaa8-ead1-4a95-b21d-4e3dc8283f35"
             ],
             "start": [
-              "f28ec0ba-f56f-48a2-b6d6-f05902e8a08c",
               "15810de1-58bd-4519-b1c3-70bb7c99befb"
             ]
           },
@@ -35898,21 +35849,6 @@ const dashboardData = {
             "start": [
               "9180ac9b-3c76-462c-bac6-4bcae09a7b29",
               "2ce98a81-3210-43cc-aba1-961af986540c"
-            ]
-          }
-        },
-        {
-          "name": "Koilery Bridge (Kammana road)",
-          "type": "bridge",
-          "catalogId": 2061,
-          "bridgeId": "PAD_B_82",
-          "points": {
-            "start": [
-              "f28ec0ba-f56f-48a2-b6d6-f05902e8a08c",
-              "15810de1-58bd-4519-b1c3-70bb7c99befb"
-            ],
-            "end": [
-              "c10deaa8-ead1-4a95-b21d-4e3dc8283f35"
             ]
           }
         }
@@ -44253,7 +44189,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-28T13:22:20+05:30",
+  "snapshotAt": "2026-12-28T13:33:39+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
