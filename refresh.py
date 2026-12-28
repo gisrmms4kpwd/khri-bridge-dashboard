@@ -33,6 +33,9 @@ EXACT_EXCLUDED_STRUCTURES = {
     for section, entries in DROPDOWN_EXCLUSIONS.items()
 }
 STRUCTURE_RENAMES = {
+    "padinjarethara": {
+        "koodalkkadavu bridge": "Koodalkkadavu Bridge – across Panamaram river",
+    },
     "thrissur": {
         "akamala": "Akamala ROB",
         "avanoou rob": "Athani ROB",
@@ -236,7 +239,7 @@ def map_features(database, sections, details):
             "type": "Feature",
             "geometry": {"type": "Point", "coordinates": [round(lon, 7), round(lat, 7)]},
             "properties": {
-                "pointId": point_id, "name": item["name"], "type": item["type"],
+                "pointId": point_id, "name": item["name"], "bridgeId": item["bridgeId"], "type": item["type"],
                 "pointType": point_type, "status": item["status"],
                 **{field: office[field] for field in ("division", "subdivision", "section")},
             },

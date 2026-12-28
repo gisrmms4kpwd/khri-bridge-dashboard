@@ -34562,10 +34562,10 @@ const dashboardData = {
       "subdivision": "Wayanad",
       "section": "Padinjarethara",
       "records": 82,
-      "bridges": 82,
-      "completed": 82,
+      "bridges": 83,
+      "completed": 83,
       "culverts": 0,
-      "newBridges": 0,
+      "newBridges": 1,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -34669,8 +34669,7 @@ const dashboardData = {
               "b6c042d9-256a-4d3b-ae0d-b3e0e630ea29"
             ],
             "start": [
-              "aca36bef-f9aa-4a2f-802e-1fa9f553c272",
-              "8708031e-08a2-44f7-8aaa-76946e4ddd08"
+              "aca36bef-f9aa-4a2f-802e-1fa9f553c272"
             ]
           },
           "status": "Complete"
@@ -35111,17 +35110,30 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Koodalkkadavu Bridge",
+          "name": "Koodalkkadavu Bridge \u2013 across Mananthavady river",
+          "type": "bridge",
+          "bridgeId": "PAD_B_L_3019",
+          "new": true,
+          "points": {
+            "end": [
+              "5e30273e-96ae-4b14-a729-ca4da2cff4d1"
+            ],
+            "start": [
+              "2ce98a81-3210-43cc-aba1-961af986540c"
+            ]
+          },
+          "status": "Complete"
+        },
+        {
+          "name": "Koodalkkadavu Bridge \u2013 across Panamaram river",
           "type": "bridge",
           "bridgeId": "PAD_B_41",
           "new": false,
           "points": {
             "end": [
-              "372b49b5-fb50-49b3-8e8a-809de46f28ac",
-              "5e30273e-96ae-4b14-a729-ca4da2cff4d1"
+              "372b49b5-fb50-49b3-8e8a-809de46f28ac"
             ],
             "start": [
-              "2ce98a81-3210-43cc-aba1-961af986540c",
               "9180ac9b-3c76-462c-bac6-4bcae09a7b29"
             ]
           },
@@ -35804,39 +35816,7 @@ const dashboardData = {
         }
       ],
       "completedAt": "2026-12-18T18:05:29.486000+05:30",
-      "duplicateStructures": [
-        {
-          "name": "Arimula Bridge",
-          "type": "bridge",
-          "catalogId": 2035,
-          "bridgeId": "PAD_B_24",
-          "points": {
-            "start": [
-              "aca36bef-f9aa-4a2f-802e-1fa9f553c272",
-              "8708031e-08a2-44f7-8aaa-76946e4ddd08"
-            ],
-            "end": [
-              "b6c042d9-256a-4d3b-ae0d-b3e0e630ea29"
-            ]
-          }
-        },
-        {
-          "name": "Koodalkkadavu Bridge",
-          "type": "bridge",
-          "catalogId": 2065,
-          "bridgeId": "PAD_B_41",
-          "points": {
-            "end": [
-              "372b49b5-fb50-49b3-8e8a-809de46f28ac",
-              "5e30273e-96ae-4b14-a729-ca4da2cff4d1"
-            ],
-            "start": [
-              "2ce98a81-3210-43cc-aba1-961af986540c",
-              "9180ac9b-3c76-462c-bac6-4bcae09a7b29"
-            ]
-          }
-        }
-      ]
+      "duplicateStructures": []
     },
     {
       "division": "Kozhikode",
@@ -44173,7 +44153,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-28T13:47:50+05:30",
+  "snapshotAt": "2026-12-28T14:01:36+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
