@@ -110,7 +110,7 @@
           || (sectionFilter.value && point.section !== sectionFilter.value)
           || (typeFilter.value && point.pointType !== typeFilter.value)
           || (structureFilter.value && point.type !== structureFilter.value)
-          || !`${point.name} ${point.pointId}`.toLowerCase().includes(query)) continue;
+          || !`${point.name} ${point.surveyName || ''} ${point.bridgeId || ''} ${point.pointId}`.toLowerCase().includes(query)) continue;
         const [lon, lat] = geometry.coordinates;
         const key = `${lat},${lon}`;
         if (!locations.has(key)) locations.set(key, { location: [lat, lon], items: [] });

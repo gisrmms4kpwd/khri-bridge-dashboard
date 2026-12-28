@@ -25017,7 +25017,7 @@ const dashboardData = {
       "bridges": 98,
       "completed": 97,
       "culverts": 0,
-      "newBridges": 4,
+      "newBridges": 3,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -25892,18 +25892,11 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "surveyName": "OLIPUKAZHA BRIDGE",
           "name": "Olippookazha bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
-          "name": "OLIPUKAZHA BRIDGE",
           "type": "bridge",
           "bridgeId": "CHA1_B_48",
-          "new": true,
+          "new": false,
           "points": {
             "end": [
               "371fa98e-cace-42ea-8060-53dba43bdbb4"

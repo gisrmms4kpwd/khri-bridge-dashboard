@@ -407,6 +407,7 @@ function renderStructures() {
     && (!status || (status === "incomplete" ? row.status !== "Complete" : row.status === status))
     && (structureLabel(row).toLowerCase().includes(query)
       || row.bridgeId?.toLowerCase().includes(query)
+      || row.surveyName?.toLowerCase().includes(query)
       || Object.values(row.points).flat().some(id => id.toLowerCase().includes(query)))
   );
   visibleStructures = shown;
@@ -429,6 +430,7 @@ function renderStructures() {
     const name = row.new ? `${label} (Outside the provided list)` : label;
     summary.append(element("strong", name), state, counts);
     const body = element("div", "", "structure-entry-body");
+    if (row.surveyName) body.append(element("p", "QField name: " + row.surveyName));
     if (!required.length) body.append(element("p", "Structure type is awaiting a QField entry."));
     for (const label of required) {
       const group = element("section", "", "point-group");

@@ -100,6 +100,7 @@ def survey_totals(database, baseline):
         ORDER BY p.fid
     """)
     points = []
+    survey_names = {}
     names_by_id = defaultdict(set)
     baseline_names = set(baseline)
     by_folded_name = defaultdict(set)
@@ -118,6 +119,10 @@ def survey_totals(database, baseline):
         if not section or kind not in {"bridge", "culvert"} or not (structure_id or name or catalog_name):
             raise ValueError(f"Survey point has no usable structure identity: {section}, {kind}")
         name = catalog_name or name
+        # The field team entered the name manually for this inventoried crossing.
+        if (section, kind, structure_id, clean(name)) == ("chalakudy", "bridge", "cha1_b_48", "olipukazha bridge"):
+            survey_names[section, kind, structure_id] = name
+            name = "Olippookazha bridge"
         candidates = by_folded_name[section, clean(name)]
         if (section, name) not in baseline_names and len(candidates) == 1:
             name = next(iter(candidates))
@@ -181,10 +186,13 @@ def survey_totals(database, baseline):
             totals[section]["culvertsCompleted"] += complete
         if identity[0] == "new":
             totals[section]["newBridges" if kind == "bridge" else "newCulverts"] += 1
+        bridge_id = bridge_ids.get((section, kind, identity))
+        survey_name = survey_names.get((section, kind, clean(bridge_id)))
         details[section].append({
+            **({"surveyName": survey_name} if survey_name else {}),
             "name": identity[1] if identity[0] == "baseline" else labels[section, kind, identity],
             "type": kind,
-            "bridgeId": bridge_ids.get((section, kind, identity)),
+            "bridgeId": bridge_id,
             "new": identity[0] == "new",
             "points": {point: point_details[section, kind, identity][point] for point in sorted(point_types & required)},
             "status": "Complete" if complete else "In progress",
@@ -240,6 +248,7 @@ def map_features(database, sections, details):
             "geometry": {"type": "Point", "coordinates": [round(lon, 7), round(lat, 7)]},
             "properties": {
                 "pointId": point_id, "name": item["name"], "bridgeId": item["bridgeId"], "type": item["type"],
+                **({"surveyName": item["surveyName"]} if "surveyName" in item else {}),
                 "pointType": point_type, "status": item["status"],
                 **{field: office[field] for field in ("division", "subdivision", "section")},
             },
