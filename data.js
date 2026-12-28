@@ -20170,7 +20170,7 @@ const dashboardData = {
       "section": "Aluva",
       "records": 57,
       "bridges": 61,
-      "completed": 60,
+      "completed": 61,
       "culverts": 2,
       "newBridges": 5,
       "newCulverts": 1,
@@ -20796,11 +20796,14 @@ const dashboardData = {
           "bridgeId": "ALU_B_58",
           "new": true,
           "points": {
+            "end": [
+              "b2faa89f-70ae-4868-92de-903c5d126be8"
+            ],
             "start": [
               "3fded2d4-ad33-4115-8265-66e438a4fed3"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Panaikulam Bridge 2",
@@ -21115,7 +21118,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": "2026-12-28T17:15:19.662000+05:30"
     },
     {
       "division": "Ernakulam",
@@ -43734,7 +43737,7 @@ const dashboardData = {
       "completedAt": "2026-12-16T20:19:25.877000+05:30"
     }
   ],
-  "snapshotAt": "2026-12-28T11:24:12+05:30",
+  "snapshotAt": "2026-12-28T12:07:48+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
