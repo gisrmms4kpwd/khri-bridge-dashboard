@@ -15633,11 +15633,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "cb4120eb-5809-47e9-a4cf-8a80a2b49d93",
               "e0d46ca7-fccb-40bf-a1a7-55934df28cea"
             ],
             "start": [
-              "5ff9189b-ffdd-401d-9957-4ece56937def",
               "fbb120bf-f2e6-4ad8-a763-e4b8ddc8db2d"
             ]
           },
@@ -16836,11 +16834,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "e738655a-c04e-4779-bc3b-d81111e2d2fd",
               "7f949829-ea43-45fc-907f-287abcbed65b"
             ],
             "start": [
-              "c2c71d56-32fb-4b3b-b553-3194486fe0b8",
               "5c147057-e433-4e13-a225-b00cb3ef0ccd"
             ]
           },
@@ -17124,11 +17120,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "702d7f60-64e4-4311-a76e-903f4e36d543",
               "0a62781a-6e53-4eaf-9964-cad9709a767f"
             ],
             "start": [
-              "2b3ce773-27f9-4663-a399-9225fa3e2159",
               "84bed2ef-2744-4a33-99bc-afef645e283b"
             ]
           },
@@ -17441,12 +17435,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "257eec1e-05b6-47f0-a066-c988c4aa7c4e",
-              "68502896-1754-47e6-a255-92eed1f60b4c"
+              "257eec1e-05b6-47f0-a066-c988c4aa7c4e"
             ],
             "start": [
-              "d87901e2-2cfc-4a3f-9415-b014db45be73",
-              "b41af1de-de9b-4286-95e5-7feccab52919"
+              "d87901e2-2cfc-4a3f-9415-b014db45be73"
             ]
           },
           "status": "Complete"
@@ -17753,70 +17745,6 @@ const dashboardData = {
             ],
             "end": [
               "f0bb79a6-68ac-473f-9ced-764ce024b008"
-            ]
-          }
-        },
-        {
-          "name": "VADAVATHOOR BRIDGE 2",
-          "type": "bridge",
-          "catalogId": 1805,
-          "bridgeId": "KOT2_B_26",
-          "points": {
-            "start": [
-              "d87901e2-2cfc-4a3f-9415-b014db45be73",
-              "b41af1de-de9b-4286-95e5-7feccab52919"
-            ],
-            "end": [
-              "257eec1e-05b6-47f0-a066-c988c4aa7c4e",
-              "68502896-1754-47e6-a255-92eed1f60b4c"
-            ]
-          }
-        },
-        {
-          "name": "Puthanthodu Bridge 1",
-          "type": "bridge",
-          "catalogId": 1784,
-          "bridgeId": "KOT2_B_44",
-          "points": {
-            "start": [
-              "2b3ce773-27f9-4663-a399-9225fa3e2159",
-              "84bed2ef-2744-4a33-99bc-afef645e283b"
-            ],
-            "end": [
-              "702d7f60-64e4-4311-a76e-903f4e36d543",
-              "0a62781a-6e53-4eaf-9964-cad9709a767f"
-            ]
-          }
-        },
-        {
-          "name": "Kalathilkkadavu Bridge",
-          "type": "bridge",
-          "catalogId": 1685,
-          "bridgeId": "KOT2_B_111",
-          "points": {
-            "start": [
-              "5ff9189b-ffdd-401d-9957-4ece56937def",
-              "fbb120bf-f2e6-4ad8-a763-e4b8ddc8db2d"
-            ],
-            "end": [
-              "cb4120eb-5809-47e9-a4cf-8a80a2b49d93",
-              "e0d46ca7-fccb-40bf-a1a7-55934df28cea"
-            ]
-          }
-        },
-        {
-          "name": "Parackalkadavu Bridge (Valiyapalam)",
-          "type": "bridge",
-          "catalogId": 1765,
-          "bridgeId": "KOT2_B_114",
-          "points": {
-            "start": [
-              "c2c71d56-32fb-4b3b-b553-3194486fe0b8",
-              "5c147057-e433-4e13-a225-b00cb3ef0ccd"
-            ],
-            "end": [
-              "e738655a-c04e-4779-bc3b-d81111e2d2fd",
-              "7f949829-ea43-45fc-907f-287abcbed65b"
             ]
           }
         },
@@ -44325,7 +44253,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-28T13:16:51+05:30",
+  "snapshotAt": "2026-12-28T13:22:20+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
