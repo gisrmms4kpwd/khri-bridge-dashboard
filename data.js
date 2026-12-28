@@ -16996,8 +16996,7 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "89bcb73f-9687-4027-91df-1bb501488f20",
-              "6231af76-f706-43e8-9d00-8dd0e8bce8c0"
+              "89bcb73f-9687-4027-91df-1bb501488f20"
             ],
             "start": [
               "c1636ede-9c55-4646-8a2a-f90a9ecc2820"
@@ -17715,21 +17714,6 @@ const dashboardData = {
       ],
       "completedAt": "2026-12-18T21:49:13.314000+05:30",
       "duplicateStructures": [
-        {
-          "name": "Poovathumood Bridge",
-          "type": "bridge",
-          "catalogId": 1776,
-          "bridgeId": "KOT2_B_152",
-          "points": {
-            "start": [
-              "c1636ede-9c55-4646-8a2a-f90a9ecc2820"
-            ],
-            "end": [
-              "89bcb73f-9687-4027-91df-1bb501488f20",
-              "6231af76-f706-43e8-9d00-8dd0e8bce8c0"
-            ]
-          }
-        },
         {
           "name": "Velormangalam bridge",
           "type": "bridge",
@@ -35137,8 +35121,8 @@ const dashboardData = {
               "5e30273e-96ae-4b14-a729-ca4da2cff4d1"
             ],
             "start": [
-              "9180ac9b-3c76-462c-bac6-4bcae09a7b29",
-              "2ce98a81-3210-43cc-aba1-961af986540c"
+              "2ce98a81-3210-43cc-aba1-961af986540c",
+              "9180ac9b-3c76-462c-bac6-4bcae09a7b29"
             ]
           },
           "status": "Complete"
@@ -35847,8 +35831,8 @@ const dashboardData = {
               "5e30273e-96ae-4b14-a729-ca4da2cff4d1"
             ],
             "start": [
-              "9180ac9b-3c76-462c-bac6-4bcae09a7b29",
-              "2ce98a81-3210-43cc-aba1-961af986540c"
+              "2ce98a81-3210-43cc-aba1-961af986540c",
+              "9180ac9b-3c76-462c-bac6-4bcae09a7b29"
             ]
           }
         }
@@ -44189,7 +44173,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-28T13:33:39+05:30",
+  "snapshotAt": "2026-12-28T13:47:50+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
