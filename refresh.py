@@ -85,7 +85,7 @@ def load_baseline(path):
 def survey_totals(database, baseline):
     records = database.execute("""
         SELECT p.section, p.structure_type, p.bridge_id, p.structure_name,
-               p.point_type, l.structure_name, p.point_id
+               p.point_type, l.structure_name, p.point_id, p.structure_catalog_id
         FROM bridge_survey_points AS p
         LEFT JOIN lookup_structure_name AS l ON p.structure_catalog_id = l.fid
         -- Synced empty forms may contain a generated point ID but no survey data.
@@ -102,7 +102,7 @@ def survey_totals(database, baseline):
     by_folded_name = defaultdict(set)
     for section, name in baseline:
         by_folded_name[section, clean(name)].add(name)
-    for section, kind, raw_id, name, point_type, catalog_name, point_id in records:
+    for section, kind, raw_id, name, point_type, catalog_name, point_id, catalog_id in records:
         section, kind = section_key(section), clean(kind)
         point_type = clean(point_type)
         structure_id = clean(raw_id)
@@ -121,14 +121,15 @@ def survey_totals(database, baseline):
         if (structure_id and (section, name) in baseline_names
                 and (section, kind, structure_id) not in OUTSIDE_INVENTORY_IDS):
             names_by_id[section, kind, structure_id].add(name)
-        points.append((section, kind, structure_id, name, point_type, str(point_id or "").strip(), str(raw_id or "").strip()))
+        points.append((section, kind, structure_id, name, point_type, str(point_id or "").strip(), str(raw_id or "").strip(), catalog_id))
 
     structures = defaultdict(set)
     point_details = defaultdict(lambda: defaultdict(list))
     labels = {}
     bridge_ids = {}
     listed_types = {}
-    for section, kind, structure_id, name, point_type, point_id, raw_id in points:
+    review_groups = {}
+    for section, kind, structure_id, name, point_type, point_id, raw_id, catalog_id in points:
         linked = names_by_id.get((section, kind, structure_id), set())
         if (section, kind, structure_id) in OUTSIDE_INVENTORY_IDS:
             identity = ("new", structure_id)
@@ -145,6 +146,18 @@ def survey_totals(database, baseline):
         required_types = {"start", "end"} if kind == "bridge" else {"central"}
         if point_type not in required_types:
             continue
+        # Inventory matching can combine different catalog entries under one bridge ID.
+        # Group the original points before that information is lost.
+        review_key = (section, kind, structure_id, catalog_id)
+        if not structure_id and catalog_id is None:
+            review_key = (section, kind, None, clean(name))
+        review = review_groups.setdefault(review_key, {
+            "name": name or raw_id, "type": kind, "catalogId": catalog_id,
+            "bridgeId": raw_id or None, "points": {},
+        })
+        ids = review["points"].setdefault(point_type, [])
+        if point_id not in ids:
+            ids.append(point_id)
         structures[section, kind, identity].add(point_type)
         point_details[section, kind, identity][point_type].append(point_id)
         labels.setdefault((section, kind, identity), name or structure_id)
@@ -179,7 +192,11 @@ def survey_totals(database, baseline):
             details[section].append({
                 "name": name, "type": kind, "bridgeId": None, "new": False, "points": {}, "status": "Not started",
             })
-    return totals, details
+    duplicates = defaultdict(list)
+    for (section, *rest), group in review_groups.items():
+        if any(len(ids) > 1 for ids in group["points"].values()):
+            duplicates[section].append(group)
+    return totals, details, duplicates
 
 
 def map_features(database, sections, details):
@@ -253,13 +270,14 @@ def refresh(survey, inventory, output, snapshot_at=None):
     if sections.keys() != targets.keys():
         raise ValueError("The inventory and dashboard section lists differ")
     with closing(sqlite3.connect(survey.resolve().as_uri() + "?mode=ro", uri=True)) as database:
-        totals, details = survey_totals(database, baseline)
+        totals, details, duplicates = survey_totals(database, baseline)
         if totals.keys() - sections.keys():
             raise ValueError(f"Survey records have unknown sections: {totals.keys() - sections.keys()}")
         features = list(map_features(database, sections, details))
         completion_dates = dict(section_completion_dates(database, details))
     for key, row in sections.items():
         row["records"] = targets[key]
+        row["duplicateStructures"] = duplicates[key]
         row["completedAt"] = completion_dates.get(key)
         for field in ("bridges", "completed", "culverts", "culvertsCompleted", "newBridges", "newCulverts"):
             row[field] = totals[key][field]

@@ -7,8 +7,8 @@
   <title>Bridge Survey Dashboard</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="print-watermark.css">
-  <script src="data.js" defer></script>
-  <script src="dashboard.js" defer></script>
+  <script src="data.js?v=catalog1" defer></script>
+  <script src="dashboard.js?v=catalog1" defer></script>
   <script src="survey-map.js" defer></script>
 </head>
 <body>
@@ -348,10 +348,10 @@
         </div>
       </section>
       <h3 id="duplication-detail-title">Points to review</h3>
-      <p id="duplication-point-id-help">Points are grouped by Bridge ID within each section. Review each repeated point type and include the exact Point ID selected for deletion in the Google Sheet.</p>
+      <p id="duplication-point-id-help">Within each section and structure type, the report groups points by Bridge ID, then by Structure Catalog ID. Points missing a catalog ID are reviewed separately under their Bridge ID. Review each repeated point type and include the exact Point ID selected for deletion in the Google Sheet.</p>
       <div id="duplication-table" class="table-scroll" tabindex="0" aria-label="Bridges and culverts with duplicate survey points">
         <table id="duplication-rows">
-          <thead><tr><th scope="col">Structure</th><th scope="col">Bridge ID</th><th scope="col">Type</th><th scope="col" class="number">Start points</th><th scope="col" class="number">End points</th><th scope="col" class="number">Central points</th><th scope="col" class="number">Duplicate points</th><th scope="col">Point IDs for review</th></tr></thead>
+          <thead><tr><th scope="col">Structure</th><th scope="col">Bridge ID</th><th scope="col">Structure Catalog ID</th><th scope="col">Type</th><th scope="col" class="number">Start points</th><th scope="col" class="number">End points</th><th scope="col" class="number">Central points</th><th scope="col" class="number">Duplicate points</th><th scope="col">Point IDs for review</th></tr></thead>
         </table>
       </div>
     </section>

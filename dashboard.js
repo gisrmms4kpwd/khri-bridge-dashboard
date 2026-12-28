@@ -907,27 +907,9 @@ for (const [key, [label, offices]] of [["divisions", notStartedGroups[0]], ["sub
   }, "All have started.");
 }
 
-function structuresByBridgeId(structures) {
-  const groups = new Map();
-  for (const row of structures) {
-    // Rows without an assigned ID keep their own survey points.
-    const key = row.bridgeId ? `${row.type}:${row.bridgeId.trim().toUpperCase()}` : row;
-    if (!groups.has(key)) groups.set(key, { ...row, points: {} });
-    const group = groups.get(key);
-    for (const [type, points] of Object.entries(row.points)) {
-      const combined = group.points[type] ?? [];
-      for (const id of points) {
-        if (!id || !combined.includes(id)) combined.push(id);
-      }
-      group.points[type] = combined;
-    }
-  }
-  return [...groups.values()];
-}
-
 const duplicationGroups = sections.map(section => ({
   section,
-  structures: structuresByBridgeId(section.structures)
+  structures: section.duplicateStructures
   .map(row => ({
     row,
     start: row.points.start?.length ?? 0,
@@ -956,7 +938,7 @@ for (const { section, structures, pointCount } of duplicationGroups) {
   const group = duplicationRows.createTBody();
   const heading = element("th", section.section);
   heading.scope = "rowgroup";
-  heading.colSpan = 8;
+  heading.colSpan = 9;
   heading.tabIndex = -1;
   duplicationHeadings.push(heading);
   heading.append(element("span", `${section.division} / ${section.subdivision} · ${format.format(structures.length)} ${structures.length === 1 ? "structure" : "structures"} · ${format.format(pointCount)} duplicate ${pointCount === 1 ? "point" : "points"}`));
@@ -979,7 +961,8 @@ for (const { section, structures, pointCount } of duplicationGroups) {
       for (const id of ids) list.append(element("li", id || "Point ID unavailable"));
       pointIds.append(element("strong", label), list);
     }
-    group.insertRow().append(name, element("td", row.bridgeId ?? "—"), element("td", structureTypeLabels[row.type]),
+    group.insertRow().append(name, element("td", row.bridgeId ?? "—"),
+      element("td", row.catalogId ?? "Unavailable"), element("td", structureTypeLabels[row.type]),
       element("td", isBridge ? start : "—", "number"), element("td", isBridge ? end : "—", "number"),
       element("td", isBridge ? "—" : central, "number"),
       element("td", format.format(duplicates), "number"), pointIds);

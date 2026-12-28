@@ -860,7 +860,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-14T18:55:29.489000+05:30"
+      "completedAt": "2026-12-14T18:55:29.489000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Alappuzha",
@@ -1220,7 +1221,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-15T19:47:13.920000+05:30"
+      "completedAt": "2026-12-15T19:47:13.920000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Alappuzha",
@@ -2192,7 +2194,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-21T17:13:09.945000+05:30"
+      "completedAt": "2026-12-21T17:13:09.945000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Alappuzha",
@@ -4295,7 +4298,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-17T21:54:23.154000+05:30"
+      "completedAt": "2026-12-17T21:54:23.154000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Alappuzha",
@@ -4748,7 +4752,7 @@ const dashboardData = {
         {
           "name": "Karakkakuzhy bridge",
           "type": "bridge",
-          "bridgeId": "PAT_B_78",
+          "bridgeId": "PAT_B_L_325",
           "new": false,
           "points": {
             "end": [
@@ -4958,7 +4962,7 @@ const dashboardData = {
         {
           "name": "Kuzhimannil bridge",
           "type": "bridge",
-          "bridgeId": "PAT_B_75",
+          "bridgeId": "PAT_B_L_339",
           "new": false,
           "points": {
             "end": [
@@ -5026,7 +5030,7 @@ const dashboardData = {
         {
           "name": "Mancod bridge",
           "type": "bridge",
-          "bridgeId": "PAT_B_77",
+          "bridgeId": "PAT_B_L_344",
           "new": false,
           "points": {
             "end": [
@@ -5071,7 +5075,7 @@ const dashboardData = {
         {
           "name": "Meenmuttickal bridge",
           "type": "bridge",
-          "bridgeId": "PAT_B_76",
+          "bridgeId": "PAT_B_L_347",
           "new": false,
           "points": {
             "end": [
@@ -5764,7 +5768,8 @@ const dashboardData = {
           "status": "Not started"
         }
       ],
-      "completedAt": null
+      "completedAt": null,
+      "duplicateStructures": []
     },
     {
       "division": "Alappuzha",
@@ -7291,7 +7296,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-18T18:58:04.502000+05:30"
+      "completedAt": "2026-12-18T18:58:04.502000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Thiruvananthapuram",
@@ -7528,7 +7534,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-15T20:33:07.730000+05:30"
+      "completedAt": "2026-12-15T20:33:07.730000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Thiruvananthapuram",
@@ -7714,7 +7721,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-14T17:04:08.419000+05:30"
+      "completedAt": "2026-12-14T17:04:08.419000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Thiruvananthapuram",
@@ -8029,7 +8037,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-17T17:04:12.656000+05:30"
+      "completedAt": "2026-12-17T17:04:12.656000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Thiruvananthapuram",
@@ -9589,7 +9598,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-15T21:29:45.507000+05:30"
+      "completedAt": "2026-12-15T21:29:45.507000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Thiruvananthapuram",
@@ -10621,7 +10631,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-23T18:31:55.262000+05:30"
+      "completedAt": "2026-12-23T18:31:55.262000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Thiruvananthapuram",
@@ -11686,7 +11697,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-23T18:27:08.639000+05:30"
+      "completedAt": "2026-12-23T18:27:08.639000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Thiruvananthapuram",
@@ -12769,7 +12781,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-17T19:27:31.004000+05:30"
+      "completedAt": "2026-12-17T19:27:31.004000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Kottayam",
@@ -14838,7 +14851,121 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-18T22:28:15.237000+05:30"
+      "completedAt": "2026-12-18T22:28:15.237000+05:30",
+      "duplicateStructures": [
+        {
+          "name": "Kuttickl Bridge",
+          "type": "bridge",
+          "catalogId": 1557,
+          "bridgeId": "CHA2_B_13",
+          "points": {
+            "start": [
+              "c9de97cd-3234-4609-a5da-a3ca4121e541",
+              "4118aec0-4506-4290-a90e-db1c7dbdc6f2"
+            ],
+            "end": [
+              "952df1b3-b27f-4e7b-8948-b6294cc82f1c",
+              "66105b02-5912-48d1-a8df-60749b59fc00"
+            ]
+          }
+        },
+        {
+          "name": "Pathiyapilly kadavu palam",
+          "type": "bridge",
+          "catalogId": 1607,
+          "bridgeId": "CHA2_B_35",
+          "points": {
+            "start": [
+              "0ac95257-eb07-41b7-a1ad-2fd892c015c1",
+              "5afef748-7e76-4078-920b-d0512e67ae7d"
+            ],
+            "end": [
+              "d3dcd400-3142-4236-9fa0-af5ee09f971b",
+              "b32f971c-aee6-4406-a813-1ee1a30e83cb"
+            ]
+          }
+        },
+        {
+          "name": "Injappara Bridge",
+          "type": "bridge",
+          "catalogId": 1530,
+          "bridgeId": "CHA2_B_69",
+          "points": {
+            "start": [
+              "9cca69f5-522c-4fb4-aec5-1992e572e80a",
+              "222f1d7a-6cf7-42fe-aedd-bb19ac7fb44e"
+            ],
+            "end": [
+              "548f47ca-829f-4896-8b02-28c6ab8282d2",
+              "214d5635-858b-4784-94ce-9432634f9bbe"
+            ]
+          }
+        },
+        {
+          "name": "Karinattuvala bridge",
+          "type": "bridge",
+          "catalogId": 1542,
+          "bridgeId": "CHA2_B_98",
+          "points": {
+            "start": [
+              "849a5aec-8924-4d86-8d79-3e4ad7ad9765",
+              "7652e4ad-ddfc-48bf-8b0a-a9c0381b8f3b"
+            ],
+            "end": [
+              "7d33cd33-99c5-4484-b6e0-893b5dcee56f",
+              "bce20285-282c-4501-9b89-4c0cdf0386bc"
+            ]
+          }
+        },
+        {
+          "name": "Kumaramkary Bridge",
+          "type": "bridge",
+          "catalogId": 1553,
+          "bridgeId": "CHA2_B_99",
+          "points": {
+            "start": [
+              "c39de4ef-d020-43ae-b5ba-c761930a4b79",
+              "ea26ff67-c16d-4f7d-ac62-5d9af8df18ef"
+            ],
+            "end": [
+              "05f5cfc1-0627-4af4-87f7-b83a2168355e",
+              "3be9b109-a806-4800-acb3-7f97ca06b628"
+            ]
+          }
+        },
+        {
+          "name": "chalamattom bridge",
+          "type": "bridge",
+          "catalogId": 1519,
+          "bridgeId": "CHA2_B_111",
+          "points": {
+            "start": [
+              "4b619e5e-400b-4706-92d8-2dfbcbd3bd13",
+              "eb46d111-ea8d-43c6-9eff-4c9dacb73d08"
+            ],
+            "end": [
+              "7d0f98d2-8216-4983-8ea8-22dbea4afdd7",
+              "13e491a4-5e04-4303-b1b1-97544e26cc4e"
+            ]
+          }
+        },
+        {
+          "name": "Aricathodu bridge (moonilavu bridge)",
+          "type": "bridge",
+          "catalogId": 1515,
+          "bridgeId": "CHA2_B_113",
+          "points": {
+            "start": [
+              "f7a0ab78-750d-4a20-ac18-72b760ad7bbb",
+              "4fec342a-7a9d-47a2-ada4-8b698af3eb8e"
+            ],
+            "end": [
+              "5d52d78a-5219-415b-93dc-791ef1daf298",
+              "33d5e3b5-751e-4dfd-9702-1f796a575e1e"
+            ]
+          }
+        }
+      ]
     },
     {
       "division": "Kottayam",
@@ -17597,7 +17724,149 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-18T21:49:13.314000+05:30"
+      "completedAt": "2026-12-18T21:49:13.314000+05:30",
+      "duplicateStructures": [
+        {
+          "name": "Alummood Bridge",
+          "type": "bridge",
+          "catalogId": 1643,
+          "bridgeId": "KOT2_B_1",
+          "points": {
+            "start": [
+              "e9747193-554b-4fc7-b2ed-7e80c42de4f4",
+              "2f33a2de-383f-4440-8dd3-581c4d96996a"
+            ],
+            "end": [
+              "2c23090b-f457-40af-ab51-da7a68872899"
+            ]
+          }
+        },
+        {
+          "name": "Cheepunkal Bridge",
+          "type": "bridge",
+          "catalogId": 1659,
+          "bridgeId": "KOT2_B_24",
+          "points": {
+            "start": [
+              "bdd5ea26-e470-4890-b978-844017b5cfd8",
+              "d6ee082c-4850-499c-8f0d-152c5b167804"
+            ],
+            "end": [
+              "f0bb79a6-68ac-473f-9ced-764ce024b008"
+            ]
+          }
+        },
+        {
+          "name": "VADAVATHOOR BRIDGE 2",
+          "type": "bridge",
+          "catalogId": 1805,
+          "bridgeId": "KOT2_B_26",
+          "points": {
+            "start": [
+              "d87901e2-2cfc-4a3f-9415-b014db45be73",
+              "b41af1de-de9b-4286-95e5-7feccab52919"
+            ],
+            "end": [
+              "257eec1e-05b6-47f0-a066-c988c4aa7c4e",
+              "68502896-1754-47e6-a255-92eed1f60b4c"
+            ]
+          }
+        },
+        {
+          "name": "Puthanthodu Bridge 1",
+          "type": "bridge",
+          "catalogId": 1784,
+          "bridgeId": "KOT2_B_44",
+          "points": {
+            "start": [
+              "2b3ce773-27f9-4663-a399-9225fa3e2159",
+              "84bed2ef-2744-4a33-99bc-afef645e283b"
+            ],
+            "end": [
+              "702d7f60-64e4-4311-a76e-903f4e36d543",
+              "0a62781a-6e53-4eaf-9964-cad9709a767f"
+            ]
+          }
+        },
+        {
+          "name": "Kalathilkkadavu Bridge",
+          "type": "bridge",
+          "catalogId": 1685,
+          "bridgeId": "KOT2_B_111",
+          "points": {
+            "start": [
+              "5ff9189b-ffdd-401d-9957-4ece56937def",
+              "fbb120bf-f2e6-4ad8-a763-e4b8ddc8db2d"
+            ],
+            "end": [
+              "cb4120eb-5809-47e9-a4cf-8a80a2b49d93",
+              "e0d46ca7-fccb-40bf-a1a7-55934df28cea"
+            ]
+          }
+        },
+        {
+          "name": "Parackalkadavu Bridge (Valiyapalam)",
+          "type": "bridge",
+          "catalogId": 1765,
+          "bridgeId": "KOT2_B_114",
+          "points": {
+            "start": [
+              "c2c71d56-32fb-4b3b-b553-3194486fe0b8",
+              "5c147057-e433-4e13-a225-b00cb3ef0ccd"
+            ],
+            "end": [
+              "e738655a-c04e-4779-bc3b-d81111e2d2fd",
+              "7f949829-ea43-45fc-907f-287abcbed65b"
+            ]
+          }
+        },
+        {
+          "name": "Manakkathazham Bridge",
+          "type": "bridge",
+          "catalogId": 1728,
+          "bridgeId": "KOT2_B_147",
+          "points": {
+            "start": [
+              "b562c3e9-88bb-4bdc-be9d-394533f4fbf6"
+            ],
+            "end": [
+              "5e9be72f-7397-4664-9750-752c6adb2be9",
+              "7aec7f21-77a1-478c-9d6d-62ca54fc72a1"
+            ]
+          }
+        },
+        {
+          "name": "Poovathumood Bridge",
+          "type": "bridge",
+          "catalogId": 1776,
+          "bridgeId": "KOT2_B_152",
+          "points": {
+            "start": [
+              "c1636ede-9c55-4646-8a2a-f90a9ecc2820"
+            ],
+            "end": [
+              "89bcb73f-9687-4027-91df-1bb501488f20",
+              "6231af76-f706-43e8-9d00-8dd0e8bce8c0"
+            ]
+          }
+        },
+        {
+          "name": "Velormangalam bridge",
+          "type": "bridge",
+          "catalogId": 1819,
+          "bridgeId": "KOT2_B_171",
+          "points": {
+            "start": [
+              "11a11702-b5cb-4d68-9cb6-75b86a403545",
+              "2e53b168-9b06-4160-b50c-ab88f990fe0e"
+            ],
+            "end": [
+              "01322971-8460-44b9-8816-0da15d26d41e",
+              "7d9663d2-2601-440a-8217-0b0e39109a62"
+            ]
+          }
+        }
+      ]
     },
     {
       "division": "Kottayam",
@@ -18662,7 +18931,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-19T03:37:59.656000+05:30"
+      "completedAt": "2026-12-19T03:37:59.656000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Kottayam",
@@ -20162,7 +20432,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-19T18:12:52.956000+05:30"
+      "completedAt": "2026-12-19T18:12:52.956000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Ernakulam",
@@ -20780,9 +21051,7 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "9b249d9a-46be-4785-9a4f-d2c807125852",
-              "17b4d2d2-8c64-44bf-b5f1-435199d950e3",
-              "1150925e-02b4-4981-8f31-95ebfe2ec66e"
+              "9b249d9a-46be-4785-9a4f-d2c807125852"
             ],
             "start": [
               "f031de48-0f89-417a-ac34-9bd8201b91fb"
@@ -20797,6 +21066,8 @@ const dashboardData = {
           "new": true,
           "points": {
             "end": [
+              "17b4d2d2-8c64-44bf-b5f1-435199d950e3",
+              "1150925e-02b4-4981-8f31-95ebfe2ec66e",
               "b2faa89f-70ae-4868-92de-903c5d126be8"
             ],
             "start": [
@@ -21118,7 +21389,21 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-28T17:15:19.662000+05:30"
+      "completedAt": "2026-12-22T17:29:28.904000+05:30",
+      "duplicateStructures": [
+        {
+          "name": "Panaikkulam bridge 1",
+          "type": "bridge",
+          "catalogId": null,
+          "bridgeId": "ALU_B_58",
+          "points": {
+            "end": [
+              "17b4d2d2-8c64-44bf-b5f1-435199d950e3",
+              "1150925e-02b4-4981-8f31-95ebfe2ec66e"
+            ]
+          }
+        }
+      ]
     },
     {
       "division": "Ernakulam",
@@ -21748,7 +22033,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-11T21:55:15.228000+05:30"
+      "completedAt": "2026-12-11T21:55:15.228000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Ernakulam",
@@ -23556,7 +23842,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": null,
+      "duplicateStructures": []
     },
     {
       "division": "Ernakulam",
@@ -24426,7 +24713,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-26T17:02:42.185000+05:30"
+      "completedAt": "2026-12-26T17:02:42.185000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Ernakulam",
@@ -24888,17 +25176,18 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-21T20:16:08.109000+05:30"
+      "completedAt": "2026-12-21T20:16:08.109000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Ernakulam",
       "subdivision": "Thrissur",
       "section": "Chalakudy",
       "records": 95,
-      "bridges": 97,
+      "bridges": 98,
       "completed": 97,
       "culverts": 0,
-      "newBridges": 3,
+      "newBridges": 4,
       "newCulverts": 0,
       "culvertsCompleted": 0,
       "structures": [
@@ -25115,7 +25404,7 @@ const dashboardData = {
         {
           "name": "Divine Nagar Railway Over Bridge",
           "type": "bridge",
-          "bridgeId": "CHA1_B_60",
+          "bridgeId": "CHA1_B_L_811",
           "new": false,
           "points": {
             "end": [
@@ -25858,7 +26147,7 @@ const dashboardData = {
         {
           "name": "Pathadipalam Bridge",
           "type": "bridge",
-          "bridgeId": "CHA1_B_61",
+          "bridgeId": "CHA1_B_L_860",
           "new": false,
           "points": {
             "end": [
@@ -26113,11 +26402,10 @@ const dashboardData = {
         {
           "name": "Thanissery Bridge ( KLDC )",
           "type": "bridge",
-          "bridgeId": "CHA1_B_62",
+          "bridgeId": "CHA1_B_L_877",
           "new": false,
           "points": {
             "end": [
-              "03f1d631-159b-4771-881f-300374e57e4a",
               "45b66543-fa54-4f0f-a8bf-68e3194a1fa3"
             ],
             "start": [
@@ -26322,6 +26610,18 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "name": "vettilapara bridge 2",
+          "type": "bridge",
+          "bridgeId": "CHA1_B_62",
+          "new": true,
+          "points": {
+            "end": [
+              "03f1d631-159b-4771-881f-300374e57e4a"
+            ]
+          },
+          "status": "In progress"
+        },
+        {
           "name": "Vettilappara Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_890",
@@ -26367,7 +26667,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": null,
+      "duplicateStructures": []
     },
     {
       "division": "Ernakulam",
@@ -26892,7 +27193,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-16T21:47:28.592000+05:30"
+      "completedAt": "2026-12-16T21:47:28.592000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Ernakulam",
@@ -28179,7 +28481,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-22T18:11:06.222000+05:30"
+      "completedAt": "2026-12-22T18:11:06.222000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Palakkad",
@@ -29866,7 +30169,100 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-17T22:05:13.593000+05:30"
+      "completedAt": "2026-12-17T22:05:13.593000+05:30",
+      "duplicateStructures": [
+        {
+          "name": "Perakamanna Bridge",
+          "type": "bridge",
+          "catalogId": 2198,
+          "bridgeId": "MAN1_B_1",
+          "points": {
+            "start": [
+              "7d64535f-5c42-4db5-8760-d2602f05a465",
+              "da4fe4ae-49cd-4e9a-a427-0f4bd9a7c0df"
+            ],
+            "end": [
+              "7c3394ab-a2a6-42c5-8d42-8b93a9954b9d"
+            ]
+          }
+        },
+        {
+          "name": "Kallamoola Bridge",
+          "type": "bridge",
+          "catalogId": 2144,
+          "bridgeId": "MAN1_B_4",
+          "points": {
+            "start": [
+              "60d31446-e4e9-461a-ac67-1835a2d35cfa",
+              "2926c06c-cce7-4cbf-896b-6c257fdd1b94"
+            ],
+            "end": [
+              "eb93e912-0c5e-4e85-8c8d-1508903f5c44",
+              "49e429bb-acf4-4375-9741-650b57ceac00"
+            ]
+          }
+        },
+        {
+          "name": "Kadungallur small Bridge",
+          "type": "bridge",
+          "catalogId": 2139,
+          "bridgeId": "MAN1_B_5",
+          "points": {
+            "start": [
+              "37779bbb-8b65-4cbe-afe8-7f192ab41f8b"
+            ],
+            "end": [
+              "76b8e96a-28c4-47ed-a00b-7e5946af6ec0",
+              "a7fac99c-c954-4b53-9c5e-2ef7a72eff97"
+            ]
+          }
+        },
+        {
+          "name": "Panakkad Bridge",
+          "type": "bridge",
+          "catalogId": 2190,
+          "bridgeId": "MAN1_B_47",
+          "points": {
+            "start": [
+              "25fa8c89-ba6e-48ec-a690-a20c36983cf2"
+            ],
+            "end": [
+              "deeba3a0-0b65-4517-b9a8-6818c4ea6176",
+              "0b5e8e59-6859-4ac5-8df0-5edfda244c4b"
+            ]
+          }
+        },
+        {
+          "name": "Thootha Bridge",
+          "type": "bridge",
+          "catalogId": 2212,
+          "bridgeId": "MAN1_B_L_2212",
+          "points": {
+            "start": [
+              "0c09f343-648f-4342-9022-e0cd9c68732a",
+              "5e28796a-b0a5-40bc-a3c5-27d868f5454d"
+            ],
+            "end": [
+              "273dba4f-97f2-4ad2-9f01-b414cb587c7f"
+            ]
+          }
+        },
+        {
+          "name": "Pathikkuzhi Bridge",
+          "type": "bridge",
+          "catalogId": 2197,
+          "bridgeId": "MAN1_B_85",
+          "points": {
+            "end": [
+              "796720e4-d0ab-43ef-89e9-1af5e39aebe4",
+              "611c55e6-ac9c-4e3d-87d0-337fa11c8efe"
+            ],
+            "start": [
+              "274d9364-d659-4693-8c83-339160c601dc"
+            ]
+          }
+        }
+      ]
     },
     {
       "division": "Palakkad",
@@ -30826,7 +31222,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-12T19:28:05.297000+05:30"
+      "completedAt": "2026-12-12T19:28:05.297000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Palakkad",
@@ -31936,7 +32333,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-14T00:56:01.484000+05:30"
+      "completedAt": "2026-12-14T00:56:01.484000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Palakkad",
@@ -33571,7 +33969,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-16T18:45:18.598000+05:30"
+      "completedAt": "2026-12-16T18:45:18.598000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Palakkad",
@@ -34306,7 +34705,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-15T19:55:53.863000+05:30"
+      "completedAt": "2026-12-15T19:55:53.863000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Kozhikode",
@@ -35561,7 +35961,89 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-18T18:05:29.486000+05:30"
+      "completedAt": "2026-12-18T18:05:29.486000+05:30",
+      "duplicateStructures": [
+        {
+          "name": "Arimula Bridge",
+          "type": "bridge",
+          "catalogId": 2035,
+          "bridgeId": "PAD_B_24",
+          "points": {
+            "start": [
+              "aca36bef-f9aa-4a2f-802e-1fa9f553c272",
+              "8708031e-08a2-44f7-8aaa-76946e4ddd08"
+            ],
+            "end": [
+              "b6c042d9-256a-4d3b-ae0d-b3e0e630ea29"
+            ]
+          }
+        },
+        {
+          "name": "Koilery Bridge",
+          "type": "bridge",
+          "catalogId": 2060,
+          "bridgeId": "PAD_B_38",
+          "points": {
+            "start": [
+              "fedc459a-ef9e-474a-88e7-faac748aa2b7",
+              "7833798c-417c-4b05-8606-a4d5a4c22144"
+            ],
+            "end": [
+              "72bba840-fbf4-4630-ba33-520b29d6a4a2",
+              "857501b5-a8cd-47a7-b8de-eb9e076a6dc5"
+            ]
+          }
+        },
+        {
+          "name": "Koodalkkadavu Bridge",
+          "type": "bridge",
+          "catalogId": 2065,
+          "bridgeId": "PAD_B_41",
+          "points": {
+            "end": [
+              "372b49b5-fb50-49b3-8e8a-809de46f28ac",
+              "5e30273e-96ae-4b14-a729-ca4da2cff4d1"
+            ],
+            "start": [
+              "9180ac9b-3c76-462c-bac6-4bcae09a7b29",
+              "2ce98a81-3210-43cc-aba1-961af986540c"
+            ]
+          }
+        },
+        {
+          "name": "Bridge at Vellamunda Thondarnad boarder",
+          "type": "bridge",
+          "catalogId": 2039,
+          "bridgeId": "PAD_B_79",
+          "points": {
+            "end": [
+              "aac0745d-1eec-4652-beb1-9209743e7c1a",
+              "1236651a-ab45-4b9c-8269-5c02080076cf",
+              "eda66747-49fb-4d03-b123-47b8591b19c9",
+              "ec3c17dc-728e-4513-9a2e-e3d1b8bf1018"
+            ],
+            "start": [
+              "f8402f6d-f9f0-4dbd-a28a-e35ccfb305fa",
+              "3007aec1-ff19-4834-a45e-e9e4bdd929c4"
+            ]
+          }
+        },
+        {
+          "name": "Koilery Bridge (Kammana road)",
+          "type": "bridge",
+          "catalogId": 2061,
+          "bridgeId": "PAD_B_82",
+          "points": {
+            "start": [
+              "f28ec0ba-f56f-48a2-b6d6-f05902e8a08c",
+              "15810de1-58bd-4519-b1c3-70bb7c99befb"
+            ],
+            "end": [
+              "c10deaa8-ead1-4a95-b21d-4e3dc8283f35"
+            ]
+          }
+        }
+      ]
     },
     {
       "division": "Kozhikode",
@@ -36539,7 +37021,40 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-16T16:51:20.122000+05:30"
+      "completedAt": "2026-12-16T16:51:20.122000+05:30",
+      "duplicateStructures": [
+        {
+          "name": "Panniyankara ROB",
+          "type": "bridge",
+          "catalogId": 1864,
+          "bridgeId": "KOZ_B_17",
+          "points": {
+            "start": [
+              "f0ee4fcd-4701-4867-8de6-ab70dc4c9c4c"
+            ],
+            "end": [
+              "98bdcde0-2c23-4ac3-8a0b-b9a83a9f1494",
+              "0960662f-a97d-442b-8d85-fbae6b82c36f"
+            ]
+          }
+        },
+        {
+          "name": "Chembra Bridge",
+          "type": "bridge",
+          "catalogId": 1833,
+          "bridgeId": "KOZ_B_22",
+          "points": {
+            "start": [
+              "d4eb0e51-84d2-4338-90fd-6a17d3eeb661",
+              "0153ae06-1180-40d7-88df-e56312dfeec4"
+            ],
+            "end": [
+              "42331d79-a145-442a-96a0-504c604da4d3",
+              "c135d3c9-8eac-48b5-83c4-c6c93a85c48e"
+            ]
+          }
+        }
+      ]
     },
     {
       "division": "Kozhikode",
@@ -37583,7 +38098,64 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null
+      "completedAt": null,
+      "duplicateStructures": [
+        {
+          "name": "Choyimadam Bridge",
+          "type": "bridge",
+          "catalogId": 1883,
+          "bridgeId": "THI2_B_13",
+          "points": {
+            "start": [
+              "62724edf-8ad2-4e66-8765-e6da9fba2d94",
+              "e18aa448-0c5b-4108-b455-4c43e795c75d"
+            ],
+            "end": [
+              "61c296ab-97cf-4fe2-bdd5-a8df93dfe3bd",
+              "d455dad1-196b-4923-80c9-7a90a4ab2879"
+            ]
+          }
+        },
+        {
+          "name": "Parakkadavu Bridge",
+          "type": "bridge",
+          "catalogId": 1921,
+          "bridgeId": "THI2_B_17",
+          "points": {
+            "start": [
+              "103bc937-5afa-4719-9c17-18fe095cb618",
+              "e3a10ca1-b7e7-448e-b19a-d06e0703b575"
+            ]
+          }
+        },
+        {
+          "name": "Pulikkayam BRIDGE",
+          "type": "bridge",
+          "catalogId": 1926,
+          "bridgeId": "THI2_B_52",
+          "points": {
+            "start": [
+              "d4f0abc8-eed8-4ecb-985a-89834e31b67c",
+              "9fab17f3-bf2e-4647-b9f6-1bd5daf31a7c"
+            ]
+          }
+        },
+        {
+          "name": "Mukkamkadavu Bridge",
+          "type": "bridge",
+          "catalogId": 1912,
+          "bridgeId": "THI2_B_58",
+          "points": {
+            "start": [
+              "273226e8-a93c-4b23-aa07-09fd779ecceb"
+            ],
+            "end": [
+              "e893d0de-c742-4023-a4e9-9e46b6a85998",
+              "7d32096d-027f-48d1-b4ac-3516c9c89607"
+            ]
+          }
+        }
+      ]
     },
     {
       "division": "Kozhikode",
@@ -38637,7 +39209,72 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-16T22:00:08.285000+05:30"
+      "completedAt": "2026-12-16T22:00:08.285000+05:30",
+      "duplicateStructures": [
+        {
+          "name": "Kalleri bridge (old)",
+          "type": "bridge",
+          "catalogId": 1967,
+          "bridgeId": "VAT_B_14",
+          "points": {
+            "start": [
+              "f2611b99-a166-4639-9fe6-4707f342edfb"
+            ],
+            "end": [
+              "d39b5768-faa4-439a-9f4f-2566286c9c05",
+              "065fc0d6-f415-4349-86bd-ae3a430484f2"
+            ]
+          }
+        },
+        {
+          "name": "kanninada bridge",
+          "type": "bridge",
+          "catalogId": 1968,
+          "bridgeId": "VAT_B_15",
+          "points": {
+            "start": [
+              "a2a708fb-2745-4a04-93d4-02d485b32045",
+              "262543b7-f5d4-4f06-a955-b5d78e33f06c"
+            ],
+            "end": [
+              "4f14b0d0-d894-4479-80cc-ab5f5bfeb361",
+              "c60b7177-df3d-409d-a866-bfd22fc2d6ad"
+            ]
+          }
+        },
+        {
+          "name": "Kuningad Bridge",
+          "type": "bridge",
+          "catalogId": 1978,
+          "bridgeId": "VAT_B_16",
+          "points": {
+            "start": [
+              "e1edee65-ebdb-409f-bb07-3b547257a384",
+              "56a8b633-082d-4c0c-92d3-31f9c576b0f7"
+            ],
+            "end": [
+              "03033156-337a-4f0e-9959-d641fd124fa2",
+              "1f3ec7b3-33e1-4ceb-a867-4832f37131bd"
+            ]
+          }
+        },
+        {
+          "name": "Karuvannur bridge",
+          "type": "bridge",
+          "catalogId": 1971,
+          "bridgeId": "VAT_B_17",
+          "points": {
+            "start": [
+              "cfa409c7-2265-4979-97a2-c91cd7d41cf0",
+              "e1075f0e-00ab-4fc9-9b29-72c3eb2f1613"
+            ],
+            "end": [
+              "ab2e6ca9-09e0-401b-8109-52182d4eec55",
+              "a280c303-6828-4b55-8e7e-2cdcda457b65"
+            ]
+          }
+        }
+      ]
     },
     {
       "division": "Kannur",
@@ -39297,7 +39934,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-17T21:50:59.820000+05:30"
+      "completedAt": "2026-12-17T21:50:59.820000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Kannur",
@@ -40137,7 +40775,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-22T10:55:36.920000+05:30"
+      "completedAt": "2026-12-22T10:55:36.920000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Kannur",
@@ -40764,7 +41403,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-16T17:42:00.566000+05:30"
+      "completedAt": "2026-12-16T17:42:00.566000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Kannur",
@@ -41949,7 +42589,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-16T22:21:10.980000+05:30"
+      "completedAt": "2026-12-16T22:21:10.980000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Kannur",
@@ -42969,7 +43610,8 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-17T20:58:56.866000+05:30"
+      "completedAt": "2026-12-17T20:58:56.866000+05:30",
+      "duplicateStructures": []
     },
     {
       "division": "Kannur",
@@ -43734,10 +44376,11 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-16T20:19:25.877000+05:30"
+      "completedAt": "2026-12-16T20:19:25.877000+05:30",
+      "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-28T12:07:48+05:30",
+  "snapshotAt": "2026-12-28T12:32:57+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
