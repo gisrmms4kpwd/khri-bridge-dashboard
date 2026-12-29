@@ -35849,11 +35849,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "42331d79-a145-442a-96a0-504c604da4d3",
               "c135d3c9-8eac-48b5-83c4-c6c93a85c48e"
             ],
             "start": [
-              "d4eb0e51-84d2-4338-90fd-6a17d3eeb661",
               "0153ae06-1180-40d7-88df-e56312dfeec4"
             ]
           },
@@ -36641,7 +36639,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-16T16:51:20.122000+05:30",
+      "completedAt": "2026-12-18T18:51:07.770000+05:30",
       "duplicateStructures": [
         {
           "name": "Panniyankara ROB",
@@ -36655,22 +36653,6 @@ const dashboardData = {
             "end": [
               "98bdcde0-2c23-4ac3-8a0b-b9a83a9f1494",
               "0960662f-a97d-442b-8d85-fbae6b82c36f"
-            ]
-          }
-        },
-        {
-          "name": "Chembra Bridge",
-          "type": "bridge",
-          "catalogId": 1833,
-          "bridgeId": "KOZ_B_22",
-          "points": {
-            "start": [
-              "d4eb0e51-84d2-4338-90fd-6a17d3eeb661",
-              "0153ae06-1180-40d7-88df-e56312dfeec4"
-            ],
-            "end": [
-              "42331d79-a145-442a-96a0-504c604da4d3",
-              "c135d3c9-8eac-48b5-83c4-c6c93a85c48e"
             ]
           }
         }
@@ -43929,7 +43911,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-29T12:10:15+05:30",
+  "snapshotAt": "2026-12-29T12:40:59+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
