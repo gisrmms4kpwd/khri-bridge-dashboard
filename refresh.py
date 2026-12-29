@@ -85,6 +85,11 @@ def load_baseline(path):
         workbook.close()
 
 
+THREE_ARM_BRIDGES = {
+    ("kozhikkodu", "bridge", "koz_b_17", 1864): "Three-arm bridge. One start and two end points are required. All three points are valid.",
+}
+
+
 def survey_totals(database, baseline):
     records = database.execute("""
         SELECT p.section, p.structure_type, p.bridge_id, p.structure_name,
@@ -137,6 +142,7 @@ def survey_totals(database, baseline):
     bridge_ids = {}
     listed_types = {}
     review_groups = {}
+    remarks = {}
     for section, kind, structure_id, name, point_type, point_id, raw_id, catalog_id in points:
         linked = names_by_id.get((section, kind, structure_id), set())
         if (section, kind, structure_id) in OUTSIDE_INVENTORY_IDS:
@@ -163,6 +169,8 @@ def survey_totals(database, baseline):
             "name": name or raw_id, "type": kind, "catalogId": catalog_id,
             "bridgeId": raw_id or None, "points": {},
         })
+        if review_key in THREE_ARM_BRIDGES:
+            remarks[section, kind, identity] = THREE_ARM_BRIDGES[review_key]
         ids = review["points"].setdefault(point_type, [])
         if point_id not in ids:
             ids.append(point_id)
@@ -188,7 +196,9 @@ def survey_totals(database, baseline):
             totals[section]["newBridges" if kind == "bridge" else "newCulverts"] += 1
         bridge_id = bridge_ids.get((section, kind, identity))
         survey_name = survey_names.get((section, kind, clean(bridge_id)))
+        remark = remarks.get((section, kind, identity))
         details[section].append({
+            **({"remarks": remark} if remark else {}),
             **({"surveyName": survey_name} if survey_name else {}),
             "name": identity[1] if identity[0] == "baseline" else labels[section, kind, identity],
             "type": kind,
@@ -204,7 +214,12 @@ def survey_totals(database, baseline):
                 "name": name, "type": kind, "bridgeId": None, "new": False, "points": {}, "status": "Not started",
             })
     duplicates = defaultdict(list)
-    for (section, *rest), group in review_groups.items():
+    for key, group in review_groups.items():
+        section = key[0]
+        if key in THREE_ARM_BRIDGES:
+            group["allowedEnds"] = 2
+            if len(group["points"].get("start", [])) <= 1 and len(group["points"].get("end", [])) <= 2:
+                continue
         if any(len(ids) > 1 for ids in group["points"].values()):
             duplicates[section].append(group)
     return totals, details, duplicates

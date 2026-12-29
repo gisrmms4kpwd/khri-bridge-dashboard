@@ -36443,6 +36443,7 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "remarks": "Three-arm bridge. One start and two end points are required. All three points are valid.",
           "name": "Panniyankara ROB",
           "type": "bridge",
           "bridgeId": "KOZ_B_17",
@@ -36640,23 +36641,7 @@ const dashboardData = {
         }
       ],
       "completedAt": "2026-12-18T18:51:07.770000+05:30",
-      "duplicateStructures": [
-        {
-          "name": "Panniyankara ROB",
-          "type": "bridge",
-          "catalogId": 1864,
-          "bridgeId": "KOZ_B_17",
-          "points": {
-            "start": [
-              "f0ee4fcd-4701-4867-8de6-ab70dc4c9c4c"
-            ],
-            "end": [
-              "98bdcde0-2c23-4ac3-8a0b-b9a83a9f1494",
-              "0960662f-a97d-442b-8d85-fbae6b82c36f"
-            ]
-          }
-        }
-      ]
+      "duplicateStructures": []
     },
     {
       "division": "Kozhikode",
@@ -43911,7 +43896,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-29T12:40:59+05:30",
+  "snapshotAt": "2026-12-29T12:46:43+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [

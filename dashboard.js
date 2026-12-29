@@ -430,6 +430,7 @@ function renderStructures() {
     const name = row.new ? `${label} (Outside the provided list)` : label;
     summary.append(element("strong", name), state, counts);
     const body = element("div", "", "structure-entry-body");
+    if (row.remarks) body.append(element("p", "Remarks: " + row.remarks, "structure-remarks"));
     if (row.surveyName) body.append(element("p", "QField name: " + row.surveyName));
     if (!required.length) body.append(element("p", "Structure type is awaiting a QField entry."));
     for (const label of required) {
@@ -561,12 +562,12 @@ function downloadCsv(filename, headers, rows) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-const headers = ["Division", "Section", "Structure", "Bridge ID", "Type", "Inventory", "Start point IDs", "End point IDs", "Central point IDs", "Missing points", "Status"];
+const headers = ["Division", "Section", "Structure", "Bridge ID", "Type", "Inventory", "Start point IDs", "End point IDs", "Central point IDs", "Missing points", "Status", "Remarks"];
 function exportRow(section, row) {
   return [
     section.division, section.section, structureLabel(row), row.bridgeId ?? "", structureTypeLabels[row.type], row.new ? "New" : "Baseline",
     ...["start", "end", "central"].map(key => (row.points[key] ?? []).join("; ")),
-    missingPoints(row).join(", "), row.status,
+    missingPoints(row).join(", "), row.status, row.remarks ?? "",
   ];
 }
 
@@ -920,7 +921,7 @@ const duplicationGroups = sections.map(section => ({
   }))
   .map(entry => ({
     ...entry,
-    duplicates: entry.row.type === "bridge" ? Math.max(0, entry.start - 1) + Math.max(0, entry.end - 1) :
+    duplicates: entry.row.type === "bridge" ? Math.max(0, entry.start - 1) + Math.max(0, entry.end - (entry.row.allowedEnds ?? 1)) :
       entry.row.type === "culvert" ? Math.max(0, entry.central - 1) : 0,
   }))
   .filter(({ duplicates }) => duplicates > 0)
@@ -958,7 +959,7 @@ for (const { section, structures, pointCount } of duplicationGroups) {
     const pointIds = element("td", "", "duplication-point-ids");
     for (const [type, label] of isBridge ? [["start", "Start"], ["end", "End"]] : [["central", "Central"]]) {
       const ids = row.points[type] ?? [];
-      if (ids.length < 2) continue;
+      if (ids.length <= (type === "end" ? row.allowedEnds ?? 1 : 1)) continue;
       const list = element("ul", "");
       for (const id of ids) list.append(element("li", id || "Point ID unavailable"));
       pointIds.append(element("strong", label), list);

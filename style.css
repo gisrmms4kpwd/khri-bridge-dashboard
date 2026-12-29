@@ -73,6 +73,7 @@ th { background: #edf4ed; }
 .point-state.pending { color: #7f401b; }
 .point-state small { display: block; font-weight: 400; }
 .structure-entry-body { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; padding: .75rem; }
+.structure-remarks { grid-column: 1 / -1; margin: 0; font-size: .9rem; }
 .point-group { padding-inline: .65rem; border-inline-start: 2px solid #d9e4dc; overflow-wrap: anywhere; }
 .point-group h3 { margin: 0 0 .3rem; font-size: .9rem; }
 .point-group p, .point-group ul { margin: 0; font-size: .85rem; }
