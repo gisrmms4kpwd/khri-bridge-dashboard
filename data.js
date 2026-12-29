@@ -36651,7 +36651,7 @@ const dashboardData = {
       "section": "Thiruvambady",
       "records": 71,
       "bridges": 66,
-      "completed": 64,
+      "completed": 65,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -37219,14 +37219,11 @@ const dashboardData = {
           "bridgeId": "THI2_B_58",
           "new": false,
           "points": {
-            "end": [
-              "7d32096d-027f-48d1-b4ac-3516c9c89607"
-            ],
             "start": [
               "273226e8-a93c-4b23-aa07-09fd779ecceb"
             ]
           },
-          "status": "Complete"
+          "status": "In progress"
         },
         {
           "name": "Mulamkadavu Bridge",
@@ -37347,11 +37344,14 @@ const dashboardData = {
           "bridgeId": "THI2_B_17",
           "new": false,
           "points": {
+            "end": [
+              "9f541ea4-b94f-47bb-b4ee-b061fe233ed7"
+            ],
             "start": [
               "e3a10ca1-b7e7-448e-b19a-d06e0703b575"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Peruvazhikkadavu Bridge",
@@ -37419,11 +37419,15 @@ const dashboardData = {
           "bridgeId": "THI2_B_52",
           "new": false,
           "points": {
+            "end": [
+              "696a6da0-a549-436a-a267-65644226220e"
+            ],
             "start": [
-              "9fab17f3-bf2e-4647-b9f6-1bd5daf31a7c"
+              "9fab17f3-bf2e-4647-b9f6-1bd5daf31a7c",
+              "01221fbd-b23a-4ba1-acbf-1c755877e0a0"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Pulloorampara - Pallipadi bridge",
@@ -37683,7 +37687,23 @@ const dashboardData = {
         }
       ],
       "completedAt": null,
-      "duplicateStructures": []
+      "duplicateStructures": [
+        {
+          "name": "Pulikkayam BRIDGE",
+          "type": "bridge",
+          "catalogId": 1926,
+          "bridgeId": "THI2_B_52",
+          "points": {
+            "start": [
+              "9fab17f3-bf2e-4647-b9f6-1bd5daf31a7c",
+              "01221fbd-b23a-4ba1-acbf-1c755877e0a0"
+            ],
+            "end": [
+              "696a6da0-a549-436a-a267-65644226220e"
+            ]
+          }
+        }
+      ]
     },
     {
       "division": "Kozhikode",
@@ -43837,7 +43857,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-29T16:32:11+05:30",
+  "snapshotAt": "2026-12-29T23:17:51+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
