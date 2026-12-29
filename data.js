@@ -37423,7 +37423,6 @@ const dashboardData = {
               "696a6da0-a549-436a-a267-65644226220e"
             ],
             "start": [
-              "9fab17f3-bf2e-4647-b9f6-1bd5daf31a7c",
               "01221fbd-b23a-4ba1-acbf-1c755877e0a0"
             ]
           },
@@ -37687,23 +37686,7 @@ const dashboardData = {
         }
       ],
       "completedAt": null,
-      "duplicateStructures": [
-        {
-          "name": "Pulikkayam BRIDGE",
-          "type": "bridge",
-          "catalogId": 1926,
-          "bridgeId": "THI2_B_52",
-          "points": {
-            "start": [
-              "9fab17f3-bf2e-4647-b9f6-1bd5daf31a7c",
-              "01221fbd-b23a-4ba1-acbf-1c755877e0a0"
-            ],
-            "end": [
-              "696a6da0-a549-436a-a267-65644226220e"
-            ]
-          }
-        }
-      ]
+      "duplicateStructures": []
     },
     {
       "division": "Kozhikode",
@@ -43857,7 +43840,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-29T23:17:51+05:30",
+  "snapshotAt": "2026-12-29T23:22:41+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
