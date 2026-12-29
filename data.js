@@ -36790,11 +36790,9 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "61c296ab-97cf-4fe2-bdd5-a8df93dfe3bd",
               "d455dad1-196b-4923-80c9-7a90a4ab2879"
             ],
             "start": [
-              "62724edf-8ad2-4e66-8765-e6da9fba2d94",
               "e18aa448-0c5b-4108-b455-4c43e795c75d"
             ]
           },
@@ -37220,7 +37218,6 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "e893d0de-c742-4023-a4e9-9e46b6a85998",
               "7d32096d-027f-48d1-b4ac-3516c9c89607"
             ],
             "start": [
@@ -37349,7 +37346,6 @@ const dashboardData = {
           "new": false,
           "points": {
             "start": [
-              "103bc937-5afa-4719-9c17-18fe095cb618",
               "e3a10ca1-b7e7-448e-b19a-d06e0703b575"
             ]
           },
@@ -37422,7 +37418,6 @@ const dashboardData = {
           "new": false,
           "points": {
             "start": [
-              "d4f0abc8-eed8-4ecb-985a-89834e31b67c",
               "9fab17f3-bf2e-4647-b9f6-1bd5daf31a7c"
             ]
           },
@@ -37686,63 +37681,7 @@ const dashboardData = {
         }
       ],
       "completedAt": null,
-      "duplicateStructures": [
-        {
-          "name": "Choyimadam Bridge",
-          "type": "bridge",
-          "catalogId": 1883,
-          "bridgeId": "THI2_B_13",
-          "points": {
-            "start": [
-              "62724edf-8ad2-4e66-8765-e6da9fba2d94",
-              "e18aa448-0c5b-4108-b455-4c43e795c75d"
-            ],
-            "end": [
-              "61c296ab-97cf-4fe2-bdd5-a8df93dfe3bd",
-              "d455dad1-196b-4923-80c9-7a90a4ab2879"
-            ]
-          }
-        },
-        {
-          "name": "Parakkadavu Bridge",
-          "type": "bridge",
-          "catalogId": 1921,
-          "bridgeId": "THI2_B_17",
-          "points": {
-            "start": [
-              "103bc937-5afa-4719-9c17-18fe095cb618",
-              "e3a10ca1-b7e7-448e-b19a-d06e0703b575"
-            ]
-          }
-        },
-        {
-          "name": "Pulikkayam BRIDGE",
-          "type": "bridge",
-          "catalogId": 1926,
-          "bridgeId": "THI2_B_52",
-          "points": {
-            "start": [
-              "d4f0abc8-eed8-4ecb-985a-89834e31b67c",
-              "9fab17f3-bf2e-4647-b9f6-1bd5daf31a7c"
-            ]
-          }
-        },
-        {
-          "name": "Mukkamkadavu Bridge",
-          "type": "bridge",
-          "catalogId": 1912,
-          "bridgeId": "THI2_B_58",
-          "points": {
-            "start": [
-              "273226e8-a93c-4b23-aa07-09fd779ecceb"
-            ],
-            "end": [
-              "e893d0de-c742-4023-a4e9-9e46b6a85998",
-              "7d32096d-027f-48d1-b4ac-3516c9c89607"
-            ]
-          }
-        }
-      ]
+      "duplicateStructures": []
     },
     {
       "division": "Kozhikode",
@@ -43896,7 +43835,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-29T13:27:28+05:30",
+  "snapshotAt": "2026-12-29T14:34:58+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
