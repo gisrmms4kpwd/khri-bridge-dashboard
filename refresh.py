@@ -91,6 +91,9 @@ THREE_ARM_BRIDGES = {
 
 
 def survey_totals(database, baseline):
+    estimated_ids = {row[0] for row in database.execute(
+        "SELECT trim(point_id) FROM bridge_survey_points WHERE remarks LIKE '[Estimated endpoint]%'"
+    )}
     records = database.execute("""
         SELECT p.section, p.structure_type, p.bridge_id, p.structure_name,
                p.point_type, l.structure_name, p.point_id, p.structure_catalog_id
@@ -197,7 +200,11 @@ def survey_totals(database, baseline):
         bridge_id = bridge_ids.get((section, kind, identity))
         survey_name = survey_names.get((section, kind, clean(bridge_id)))
         remark = remarks.get((section, kind, identity))
+        estimated = any(pid in estimated_ids for ids in point_details[section, kind, identity].values() for pid in ids)
+        if estimated:
+            remark = " ".join(filter(None, [remark, "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending."]))
         details[section].append({
+            **({"estimated": True} if estimated else {}),
             **({"remarks": remark} if remark else {}),
             **({"surveyName": survey_name} if survey_name else {}),
             "name": identity[1] if identity[0] == "baseline" else labels[section, kind, identity],
@@ -239,7 +246,9 @@ def map_features(database, sections, details):
         for point_type, ids in item["points"].items()
         for point_id in ids if point_id
     }
-    for point_id, blob in database.execute("SELECT trim(point_id), geom FROM bridge_survey_points WHERE geom IS NOT NULL"):
+    for point_id, blob, estimated in database.execute(
+        "SELECT trim(point_id), geom, remarks LIKE '[Estimated endpoint]%' FROM bridge_survey_points WHERE geom IS NOT NULL"
+    ):
         if point_id not in by_id:
             continue
         if len(blob) < 29 or blob[:3] != b"GP\0":
@@ -265,6 +274,7 @@ def map_features(database, sections, details):
                 "pointId": point_id, "name": item["name"], "bridgeId": item["bridgeId"], "type": item["type"],
                 **({"surveyName": item["surveyName"]} if "surveyName" in item else {}),
                 "pointType": point_type, "status": item["status"],
+                **({"estimated": True} if estimated else {}),
                 **{field: office[field] for field in ("division", "subdivision", "section")},
             },
         }

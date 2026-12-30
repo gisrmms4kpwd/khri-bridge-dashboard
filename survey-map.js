@@ -48,6 +48,7 @@
       const card = document.createElement("section");
       card.append(
         element("h3", point.name),
+        ...(point.estimated ? [element("strong", "Estimated from sheet length · Field verification pending")] : []),
         ...(point.bridgeId ? [element("p", "Bridge ID " + point.bridgeId)] : []),
         element("p", `${labels[point.pointType]} · ${point.status}`),
         element("p", `${point.section} / ${point.subdivision} / ${point.division}`),

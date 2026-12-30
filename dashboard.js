@@ -420,6 +420,7 @@ function renderStructures() {
     const statusLabel = row.status;
     const counts = element("span", "", "point-counts");
     counts.append(element("span", structureTypeLabels[row.type]));
+    if (row.estimated) counts.append(element("strong", "Estimated coordinates"));
     counts.append(element("span", row.bridgeId ? `Bridge ID ${row.bridgeId}` : "Bridge ID unavailable"));
     for (const label of required) {
       counts.append(element("span", `${label} points ${row.points[label.toLowerCase()]?.length ?? 0}`));
