@@ -75,7 +75,7 @@
     if (snapshotAt !== data.snapshotAt) throw new Error("Map points and dashboard snapshot do not match");
     map = L.map(canvas, { scrollWheelZoom: false, maxZoom: 20 }).setView([10.55, 76.3], 7);
     const tileOptions = {
-      attribution: 'Map data © <a href="https://www.google.com/maps">Google</a>',
+      attribution: 'Map data © <a href="https://www.google.com/maps">Google</a> · Selected bridge endpoints © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
       maxZoom: 20,
       noWrap: true,
     };
