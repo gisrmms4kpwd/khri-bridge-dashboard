@@ -65,8 +65,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chandiroor Bridge",
           "type": "bridge",
           "bridgeId": "ALA_B_13",
@@ -82,8 +80,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chathanchira Bridge",
           "type": "bridge",
           "bridgeId": "ALA_B_14",
@@ -174,8 +170,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Iron Bridge, Cherthala",
           "type": "bridge",
           "bridgeId": "ALA_B_21",
@@ -191,8 +185,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kadakkarappally Bridge",
           "type": "bridge",
           "bridgeId": "ALA_B_17",
@@ -388,8 +380,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kurumbil Bridge",
           "type": "bridge",
           "bridgeId": "ALA_B_10",
@@ -444,8 +434,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mattancherry Bridge",
           "type": "bridge",
           "bridgeId": "ALA_B_23",
@@ -461,8 +449,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Muhamma Bridge",
           "type": "bridge",
           "bridgeId": "ALA_B_20",
@@ -553,8 +539,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pattukulangara Bridge",
           "type": "bridge",
           "bridgeId": "ALA_B_11",
@@ -687,8 +671,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thessery Bridge",
           "type": "bridge",
           "bridgeId": "ALA_B_25",
@@ -794,8 +776,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Varanadu Bridge",
           "type": "bridge",
           "bridgeId": "ALA_B_19",
@@ -865,8 +845,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Zilla Court Bridge",
           "type": "bridge",
           "bridgeId": "ALA_B_26",
@@ -928,8 +906,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Danpady Bridge",
           "type": "bridge",
           "bridgeId": "HAR_B_16",
@@ -975,8 +951,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karipuzha Old Bridge",
           "type": "bridge",
           "bridgeId": "HAR_B_14",
@@ -1007,8 +981,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karthikappally bridge",
           "type": "bridge",
           "bridgeId": "HAR_B_19",
@@ -1069,8 +1041,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuttitheruvu bridge",
           "type": "bridge",
           "bridgeId": "HAR_B_6",
@@ -1086,8 +1056,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mabrakunnel bridge",
           "type": "bridge",
           "bridgeId": "HAR_B_10",
@@ -1208,8 +1176,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pulukki Bridge",
           "type": "bridge",
           "bridgeId": "HAR_B_21",
@@ -1286,8 +1252,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ampattu Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_17",
@@ -1303,8 +1267,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Athalakadavu Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_43",
@@ -1395,8 +1357,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Edamuri Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_47",
@@ -1442,8 +1402,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Erappan Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_34",
@@ -1489,8 +1447,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Illimala Palam",
           "type": "bridge",
           "bridgeId": "MAN2_B_52",
@@ -1506,8 +1462,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Iranikuzhi Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_14",
@@ -1538,8 +1492,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kadampoor Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_57",
@@ -1555,8 +1507,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kadanthodu Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_44",
@@ -1587,8 +1537,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kakkada Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_L_104",
@@ -1649,8 +1597,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kambisseri Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_31",
@@ -1696,8 +1642,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kochikkal Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_30",
@@ -1713,8 +1657,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kodamchira Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_8",
@@ -1730,8 +1672,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kudassanad Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_45",
@@ -1747,8 +1687,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kurathikadu Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_50",
@@ -1854,8 +1792,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mukkadu Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_35",
@@ -1871,8 +1807,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mulakuzha Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_41",
@@ -1903,8 +1837,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Paduthal Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_54",
@@ -1920,8 +1852,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Parayankuzhi Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_55",
@@ -1937,8 +1867,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pilakuzhi Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_60",
@@ -2011,8 +1939,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pullamplavil Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_49",
@@ -2028,8 +1954,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puthencavu Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_46",
@@ -2105,8 +2029,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Tharayilkadavu Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_58",
@@ -2122,8 +2044,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thulakuzhi Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_9",
@@ -2154,8 +2074,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Uthukuzhy Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_56",
@@ -2216,8 +2134,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vazhappally Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_L_141",
@@ -2248,8 +2164,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vetticode Bridge",
           "type": "bridge",
           "bridgeId": "MAN2_B_51",
@@ -2416,8 +2330,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chakkachampakka Vazhathoppil bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_39",
@@ -2433,8 +2345,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chalikadavu bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_96",
@@ -2639,8 +2549,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Garudakary-Madathil bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_71",
@@ -2710,8 +2618,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kalangara bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_66",
@@ -2727,8 +2633,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kandamkary thuruthy palam",
           "type": "bridge",
           "bridgeId": "THA1_B_100",
@@ -2744,8 +2648,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kandankary bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_59",
@@ -2803,8 +2705,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kannanvarkey Bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_93",
@@ -2820,8 +2720,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kannittaparambu (GPM) palam",
           "type": "bridge",
           "bridgeId": "THA1_B_78",
@@ -3035,8 +2933,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kochukada Bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_95",
@@ -3052,8 +2948,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koikattu palam",
           "type": "bridge",
           "bridgeId": "THA1_B_75",
@@ -3069,8 +2963,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Konthankary Bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_31",
@@ -3098,8 +2990,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kothuval Chavady Bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_94",
@@ -3142,8 +3032,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "KSEB substation thakazhy( Kalathil) bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_32",
@@ -3159,8 +3047,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kumarankary Randam palam",
           "type": "bridge",
           "bridgeId": "THA1_B_98",
@@ -3191,8 +3077,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kunnamkary MLA bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_97",
@@ -3208,8 +3092,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kunnumma Market Bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_30",
@@ -3267,8 +3149,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Madhavassery bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_53",
@@ -3311,8 +3191,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mampra palam",
           "type": "bridge",
           "bridgeId": "THA1_B_61",
@@ -3358,8 +3236,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manimalamuttu palam",
           "type": "bridge",
           "bridgeId": "THA1_B_37",
@@ -3375,8 +3251,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mankottachira bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_17",
@@ -3419,8 +3293,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Moncombu palam",
           "type": "bridge",
           "bridgeId": "THA1_B_51",
@@ -3523,8 +3395,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Muppathinalilpadi Bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_21",
@@ -3540,8 +3410,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Murikkolimuttu Bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_101",
@@ -3611,8 +3479,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nalpathilchira palam",
           "type": "bridge",
           "bridgeId": "THA1_B_73",
@@ -3673,8 +3539,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "NSS Karayogam bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_102",
@@ -3705,8 +3569,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ottarakkal Bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_34",
@@ -3764,8 +3626,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pallathuruthy west bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_49",
@@ -3781,8 +3641,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pallikkuttumma palam",
           "type": "bridge",
           "bridgeId": "THA1_B_47",
@@ -3852,8 +3710,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pandarakulam palam",
           "type": "bridge",
           "bridgeId": "THA1_B_50",
@@ -3881,8 +3737,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Parassery bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_52",
@@ -3988,8 +3842,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pazhoor palam",
           "type": "bridge",
           "bridgeId": "THA1_B_74",
@@ -4005,8 +3857,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ponga bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_48",
@@ -4136,8 +3986,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ramankary bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_44",
@@ -4168,8 +4016,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thaichery palam",
           "type": "bridge",
           "bridgeId": "THA1_B_55",
@@ -4224,8 +4070,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thottuvathala bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_77",
@@ -4352,8 +4196,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vavakkad Pozhi palam",
           "type": "bridge",
           "bridgeId": "THA1_B_28",
@@ -4411,8 +4253,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Velassery Bridge",
           "type": "bridge",
           "bridgeId": "THA1_B_58",
@@ -4428,8 +4268,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Venattu palam",
           "type": "bridge",
           "bridgeId": "THA1_B_15",
@@ -4551,8 +4389,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Angelwaley bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_44",
@@ -4613,8 +4449,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chakkappalam bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_18",
@@ -4675,8 +4509,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cheruvalli Bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_7",
@@ -4692,8 +4524,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chethomkara small bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_75",
@@ -4739,8 +4569,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Edayam bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_60",
@@ -4824,8 +4652,6 @@ const dashboardData = {
           "status": "Not started"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kadakkad bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_22",
@@ -4841,8 +4667,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kalamala bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_29",
@@ -4926,8 +4750,6 @@ const dashboardData = {
           "status": "Not started"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karakkakuzhy bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_L_325",
@@ -4943,8 +4765,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karimanthodu bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_49",
@@ -4960,8 +4780,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karuvatta bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_28",
@@ -4977,8 +4795,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kidanganmoozhy bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_66",
@@ -4994,8 +4810,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kiliyanickal bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_12",
@@ -5011,8 +4825,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Killirikkal bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_72",
@@ -5043,8 +4855,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koloorpadi bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_L_332",
@@ -5060,8 +4870,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koodal bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_68",
@@ -5092,8 +4900,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kottangal bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_39",
@@ -5139,8 +4945,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kurumbakara bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_61",
@@ -5156,8 +4960,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuzhimannil bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_L_339",
@@ -5173,8 +4975,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mamomood bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_25",
@@ -5228,8 +5028,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mancod bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_L_344",
@@ -5245,8 +5043,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mandiram bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_38",
@@ -5262,8 +5058,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Maniyar bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_L_346",
@@ -5279,8 +5073,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Meenmuttickal bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_L_347",
@@ -5368,8 +5160,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nellimukal bride",
           "type": "bridge",
           "bridgeId": "PAT_B_4",
@@ -5385,8 +5175,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nirathupara bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_55",
@@ -5417,8 +5205,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ozhuvanpara bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_47",
@@ -5479,8 +5265,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pappanad bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_37",
@@ -5496,8 +5280,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Paranthal bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_64",
@@ -5543,8 +5325,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pazhakulam bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_L_364",
@@ -5560,8 +5340,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pazhakulam PASS bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_78",
@@ -5607,8 +5385,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Placherry small bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_79",
@@ -5624,8 +5400,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Plavilathara Bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_27",
@@ -5641,8 +5415,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Poovanmala bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_48",
@@ -5673,8 +5445,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pulimukk bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_L_372",
@@ -5720,8 +5490,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Rajagiri estate - Hospital bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_73",
@@ -5797,8 +5565,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Seethathodu bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_L_380",
@@ -5814,8 +5580,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Tannithodumoozhi bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_58",
@@ -5831,8 +5595,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thazhoormoozhipalam",
           "type": "bridge",
           "bridgeId": "PAT_B_57",
@@ -5848,8 +5610,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thekkeppuram bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_40",
@@ -5865,8 +5625,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thekkuthodu bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_52",
@@ -5897,8 +5655,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thumpamon bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_24",
@@ -5944,8 +5700,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vazhakkunnam bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_35",
@@ -5976,8 +5730,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vellakulangara bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_2",
@@ -5993,8 +5745,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vellanchi bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_45",
@@ -6049,8 +5799,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ancham Palam",
           "type": "bridge",
           "bridgeId": "THI1_B_11",
@@ -6111,8 +5859,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Attakulam Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_99",
@@ -6158,8 +5904,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cheeramuttadathi bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_77",
@@ -6205,8 +5949,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Convension Nagar Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_65",
@@ -6222,8 +5964,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Elanthoor Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_35",
@@ -6254,8 +5994,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ezhikkadu Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_61",
@@ -6286,8 +6024,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kaduvampara Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_63",
@@ -6333,8 +6069,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kaleekkalpady Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_32",
@@ -6350,8 +6084,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kallarakadavu Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_37",
@@ -6397,8 +6129,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kannattakuzhy bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_59",
@@ -6414,8 +6144,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kareelamukku Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_54",
@@ -6446,8 +6174,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kattanattukuzhy Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_60",
@@ -6463,8 +6189,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kattodu bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_3",
@@ -6510,8 +6234,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kollanchira Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_84",
@@ -6602,8 +6324,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuttappuzha Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_91",
@@ -6694,8 +6414,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Marthoma College Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_48",
@@ -6726,8 +6444,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mathoor Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_53",
@@ -6758,8 +6474,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Meluparambil bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_76",
@@ -6775,8 +6489,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mullelil Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_56",
@@ -6792,8 +6504,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Murippara Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_52",
@@ -6809,8 +6519,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mylapra Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_33",
@@ -6826,8 +6534,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mylapra Bridge II",
           "type": "bridge",
           "bridgeId": "THI1_B_100",
@@ -7083,8 +6789,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "PIP Canal Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_93",
@@ -7100,8 +6804,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Podiyadi bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_21",
@@ -7132,8 +6834,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pulimoottilkadavu bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_94",
@@ -7149,8 +6849,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pulimukku Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_73",
@@ -7166,8 +6864,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puliyathodu Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_75",
@@ -7183,8 +6879,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puthenkavu Kidangannur Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_92",
@@ -7200,8 +6894,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ramanchira Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_34",
@@ -7247,8 +6939,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thanungattil bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_13",
@@ -7306,8 +6996,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thikkappuzha bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_66",
@@ -7368,8 +7056,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thottappuzha Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_72",
@@ -7400,8 +7086,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Uthumpalam Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_36",
@@ -7417,8 +7101,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Uzhutholil bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_83",
@@ -7434,8 +7116,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vadakkemury Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_47",
@@ -7526,8 +7206,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Varal Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_5",
@@ -7588,8 +7266,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vattakkavu Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_97",
@@ -7605,8 +7281,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vettipuram Bridge",
           "type": "bridge",
           "bridgeId": "THI1_B_89",
@@ -7653,8 +7327,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chathannoor",
           "type": "bridge",
           "bridgeId": "KOL1_B_10",
@@ -7670,8 +7342,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chenkulam",
           "type": "bridge",
           "bridgeId": "KOL1_B_3",
@@ -7732,8 +7402,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kattayil",
           "type": "bridge",
           "bridgeId": "KOL1_B_11",
@@ -7821,8 +7489,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Meenadu",
           "type": "bridge",
           "bridgeId": "KOL1_B_13",
@@ -8161,8 +7827,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karimpinpuzha bridge",
           "type": "bridge",
           "bridgeId": "KAR_B_17",
@@ -8238,8 +7902,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "MUKUNDAPURAM BRIDGE",
           "type": "bridge",
           "bridgeId": "KAR_B_8",
@@ -8391,8 +8053,6 @@ const dashboardData = {
       "culvertsCompleted": 0,
       "structures": [
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Annoor Cherukunnu Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_57",
@@ -8483,8 +8143,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Avaneeswaram Small Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_L_2566",
@@ -8500,8 +8158,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ayathila bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_27",
@@ -8547,8 +8203,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chadayamangalam Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_L_2570",
@@ -8579,8 +8233,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Channattumukku bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_24",
@@ -8596,8 +8248,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chemman Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_62",
@@ -8613,8 +8263,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chemmanthoor Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_L_2574",
@@ -8705,8 +8353,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Elikkattoor Old Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_L_2580",
@@ -8752,8 +8398,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "ERAPPIL BRIDGE",
           "type": "bridge",
           "bridgeId": "KOT1_B_26",
@@ -8814,8 +8458,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kadakkod Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_66",
@@ -8861,8 +8503,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kakkodu Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_21",
@@ -8953,8 +8593,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "kaniyampadikkal bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_65",
@@ -8970,8 +8608,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karinganoor Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_40",
@@ -9002,8 +8638,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "KIP Canal Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_46",
@@ -9034,8 +8668,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kollera Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_4",
@@ -9081,8 +8713,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kozhipalam ( SN puram )",
           "type": "bridge",
           "bridgeId": "KOT1_B_L_2604",
@@ -9218,8 +8848,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Maloor Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_L_2613",
@@ -9250,8 +8878,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manaluvattam",
           "type": "bridge",
           "bridgeId": "KOT1_B_30",
@@ -9267,8 +8893,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mangadu Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_L_2616",
@@ -9284,8 +8908,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Maruthamonpally Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_37",
@@ -9301,8 +8923,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mathira Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_9",
@@ -9348,8 +8968,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mukkadavu Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_12",
@@ -9425,8 +9043,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nedumbara Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_13",
@@ -9472,8 +9088,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Neeleswaram - Chungathara Box Culvert",
           "type": "bridge",
           "bridgeId": "KOT1_B_L_2629",
@@ -9489,8 +9103,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nilamel Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_32",
@@ -9596,8 +9208,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Paruthiyara Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_49",
@@ -9658,8 +9268,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pirakkal Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_L_2641",
@@ -9675,8 +9283,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Plapallu Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_L_2642",
@@ -9722,8 +9328,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puthayam Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_34",
@@ -9784,8 +9388,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Sadananthapuram Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_55",
@@ -9846,8 +9448,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thottathara Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_39",
@@ -9923,8 +9523,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vettipuzha Bridge",
           "type": "bridge",
           "bridgeId": "KOT1_B_L_2659",
@@ -9970,8 +9568,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "VILAYIL BHAGAM BRIDGE",
           "type": "bridge",
           "bridgeId": "KOT1_B_29",
@@ -10033,8 +9629,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Aduvally bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_L_2875",
@@ -10050,8 +9644,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Alathoor Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_38",
@@ -10067,8 +9659,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Anappad Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_9",
@@ -10159,8 +9749,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Attipra bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_33",
@@ -10188,8 +9776,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ayira Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_26",
@@ -10265,8 +9851,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "ILAVANGAMOOLA",
           "type": "bridge",
           "bridgeId": "TVM1_B_56",
@@ -10282,8 +9866,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Janardhanapuram Ottasekharamangalam",
           "type": "bridge",
           "bridgeId": "TVM1_B_61",
@@ -10299,8 +9881,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kadakulam Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_8",
@@ -10346,8 +9926,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kallupalam Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_16",
@@ -10363,8 +9941,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kallupalam Bridge(NTA)",
           "type": "bridge",
           "bridgeId": "TVM1_B_57",
@@ -10380,8 +9956,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kalluvarambu Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_20",
@@ -10397,8 +9971,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kalumugham Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_41",
@@ -10414,8 +9986,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karibu Mannadi Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_42",
@@ -10446,8 +10016,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kollamkonam Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_13",
@@ -10463,8 +10031,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kulathoor Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_55",
@@ -10510,8 +10076,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kundaramuzhi bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_11",
@@ -10542,8 +10106,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Machel Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_43",
@@ -10559,8 +10121,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Malayam Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_31",
@@ -10621,8 +10181,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mannadickonam Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_53",
@@ -10638,8 +10196,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Marappalam bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_46",
@@ -10685,8 +10241,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mechira Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_L_2917",
@@ -10717,8 +10271,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mullaravila Kallupalam (NTA)",
           "type": "bridge",
           "bridgeId": "TVM1_B_58",
@@ -10734,8 +10286,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mylottumoozhi Bridge-1",
           "type": "bridge",
           "bridgeId": "TVM1_B_45",
@@ -10751,8 +10301,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mylottumoozhi Canal bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_44",
@@ -10768,8 +10316,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nediyamcode bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_29",
@@ -10830,8 +10376,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pazhanjipara bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_27",
@@ -10847,8 +10391,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pirayimodu old bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_40",
@@ -10909,8 +10451,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pongummoodu Archana Nagure",
           "type": "bridge",
           "bridgeId": "TVM1_B_47",
@@ -10926,8 +10466,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Poovar old bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_28",
@@ -10943,8 +10481,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puthukulam bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_32",
@@ -10960,8 +10496,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thottinkara Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_7",
@@ -10992,8 +10526,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thuruthimoola Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_51",
@@ -11009,8 +10541,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Venkodu Kodinjamoola Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_37",
@@ -11026,8 +10556,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Venkulam bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_12",
@@ -11058,8 +10586,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vishnupuram Muttakkade Bridge",
           "type": "bridge",
           "bridgeId": "TVM1_B_21",
@@ -11136,8 +10662,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Anad Bridge (Nagachery)",
           "type": "bridge",
           "bridgeId": "TVM2_B_41",
@@ -11153,8 +10677,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Anad minor Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_44",
@@ -11170,8 +10692,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Anappara Minor Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_25",
@@ -11367,8 +10887,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kallampara Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_12",
@@ -11384,8 +10902,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kandukuzhi Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_2",
@@ -11431,8 +10947,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kariyodu Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_33",
@@ -11508,8 +11022,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kumbilmoodu Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_36",
@@ -11585,8 +11097,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Maruthoor bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_4",
@@ -11647,8 +11157,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mullassery Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_1",
@@ -11679,8 +11187,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Muthiyankavu Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_30",
@@ -11711,8 +11217,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mylottumoozhi New Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_37",
@@ -11728,8 +11232,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mylottumoozhi Old Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_38",
@@ -11745,8 +11247,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pallipuram Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_17",
@@ -11807,8 +11307,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panayamuttom Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_58",
@@ -11824,8 +11322,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Parambil Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_16",
@@ -11856,8 +11352,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pazhakutty Bridge 2",
           "type": "bridge",
           "bridgeId": "TVM2_B_3",
@@ -11873,8 +11367,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Perukoor Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_10",
@@ -11905,8 +11397,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pullampara Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_51",
@@ -11982,8 +11472,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thekkada Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_6",
@@ -11999,8 +11487,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thennoor Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_40",
@@ -12016,8 +11502,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thottumukku Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_15",
@@ -12033,8 +11517,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thycad Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_8",
@@ -12065,8 +11547,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "UthirapettyNeduveli Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_39",
@@ -12097,8 +11577,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vanchuvam Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_47",
@@ -12114,8 +11592,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vayyattinkara Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_70",
@@ -12176,8 +11652,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vembayam Bridge",
           "type": "bridge",
           "bridgeId": "TVM2_B_9",
@@ -12193,8 +11667,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vettinad Bridge 1",
           "type": "bridge",
           "bridgeId": "TVM2_B_13",
@@ -12210,8 +11682,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vettinad Bridge 2",
           "type": "bridge",
           "bridgeId": "TVM2_B_5",
@@ -12393,8 +11863,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chevattikkadu Bridge",
           "type": "bridge",
           "bridgeId": "TVM3_B_41",
@@ -12557,8 +12025,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kandu Krishi palam/ Sai Gramam Bridge",
           "type": "bridge",
           "bridgeId": "TVM3_B_47",
@@ -12604,8 +12070,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karichara bridge",
           "type": "bridge",
           "bridgeId": "TVM3_B_49",
@@ -12693,8 +12157,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kozhimada bridge",
           "type": "bridge",
           "bridgeId": "TVM3_B_64",
@@ -12770,8 +12232,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "MLA Bridge",
           "type": "bridge",
           "bridgeId": "TVM3_B_65",
@@ -12802,8 +12262,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Moothala",
           "type": "bridge",
           "bridgeId": "TVM3_B_37",
@@ -12879,8 +12337,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nagaroor bridge",
           "type": "bridge",
           "bridgeId": "TVM3_B_5",
@@ -12941,8 +12397,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pamamkodu bridge",
           "type": "bridge",
           "bridgeId": "TVM3_B_2",
@@ -12958,8 +12412,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panayara bridge",
           "type": "bridge",
           "bridgeId": "TVM3_B_55",
@@ -13005,8 +12457,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pazhuvadi Bridge/ Vazham Palam",
           "type": "bridge",
           "bridgeId": "TVM3_B_43",
@@ -13142,8 +12592,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puthukurichy Bridge",
           "type": "bridge",
           "bridgeId": "TVM3_B_8",
@@ -13219,8 +12667,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Valancheri Palam",
           "type": "bridge",
           "bridgeId": "TVM3_B_44",
@@ -13366,8 +12812,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "7th acre bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_125",
@@ -13383,8 +12827,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Aarattupuzha Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_115",
@@ -13430,8 +12872,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Adamattom Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_52",
@@ -13447,8 +12887,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Adivaram bridge 1",
           "type": "bridge",
           "bridgeId": "CHA2_B_68",
@@ -13494,8 +12932,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Aricathodu bridge (moonilavu bridge)",
           "type": "bridge",
           "bridgeId": "CHA2_B_113",
@@ -13511,8 +12947,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Aruvikuzhi bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_75",
@@ -13558,8 +12992,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "chalamattom bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_111",
@@ -13590,8 +13022,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chembithanam bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_39",
@@ -13652,8 +13082,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Edavilanji Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_14",
@@ -13669,8 +13097,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Edayirikkapuzha Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_10",
@@ -13701,8 +13127,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ericadu bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_137",
@@ -13748,8 +13172,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kadamapuzha bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_84",
@@ -13780,8 +13202,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kaithayil new bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_38",
@@ -13797,8 +13217,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kaithayil old bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_37",
@@ -13829,8 +13247,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kalachandha bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_77",
@@ -13846,8 +13262,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kalappurakkunnel Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_73",
@@ -13863,8 +13277,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kannamperoor bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_96",
@@ -13895,8 +13307,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karimkallumoozhi Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_56",
@@ -13927,8 +13337,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karinattuvala bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_98",
@@ -13944,8 +13352,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karithodu Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_53",
@@ -14006,8 +13412,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Konippadu Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_129",
@@ -14038,8 +13442,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koottikkal bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_30",
@@ -14115,8 +13517,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kunnamkary Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_22",
@@ -14132,8 +13532,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kurisinkal Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_85",
@@ -14149,8 +13547,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "kuruvamoozhi bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_4",
@@ -14166,8 +13562,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuttickl Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_13",
@@ -14213,8 +13607,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Madukkakunnu bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_70",
@@ -14230,8 +13622,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Malikakadavu Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_34",
@@ -14247,8 +13637,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manakattu bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_48",
@@ -14264,8 +13652,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manalel Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_122",
@@ -14296,8 +13682,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manjalaruvi bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_61",
@@ -14313,8 +13697,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mannam Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_59",
@@ -14330,8 +13712,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mannamplackal bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_28",
@@ -14362,8 +13742,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mannoopurayidam Bidge",
           "type": "bridge",
           "bridgeId": "CHA2_B_107",
@@ -14379,8 +13757,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Marottichuvadu palam",
           "type": "bridge",
           "bridgeId": "CHA2_B_83",
@@ -14411,8 +13787,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mattappally bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_82",
@@ -14503,8 +13877,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mundathanam",
           "type": "bridge",
           "bridgeId": "CHA2_B_106",
@@ -14535,8 +13907,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mundupalam bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_93",
@@ -14552,8 +13922,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mungani bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_8",
@@ -14569,8 +13937,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nadamadathu Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_123",
@@ -14586,8 +13952,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Naduvakkal Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_135",
@@ -14603,8 +13967,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Naiplavu bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_72",
@@ -14650,8 +14012,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Narimattom bridge 1 (njedinjal bridge)",
           "type": "bridge",
           "bridgeId": "CHA2_B_86",
@@ -14727,8 +14087,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nedumanny Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_11",
@@ -14759,8 +14117,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nenmeni bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_124",
@@ -14806,8 +14162,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pakisthan Kavala",
           "type": "bridge",
           "bridgeId": "CHA2_B_50",
@@ -14823,8 +14177,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "pakkanam bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_92",
@@ -14840,8 +14192,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Palamattom bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_108",
@@ -14872,8 +14222,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panackachira Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_60",
@@ -14889,8 +14237,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panakkapalam",
           "type": "bridge",
           "bridgeId": "CHA2_B_109",
@@ -14906,8 +14252,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pannikottu bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_36",
@@ -14938,8 +14282,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "pathampuzha bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_62",
@@ -14955,8 +14297,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pathiyapallykadavu Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_110",
@@ -14972,8 +14312,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pathiyapilly kadavu palam",
           "type": "bridge",
           "bridgeId": "CHA2_B_35",
@@ -15034,8 +14372,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Perumpanachi Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_16",
@@ -15051,8 +14387,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ponthenpuzha Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_79",
@@ -15068,8 +14402,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Poochakallu bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_29",
@@ -15085,8 +14417,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pulimthanam bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_71",
@@ -15102,8 +14432,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puliyamittam bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_133",
@@ -15119,8 +14447,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puliyanikara bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_130",
@@ -15136,8 +14462,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puthenpalam (mulakkanchira bridge )",
           "type": "bridge",
           "bridgeId": "CHA2_B_97",
@@ -15183,8 +14507,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "TB road raja bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_54",
@@ -15230,8 +14552,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thalappalam bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_136",
@@ -15292,8 +14612,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thazhengal bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_127",
@@ -15309,8 +14627,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thidanadu Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_44",
@@ -15341,8 +14657,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Urumbil Bridge (peroothodu Bridge)",
           "type": "bridge",
           "bridgeId": "CHA2_B_3",
@@ -15373,8 +14687,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Valiayathu Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_132",
@@ -15390,8 +14702,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Valliathukavala bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_104",
@@ -15437,8 +14747,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vazhikkadavu Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_119",
@@ -15454,8 +14762,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Velankanni bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_126",
@@ -15471,8 +14777,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Veliam bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_15",
@@ -15488,8 +14792,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vellavoor bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_78",
@@ -15505,8 +14807,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vellikulam Bridge",
           "type": "bridge",
           "bridgeId": "CHA2_B_117",
@@ -15553,8 +14853,6 @@ const dashboardData = {
       "culvertsCompleted": 0,
       "structures": [
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "alapuram bridge (small bridge)",
           "type": "bridge",
           "bridgeId": "KOT2_B_90",
@@ -15570,8 +14868,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Alummood Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_1",
@@ -15587,8 +14883,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Anchumana Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_82",
@@ -15604,8 +14898,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Appanchira Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_34",
@@ -15636,8 +14928,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Appuzha bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_128",
@@ -15653,8 +14943,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Aranjal Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_49",
@@ -15670,8 +14958,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Aruthootty Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_10",
@@ -15687,8 +14973,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Attakanal Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_59",
@@ -15704,8 +14988,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Attamangalam / Konathattu bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_112",
@@ -15766,8 +15048,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chakkini Palam",
           "type": "bridge",
           "bridgeId": "KOT2_B_53",
@@ -15813,8 +15093,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cheenkallel Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_66",
@@ -15875,8 +15153,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cheriyapalam",
           "type": "bridge",
           "bridgeId": "KOT2_B_174",
@@ -15922,8 +15198,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cherumchuvadu bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_84",
@@ -15954,8 +15228,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chettukulam bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_161",
@@ -15971,8 +15243,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chirackal Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_28",
@@ -16003,8 +15273,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Edappadi Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_77",
@@ -16020,8 +15288,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Elanji Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_155",
@@ -16127,8 +15393,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Illimood ROB",
           "type": "bridge",
           "bridgeId": "KOT2_B_157",
@@ -16159,8 +15423,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kachira Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_131",
@@ -16221,8 +15483,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "kalambukadu Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_39",
@@ -16268,8 +15528,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kallali Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_31",
@@ -16285,8 +15543,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kalloochira Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_50",
@@ -16332,8 +15588,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "kallungalkadavu bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_21",
@@ -16364,8 +15618,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kanakkanchery Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_30",
@@ -16486,8 +15738,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kochupalam Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_148",
@@ -16503,8 +15753,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kodikulam Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_27",
@@ -16535,8 +15783,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koduthuruth Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_32",
@@ -16567,8 +15813,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kolothu Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_102",
@@ -16584,8 +15828,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koodalloor Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_129",
@@ -16601,8 +15843,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koonampalam",
           "type": "bridge",
           "bridgeId": "KOT2_B_163",
@@ -16618,8 +15858,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koovakkattil Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_124",
@@ -16635,8 +15873,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Korickal Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_92",
@@ -16652,8 +15888,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kozhikomb Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_52",
@@ -16684,8 +15918,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kudayampady Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_139",
@@ -16746,8 +15978,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kurianadu Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_61",
@@ -16763,8 +15993,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kurumithara bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_99",
@@ -16780,8 +16008,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kurupputhara Kadavu Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_136",
@@ -16797,8 +16023,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuruvelithazham Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_162",
@@ -16829,8 +16053,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuzhikkattil Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_142",
@@ -16876,8 +16098,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Madakkakunu bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_173",
@@ -16908,8 +16128,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Makkuthara Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_58",
@@ -16940,8 +16158,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manalel Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_54",
@@ -16957,8 +16173,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manappuzha Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_122",
@@ -16974,8 +16188,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manipuzha Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_20",
@@ -17036,8 +16248,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Marangad Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_172",
@@ -17053,8 +16263,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Marozhika bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_29",
@@ -17070,8 +16278,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mattappalli bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_98",
@@ -17132,8 +16338,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mukkada Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_51",
@@ -17149,8 +16353,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "MULAKAMTHURUTHY CANAL BRIDGE",
           "type": "bridge",
           "bridgeId": "KOT2_B_182",
@@ -17166,8 +16368,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mulamkuzha Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_120",
@@ -17198,8 +16398,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Murijara Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_55",
@@ -17260,8 +16458,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Muttunkal Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_121",
@@ -17277,8 +16473,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "MVIP bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_156",
@@ -17294,8 +16488,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Naduvile Palam (New)",
           "type": "bridge",
           "bridgeId": "KOT2_B_86",
@@ -17311,8 +16503,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Naduvilpalam bridge old",
           "type": "bridge",
           "bridgeId": "KOT2_B_85",
@@ -17343,8 +16533,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nandunithara Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_16",
@@ -17375,8 +16563,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Njeezhoor bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_126",
@@ -17392,8 +16578,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Oormattomkara Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_76",
@@ -17529,8 +16713,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Parippu Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_42",
@@ -17576,8 +16758,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pizhaku Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_57",
@@ -17593,8 +16773,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "PONPALLY (SHORT) BRIDGE 2ND",
           "type": "bridge",
           "bridgeId": "KOT2_B_119",
@@ -17610,8 +16788,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "PONPALLY BRIDGE",
           "type": "bridge",
           "bridgeId": "KOT2_B_118",
@@ -17642,8 +16818,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Poovakkodu Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_38",
@@ -17704,8 +16878,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Poovathunkal Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_74",
@@ -17766,8 +16938,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puliyannoor Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_60",
@@ -17858,8 +17028,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puthuvely Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_62",
@@ -17875,8 +17043,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pyarattu Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_97",
@@ -17892,8 +17058,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Railway bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_178",
@@ -17909,8 +17073,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Railway over bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_158",
@@ -17926,8 +17088,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Railway Over bridge at Pothy",
           "type": "bridge",
           "bridgeId": "KOT2_B_160",
@@ -17943,8 +17103,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Railway tunnel",
           "type": "bridge",
           "bridgeId": "KOT2_B_159",
@@ -17960,8 +17118,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "ROB lakshmipuram",
           "type": "bridge",
           "bridgeId": "KOT2_B_168",
@@ -17977,8 +17133,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thalappally Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_167",
@@ -17994,8 +17148,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thalayolaparamb Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_100",
@@ -18071,8 +17223,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thottappalli Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_179",
@@ -18088,8 +17238,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thottuvakkom bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_87",
@@ -18105,8 +17253,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thuruthel Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_109",
@@ -18122,8 +17268,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thuruthipally Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_33",
@@ -18139,8 +17283,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "VADAVATHOOR BRIDGE 1",
           "type": "bridge",
           "bridgeId": "KOT2_B_116",
@@ -18156,8 +17298,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "VADAVATHOOR BRIDGE 2",
           "type": "bridge",
           "bridgeId": "KOT2_B_26",
@@ -18173,8 +17313,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "VADAVATHOOR BRIDGE 3",
           "type": "bridge",
           "bridgeId": "KOT2_B_117",
@@ -18235,8 +17373,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Valampally bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_88",
@@ -18252,8 +17388,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Valappil Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_165",
@@ -18269,8 +17403,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Valiyanapuzha bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_170",
@@ -18286,8 +17418,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Valiyathodu Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_125",
@@ -18303,8 +17433,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vallakom Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_164",
@@ -18350,8 +17478,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vayanasala Bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_73",
@@ -18382,8 +17508,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Velormangalam bridge",
           "type": "bridge",
           "bridgeId": "KOT2_B_171",
@@ -18475,8 +17599,6 @@ const dashboardData = {
       "culvertsCompleted": 0,
       "structures": [
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Amayar twin bridge",
           "type": "bridge",
           "bridgeId": "PAI1_B_24",
@@ -18537,8 +17659,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Anyartholu",
           "type": "bridge",
           "bridgeId": "PAI1_B_22",
@@ -18569,8 +17689,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Channakkadavu",
           "type": "bridge",
           "bridgeId": "PAI1_B_10",
@@ -18586,8 +17704,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chemmannar",
           "type": "bridge",
           "bridgeId": "PAI1_B_L_1345",
@@ -18603,8 +17719,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Combayar",
           "type": "bridge",
           "bridgeId": "PAI1_B_17",
@@ -18635,8 +17749,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Eco point bridge",
           "type": "bridge",
           "bridgeId": "PAI1_B_46",
@@ -18682,8 +17794,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Hemakkadavu",
           "type": "bridge",
           "bridgeId": "PAI1_B_23",
@@ -18699,8 +17809,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Irumpupalam bridge",
           "type": "bridge",
           "bridgeId": "PAI1_B_44",
@@ -18716,8 +17824,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kailasom",
           "type": "bridge",
           "bridgeId": "PAI1_B_42",
@@ -18748,8 +17854,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kallar Old",
           "type": "bridge",
           "bridgeId": "PAI1_B_14",
@@ -18795,8 +17899,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kanjiraveli",
           "type": "bridge",
           "bridgeId": "PAI1_B_43",
@@ -18827,8 +17929,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kannimali1",
           "type": "bridge",
           "bridgeId": "PAI1_B_2",
@@ -18844,8 +17944,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kappi Store Bridge",
           "type": "bridge",
           "bridgeId": "PAI1_B_55",
@@ -18861,8 +17959,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karimutti 2",
           "type": "bridge",
           "bridgeId": "PAI1_B_51",
@@ -18878,8 +17974,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karimutti Bridge 1",
           "type": "bridge",
           "bridgeId": "PAI1_B_50",
@@ -18895,8 +17989,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Keezhanthoor",
           "type": "bridge",
           "bridgeId": "PAI1_B_54",
@@ -18927,8 +18019,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Korandakadu",
           "type": "bridge",
           "bridgeId": "PAI1_B_45",
@@ -18974,8 +18064,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kundala bridge",
           "type": "bridge",
           "bridgeId": "PAI1_B_47",
@@ -19006,8 +18094,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuthumkal",
           "type": "bridge",
           "bridgeId": "PAI1_B_L_1371",
@@ -19053,8 +18139,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Makulam bridge",
           "type": "bridge",
           "bridgeId": "PAI1_B_33",
@@ -19085,8 +18169,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manjappady",
           "type": "bridge",
           "bridgeId": "PAI1_B_32",
@@ -19117,8 +18199,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mannakudy",
           "type": "bridge",
           "bridgeId": "PAI1_B_40",
@@ -19134,8 +18214,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Meladi",
           "type": "bridge",
           "bridgeId": "PAI1_B_49",
@@ -19151,8 +18229,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Melechinnar",
           "type": "bridge",
           "bridgeId": "PAI1_B_38",
@@ -19228,8 +18304,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Njerippalam",
           "type": "bridge",
           "bridgeId": "PAI1_B_26",
@@ -19245,8 +18319,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nymakadu",
           "type": "bridge",
           "bridgeId": "PAI1_B_L_1384",
@@ -19262,8 +18334,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pallikkunnu",
           "type": "bridge",
           "bridgeId": "PAI1_B_L_1385",
@@ -19294,8 +18364,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Parakkadavu",
           "type": "bridge",
           "bridgeId": "PAI1_B_21",
@@ -19311,8 +18379,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Parathodu bridge",
           "type": "bridge",
           "bridgeId": "PAI1_B_L_1388",
@@ -19328,8 +18394,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pazhayakochara",
           "type": "bridge",
           "bridgeId": "PAI1_B_20",
@@ -19345,8 +18409,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "penstock crossing",
           "type": "bridge",
           "bridgeId": "PAI1_B_6",
@@ -19377,8 +18439,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Perinjakutty(old)",
           "type": "bridge",
           "bridgeId": "PAI1_B_37",
@@ -19424,8 +18484,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Rajamalai",
           "type": "bridge",
           "bridgeId": "PAI1_B_L_1395",
@@ -19456,8 +18514,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Societymettu",
           "type": "bridge",
           "bridgeId": "PAI1_B_31",
@@ -19473,8 +18529,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thalayar",
           "type": "bridge",
           "bridgeId": "PAI1_B_11",
@@ -19580,8 +18634,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vettukadu",
           "type": "bridge",
           "bridgeId": "PAI1_B_53",
@@ -19613,8 +18665,6 @@ const dashboardData = {
       "culvertsCompleted": 0,
       "structures": [
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "20 acre bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_14",
@@ -19630,8 +18680,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "8th km Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_17",
@@ -19662,8 +18710,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Aanappalam Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_43",
@@ -19694,8 +18740,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Bridge at 4.050",
           "type": "bridge",
           "bridgeId": "PAI2_B_42",
@@ -19711,8 +18755,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Bridge at km 0/350",
           "type": "bridge",
           "bridgeId": "PAI2_B_41",
@@ -19728,8 +18770,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Challavayal Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_23",
@@ -19760,8 +18800,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chenkara Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_21",
@@ -19777,8 +18815,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cheruthottinkara Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_65",
@@ -19809,8 +18845,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Edadu Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_7",
@@ -19826,8 +18860,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "ELAMDESAM BRIDGE",
           "type": "bridge",
           "bridgeId": "PAI2_B_74",
@@ -19858,8 +18890,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Elappara Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_19",
@@ -19890,8 +18920,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ettikkanam Kannickal Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_52",
@@ -19922,8 +18950,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Hilly Aqua Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_4",
@@ -19954,8 +18980,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Jokercity Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_60",
@@ -19971,8 +18995,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kaikkulam Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_8",
@@ -20018,8 +19040,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kaniyamuzhi Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_64",
@@ -20065,8 +19085,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karimannoor Pumphouse Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_56",
@@ -20142,8 +19160,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kolani Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_27",
@@ -20159,8 +19175,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kolani Bypass Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_26",
@@ -20176,8 +19190,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kollanparambu Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_75",
@@ -20193,8 +19205,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kottappalam",
           "type": "bridge",
           "bridgeId": "PAI2_B_86",
@@ -20210,8 +19220,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kottappalam -2",
           "type": "bridge",
           "bridgeId": "PAI2_B_79",
@@ -20227,8 +19235,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kottappalam -I",
           "type": "bridge",
           "bridgeId": "PAI2_B_80",
@@ -20244,8 +19250,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kumbankallu Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_34",
@@ -20261,8 +19265,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuninji Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_55",
@@ -20278,8 +19280,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Malankara Canal Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_5",
@@ -20310,8 +19310,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manappady-Kanjar Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_30",
@@ -20372,8 +19370,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "MEENMUTTI",
           "type": "bridge",
           "bridgeId": "PAI2_B_20",
@@ -20389,8 +19385,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Moolampuzha Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_67",
@@ -20421,8 +19415,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mulappuram Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_69",
@@ -20453,8 +19445,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mundiyadi Kuninji Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_54",
@@ -20485,8 +19475,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Muthaliyarmadom Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_87",
@@ -20502,8 +19490,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Muttom Court Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_L_1462",
@@ -20519,8 +19505,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nadukandom Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_63",
@@ -20536,8 +19520,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "NJAVALCHUVADU",
           "type": "bridge",
           "bridgeId": "PAI2_B_L_1464",
@@ -20568,8 +19550,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Oorakkunnu Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_L_1466",
@@ -20585,8 +19565,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ottalloor Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_58",
@@ -20602,8 +19580,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pachakkanam Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_47",
@@ -20634,8 +19610,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panchavadi Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_71",
@@ -20681,8 +19655,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pariyaram Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_81",
@@ -20698,8 +19670,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pattayam kavala Canal Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_72",
@@ -20760,8 +19730,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Poonthotta Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_83",
@@ -20777,8 +19745,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pothupara Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_45",
@@ -20809,8 +19775,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puravila Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_24",
@@ -20841,8 +19805,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "SEVEN TH NUMBER BRIDGE",
           "type": "bridge",
           "bridgeId": "PAI2_B_44",
@@ -20858,8 +19820,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Sumathikkada Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_L_1484",
@@ -20875,8 +19835,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thekkinkoottam Kambippalam Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_82",
@@ -20892,8 +19850,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thommankuthu Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_77",
@@ -20924,8 +19880,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thottumkara Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_22",
@@ -20941,8 +19895,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Udumbanoor Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_73",
@@ -20958,8 +19910,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ullas Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_70",
@@ -20990,8 +19940,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Upputhodu Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_48",
@@ -21037,8 +19985,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "VANDAMATTAMCHERUTHODU",
           "type": "bridge",
           "bridgeId": "PAI2_B_85",
@@ -21054,8 +20000,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vandamattom Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_33",
@@ -21101,8 +20045,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vellakkayam Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_61",
@@ -21118,8 +20060,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vellallu Bridge",
           "type": "bridge",
           "bridgeId": "PAI2_B_59",
@@ -21180,8 +20120,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Venkittappalam",
           "type": "bridge",
           "bridgeId": "PAI2_B_28",
@@ -21258,8 +20196,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Anachal Bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_23",
@@ -21275,8 +20211,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Anachal Bridge in Vazhikkulangara road",
           "type": "bridge",
           "bridgeId": "ALU_B_22",
@@ -21307,8 +20241,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ayroor Bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_30",
@@ -21324,8 +20256,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ayyampuzha bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_35",
@@ -21371,8 +20301,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chembola Bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_37",
@@ -21388,8 +20316,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chembookadavu Bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_38",
@@ -21510,8 +20436,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kakkunnippilly Bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_40",
@@ -21542,8 +20466,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kannakka Bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_25",
@@ -21574,8 +20496,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karippuzha Bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_14",
@@ -21666,8 +20586,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Malothu Bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_42",
@@ -21683,8 +20601,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mariappady Bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_36",
@@ -21700,8 +20616,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Marygiri Bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_44",
@@ -21732,8 +20646,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mullassery bridge (New)",
           "type": "bridge",
           "bridgeId": "ALU_B_46",
@@ -21749,8 +20661,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mullassery bridge (Old)",
           "type": "bridge",
           "bridgeId": "ALU_B_45",
@@ -21808,8 +20718,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Neericodu Bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_L_530",
@@ -21855,8 +20763,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pallippetta bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_55",
@@ -21887,8 +20793,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panaikulam Bridge 2",
           "type": "bridge",
           "bridgeId": "ALU_B_48",
@@ -22021,8 +20925,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "ROB at HMT Junction",
           "type": "bridge",
           "bridgeId": "ALU_B_9",
@@ -22068,8 +20970,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Small bridge (Culvert 2) in Aikya Kerala Mattupuram Road",
           "type": "bridge",
           "bridgeId": "ALU_B_50",
@@ -22130,8 +21030,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thaliyakkara Bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_L_549",
@@ -22177,8 +21075,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vazhikulangara Bridge",
           "type": "bridge",
           "bridgeId": "ALU_B_24",
@@ -22240,8 +21136,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Athani Mundampalam Bridge",
           "type": "bridge",
           "bridgeId": "ERN_B_13",
@@ -22287,8 +21181,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Bridge in Goshree road",
           "type": "bridge",
           "bridgeId": "ERN_B_19",
@@ -22304,8 +21196,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chalakkadavu Bridge",
           "type": "bridge",
           "bridgeId": "ERN_B_35",
@@ -22336,8 +21226,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chittoor South Bridge (near Aster Medicity)",
           "type": "bridge",
           "bridgeId": "ERN_B_L_561",
@@ -22353,8 +21241,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Companippady -Azhippalam Bridge",
           "type": "bridge",
           "bridgeId": "ERN_B_28",
@@ -22370,8 +21256,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Edachira Bridge",
           "type": "bridge",
           "bridgeId": "ERN_B_L_563",
@@ -22417,8 +21301,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Elamakkara - Changampuzha Bridge",
           "type": "bridge",
           "bridgeId": "ERN_B_21",
@@ -22449,8 +21331,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kaloor - PVS Bridge",
           "type": "bridge",
           "bridgeId": "ERN_B_17",
@@ -22481,8 +21361,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kanjirakkattunada culvert (Athani Bridge)",
           "type": "bridge",
           "bridgeId": "ERN_B_12",
@@ -22513,8 +21391,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kulayathottil bridge",
           "type": "bridge",
           "bridgeId": "ERN_B_11",
@@ -22590,8 +21466,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mullassery Canal Bridge",
           "type": "bridge",
           "bridgeId": "ERN_B_14",
@@ -22727,8 +21601,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pulimoottil Bridge",
           "type": "bridge",
           "bridgeId": "ERN_B_24",
@@ -22744,8 +21616,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pulimoottil Bridge (Old)",
           "type": "bridge",
           "bridgeId": "ERN_B_23",
@@ -22791,8 +21661,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Rameshwaram Canal Bridge",
           "type": "bridge",
           "bridgeId": "ERN_B_27",
@@ -22808,8 +21676,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Sharadi Palam",
           "type": "bridge",
           "bridgeId": "ERN_B_L_587",
@@ -22825,8 +21691,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "South Chellanam Society Bridge",
           "type": "bridge",
           "bridgeId": "ERN_B_30",
@@ -22857,8 +21721,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vathuruthy Bridge",
           "type": "bridge",
           "bridgeId": "ERN_B_22",
@@ -22890,8 +21752,6 @@ const dashboardData = {
       "culvertsCompleted": 0,
       "structures": [
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Aayikkadu bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_47",
@@ -22907,8 +21767,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Adivattu Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_72",
@@ -22954,8 +21812,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Arakkuzha Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_111",
@@ -22971,8 +21827,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ariekkal bridge I",
           "type": "bridge",
           "bridgeId": "MUV_B_112",
@@ -22988,8 +21842,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ariekkal bridge II",
           "type": "bridge",
           "bridgeId": "MUV_B_113",
@@ -23035,8 +21887,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Asamannoor Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_27",
@@ -23067,8 +21917,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chelad Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_51",
@@ -23084,8 +21932,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cherukunnam Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_30",
@@ -23101,8 +21947,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chundakuzhi Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_26",
@@ -23118,8 +21962,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Double canal bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_42",
@@ -23150,8 +21992,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Enanalloor/madathilthodu Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_114",
@@ -23167,8 +22007,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Erappungal Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_50",
@@ -23184,8 +22022,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Erumalappady Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_59",
@@ -23201,8 +22037,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Inchoor Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_58",
@@ -23218,8 +22052,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Irapuram canal Bridge I",
           "type": "bridge",
           "bridgeId": "MUV_B_79",
@@ -23235,8 +22067,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Irapuram College junction Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_78",
@@ -23252,8 +22082,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Irumpanam Canal Bridge II",
           "type": "bridge",
           "bridgeId": "MUV_B_80",
@@ -23269,8 +22097,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kadavumgal bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_29",
@@ -23331,8 +22157,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kanjiramukku Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_21",
@@ -23348,8 +22172,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kappippilli Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_82",
@@ -23397,8 +22219,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karthavumpady Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_83",
@@ -23414,8 +22234,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kattachira Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_84",
@@ -23461,8 +22279,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koothattukulam Town bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_87",
@@ -23478,8 +22294,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koottumadom Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_12",
@@ -23510,8 +22324,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kottappalam Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_35",
@@ -23557,8 +22369,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kummankuzha Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_124",
@@ -23604,8 +22414,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuruppampady- Koottichal road Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_39",
@@ -23636,8 +22444,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuthungal bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_89",
@@ -23653,8 +22459,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuttampuzha Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_53",
@@ -23685,8 +22489,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuttikkuzhi bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_33",
@@ -23717,8 +22519,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuzhoor-Kunnikkurudi bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_90",
@@ -23749,8 +22549,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Malamuri Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_92",
@@ -23766,8 +22564,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manchanadu Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_93",
@@ -23783,8 +22579,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mangalathunada Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_94",
@@ -23845,8 +22639,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mekkappala bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_97",
@@ -23862,8 +22654,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Methala Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_31",
@@ -23879,8 +22669,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Moorikkavu Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_24",
@@ -23926,8 +22714,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mudakkuzha Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_25",
@@ -24018,8 +22804,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nedungapra Canal Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_41",
@@ -24035,8 +22819,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nellimolam bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_22",
@@ -24067,8 +22849,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Padavetti Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_65",
@@ -24114,8 +22894,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pallikkavala bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_110",
@@ -24139,8 +22917,6 @@ const dashboardData = {
           "status": "Not started"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panichayam bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_15",
@@ -24156,8 +22932,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panikkarambalam Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_11",
@@ -24203,8 +22977,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Parambippeedika bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_14",
@@ -24220,8 +22992,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Paranakkuzhi Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_28",
@@ -24237,8 +23007,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Parathuvayal bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_18",
@@ -24254,8 +23022,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pathalapparambu Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_109",
@@ -24286,8 +23052,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pattippara Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_9",
@@ -24303,8 +23067,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Payyal bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_38",
@@ -24380,8 +23142,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ponekkavu Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_121",
@@ -24397,8 +23157,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pulinthanam Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_57",
@@ -24414,8 +23172,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pulluvazhi Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_23",
@@ -24461,8 +23217,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Rayonpuram Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_122",
@@ -24478,8 +23232,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thaikkarachira new bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_20",
@@ -24495,8 +23247,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thaikkarachira old",
           "type": "bridge",
           "bridgeId": "MUV_B_19",
@@ -24512,8 +23262,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thaikkavu canal Bridge (near Irapuram)",
           "type": "bridge",
           "bridgeId": "MUV_B_108",
@@ -24529,8 +23277,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thamarachal Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_107",
@@ -24546,8 +23292,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thannikkottu Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_123",
@@ -24578,8 +23322,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thattupalam Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_32",
@@ -24625,8 +23367,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thondu Kadavu Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_34",
@@ -24657,8 +23397,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thrikkariyoor Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_105",
@@ -24689,8 +23427,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ullappilli bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_117",
@@ -24706,8 +23442,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Valamboor Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_71",
@@ -24738,8 +23472,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Valayanchirangara Bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_103",
@@ -24755,8 +23487,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vallom bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_16",
@@ -24772,8 +23502,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vattakkattupadi bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_17",
@@ -24865,8 +23593,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Appangad Bridge-2",
           "type": "bridge",
           "bridgeId": "NOR_B_38",
@@ -24897,8 +23623,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Arattuvazhi 2 nd bridge",
           "type": "bridge",
           "bridgeId": "NOR_B_36",
@@ -24914,8 +23638,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Arattuvazhi 3 rd Bridge",
           "type": "bridge",
           "bridgeId": "NOR_B_37",
@@ -24943,8 +23665,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ayyampilly Bridge (near Govt Hospital)",
           "type": "bridge",
           "bridgeId": "NOR_B_9",
@@ -24975,8 +23695,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Belbow Bridge 1",
           "type": "bridge",
           "bridgeId": "NOR_B_40",
@@ -24992,8 +23710,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Belbow Bridge 2",
           "type": "bridge",
           "bridgeId": "NOR_B_41",
@@ -25024,8 +23740,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cherai beach Bridge",
           "type": "bridge",
           "bridgeId": "NOR_B_L_724",
@@ -25143,8 +23857,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kesavathuruth Bridge (Sluice cum Bridge)",
           "type": "bridge",
           "bridgeId": "NOR_B_24",
@@ -25235,8 +23947,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Malipuram Bridge",
           "type": "bridge",
           "bridgeId": "NOR_B_18",
@@ -25327,8 +24037,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pallithazham Bridge",
           "type": "bridge",
           "bridgeId": "NOR_B_1",
@@ -25401,8 +24109,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Peruvaram Bridge",
           "type": "bridge",
           "bridgeId": "NOR_B_35",
@@ -25430,8 +24136,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pooyappilly Bridge",
           "type": "bridge",
           "bridgeId": "NOR_B_27",
@@ -25477,8 +24181,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puthuval Bridge",
           "type": "bridge",
           "bridgeId": "NOR_B_33",
@@ -25554,8 +24256,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thondal Bridge",
           "type": "bridge",
           "bridgeId": "NOR_B_8",
@@ -25761,8 +24461,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Anthakarthodu Bridge",
           "type": "bridge",
           "bridgeId": "TRI_B_L_772",
@@ -25868,8 +24566,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Eruveli Irrigation Canal Bridge",
           "type": "bridge",
           "bridgeId": "TRI_B_7",
@@ -25945,8 +24641,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kaniyavalli Bridge",
           "type": "bridge",
           "bridgeId": "TRI_B_18",
@@ -25962,8 +24656,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karingachira Bridge",
           "type": "bridge",
           "bridgeId": "TRI_B_15",
@@ -26039,8 +24731,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nettoor Market Bridge",
           "type": "bridge",
           "bridgeId": "TRI_B_5",
@@ -26086,8 +24776,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Peppathippara Bridge",
           "type": "bridge",
           "bridgeId": "TRI_B_21",
@@ -26133,8 +24821,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thirumarayoor Bridge",
           "type": "bridge",
           "bridgeId": "TRI_B_19",
@@ -26150,8 +24836,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thuppumpady Bridge",
           "type": "bridge",
           "bridgeId": "TRI_B_6",
@@ -26273,8 +24957,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Anchapalam Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_25",
@@ -26305,8 +24987,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Azhikode Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_59",
@@ -26382,8 +25062,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chenthuruthy Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_66",
@@ -26399,8 +25077,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cheriyapalam",
           "type": "bridge",
           "bridgeId": "CHA1_B_67",
@@ -26416,8 +25092,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cheruvaloor Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_4",
@@ -26478,8 +25152,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "ELICHIRA BRIDGE",
           "type": "bridge",
           "bridgeId": "CHA1_B_40",
@@ -26495,8 +25167,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Eravathur Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_815",
@@ -26512,8 +25182,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Eriyad Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_57",
@@ -26544,8 +25212,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kaippalam Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_44",
@@ -26606,8 +25272,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kanalikkunnu Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_821",
@@ -26668,8 +25332,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karingachira Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_61",
@@ -26715,8 +25377,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kelithodu Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_829",
@@ -26747,8 +25407,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kodakarathode Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_7",
@@ -26779,8 +25437,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Konthupulam Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_833",
@@ -26871,8 +25527,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuttichira Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_39",
@@ -26888,8 +25542,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuzhikkani Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_3",
@@ -26905,8 +25557,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mambra Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_841",
@@ -26922,8 +25572,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Marancode Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_842",
@@ -26939,8 +25587,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Marancode Bridge I",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_843",
@@ -26956,8 +25602,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Marancode Bridge II",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_844",
@@ -27003,8 +25647,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mattathur Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_847",
@@ -27020,8 +25662,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mechira Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_31",
@@ -27037,8 +25677,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mechira bridge II",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_849",
@@ -27084,8 +25722,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nanamillathodu Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_13",
@@ -27177,8 +25813,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panoli Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_49",
@@ -27209,8 +25843,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pathadipalam Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_860",
@@ -27226,8 +25858,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Penstock Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_36",
@@ -27273,8 +25903,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Poovalithodu Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_10",
@@ -27290,8 +25918,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Poovathumkadavu approch bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_54",
@@ -27337,8 +25963,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Porakkulam Bridge II",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_868",
@@ -27354,8 +25978,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pukalappara Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_33",
@@ -27416,8 +26038,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puthanchira Ferona Palli Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_8",
@@ -27433,8 +26053,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puthanpally Munakkal Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_53",
@@ -27510,8 +26128,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thoombumury Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_878",
@@ -27527,8 +26143,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thottumugham Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_22",
@@ -27589,8 +26203,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vadachira Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_51",
@@ -27606,8 +26218,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Valiyakulam Bridge-1",
           "type": "bridge",
           "bridgeId": "CHA1_B_21",
@@ -27623,8 +26233,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Valiyakulam Bridge-2",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_885",
@@ -27655,8 +26263,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vasupuram Bridge II",
           "type": "bridge",
           "bridgeId": "CHA1_B_58",
@@ -27687,8 +26293,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vellur - Narayanamangalam Bridge",
           "type": "bridge",
           "bridgeId": "CHA1_B_L_889",
@@ -27780,8 +26384,6 @@ const dashboardData = {
       "culvertsCompleted": 0,
       "structures": [
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Anjilakadavu Bridge",
           "type": "bridge",
           "bridgeId": "CHA3_B_24",
@@ -27797,8 +26399,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Arappathodu Bridge",
           "type": "bridge",
           "bridgeId": "CHA3_B_25",
@@ -27814,8 +26414,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chowallurpadi bridge",
           "type": "bridge",
           "bridgeId": "CHA3_B_26",
@@ -27861,8 +26459,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kadavallur Bridge",
           "type": "bridge",
           "bridgeId": "CHA3_B_30",
@@ -27878,8 +26474,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kalanji Bridge",
           "type": "bridge",
           "bridgeId": "CHA3_B_11",
@@ -27895,8 +26489,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kandanissery Bridge",
           "type": "bridge",
           "bridgeId": "CHA3_B_27",
@@ -27942,8 +26534,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karukamadu Bridge",
           "type": "bridge",
           "bridgeId": "CHA3_B_5",
@@ -27989,8 +26579,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "MANCHIRA BRIDGE",
           "type": "bridge",
           "bridgeId": "CHA3_B_18",
@@ -28006,8 +26594,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mannalamkunnu Bridge",
           "type": "bridge",
           "bridgeId": "CHA3_B_23",
@@ -28038,8 +26624,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "MOSCO Bridge",
           "type": "bridge",
           "bridgeId": "CHA3_B_29",
@@ -28055,8 +26639,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "MURIYANTHODE BRIDGE",
           "type": "bridge",
           "bridgeId": "CHA3_B_10",
@@ -28072,8 +26654,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Muthuvattor Bridge",
           "type": "bridge",
           "bridgeId": "CHA3_B_28",
@@ -28284,8 +26864,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vanchippura Bridge",
           "type": "bridge",
           "bridgeId": "CHA3_B_31",
@@ -28301,8 +26879,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vanchippura centre Arappa bridge",
           "type": "bridge",
           "bridgeId": "CHA3_B_33",
@@ -28334,8 +26910,6 @@ const dashboardData = {
       "culvertsCompleted": 6,
       "structures": [
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Akamala Bridge",
           "type": "bridge",
           "bridgeId": "THR_B_57",
@@ -28441,8 +27015,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Anjove Bridge",
           "type": "bridge",
           "bridgeId": "THR_B_L_931",
@@ -28485,8 +27057,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Bridgeatchennammullakkararoad",
           "type": "bridge",
           "bridgeId": "THR_B_29",
@@ -28514,8 +27084,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chamakdd Bridge - II",
           "type": "bridge",
           "bridgeId": "THR_B_31",
@@ -28648,8 +27216,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Choondal bridge",
           "type": "bridge",
           "bridgeId": "THR_B_45",
@@ -28680,8 +27246,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Choorakkattukara ROB",
           "type": "bridge",
           "bridgeId": "THR_B_53",
@@ -28802,8 +27366,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karuvannurcheriyapalam",
           "type": "bridge",
           "bridgeId": "THR_B_11",
@@ -28909,8 +27471,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kondayur- Cheerakuzhy Canal Bridge",
           "type": "bridge",
           "bridgeId": "THR_B_37",
@@ -28941,8 +27501,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koopa Bridge",
           "type": "bridge",
           "bridgeId": "THR_B_15",
@@ -28973,8 +27531,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kumarappanal Bridge",
           "type": "bridge",
           "bridgeId": "THR_B_33",
@@ -29037,8 +27593,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manappadi Manaladi bridge",
           "type": "bridge",
           "bridgeId": "THR_B_L_970",
@@ -29054,8 +27608,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manithara Bridge",
           "type": "bridge",
           "bridgeId": "THR_B_19",
@@ -29143,8 +27695,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panambilly Bridge",
           "type": "bridge",
           "bridgeId": "THR_B_55",
@@ -29160,8 +27710,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panchikkal Bridge",
           "type": "bridge",
           "bridgeId": "THR_B_L_979",
@@ -29372,8 +27920,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puzhakkal Bridge - I",
           "type": "bridge",
           "bridgeId": "THR_B_L_993",
@@ -29476,8 +28022,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thanokudam Bridge",
           "type": "bridge",
           "bridgeId": "THR_B_62",
@@ -29535,8 +28079,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vazhani Bridge - II",
           "type": "bridge",
           "bridgeId": "THR_B_21",
@@ -29552,8 +28094,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vazhani Bridge I",
           "type": "bridge",
           "bridgeId": "THR_B_20",
@@ -29705,8 +28245,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Arakkuparamba Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_60",
@@ -29752,8 +28290,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Bidathi Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_26",
@@ -29784,8 +28320,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chellithodu Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_34",
@@ -29846,8 +28380,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cheralathode Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_20",
@@ -29998,8 +28530,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Edavannapara Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_44",
@@ -30045,8 +28575,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Hajiyarpalli Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_56",
@@ -30137,8 +28665,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kalikavu - Puttamanna Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_98",
@@ -30469,8 +28995,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kunnappalli Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_68",
@@ -30486,8 +29010,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kurudithodu Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_10",
@@ -30518,8 +29040,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuttikkad Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_23",
@@ -30565,8 +29085,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manathumangalam Byepass Bridge-1",
           "type": "bridge",
           "bridgeId": "MAN1_B_27",
@@ -30582,8 +29100,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manathumangalam Byepass Bridge-2",
           "type": "bridge",
           "bridgeId": "MAN1_B_28",
@@ -30629,8 +29145,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mankada Thodu Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_33",
@@ -30691,8 +29205,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Melmuri Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_36",
@@ -30768,8 +29280,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Narokkavu Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_13",
@@ -30845,8 +29355,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Palaparam Pathayam Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_63",
@@ -30922,8 +29430,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panangangara Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_16",
@@ -30939,8 +29445,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panayi Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_19",
@@ -30956,8 +29460,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pandippuzha Bridge-1",
           "type": "bridge",
           "bridgeId": "MAN1_B_7",
@@ -31093,8 +29595,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puttamanna Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_22",
@@ -31110,8 +29610,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puzhakkattiri Bridge( Kuthirappalam)",
           "type": "bridge",
           "bridgeId": "MAN1_B_9",
@@ -31157,8 +29655,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thannikkadavu Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_11",
@@ -31204,8 +29700,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thelakkad Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_6",
@@ -31281,8 +29775,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Umminikadavu Bridge",
           "type": "bridge",
           "bridgeId": "MAN1_B_42",
@@ -31494,8 +29986,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chirakkal Bridge",
           "type": "bridge",
           "bridgeId": "TIR_B_43",
@@ -31526,8 +30016,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Edakkulam Bridge",
           "type": "bridge",
           "bridgeId": "TIR_B_42",
@@ -31573,8 +30061,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Irumbothingal Bridge",
           "type": "bridge",
           "bridgeId": "TIR_B_4",
@@ -31667,8 +30153,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kolkalam Bridge (Kottapuram bridge)",
           "type": "bridge",
           "bridgeId": "TIR_B_23",
@@ -31729,8 +30213,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kooryad Bridge",
           "type": "bridge",
           "bridgeId": "TIR_B_22",
@@ -31821,8 +30303,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kunnathppalam Bridge",
           "type": "bridge",
           "bridgeId": "TIR_B_12",
@@ -31883,8 +30363,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manikapalam Bridge",
           "type": "bridge",
           "bridgeId": "TIR_B_26",
@@ -31945,8 +30423,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nayarthodu Bridge 1",
           "type": "bridge",
           "bridgeId": "TIR_B_25",
@@ -32157,8 +30633,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Srayikadavu Twin Box Culvert",
           "type": "bridge",
           "bridgeId": "TIR_B_55",
@@ -32189,8 +30663,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Tanur Angadipalam Bridge",
           "type": "bridge",
           "bridgeId": "TIR_B_27",
@@ -32296,8 +30768,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Threkkakadavu Bridge",
           "type": "bridge",
           "bridgeId": "TIR_B_56",
@@ -32434,8 +30904,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Azhiyannur Canal Bridge",
           "type": "bridge",
           "bridgeId": "MAN3_B_55",
@@ -32496,8 +30964,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chathikkazhayi Bridge",
           "type": "bridge",
           "bridgeId": "MAN3_B_56",
@@ -32693,8 +31159,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kochu thodu",
           "type": "bridge",
           "bridgeId": "MAN3_B_28",
@@ -32740,8 +31204,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kooduthara Bridge",
           "type": "bridge",
           "bridgeId": "MAN3_B_34",
@@ -32817,8 +31279,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koyamarakkadu thodu bridge",
           "type": "bridge",
           "bridgeId": "MAN3_B_10",
@@ -32834,8 +31294,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "KPIP canal bridge",
           "type": "bridge",
           "bridgeId": "MAN3_B_67",
@@ -32881,8 +31339,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuniyankad Thodu Bridge",
           "type": "bridge",
           "bridgeId": "MAN3_B_74",
@@ -32928,8 +31384,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Malampuzha RBC Bridge",
           "type": "bridge",
           "bridgeId": "MAN3_B_21",
@@ -32960,8 +31414,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manakkampadam thottupalam",
           "type": "bridge",
           "bridgeId": "MAN3_B_32",
@@ -33022,8 +31474,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mucheeri Bridge",
           "type": "bridge",
           "bridgeId": "MAN3_B_63",
@@ -33189,8 +31639,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Parali Bridge II(near thenur)",
           "type": "bridge",
           "bridgeId": "MAN3_B_46",
@@ -33221,8 +31669,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pilachola causeway",
           "type": "bridge",
           "bridgeId": "MAN3_B_41",
@@ -33238,8 +31684,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pulappatta thodu Bridge",
           "type": "bridge",
           "bridgeId": "MAN3_B_45",
@@ -33270,8 +31714,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "RB canal bridge( near Fisheries)",
           "type": "bridge",
           "bridgeId": "MAN3_B_22",
@@ -33377,8 +31819,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thekkekunnam Bridge",
           "type": "bridge",
           "bridgeId": "MAN3_B_73",
@@ -33424,8 +31864,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thottupalam Bridge",
           "type": "bridge",
           "bridgeId": "MAN3_B_44",
@@ -33532,8 +31970,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Anapady thodu bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_L_2361",
@@ -33579,8 +32015,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ayyankulam Thottupalam (Small Bridge Kottay Road)",
           "type": "bridge",
           "bridgeId": "PAL_B_15",
@@ -33611,8 +32045,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Canal Bridge (Mangalam dam centre)",
           "type": "bridge",
           "bridgeId": "PAL_B_33",
@@ -33628,8 +32060,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Canal Bridge (Near Pathikal Jn )",
           "type": "bridge",
           "bridgeId": "PAL_B_L_2367",
@@ -33645,8 +32075,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Canal Bridge (Pathikkal)",
           "type": "bridge",
           "bridgeId": "PAL_B_70",
@@ -33662,8 +32090,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Canal Bridge -(Parassey Canal Bridge)",
           "type": "bridge",
           "bridgeId": "PAL_B_34",
@@ -33709,8 +32135,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chennaly Thottu palam",
           "type": "bridge",
           "bridgeId": "PAL_B_18",
@@ -33771,8 +32195,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chittadi Canal Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_30",
@@ -33788,8 +32210,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chittadi Canal Bridge 1",
           "type": "bridge",
           "bridgeId": "PAL_B_31",
@@ -33805,8 +32225,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chittadi Canal Bridge 2",
           "type": "bridge",
           "bridgeId": "PAL_B_29",
@@ -33822,8 +32240,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chittadi Canal Bridge 3",
           "type": "bridge",
           "bridgeId": "PAL_B_28",
@@ -33884,8 +32300,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chuzhiyan thodu Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_L_2383",
@@ -33901,8 +32315,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ethannur Canal Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_20",
@@ -33918,8 +32330,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ezhukanni Thodu Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_74",
@@ -33995,8 +32405,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "K-M Road ( Mannam) Canal Palam 3",
           "type": "bridge",
           "bridgeId": "PAL_B_82",
@@ -34012,8 +32420,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "K-M Road Canal Bridge 2",
           "type": "bridge",
           "bridgeId": "PAL_B_81",
@@ -34029,8 +32435,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "K-M Road Canal Bridge 4",
           "type": "bridge",
           "bridgeId": "PAL_B_83",
@@ -34046,8 +32450,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "K-M- Road Canal Bridge I",
           "type": "bridge",
           "bridgeId": "PAL_B_80",
@@ -34063,8 +32465,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kakkayur Malampuzha Canal Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_42",
@@ -34125,8 +32525,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kambrathuchalla nilampathy palam",
           "type": "bridge",
           "bridgeId": "PAL_B_73",
@@ -34172,8 +32570,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kannanur Canal Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_71",
@@ -34189,8 +32585,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kappilakkadu Thodu Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_63",
@@ -34221,8 +32615,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karuvappara Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_52",
@@ -34238,8 +32630,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kayaramkulam Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_24",
@@ -34255,8 +32645,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kazhchaparambu Thodu Palam",
           "type": "bridge",
           "bridgeId": "PAL_B_69",
@@ -34272,8 +32660,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kinassery Canal Bridge 1",
           "type": "bridge",
           "bridgeId": "PAL_B_L_2407",
@@ -34289,8 +32675,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kinassery Canal Bridge 2",
           "type": "bridge",
           "bridgeId": "PAL_B_L_2408",
@@ -34306,8 +32690,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kodunthirapully Canal bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_61",
@@ -34353,8 +32735,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kottekkulam Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_45",
@@ -34385,8 +32765,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kundarachola Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_L_2414",
@@ -34402,8 +32780,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "L N Puram Thodu Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_64",
@@ -34419,8 +32795,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Malampuzha Canal Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_79",
@@ -34526,8 +32900,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Moolathara Canal Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_78",
@@ -34543,8 +32915,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Moolathara Causeway",
           "type": "bridge",
           "bridgeId": "PAL_B_54",
@@ -34620,8 +32990,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Padamcode canal palam",
           "type": "bridge",
           "bridgeId": "PAL_B_19",
@@ -34637,8 +33005,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Panayinchira Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_23",
@@ -34684,8 +33050,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Periyapalam",
           "type": "bridge",
           "bridgeId": "PAL_B_22",
@@ -34731,8 +33095,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pokkalam Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_44",
@@ -34778,8 +33140,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puliyanparambu Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_87",
@@ -34885,8 +33245,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thirunellaya Thodu Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_58",
@@ -34917,8 +33275,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thodu bridge near Palana Hospital",
           "type": "bridge",
           "bridgeId": "PAL_B_68",
@@ -34934,8 +33290,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thodu Palam",
           "type": "bridge",
           "bridgeId": "PAL_B_16",
@@ -34981,8 +33335,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thoonakadavu canal Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_L_2452",
@@ -35028,8 +33380,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thunakadavu Canal Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_L_2455",
@@ -35060,8 +33410,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vakkala Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_36",
@@ -35077,8 +33425,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vakkini Challa Canal Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_77",
@@ -35169,8 +33515,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vemballur Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_38",
@@ -35216,8 +33560,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Yakkara Thankam Thirunellai Bridge",
           "type": "bridge",
           "bridgeId": "PAL_B_88",
@@ -35264,8 +33606,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Amayoor",
           "type": "bridge",
           "bridgeId": "SHO_B_22",
@@ -35311,8 +33651,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cherumpadam bridge",
           "type": "bridge",
           "bridgeId": "SHO_B_43",
@@ -35373,8 +33711,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Irukuttur Thache Palam 1",
           "type": "bridge",
           "bridgeId": "SHO_B_2",
@@ -35390,8 +33726,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Irukuttur Thache Palam 2",
           "type": "bridge",
           "bridgeId": "SHO_B_3",
@@ -35407,8 +33741,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Irukuttur Thache Palam 3",
           "type": "bridge",
           "bridgeId": "SHO_B_4",
@@ -35439,8 +33771,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "K.P.IP CANAL BRIDGE 2",
           "type": "bridge",
           "bridgeId": "SHO_B_40",
@@ -35471,8 +33801,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kalluvazhi Bridge",
           "type": "bridge",
           "bridgeId": "SHO_B_30",
@@ -35503,8 +33831,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kannamangalam",
           "type": "bridge",
           "bridgeId": "SHO_B_36",
@@ -35520,8 +33846,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kannamangalam(mannur) bridge",
           "type": "bridge",
           "bridgeId": "SHO_B_31",
@@ -35597,8 +33921,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "kizhoor bridge 1",
           "type": "bridge",
           "bridgeId": "SHO_B_33",
@@ -35614,8 +33936,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kizhoor Bridge 2",
           "type": "bridge",
           "bridgeId": "SHO_B_34",
@@ -35661,8 +33981,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "KPIP Canal bridge 3",
           "type": "bridge",
           "bridgeId": "SHO_B_41",
@@ -35678,8 +33996,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "KPIP canal bridge I",
           "type": "bridge",
           "bridgeId": "SHO_B_39",
@@ -35695,8 +34011,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "KPIP canal bridge IV",
           "type": "bridge",
           "bridgeId": "SHO_B_42",
@@ -35712,8 +34026,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kumbidi bridge",
           "type": "bridge",
           "bridgeId": "SHO_B_20",
@@ -35744,8 +34056,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "LOCAL bridge Thirumittacode",
           "type": "bridge",
           "bridgeId": "SHO_B_6",
@@ -35761,8 +34071,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Maruthur bridge",
           "type": "bridge",
           "bridgeId": "SHO_B_23",
@@ -35808,8 +34116,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mini bridge(Nellaya )",
           "type": "bridge",
           "bridgeId": "SHO_B_25",
@@ -35840,8 +34146,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "mulayankavu bridge",
           "type": "bridge",
           "bridgeId": "SHO_B_26",
@@ -35902,8 +34206,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pookootukavu",
           "type": "bridge",
           "bridgeId": "SHO_B_29",
@@ -35919,8 +34221,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pottachira bridge",
           "type": "bridge",
           "bridgeId": "SHO_B_24",
@@ -35951,8 +34251,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puthuppalam bridge",
           "type": "bridge",
           "bridgeId": "SHO_B_44",
@@ -35968,8 +34266,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thirundi bridge",
           "type": "bridge",
           "bridgeId": "SHO_B_28",
@@ -36046,8 +34342,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "41th Mile Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_27",
@@ -36138,8 +34432,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Audathode Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_23",
@@ -36185,8 +34477,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Bridge at Vellamunda Thondarnad boarder",
           "type": "bridge",
           "bridgeId": "PAD_B_79",
@@ -36202,8 +34492,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chandanathode Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_20",
@@ -36369,8 +34657,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Idiyamvayal Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_9",
@@ -36386,8 +34672,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Irumbupalam (1st mile bridge)",
           "type": "bridge",
           "bridgeId": "PAD_B_74",
@@ -36433,8 +34717,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kanachery-Pokkanpadi Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_6",
@@ -36570,8 +34852,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koliyadi Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_76",
@@ -36662,8 +34942,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuppamudy Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_36",
@@ -36724,8 +35002,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Malavayal Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_32",
@@ -36756,8 +35032,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manakathy Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_30",
@@ -36863,8 +35137,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nambikolly Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_63",
@@ -36925,8 +35197,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Palapeedika Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_59",
@@ -37077,8 +35347,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thalappuzha Chungham Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_12",
@@ -37094,8 +35362,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thalappuzha Kambippalam",
           "type": "bridge",
           "bridgeId": "PAD_B_49",
@@ -37126,8 +35392,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thaloor Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_47",
@@ -37143,8 +35407,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thoduvatty Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_46",
@@ -37160,8 +35422,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thonichal Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_45",
@@ -37192,8 +35452,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vaalavayal Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_71",
@@ -37209,8 +35467,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vakeri-Thazhethangadi Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_42",
@@ -37271,8 +35527,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Varadoor Mini Bridge",
           "type": "bridge",
           "bridgeId": "PAD_B_69",
@@ -37424,8 +35678,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Avi Bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_20",
@@ -37441,8 +35693,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Balussery mukku Bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_50",
@@ -37488,8 +35738,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chembeythode Bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_6",
@@ -37505,8 +35753,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chembra Bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_22",
@@ -37522,8 +35768,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cherol Bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_49",
@@ -37569,8 +35813,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Eranjhikkal New Bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_34",
@@ -37586,8 +35828,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Eranjikkal old Bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_35",
@@ -37633,8 +35873,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kakkayam bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_58",
@@ -37860,8 +36098,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kottanada Bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_59",
@@ -37892,8 +36128,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kunduparamaba Bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_21",
@@ -37939,8 +36173,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Manjakkalthode Bridge Near LuLu Mall Kozhikode",
           "type": "bridge",
           "bridgeId": "KOZ_B_45",
@@ -38001,8 +36233,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mattummal thodu Bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_4",
@@ -38048,8 +36278,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mukkani Bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_8",
@@ -38232,8 +36460,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thalayad bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_56",
@@ -38249,8 +36475,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thechi bridge",
           "type": "bridge",
           "bridgeId": "KOZ_B_60",
@@ -38350,8 +36574,6 @@ const dashboardData = {
           "status": "Not started"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Augastyamuzhi 1 Bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_27",
@@ -38435,8 +36657,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chettakkadav Bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_41",
@@ -38527,8 +36747,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Irumpakam bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_31",
@@ -38559,8 +36777,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "kaliyampuzha bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_33",
@@ -38591,8 +36807,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kalppally Bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_38",
@@ -38728,8 +36942,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuliranthiri Bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_11",
@@ -38910,8 +37122,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mulamkadavu Bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_L_1913",
@@ -38927,8 +37137,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Muzhapalam Bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_56",
@@ -38989,8 +37197,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Paimbalussery Bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_2",
@@ -39171,8 +37377,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Tharappayilthodu Bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_L_1931",
@@ -39293,8 +37497,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Urumi Bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_61",
@@ -39325,8 +37527,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vazhikkadav Kuliramutty",
           "type": "bridge",
           "bridgeId": "THI2_B_35",
@@ -39342,8 +37542,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "veettippara bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_32",
@@ -39390,8 +37588,6 @@ const dashboardData = {
       "culvertsCompleted": 1,
       "structures": [
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Aklothnada bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_1",
@@ -39407,8 +37603,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Aswasi Bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_2",
@@ -39454,8 +37648,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chappanthottam bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_61",
@@ -39471,8 +37663,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cheerathodu bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_60",
@@ -39518,8 +37708,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "choithodu",
           "type": "bridge",
           "bridgeId": "VAT_B_7",
@@ -39565,8 +37753,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "illathapalam bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_10",
@@ -39627,8 +37813,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kaliyamvally bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_13",
@@ -39644,8 +37828,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kalleri bridge (old)",
           "type": "bridge",
           "bridgeId": "VAT_B_14",
@@ -39676,8 +37858,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "karimunda bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_63",
@@ -39693,8 +37873,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karuvannur bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_17",
@@ -39725,8 +37903,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koderichal bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_18",
@@ -39742,8 +37918,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kottappally bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_19",
@@ -39774,8 +37948,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "kunnumchira bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_21",
@@ -39806,8 +37978,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "kuttooli bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_20",
@@ -39838,8 +38008,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuzhumbil bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_24",
@@ -40032,8 +38200,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Narangoli bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_34",
@@ -40064,8 +38230,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Othiyot bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_36",
@@ -40081,8 +38245,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "palayad bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_37",
@@ -40098,8 +38260,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pannikkottur bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_38",
@@ -40175,8 +38335,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Peruvayal bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_42",
@@ -40207,8 +38365,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thaleekkara bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_44",
@@ -40269,8 +38425,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thonithalakkal bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_48",
@@ -40316,8 +38470,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thulattunada I",
           "type": "bridge",
           "bridgeId": "VAT_B_51",
@@ -40363,8 +38515,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "valamthodu bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_54",
@@ -40380,8 +38530,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Valook Bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_65",
@@ -40412,8 +38560,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vaniyoor Bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_56",
@@ -40429,8 +38575,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vayalpeedika Bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_57",
@@ -40446,8 +38590,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Vilangad Bridge",
           "type": "bridge",
           "bridgeId": "VAT_B_58",
@@ -40614,8 +38756,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kokkanisseri bridge",
           "type": "bridge",
           "bridgeId": "PAY1_B_32",
@@ -40631,8 +38771,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kokkottuvayal Bridge",
           "type": "bridge",
           "bridgeId": "PAY1_B_42",
@@ -40678,8 +38816,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kozhummal vayal bridge",
           "type": "bridge",
           "bridgeId": "PAY1_B_34",
@@ -40740,8 +38876,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuppipalam Bridge",
           "type": "bridge",
           "bridgeId": "PAY1_B_16",
@@ -40907,8 +39041,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Perul-1 bridge",
           "type": "bridge",
           "bridgeId": "PAY1_B_36",
@@ -40939,8 +39071,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ponpuzha bridge",
           "type": "bridge",
           "bridgeId": "PAY1_B_4",
@@ -41001,8 +39131,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Rajagiri Bridge",
           "type": "bridge",
           "bridgeId": "PAY1_B_5",
@@ -41048,8 +39176,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thanicheri bridge",
           "type": "bridge",
           "bridgeId": "PAY1_B_33",
@@ -41216,8 +39342,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "chandhanakkampara",
           "type": "bridge",
           "bridgeId": "PAY2_B_30",
@@ -41323,8 +39447,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "eruvatty bridge,",
           "type": "bridge",
           "bridgeId": "PAY2_B_11",
@@ -41370,8 +39492,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "kadathumkadavu bridge",
           "type": "bridge",
           "bridgeId": "PAY2_B_26",
@@ -41462,8 +39582,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "kokkaipalam bridge,",
           "type": "bridge",
           "bridgeId": "PAY2_B_19",
@@ -41479,8 +39597,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "kootumugham bridge,",
           "type": "bridge",
           "bridgeId": "PAY2_B_40",
@@ -41496,8 +39612,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "koovodu bridge,",
           "type": "bridge",
           "bridgeId": "PAY2_B_36",
@@ -41633,8 +39747,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "moonamthodu bridge (VCB)",
           "type": "bridge",
           "bridgeId": "PAY2_B_13",
@@ -41740,8 +39852,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "padappengad bridge,",
           "type": "bridge",
           "bridgeId": "PAY2_B_32",
@@ -41877,8 +39987,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "udhayagiri bridge",
           "type": "bridge",
           "bridgeId": "PAY2_B_4",
@@ -41939,8 +40047,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "velladu bridge",
           "type": "bridge",
           "bridgeId": "PAY2_B_12",
@@ -42001,8 +40107,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "venkunnu bridge,",
           "type": "bridge",
           "bridgeId": "PAY2_B_9",
@@ -42034,8 +40138,6 @@ const dashboardData = {
       "culvertsCompleted": 1,
       "structures": [
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Ambalapuram",
           "type": "bridge",
           "bridgeId": "KAN2_B_17",
@@ -42096,8 +40198,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chekkikund bridge",
           "type": "bridge",
           "bridgeId": "KAN2_B_20",
@@ -42113,8 +40213,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kakkom",
           "type": "bridge",
           "bridgeId": "KAN2_B_21",
@@ -42130,8 +40228,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kanjirode 1",
           "type": "bridge",
           "bridgeId": "KAN2_B_29",
@@ -42147,8 +40243,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kanjirode 2",
           "type": "bridge",
           "bridgeId": "KAN2_B_30",
@@ -42224,8 +40318,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Koyyott palam",
           "type": "bridge",
           "bridgeId": "KAN2_B_31",
@@ -42316,8 +40408,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Moonampalam 2",
           "type": "bridge",
           "bridgeId": "KAN2_B_5",
@@ -42333,8 +40423,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Moonampalam1",
           "type": "bridge",
           "bridgeId": "KAN2_B_4",
@@ -42410,8 +40498,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Neduvot",
           "type": "bridge",
           "bridgeId": "KAN2_B_23",
@@ -42427,8 +40513,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Neerkkadavu",
           "type": "bridge",
           "bridgeId": "KAN2_B_22",
@@ -42444,8 +40528,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Nellikkapalam",
           "type": "bridge",
           "bridgeId": "KAN2_B_14",
@@ -42536,8 +40618,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Parakkadavu bridge",
           "type": "bridge",
           "bridgeId": "KAN2_B_15",
@@ -42568,8 +40648,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Poochedukkal",
           "type": "bridge",
           "bridgeId": "KAN2_B_41",
@@ -42615,8 +40693,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puravoor1",
           "type": "bridge",
           "bridgeId": "KAN2_B_33",
@@ -42644,8 +40720,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Thattari",
           "type": "bridge",
           "bridgeId": "KAN2_B_3",
@@ -42827,8 +40901,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chekkikkuni",
           "type": "bridge",
           "bridgeId": "THA2_B_16",
@@ -42844,8 +40916,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Cheruvanchery Bridge",
           "type": "bridge",
           "bridgeId": "THA2_B_44",
@@ -42876,8 +40946,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chittarithodu",
           "type": "bridge",
           "bridgeId": "THA2_B_33",
@@ -42938,8 +41006,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Erattathodu(1)",
           "type": "bridge",
           "bridgeId": "THA2_B_52",
@@ -43195,8 +41261,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "karetta bridge",
           "type": "bridge",
           "bridgeId": "THA2_B_78",
@@ -43452,8 +41516,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Mulliyanthodu",
           "type": "bridge",
           "bridgeId": "THA2_B_20",
@@ -43649,8 +41711,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pallippalam",
           "type": "bridge",
           "bridgeId": "THA2_B_9",
@@ -43666,8 +41726,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Pamparappan",
           "type": "bridge",
           "bridgeId": "THA2_B_55",
@@ -43728,8 +41786,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Peratta",
           "type": "bridge",
           "bridgeId": "THA2_B_37",
@@ -43790,8 +41846,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Punnappalam",
           "type": "bridge",
           "bridgeId": "THA2_B_2",
@@ -43807,8 +41861,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Puthur Bridge",
           "type": "bridge",
           "bridgeId": "THA2_B_24",
@@ -43990,8 +42042,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "CHEMBERY BRIDGE (PANATHUR)",
           "type": "bridge",
           "bridgeId": "KAN1_B_L_1227",
@@ -44037,8 +42087,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chirappuram Bridge",
           "type": "bridge",
           "bridgeId": "KAN1_B_16",
@@ -44069,8 +42117,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chullikkara Bridge",
           "type": "bridge",
           "bridgeId": "KAN1_B_27",
@@ -44131,8 +42177,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Eriya Bridge",
           "type": "bridge",
           "bridgeId": "KAN1_B_47",
@@ -44778,8 +42822,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "POONUR BRIDGE",
           "type": "bridge",
           "bridgeId": "KAN1_B_10",
@@ -44870,8 +42912,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "vannathikkadave bridge",
           "type": "bridge",
           "bridgeId": "KAN1_B_49",
@@ -44902,8 +42942,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "VELLARIKUNDU BRIDGE",
           "type": "bridge",
           "bridgeId": "KAN1_B_L_1287",
@@ -44965,8 +43003,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Adkastala bridge 2",
           "type": "bridge",
           "bridgeId": "KAS_B_50",
@@ -45072,8 +43108,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Beejanthadka Bridge",
           "type": "bridge",
           "bridgeId": "KAS_B_26",
@@ -45104,8 +43138,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Chalakkara minor bridge",
           "type": "bridge",
           "bridgeId": "KAS_B_46",
@@ -45406,8 +43438,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Moodambail bridge",
           "type": "bridge",
           "bridgeId": "KAS_B_35",
@@ -45618,8 +43648,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Sanjakadavu Bridge",
           "type": "bridge",
           "bridgeId": "KAS_B_44",
@@ -45699,7 +43727,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-30T13:29:58+05:30",
+  "snapshotAt": "2026-12-30T13:45:18+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
