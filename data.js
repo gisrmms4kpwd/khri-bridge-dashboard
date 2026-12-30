@@ -36650,8 +36650,8 @@ const dashboardData = {
       "subdivision": "Kozhikkodu",
       "section": "Thiruvambady",
       "records": 68,
-      "bridges": 65,
-      "completed": 65,
+      "bridges": 64,
+      "completed": 64,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -37215,18 +37215,11 @@ const dashboardData = {
         },
         {
           "name": "Mulamkadavu Bridge",
-          "type": "bridge",
-          "bridgeId": "THI2_B_59",
+          "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
-          "points": {
-            "end": [
-              "9b901c14-0176-45ac-b309-17b933b36f2a"
-            ],
-            "start": [
-              "316beb0f-ecd0-4130-86eb-5607ff476ad6"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Muzhapalam Bridge",
@@ -43812,7 +43805,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-30T11:51:09+05:30",
+  "snapshotAt": "2026-12-30T11:55:50+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
