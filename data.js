@@ -29510,8 +29510,7 @@ const dashboardData = {
               "7c3394ab-a2a6-42c5-8d42-8b93a9954b9d"
             ],
             "start": [
-              "7d64535f-5c42-4db5-8760-d2602f05a465",
-              "da4fe4ae-49cd-4e9a-a427-0f4bd9a7c0df"
+              "7d64535f-5c42-4db5-8760-d2602f05a465"
             ]
           },
           "status": "Complete"
@@ -29721,8 +29720,7 @@ const dashboardData = {
               "273dba4f-97f2-4ad2-9f01-b414cb587c7f"
             ],
             "start": [
-              "0c09f343-648f-4342-9022-e0cd9c68732a",
-              "5e28796a-b0a5-40bc-a3c5-27d868f5454d"
+              "0c09f343-648f-4342-9022-e0cd9c68732a"
             ]
           },
           "status": "Complete"
@@ -29864,38 +29862,7 @@ const dashboardData = {
         }
       ],
       "completedAt": "2026-12-17T22:05:13.593000+05:30",
-      "duplicateStructures": [
-        {
-          "name": "Perakamanna Bridge",
-          "type": "bridge",
-          "catalogId": 2198,
-          "bridgeId": "MAN1_B_1",
-          "points": {
-            "start": [
-              "7d64535f-5c42-4db5-8760-d2602f05a465",
-              "da4fe4ae-49cd-4e9a-a427-0f4bd9a7c0df"
-            ],
-            "end": [
-              "7c3394ab-a2a6-42c5-8d42-8b93a9954b9d"
-            ]
-          }
-        },
-        {
-          "name": "Thootha Bridge",
-          "type": "bridge",
-          "catalogId": 2212,
-          "bridgeId": "MAN1_B_L_2212",
-          "points": {
-            "start": [
-              "0c09f343-648f-4342-9022-e0cd9c68732a",
-              "5e28796a-b0a5-40bc-a3c5-27d868f5454d"
-            ],
-            "end": [
-              "273dba4f-97f2-4ad2-9f01-b414cb587c7f"
-            ]
-          }
-        }
-      ]
+      "duplicateStructures": []
     },
     {
       "division": "Palakkad",
@@ -43754,7 +43721,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-30T12:41:12+05:30",
+  "snapshotAt": "2026-12-30T13:07:59+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
