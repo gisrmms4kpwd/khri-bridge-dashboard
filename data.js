@@ -1,5 +1,5 @@
 const dashboardData = {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "sections": [
     {
       "division": "Alappuzha",
@@ -36651,7 +36651,7 @@ const dashboardData = {
       "section": "Thiruvambady",
       "records": 71,
       "bridges": 66,
-      "completed": 65,
+      "completed": 66,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -37219,11 +37219,14 @@ const dashboardData = {
           "bridgeId": "THI2_B_58",
           "new": false,
           "points": {
+            "end": [
+              "823fb1e5-6d46-475b-93e7-dd93fcee30d5"
+            ],
             "start": [
               "273226e8-a93c-4b23-aa07-09fd779ecceb"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Mulamkadavu Bridge",
@@ -43840,7 +43843,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-29T23:22:41+05:30",
+  "snapshotAt": "2026-12-30T11:23:44+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
