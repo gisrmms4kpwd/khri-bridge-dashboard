@@ -28622,8 +28622,7 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "76b8e96a-28c4-47ed-a00b-7e5946af6ec0",
-              "a7fac99c-c954-4b53-9c5e-2ef7a72eff97"
+              "76b8e96a-28c4-47ed-a00b-7e5946af6ec0"
             ],
             "start": [
               "37779bbb-8b65-4cbe-afe8-7f192ab41f8b"
@@ -28698,12 +28697,10 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "eb93e912-0c5e-4e85-8c8d-1508903f5c44",
-              "49e429bb-acf4-4375-9741-650b57ceac00"
+              "eb93e912-0c5e-4e85-8c8d-1508903f5c44"
             ],
             "start": [
-              "60d31446-e4e9-461a-ac67-1835a2d35cfa",
-              "2926c06c-cce7-4cbf-896b-6c257fdd1b94"
+              "60d31446-e4e9-461a-ac67-1835a2d35cfa"
             ]
           },
           "status": "Complete"
@@ -29390,7 +29387,6 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "deeba3a0-0b65-4517-b9a8-6818c4ea6176",
               "0b5e8e59-6859-4ac5-8df0-5edfda244c4b"
             ],
             "start": [
@@ -29496,8 +29492,7 @@ const dashboardData = {
           "new": false,
           "points": {
             "end": [
-              "796720e4-d0ab-43ef-89e9-1af5e39aebe4",
-              "611c55e6-ac9c-4e3d-87d0-337fa11c8efe"
+              "796720e4-d0ab-43ef-89e9-1af5e39aebe4"
             ],
             "start": [
               "274d9364-d659-4693-8c83-339160c601dc"
@@ -29886,52 +29881,6 @@ const dashboardData = {
           }
         },
         {
-          "name": "Kallamoola Bridge",
-          "type": "bridge",
-          "catalogId": 2144,
-          "bridgeId": "MAN1_B_4",
-          "points": {
-            "start": [
-              "60d31446-e4e9-461a-ac67-1835a2d35cfa",
-              "2926c06c-cce7-4cbf-896b-6c257fdd1b94"
-            ],
-            "end": [
-              "eb93e912-0c5e-4e85-8c8d-1508903f5c44",
-              "49e429bb-acf4-4375-9741-650b57ceac00"
-            ]
-          }
-        },
-        {
-          "name": "Kadungallur small Bridge",
-          "type": "bridge",
-          "catalogId": 2139,
-          "bridgeId": "MAN1_B_5",
-          "points": {
-            "start": [
-              "37779bbb-8b65-4cbe-afe8-7f192ab41f8b"
-            ],
-            "end": [
-              "76b8e96a-28c4-47ed-a00b-7e5946af6ec0",
-              "a7fac99c-c954-4b53-9c5e-2ef7a72eff97"
-            ]
-          }
-        },
-        {
-          "name": "Panakkad Bridge",
-          "type": "bridge",
-          "catalogId": 2190,
-          "bridgeId": "MAN1_B_47",
-          "points": {
-            "start": [
-              "25fa8c89-ba6e-48ec-a690-a20c36983cf2"
-            ],
-            "end": [
-              "deeba3a0-0b65-4517-b9a8-6818c4ea6176",
-              "0b5e8e59-6859-4ac5-8df0-5edfda244c4b"
-            ]
-          }
-        },
-        {
           "name": "Thootha Bridge",
           "type": "bridge",
           "catalogId": 2212,
@@ -29943,21 +29892,6 @@ const dashboardData = {
             ],
             "end": [
               "273dba4f-97f2-4ad2-9f01-b414cb587c7f"
-            ]
-          }
-        },
-        {
-          "name": "Pathikkuzhi Bridge",
-          "type": "bridge",
-          "catalogId": 2197,
-          "bridgeId": "MAN1_B_85",
-          "points": {
-            "end": [
-              "796720e4-d0ab-43ef-89e9-1af5e39aebe4",
-              "611c55e6-ac9c-4e3d-87d0-337fa11c8efe"
-            ],
-            "start": [
-              "274d9364-d659-4693-8c83-339160c601dc"
             ]
           }
         }
@@ -36651,8 +36585,8 @@ const dashboardData = {
       "subdivision": "Kozhikkodu",
       "section": "Thiruvambady",
       "records": 68,
-      "bridges": 65,
-      "completed": 65,
+      "bridges": 66,
+      "completed": 66,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -36886,11 +36820,18 @@ const dashboardData = {
         },
         {
           "name": "Kalleri Chettikkadav Bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
+          "type": "bridge",
+          "bridgeId": "THI2_B_L_1891",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "217b766e-80ce-4dde-8292-273bd457d970"
+            ],
+            "start": [
+              "493e47f0-999e-4476-ba8a-06cb2a6a128b"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kalppally Bridge",
@@ -43813,7 +43754,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-30T12:31:58+05:30",
+  "snapshotAt": "2026-12-30T12:41:12+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
