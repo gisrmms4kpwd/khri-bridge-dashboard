@@ -24888,7 +24888,7 @@ const dashboardData = {
       "section": "Chalakudy",
       "records": 95,
       "bridges": 98,
-      "completed": 97,
+      "completed": 98,
       "culverts": 0,
       "newBridges": 3,
       "newCulverts": 0,
@@ -25264,8 +25264,7 @@ const dashboardData = {
               "d0572cb8-2687-48d4-b738-ba8d4b23529d"
             ],
             "start": [
-              "1f58ecfa-d520-4789-a935-6fd23217f2e5",
-              "f5ae3715-f105-4648-8482-994c5498d3a1"
+              "1f58ecfa-d520-4789-a935-6fd23217f2e5"
             ]
           },
           "status": "Complete"
@@ -26314,9 +26313,12 @@ const dashboardData = {
           "points": {
             "end": [
               "03f1d631-159b-4771-881f-300374e57e4a"
+            ],
+            "start": [
+              "f5ae3715-f105-4648-8482-994c5498d3a1"
             ]
           },
-          "status": "In progress"
+          "status": "Complete"
         },
         {
           "name": "Vettilappara Bridge",
@@ -26365,8 +26367,24 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null,
-      "duplicateStructures": []
+      "completedAt": "2026-12-29T20:11:58.809000+05:30",
+      "duplicateStructures": [
+        {
+          "name": "Vettilappara Bridge",
+          "type": "bridge",
+          "catalogId": 890,
+          "bridgeId": "CHA1_B_L_890",
+          "points": {
+            "end": [
+              "f243d5c7-34e5-4a5d-8b6d-190cbeb34c21"
+            ],
+            "start": [
+              "0fa728a9-b78b-4e27-8c66-7100777c5259",
+              "c79f85e0-a0e6-45e9-938b-1feec30337f2"
+            ]
+          }
+        }
+      ]
     },
     {
       "division": "Ernakulam",
@@ -36650,8 +36668,8 @@ const dashboardData = {
       "subdivision": "Kozhikkodu",
       "section": "Thiruvambady",
       "records": 68,
-      "bridges": 65,
-      "completed": 65,
+      "bridges": 66,
+      "completed": 66,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -37215,11 +37233,18 @@ const dashboardData = {
         },
         {
           "name": "Mulamkadavu Bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
+          "type": "bridge",
+          "bridgeId": "THI2_B_L_1913",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "a994881b-1f62-4aa1-9093-298a98abfdbd"
+            ],
+            "start": [
+              "58cccd22-43c5-4dcd-b0b6-301642957352"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Muzhapalam Bridge",
@@ -43812,7 +43837,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-30T12:17:21+05:30",
+  "snapshotAt": "2026-12-30T12:28:05+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
