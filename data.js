@@ -36649,9 +36649,9 @@ const dashboardData = {
       "division": "Kozhikode",
       "subdivision": "Kozhikkodu",
       "section": "Thiruvambady",
-      "records": 71,
-      "bridges": 66,
-      "completed": 66,
+      "records": 68,
+      "bridges": 65,
+      "completed": 65,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -36766,21 +36766,6 @@ const dashboardData = {
             ],
             "start": [
               "70b832d8-fd2f-4331-bfec-12a26e46c282"
-            ]
-          },
-          "status": "Complete"
-        },
-        {
-          "name": "Chettikadavu Bridge",
-          "type": "bridge",
-          "bridgeId": "THI2_B_14",
-          "new": false,
-          "points": {
-            "end": [
-              "9d3d99dd-6bb5-4061-a356-6847d2763f0c"
-            ],
-            "start": [
-              "46df9d74-88cb-4d90-b9a0-4a4d8e8034d2"
             ]
           },
           "status": "Complete"
@@ -37259,14 +37244,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Muzhappalam Bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Muzhappalam Thalappanakkunnu Bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_57",
@@ -37633,14 +37610,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Vazhikkadav Bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Vazhikkadav Kuliramutty",
@@ -43843,7 +43812,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-30T11:23:44+05:30",
+  "snapshotAt": "2026-12-30T11:51:09+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
@@ -44029,6 +43998,17 @@ const dashboardData = {
       [
         "Vempuzha bridge"
       ]
+    ],
+    "Thiruvambady": [
+      {
+        "exactName": "Chettikadavu Bridge"
+      },
+      {
+        "exactName": "Muzhappalam Bridge"
+      },
+      {
+        "exactName": "Vazhikkadav Bridge"
+      }
     ],
     "Thrissur": [
       [

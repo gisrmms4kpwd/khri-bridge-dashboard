@@ -80,6 +80,11 @@
     ["Chanthodu Bridge"],
     ["Vempuzha bridge"]
   ],
+  "Thiruvambady": [
+    {"exactName": "Chettikadavu Bridge"},
+    {"exactName": "Muzhappalam Bridge"},
+    {"exactName": "Vazhikkadav Bridge"}
+  ],
   "Thrissur": [
     ["Mulakkunnathukkavu ROB", "Mulakunnathukkavu ROB"],
     {"exactName": "Bridge", "bridgeId": "THR_B_31"}
