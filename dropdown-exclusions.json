@@ -66,6 +66,10 @@
     {"exactName": "Moozhi Bridge"},
     {"exactName": "Thodupuzha Road Bridge"}
   ],
+  "Pathanamthitta": [
+    {"exactName": "Kannampalam"},
+    {"exactName": "Mamukk bridge"}
+  ],
   "Shornur": [
     ["East ottapalam", "East ottappalam"],
     ["Karimbuzha", "Karimpuzha"],

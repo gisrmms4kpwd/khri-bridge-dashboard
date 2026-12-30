@@ -4305,7 +4305,7 @@ const dashboardData = {
       "division": "Alappuzha",
       "subdivision": "Pathanamthitta",
       "section": "Pathanamthitta",
-      "records": 99,
+      "records": 97,
       "bridges": 94,
       "completed": 94,
       "culverts": 1,
@@ -4742,14 +4742,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Kannampalam",
-          "type": "unconfirmed",
-          "bridgeId": null,
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Karakkakuzhy bridge",
           "type": "bridge",
           "bridgeId": "PAT_B_L_325",
@@ -4988,14 +4980,6 @@ const dashboardData = {
             ]
           },
           "status": "Complete"
-        },
-        {
-          "name": "Mamukk bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
-          "new": false,
-          "points": {},
-          "status": "Not started"
         },
         {
           "name": "Mamukk new Bridge",
@@ -43732,7 +43716,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-30T17:40:18+05:30",
+  "snapshotAt": "2026-12-30T17:50:58+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
@@ -43885,6 +43869,14 @@ const dashboardData = {
       },
       {
         "exactName": "Thodupuzha Road Bridge"
+      }
+    ],
+    "Pathanamthitta": [
+      {
+        "exactName": "Kannampalam"
+      },
+      {
+        "exactName": "Mamukk bridge"
       }
     ],
     "Shornur": [
