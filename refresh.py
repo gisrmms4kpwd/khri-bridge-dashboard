@@ -86,6 +86,7 @@ def load_baseline(path):
 
 
 THREE_ARM_BRIDGES = {
+    ("thiruvambady", "bridge", "thi2_b_58", 1912): "Three-arm Y-bridge. One Start and two End points are valid.",
     ("kozhikkodu", "bridge", "koz_b_17", 1864): "Three-arm bridge. One start and two end points are required. All three points are valid.",
 }
 

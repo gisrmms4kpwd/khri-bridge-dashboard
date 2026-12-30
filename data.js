@@ -37121,6 +37121,7 @@ const dashboardData = {
           "status": "Complete"
         },
         {
+          "remarks": "Three-arm Y-bridge. One Start and two End points are valid.",
           "name": "Mukkamkadavu Bridge",
           "type": "bridge",
           "bridgeId": "THI2_B_58",
@@ -37588,23 +37589,7 @@ const dashboardData = {
         }
       ],
       "completedAt": "2026-12-30T20:40:32.988000+05:30",
-      "duplicateStructures": [
-        {
-          "name": "Mukkamkadavu Bridge",
-          "type": "bridge",
-          "catalogId": 1912,
-          "bridgeId": "THI2_B_58",
-          "points": {
-            "start": [
-              "273226e8-a93c-4b23-aa07-09fd779ecceb"
-            ],
-            "end": [
-              "823fb1e5-6d46-475b-93e7-dd93fcee30d5",
-              "ae4ac93b-9c3d-4f79-af69-a7838abe7ac3"
-            ]
-          }
-        }
-      ]
+      "duplicateStructures": []
     },
     {
       "division": "Kozhikode",
