@@ -21743,7 +21743,7 @@ const dashboardData = {
       "division": "Ernakulam",
       "subdivision": "Ernakulam",
       "section": "Muvattupuzha",
-      "records": 118,
+      "records": 117,
       "bridges": 119,
       "completed": 119,
       "culverts": 0,
@@ -22909,14 +22909,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "name": "Paneli bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
-          "new": false,
-          "points": {},
-          "status": "Not started"
-        },
-        {
           "name": "Panichayam bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_15",
@@ -23547,7 +23539,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": null,
+      "completedAt": "2026-12-26T18:10:50.256000+05:30",
       "duplicateStructures": []
     },
     {
@@ -43743,7 +43735,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-30T17:22:35+05:30",
+  "snapshotAt": "2026-12-30T17:25:40+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
@@ -43888,6 +43880,9 @@ const dashboardData = {
       ]
     ],
     "Muvattupuzha": [
+      {
+        "exactName": "Paneli bridge"
+      },
       {
         "exactName": "Moozhi Bridge"
       },
