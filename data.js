@@ -36650,8 +36650,8 @@ const dashboardData = {
       "subdivision": "Kozhikkodu",
       "section": "Thiruvambady",
       "records": 68,
-      "bridges": 64,
-      "completed": 64,
+      "bridges": 65,
+      "completed": 65,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -37463,11 +37463,18 @@ const dashboardData = {
         },
         {
           "name": "Tharappayilthodu Bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
+          "type": "bridge",
+          "bridgeId": "THI2_B_L_1931",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "8373b539-c7e3-4d77-a60b-158fcefaa8b1"
+            ],
+            "start": [
+              "7e092f4c-5904-44d8-a418-82e2da3ba6df"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Thengilakadavu Bridge",
@@ -43805,7 +43812,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-30T11:55:50+05:30",
+  "snapshotAt": "2026-12-30T12:17:21+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
