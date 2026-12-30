@@ -22187,8 +22187,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Karimpana thodu bridge",
           "type": "bridge",
           "bridgeId": "MUV_B_115",
@@ -27561,8 +27559,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kuttur Bridge",
           "type": "bridge",
           "bridgeId": "THR_B_16",
@@ -30121,8 +30117,6 @@ const dashboardData = {
           "status": "Complete"
         },
         {
-          "estimated": true,
-          "remarks": "Estimated coordinates based on the section sheet length and original survey alignment. Field verification pending.",
           "name": "Kavathukulam bridge",
           "type": "bridge",
           "bridgeId": "TIR_B_20",
@@ -36558,8 +36552,8 @@ const dashboardData = {
       "subdivision": "Kozhikkodu",
       "section": "Thiruvambady",
       "records": 68,
-      "bridges": 66,
-      "completed": 66,
+      "bridges": 65,
+      "completed": 64,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -36793,18 +36787,11 @@ const dashboardData = {
         },
         {
           "name": "Kalleri Chettikkadav Bridge",
-          "type": "bridge",
-          "bridgeId": "THI2_B_L_1891",
+          "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
-          "points": {
-            "end": [
-              "217b766e-80ce-4dde-8292-273bd457d970"
-            ],
-            "start": [
-              "493e47f0-999e-4476-ba8a-06cb2a6a128b"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Kalppally Bridge",
@@ -37112,14 +37099,11 @@ const dashboardData = {
           "bridgeId": "THI2_B_58",
           "new": false,
           "points": {
-            "end": [
-              "823fb1e5-6d46-475b-93e7-dd93fcee30d5"
-            ],
             "start": [
               "273226e8-a93c-4b23-aa07-09fd779ecceb"
             ]
           },
-          "status": "Complete"
+          "status": "In progress"
         },
         {
           "name": "Mulamkadavu Bridge",
@@ -43727,7 +43711,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-30T13:45:18+05:30",
+  "snapshotAt": "2026-12-30T15:02:57+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
