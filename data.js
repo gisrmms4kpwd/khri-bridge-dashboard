@@ -26330,8 +26330,7 @@ const dashboardData = {
               "f243d5c7-34e5-4a5d-8b6d-190cbeb34c21"
             ],
             "start": [
-              "0fa728a9-b78b-4e27-8c66-7100777c5259",
-              "c79f85e0-a0e6-45e9-938b-1feec30337f2"
+              "0fa728a9-b78b-4e27-8c66-7100777c5259"
             ]
           },
           "status": "Complete"
@@ -26368,23 +26367,7 @@ const dashboardData = {
         }
       ],
       "completedAt": "2026-12-29T20:11:58.809000+05:30",
-      "duplicateStructures": [
-        {
-          "name": "Vettilappara Bridge",
-          "type": "bridge",
-          "catalogId": 890,
-          "bridgeId": "CHA1_B_L_890",
-          "points": {
-            "end": [
-              "f243d5c7-34e5-4a5d-8b6d-190cbeb34c21"
-            ],
-            "start": [
-              "0fa728a9-b78b-4e27-8c66-7100777c5259",
-              "c79f85e0-a0e6-45e9-938b-1feec30337f2"
-            ]
-          }
-        }
-      ]
+      "duplicateStructures": []
     },
     {
       "division": "Ernakulam",
@@ -36668,8 +36651,8 @@ const dashboardData = {
       "subdivision": "Kozhikkodu",
       "section": "Thiruvambady",
       "records": 68,
-      "bridges": 66,
-      "completed": 66,
+      "bridges": 65,
+      "completed": 65,
       "culverts": 0,
       "newBridges": 0,
       "newCulverts": 0,
@@ -36677,18 +36660,11 @@ const dashboardData = {
       "structures": [
         {
           "name": "Aryamkulam Bridge",
-          "type": "bridge",
-          "bridgeId": "THI2_B_21",
+          "type": "unconfirmed",
+          "bridgeId": null,
           "new": false,
-          "points": {
-            "end": [
-              "9a600706-7b68-4bc0-bebf-856afb0e7bc5"
-            ],
-            "start": [
-              "cf725f54-e90f-4950-9a16-4a55d4b62db0"
-            ]
-          },
-          "status": "Complete"
+          "points": {},
+          "status": "Not started"
         },
         {
           "name": "Augastyamuzhi 1 Bridge",
@@ -43837,7 +43813,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-30T12:28:05+05:30",
+  "snapshotAt": "2026-12-30T12:31:58+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
