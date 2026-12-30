@@ -24882,7 +24882,7 @@ const dashboardData = {
       "section": "Chalakudy",
       "records": 95,
       "bridges": 98,
-      "completed": 98,
+      "completed": 97,
       "culverts": 0,
       "newBridges": 3,
       "newCulverts": 0,
@@ -26322,12 +26322,9 @@ const dashboardData = {
           "points": {
             "end": [
               "f243d5c7-34e5-4a5d-8b6d-190cbeb34c21"
-            ],
-            "start": [
-              "0fa728a9-b78b-4e27-8c66-7100777c5259"
             ]
           },
-          "status": "Complete"
+          "status": "In progress"
         },
         {
           "name": "Vettukadavu Bridge",
@@ -26360,7 +26357,7 @@ const dashboardData = {
           "status": "Complete"
         }
       ],
-      "completedAt": "2026-12-29T20:11:58.809000+05:30",
+      "completedAt": null,
       "duplicateStructures": []
     },
     {
@@ -43735,7 +43732,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2026-12-30T17:25:40+05:30",
+  "snapshotAt": "2026-12-30T17:36:39+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
