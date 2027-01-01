@@ -4306,8 +4306,8 @@ const dashboardData = {
       "subdivision": "Pathanamthitta",
       "section": "Pathanamthitta",
       "records": 97,
-      "bridges": 94,
-      "completed": 94,
+      "bridges": 96,
+      "completed": 96,
       "culverts": 1,
       "newBridges": 0,
       "newCulverts": 0,
@@ -4645,11 +4645,18 @@ const dashboardData = {
         },
         {
           "name": "Gavi bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
+          "type": "bridge",
+          "bridgeId": "PAT_B_L_317",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "40d9bfbb-3dd9-4b1a-8aff-41db27283d9b"
+            ],
+            "start": [
+              "6041f82b-86a3-41d3-848a-20658f662dbc"
+            ]
+          },
+          "status": "Complete"
         },
         {
           "name": "Kadakkad bridge",
@@ -5745,14 +5752,21 @@ const dashboardData = {
         },
         {
           "name": "Veluthodu bridge",
-          "type": "unconfirmed",
-          "bridgeId": null,
+          "type": "bridge",
+          "bridgeId": "PAT_B_L_393",
           "new": false,
-          "points": {},
-          "status": "Not started"
+          "points": {
+            "end": [
+              "b5813d46-12e6-4439-bc01-7112bae660ee"
+            ],
+            "start": [
+              "151e7a49-44a9-4c6d-a944-518417fa9eb1"
+            ]
+          },
+          "status": "Complete"
         }
       ],
-      "completedAt": null,
+      "completedAt": "2027-01-01T22:39:54.925000+05:30",
       "duplicateStructures": []
     },
     {
@@ -43716,7 +43730,7 @@ const dashboardData = {
       "duplicateStructures": []
     }
   ],
-  "snapshotAt": "2027-01-01T11:11:35+05:30",
+  "snapshotAt": "2027-01-01T17:23:52+05:30",
   "dropdownExclusions": {
     "Aluva": [
       [
